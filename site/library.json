@@ -2,6 +2,15 @@
  "items": [
   {
    "type": "briefing",
+   "date": "2026-11-28",
+   "label": "Sat 28 Nov 2026",
+   "title": "Daily briefing · 3 stories",
+   "base": "media/digests/2026-11-28-daily-1795938956/",
+   "first": 0,
+   "slides": 5
+  },
+  {
+   "type": "briefing",
    "date": "2026-11-27",
    "label": "Fri 27 Nov 2026",
    "title": "Daily briefing · 4 stories",

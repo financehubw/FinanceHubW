@@ -1,3 +1,56 @@
+=== run 2026-11-29T17:12:28Z
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 8
+83/171 sources returned news, 702 recent items
+176 new trusted stories, posting up to 3 this run
+---
+🇮🇳 RBI MAY HIKE REPO RATE BY 0.5% IN DECEMBER
+
+📌 Researchers expect the central bank to raise the repo rate (the rate banks borrow at) to 6%.
+📊 Repo rate: 6%
+💡 Higher rates usually make loans costlier.
+#RBI
+
+📍 India · 📰 Economic Times · ✅ 5 sources
+https://economictimes.indiatimes.com/news/economy/policy/rbi-likely-to-hike-repo-rate-by-50-bps-in-december-followed-by-extended-pause-sbi-research/articleshow/136268531.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited Economic Times article and related sources.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the 50 bps hike to 6% in December, the source attribution to SBI Research, and the general explanation are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-366b0c62b2f7
+---
+🇮🇷 IRAN CURRENCY HITS RECORD LOW
+
+📌 One US dollar now costs 3 million Iranian rials.
+📊 3 million rials per dollar
+💡 Weak currencies make imported goods and food much costlier.
+#Iran
+
+📍 Iran · 📰 Al Jazeera · ✅ 6 sources
+https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited Al Jazeera article and the listed sources.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the exchange rate (3 million rials per dollar), the record low status, and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-ff27f21e6a0b
+---
+🌐 OPEC+ TO KEEP OIL OUTPUT UNCHANGED
+
+📌 Oil producing countries will keep oil production at current levels.
+💡 Stable oil supply usually keeps fuel prices steady for everyone.
+#Oil
+
+📍 Global · 📰 Reuters · ✅ 10 sources
+https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the Reuters source and the general explanation is accurate.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Reuters source and the explanation is a general, widely accepted statement.
+  Groq Qwen: PASS - The post accurately reflects the source headlines stating OPEC+ will keep oil output unchanged, and the general explanation is valid.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-3c57ea9ad58b
+done: 3 post(s) this run
 === run 2026-11-29T07:55:54Z
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
 daily cap: 12, room left in the last 24h: 9
@@ -1445,56 +1498,3 @@ https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-flat-af
 published to: website, Instagram Story
   -> posted https://x.com/FinanceHubW/status/web-7a0e5c9029ed
 ---
-🇬🇧 UK INFLATION RISES TO 3.6%
-
-📌 UK inflation (the speed prices rise at) ticked up to 3.6% in October.
-📊 Inflation: 3.6%
-💡 Higher inflation usually means everyday living costs go up.
-#Inflation
-
-📍 UK · 📰 Business · ✅ 5 sources
-https://www.euronews.com/2026/11/18/uk-inflation-rises-to-36-as-petrol-and-diesel-prices-climb
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about 3.6% October UK inflation are confirmed by the cited Euronews article
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the listed sources.
-  Groq Qwen: PASS - All factual claims regarding the inflation rate (3.6%), the month (October), the direction (rise), and the location (UK) are directly supported by the sources, and the general explanation is accurate.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-06867a5a5322
----
-🇨🇦 TSX FUTURES SLIP
-
-📌 Stock futures drop as gold and oil prices fall.
-📊 $NVDA
-💡 Lower commodity prices can slow down overall economic growth.
-#TSX
-
-📍 Canada · 📰 Investing.com Canada · ✅ 4 sources
-https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb2xuRmVhV1RJZXR3ZFQ5RzBSNjRGYWNTQU42bWl2MjVxY1JtaHo0V0NxU1dVdjJLQ2ktM0NlcWRKSFBpR1dLZ1FuOE5oMUVNbE00NThlZUxoLWJuODQwZEhZTUNnNGJIR3NYQTRDbnBBVWZ6T09YVGNyQy1VZjBZUWI2NHl4WHZDZjJxV0FIdmFwM2RVUFBUMmg3azdIb24xM0N3LXdPV1VPSUFhLWJMMUJKZlhlRk5XTVI5MXV4Q2Jodw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims are directly supported by the source and the general explanation is accurate.
-  Groq GPT-OSS 20B: FAIL - Unsupported or incorrect explanation in 💡 line.
-  -> blocked by fact-check
----
-🇮🇳 RBI MAY RAISE RATES BY 0.75%
-
-📌 Goldman Sachs expects India's central bank to raise key rates by 0.75% by mid-2027.
-💡 Higher rates usually make loans costlier.
-#RBI
-
-📍 India · 📰 Economic Times · ✅ 2 sources
-https://economictimes.indiatimes.com/news/economy/policy/rbi-may-hike-interest-rates-by-75-basis-points-by-q2-of-next-year-goldman-sachs/articleshow/135959983.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the cited Economic Times and Business Standard sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Economic Times article.
-  Groq Qwen: PASS - All factual claims regarding the 0.75% rate hike prediction by Goldman Sachs for mid-2027 (Q2 CY27) are supported by the sources, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-e0c1536622b6
-done: 3 post(s) this run
-=== run 2026-11-18T03:53:42Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 9
---- special
-⏱️ 60-second market recaps, every day.
-
-Watch FinanceHubW Shorts on YouTube 👇
-https://www.youtube.com/@FinanceHubW
