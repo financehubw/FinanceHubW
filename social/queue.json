@@ -4741,6 +4741,56 @@
    "sources": [
     "Microsoft price history, Yahoo Finance (split-adjusted), at render time"
    ]
+  },
+  {
+   "file": "clip_reagan_1981_economy_1.mp4",
+   "title": "President Reagan: Deficit spending and borrowing drive inflation",
+   "caption": "President Ronald Reagan explained how government deficit spending drives up inflation through borrowing and money printing. He warned that both methods hurt consumers and drive up interest rates.\n\nFootage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_February_5,_1981.webm",
+   "tags": [
+    "#Reagan",
+    "#Inflation",
+    "#Economy",
+    "#Finance",
+    "#USHistory"
+   ],
+   "comment": "Does deficit spending still drive inflation today?",
+   "thumb": "What causes *inflation*",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-29",
+   "sources": [
+    "Footage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_February_5,_1981.webm"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_reagan_1981_economy_2.mp4",
+   "title": "President Reagan: Proposal for 10% income tax cuts over 3 years",
+   "caption": "President Ronald Reagan announced a proposal for a 10 percent annual reduction in personal income tax rates over three years. He stated the plan aimed to stimulate business investment and job creation.\n\nFootage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_February_5,_1981.webm",
+   "tags": [
+    "#Reagan",
+    "#TaxCuts",
+    "#Economy",
+    "#Finance",
+    "#USHistory"
+   ],
+   "comment": "Do across-the-board tax cuts help boost the economy?",
+   "thumb": "Proposed *tax relief*",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-29",
+   "sources": [
+    "Footage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_February_5,_1981.webm"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
   }
  ]
 }
