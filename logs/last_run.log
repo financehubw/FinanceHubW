@@ -1,3 +1,34 @@
+=== run 2026-11-29T07:55:54Z
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 9
+--- special
+📚 FINANCE WORD OF THE DAY
+
+🔤 Inflation
+💬 How fast prices of everyday things go up.
+🧠 5% inflation means something worth ₹100 last year costs about ₹105 now.
+
+#LearnFinance #FinanceHubW
+published to: website, Instagram Story
+76/171 sources returned news, 572 recent items
+147 new trusted stories, posting up to 1 this run
+---
+🇺🇸 FED RATE HIKE ODDS HIT 95%
+
+📌 Traders on Polymarket see a 95% chance of a Fed (US central bank) rate hike in December.
+📊 December Hike Odds: 95%
+💡 Higher rates usually make loans costlier.
+#Fed
+
+📍 US · 📰 Crypto Briefing · ✅ 2 sources
+https://news.google.com/rss/articles/CBMickFVX3lxTFBESUVfVHhRWXl0dGo2cXdpTDlZcmpQYmFfOHpSSXFkY2V6VlRXaUtyMTlFQ3FjTnBXcXVYXzVTTjh3SUcwVjJRSmZLZjM1dFQ1Qlczam01Z21rVDFmemlvdi0wMHV2WHo5YTlKbmtjR2RuQQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about 95% odds and the general effect of higher rates are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the 95% probability of a December Fed rate hike on Polymarket are directly supported by the provided sources, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-d9b01bade6e0
+done: 2 post(s) this run
 === run 2026-11-28T23:55:38Z
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
 daily cap: 12, room left in the last 24h: 9
@@ -1467,34 +1498,3 @@ daily cap: 12, room left in the last 24h: 9
 
 Watch FinanceHubW Shorts on YouTube 👇
 https://www.youtube.com/@FinanceHubW
-published to: website, Instagram Story
-95/171 sources returned news, 780 recent items
-192 new trusted stories, posting up to 3 this run
----
-🇺🇸 DOLLAR NEAR 19-MONTH HIGH
-
-📌 The US dollar stays strong near a 19-month high after positive economic data.
-📊 $BTC
-📊 $ETH
-💡 A stronger currency can make imported goods cheaper for buyers.
-#Currency
-
-📍 US · 📰 Economic Times · ✅ 3 sources
-https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-near-19-month-high-as-data-supports-case-for-us-rate-hikes/articleshow/135945560.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about the dollar's 19‑month high, positive data, and Bitcoin/Ether movement are confirmed by the Economic Times article.
-  Groq GPT-OSS 20B: FAIL - The claim that there are 3 sources is not directly supported by the provided source list, which lists five items.
-  -> blocked by fact-check
----
-🇺🇸 GOLD HITS ONE-YEAR LOW
-
-📌 Gold prices drop below $3,800 due to a strong dollar and interest rate outlooks.
-📊 Gold: <$3,800
-#Gold
-
-📍 US · 📰 Reuters · ✅ 5 sources
-https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVlk2MG4xbDV2emVoNk9vRVhTcTlRbkZLMDgwMjBMTEdVeXFDV21zX0NVdmF0YzQzRDZ4TkowaDJQQlZlTDBsbm9BWHFXNXpYZzVVejAtTGRZTTFHRjV4dllJV0ZxVzVvbVJCN1lxdk50NXVaNkRxTGJQbDYyZjhNNElTUElOWVU0eW0ySnBRMndSU1ZrTGE4ZlNMdDk0UXVmUjZLSEVfQlc?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about gold falling below $3,800, hitting a one‑year low, and being driven by a strong dollar and US rate outlook are confirmed by the Reuters article and other cited sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the price drop below $3,800, the one-year low status, and the causes (strong dollar, rate outlook) are directly supported by the provided sources.
