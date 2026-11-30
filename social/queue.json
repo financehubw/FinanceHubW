@@ -4841,6 +4841,75 @@
    "format": "clip",
    "series": "Money History, in Real Footage",
    "ig_trial": true
+  },
+  {
+   "file": "monthly_msft_2000.mp4",
+   "title": "$100 a month into Microsoft since 2000 is now worth this",
+   "caption": "$100 every month into Microsoft since 2000.\nToday that would be worth about $370,446 (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in Microsoft since 2000 = *$370,446*",
+   "thumb_photo": "office computer",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-30",
+   "sources": [
+    "Microsoft price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_googl_2009.mp4",
+   "title": "$1,000 in Google in 2009 is now worth this",
+   "caption": "In 2009, Google was at the bottom of the financial crisis.\n$1,000 in it then would be worth about $34,868 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Google in 2009? 👇",
+   "thumb": "$1,000 in Google 2009 = *$34,868*",
+   "thumb_photo": "search laptop",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-30",
+   "sources": [
+    "Google price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_jpm_2009.mp4",
+   "title": "$1,000 in JPMorgan in 2009 is now worth this",
+   "caption": "In 2009, JPMorgan was a bank in the financial crisis.\n$1,000 in it then would be worth about $15,250 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with JPMorgan in 2009? 👇",
+   "thumb": "$1,000 in JPMorgan 2009 = *$15,250*",
+   "thumb_photo": "bank building",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-30",
+   "sources": [
+    "JPMorgan price history, Yahoo Finance (split-adjusted), at render time"
+   ]
   }
  ]
 }

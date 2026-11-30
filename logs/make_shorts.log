@@ -1,52 +1,55 @@
-rendering whatif_aapl_2003
-photo (_pixabay, music player): cannot identify image file <_io.BytesIO object at 0x734f867cd710>
-  -> whatif_aapl_2003.mp4 | $1,000 in Apple in 2003 is now worth this
-rendering whatif_amzn_2001
-photo (_pixabay, cardboard boxes): cannot identify image file <_io.BytesIO object at 0x734f85e64630>
-photo (_pixabay, dollar bills): cannot identify image file <_io.BytesIO object at 0x734f85e65710>
-photo (_pixabay, hourglass): cannot identify image file <_io.BytesIO object at 0x734f85e679c0>
-  -> whatif_amzn_2001.mp4 | $1,000 in Amazon in 2001 is now worth this
-rendering whatif_msft_2000
-  -> whatif_msft_2000.mp4 | $1,000 in Microsoft in 2000 is now worth this
-[vost#0:0/rawvideo @ 0x58cf73466080] Error submitting a packet to the muxer: Broken pipe
+rendering monthly_msft_2000
+  -> monthly_msft_2000.mp4 | $100 a month into Microsoft since 2000 is now worth this
+rendering whatif_googl_2009
+  -> whatif_googl_2009.mp4 | $1,000 in Google in 2009 is now worth this
+rendering whatif_jpm_2009
+  -> whatif_jpm_2009.mp4 | $1,000 in JPMorgan in 2009 is now worth this
+[vost#0:0/rawvideo @ 0x596593c47f40] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x58cf73465d00] Error muxing a packet
-[out#0/rawvideo @ 0x58cf73465d00] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x58cf73465d00] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x608da5441600] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x596593c47bc0] Error muxing a packet
+[out#0/rawvideo @ 0x596593c47bc0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x596593c47bc0] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x6419e5c53580] [vost#0:0/rawvideo @ 0x5daa8e191140] Error submitting a packet to the muxer: Broken pipe
+Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x608da5434a80] Error muxing a packet
-[out#0/rawvideo @ 0x608da5434a80] Task finished with error code: -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x5be9605081c0] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x5be960507e40] [out#0/rawvideo @ 0x608da5434a80] Error muxing a packet
+[out#0/rawvideo @ 0x6419e5c46940] [out#0/rawvideo @ 0x5daa8e1347c0] Error muxing a packet
+Error muxing a packet
+[out#0/rawvideo @ 0x6419e5c46940] [out#0/rawvideo @ 0x5daa8e1347c0] Task finished with error code: -32 (Broken pipe)
+Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x6419e5c46940] [out#0/rawvideo @ 0x5daa8e1347c0] Terminating thread with return code -32 (Broken pipe)
 Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x5be960507e40] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5be960507e40] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x61f7a848c780] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x596593c47bc0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x596593c47bc0] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5daa8e1347c0] Error writing trailer: Broken pipe
+[vost#0:0/rawvideo @ 0x5ffe27e96c80] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x5daa8e1347c0] Error closing file: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x61f7a848c400] Error muxing a packet
-[out#0/rawvideo @ 0x61f7a848c400] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x61f7a848c400] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x624a3f762500] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x5ffe27e96900] Error muxing a packet
+[out#0/rawvideo @ 0x5ffe27e96900] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5ffe27e96900] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x63c7fa4ffec0] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x624a3f7555c0] Error muxing a packet
-[out#0/rawvideo @ 0x624a3f7555c0] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x624a3f7555c0] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x5695dad4d500] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x63c7fa4ffb40] Error muxing a packet
+[out#0/rawvideo @ 0x63c7fa4ffb40] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x63c7fa4ffb40] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5c2652d00d40] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x5695dad405c0] Error muxing a packet
-[out#0/rawvideo @ 0x5695dad405c0] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5695dad405c0] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x608da5434a80] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x608da5434a80] Error closing file: Broken pipe
-[out#0/rawvideo @ 0x58cf73465d00] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x58cf73465d00] Error closing file: Broken pipe
-[out#0/rawvideo @ 0x61f7a848c400] [out#0/rawvideo @ 0x5be960507e40] Error writing trailer: Broken pipe
-Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x61f7a848c400] [out#0/rawvideo @ 0x5be960507e40] Error closing file: Broken pipe
-Error closing file: Broken pipe
-[out#0/rawvideo @ 0x624a3f7555c0] [out#0/rawvideo @ 0x5695dad405c0] Error writing trailer: Broken pipe
-Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x5695dad405c0] [out#0/rawvideo @ 0x624a3f7555c0] Error closing file: Broken pipe
-Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5c2652d009c0] Error muxing a packet
+[out#0/rawvideo @ 0x5c2652d009c0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5c2652d009c0] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5ffe27e96900] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5ffe27e96900] Error closing file: Broken pipe
+[vost#0:0/rawvideo @ 0x58502f43e4c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x58502f43c540] Error muxing a packet
+[out#0/rawvideo @ 0x58502f43c540] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x58502f43c540] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x6419e5c46940] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x6419e5c46940] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5c2652d009c0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5c2652d009c0] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x58502f43c540] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x58502f43c540] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x63c7fa4ffb40] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x63c7fa4ffb40] Error closing file: Broken pipe

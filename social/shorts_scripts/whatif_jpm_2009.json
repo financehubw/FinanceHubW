@@ -1,0 +1,51 @@
+{
+ "id": "whatif_jpm_2009",
+ "title": "$1,000 in JPMorgan in 2009 is now worth this",
+ "thumb": "$1,000 in JPMorgan 2009 = *{growth:JPM:2009-03-02}*",
+ "thumb_photo": "bank building",
+ "thumb_tag": "WHAT IF",
+ "caption": "In 2009, JPMorgan was a bank in the financial crisis.\n$1,000 in it then would be worth about {growth:JPM:2009-03-02} today (price growth only, no dividends).",
+ "comment": "What would you have done with JPMorgan in 2009? 👇",
+ "tags": [
+  "#investing",
+  "#stocks",
+  "#money",
+  "#whatif",
+  "#finance",
+  "#compounding"
+ ],
+ "sources": [
+  "JPMorgan price history, Yahoo Finance (split-adjusted), at render time"
+ ],
+ "scenes": [
+  {
+   "say": "In 2009, JPMorgan was a bank in the financial crisis.",
+   "photo": "bank building",
+   "clip": {
+    "kicker": "New York",
+    "year": "2009",
+    "text": "JPMorgan: a bank in the financial crisis"
+   }
+  },
+  {
+   "say": "Say you put in one thousand dollars.",
+   "photo": "dollar bills",
+   "big": "$1,000",
+   "sub": "2009"
+  },
+  {
+   "say": "Watch what it turns into. Today, it would be worth about {growth:JPM:2009-03-02}.",
+   "growth": {
+    "tick": "JPM",
+    "name": "JPMorgan",
+    "start": "2009-03-02"
+   }
+  },
+  {
+   "say": "Time in the market does the heavy lifting.",
+   "photo": "hourglass",
+   "big": "Time",
+   "sub": "the real ingredient"
+  }
+ ]
+}
