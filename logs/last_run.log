@@ -1,3 +1,68 @@
+=== run 2026-11-30T00:42:58Z
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 7
+78/171 sources returned news, 636 recent items
+148 new trusted stories, posting up to 3 this run
+---
+🇮🇳 ECONOMISTS EXPECT RBI TO RAISE INTEREST RATES
+
+📌 Most economists expect India's central bank to raise interest rates to 5.75%.
+📊 Expected repo rate: 5.75%
+
+📍 India · 📰 Mint · ✅ 3 sources
+https://www.livemint.com/economy/rbi-seen-raising-rates-by-25-bps-but-inflation-risks-keep-bigger-hike-on-table-11795943971852.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about economists expecting a 5.75% repo rate are directly supported by the Mint article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Mint article.
+  Groq Qwen: FAIL - The post claims 'Most economists' expect the hike, but the source states only six of 10 economists (a majority, not necessarily 'most' in a supermajority sense, though often used loosely, the stricter
+  -> blocked by fact-check
+---
+🇮🇳 NIFTY EARNINGS GROWTH TO SLOW TO MID-TEENS
+
+📌 Indian companies expect profit growth to slow to the mid-teens after strong Q2 results.
+📊 $NIFTY Growth: Mid-teens
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/market/see-nifty-earnings-growth-at-mid-teens-after-stellar-q2-11795936104446.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about mid‑teen earnings growth, expectations after a strong Q2, and source attribution are directly supported by the Mint article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Mint article.
+  Groq Qwen: PASS - The post accurately reflects the source's claim that Nifty earnings growth is expected to moderate to the mid-teens following strong Q2 results, with correct attribution to Mint and India.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-f686d9050bd5
+---
+🇪🇺 EUROPE IMPORTS OF AZERI OIL TO REACH 16-MONTH HIGH
+
+📌 Azeri oil shipments to Europe are set to reach 480,000 barrels a day in November.
+📊 Europe shipments: 480,000 b/d
+📊 Oct Brent premium: $20/bbl
+#Oil
+
+📍 Europe · 📰 Oilprice.com · ✅ 2 sources
+https://oilprice.com/Energy/Crude-Oil/Azerbaijans-Oil-Decline-Is-Changing-Europes-Favourite-Barrel.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All numbers, dates, and source attribution are directly supported by the Oilprice.com article.
+  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
+  Groq Qwen: PASS - All factual claims regarding shipment volumes, the 16-month high, the October Brent premium, and the source attribution are directly supported by the provided text.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: PASS - All figures (480,000 b/d, 16-month high, ~$20/bbl October Brent premium), the Europe location, and Oilprice.com source match the reporting.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-c7a676f8ada8
+---
+🇷🇺 RUSSIA CRYPTO MOVE SHOWS SANCTIONS WORK, LATVIA SAYS
+
+📌 Latvia says Russia using crypto shows Western sanctions are working.
+#Crypto
+
+📍 Russia · 📰 CoinDesk: Bitcoin, Ethereum, Crypto News · ✅ 3 sources
+https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says
+  written by Gemini
+  Groq GPT-OSS: PASS - The claim that Latvia says Russia's crypto use shows sanctions are working is directly supported by the cited CoinDesk article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited CoinDesk article.
+  Groq Qwen: PASS - The post accurately reflects the sources' claim that Latvia's FIU stated Russia's crypto pivot indicates sanctions are working, and the metadata matches the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-34261ae0f8d1
+done: 3 post(s) this run
 === run 2026-11-29T17:12:28Z
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
 daily cap: 12, room left in the last 24h: 8
@@ -1433,68 +1498,3 @@ https://www.straitstimes.com/business/companies-markets/wall-street-ends-mixed-a
   Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source.
   Groq Qwen: PASS - All factual claims regarding the Dow's point drop, percentage change, closing value, and the cited sources are directly supported by the provided text.
 published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-6ca241dab3d6
-done: 1 post(s) this run
-=== run 2026-11-18T13:26:18Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 5
-104/171 sources returned news, 1110 recent items
-re-check of earlier post: 5 fail / 0 pass
-264 new trusted stories, posting up to 3 this run
----
-🇮🇳 SENSEX FALLS 500 POINTS
-
-📌 Indian stock markets drop as investors sell shares to lock in recent gains.
-📊 Sensex: -500 pts
-💡 Stock market drops can reduce the value of retirement savings and investments.
-#Nifty
-
-📍 India · 📰 NewsDrum · ✅ 8 sources
-https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVUQxSWIyeEgxbG55cHRQSjh5WXFkczRLTm42SXl5SU5tNTNQaENhRGtkWUxSV292a0UzdHZPdGl4cEc2Vmx6TF9Fdi1YLWJMdzdwMS1XZ1J4S0FMSlVmSEh2d3lFbTNDbW9pYnZRZHRyQ1daSlgzOTVSWHpvTk8zQnBiMXIwRlRyRi1kX2lWRFBHRnVMUVp2TFk0dUFDTWN6NThvQlFObDdQM1JDaFowcjlhMVR1X0VISGFn0gG7AUFVX3lxTE5VRDFJYjJ4SDFsbnlwdFBKOHlZcWRzNEtObjZJeXlJTm01M1BoQ2FEa2RZTFJXb3ZrRTN0dk90aXhwRzZWbHpMX0V2LVgtYkx3N3AxLVdnUnhLQUxKVWZISHZ3eUVtM0Ntb2lidlFkdHJDV1pKWDM5NVJYem9OTzNCcGIxcjBGVHJGLWRfaVZEUEdGdUxRWnZMWTR1QUNNY3o1OG9CUU5sN1AzUkNoWjByOWExVHVfRUhIYWc?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims "✅ 8 sources" but only six source entries are provided.
-  -> blocked by fact-check
-skip (off-topic or nothing new): Fed’s Waller says central bank may need to ‘shock people’ with half-point rate hike
----
-🇺🇸 BITCOIN OUTPACES GOLD
-
-📌 Bitcoin falls less than gold as markets price in a December rate hike.
-📊 $BTC
-
-📍 US · 📰 CoinDesk: Bitcoin, Ethereum, Crypto News · ✅ 4 sources
-https://www.coindesk.com/markets/2026/11/18/bitcoin-outpaces-gold-even-as-both-assets-tumble-ahead-of-a-likely-fed-rate-hike
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about Bitcoin outpacing gold, falling less, and markets pricing in a December Fed hike are directly supported by the listed sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the listed sources.
-  Groq Qwen: FAIL - (plain-text verdict)
-  -> blocked by fact-check
----
-🇮🇳 GOLDMAN SACHS SETS NIFTY TARGET AT 28,500
-
-📌 Goldman Sachs sets a Nifty target of 28,500 and expects three more RBI rate hikes.
-📊 Nifty: 28,500
-💡 Higher rates usually make loans costlier.
-#Nifty
-
-📍 India · 📰 Fortune India · ✅ 3 sources
-https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTjFxcHNOOWxLdTNBdm55ckRBZk1nY091MmFlaXR5UzdaOFlEOFlZR1hzSEtlMDRtWGhJWXZSS3pJWFBndEFlRGNjMG9JMUJ5NjNXanhxM2tNV2hDR21SVDFIYlZrMG5zTVNCcHpocWFsRkVYVGNyMnFpYlc3UE0tdTVnbkVNai10RWxzTEJoQ3pzc2ViQm45d2VYZVZJQ0dqX3dlS1pkZU1MVlpVZnlLcXlvaHg3NHN6STdGZFR4T1kzcmRNWWFxNkZEaUdaZm9fbVHSAd8BQVVfeXFMTTcyVUhETHZvdDhMc2cxbjBNYXdPd25yendNY2t3UjVCVFRhdmE5ZjA1R09VMjY5WkdtWnpxenI2Z2JlNVR4S3Zqb2RBQ2dnUFlZYkozVWdUNDdNU1ZWVW1lbUpqd3pILWkxRThwdHpFTnByM3ZJMTJ1UjNxMHBrLWNKSXN1Ukpua19kVFRMY01XeklwcDljQ1pqZnI3V3RxaUhaN25Jam4wbFVGQUtJbjFTOW5Nd3pMOVVLUG9MY1pZZGc1U2pha0t2cWxqSGtsaElGcU05WE10TU1aY3BCWQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post attributes the Nifty target and three RBI hikes to Fortune India, but those claims are only found in Business Today and other outlets, not in the cited Fortune India source.
-  -> blocked by fact-check
----
-🇮🇳 RUPEE ENDS FLAT AFTER 7-MONTH HIGH
-
-📌 The Indian rupee closed flat at 93.44 after touching a seven-month high.
-📊 Rupee: 93.44
-💡 A stronger dollar can make imported goods costlier for everyone.
-#Rupee
-
-📍 India · 📰 Economic Times · ✅ 3 sources
-https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-flat-after-hitting-seven-month-high-as-firmer-dollar-offsets-inflows/articleshow/135959732.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All numerical, directional, and source claims are directly supported by the cited articles.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the rupee's closing rate, the seven-month high, and the source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-7a0e5c9029ed
----
