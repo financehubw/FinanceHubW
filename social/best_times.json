@@ -1,0 +1,17 @@
+{
+ "times": {
+  "short": "15:00",
+  "briefing_morning": "02:30",
+  "briefing_evening": "11:30",
+  "short_midday": "05:30"
+ },
+ "notes": {
+  "status": "ok",
+  "short": "62 posts over 7 hours",
+  "briefing_morning": "14 posts over 7 hours",
+  "briefing_evening": "testing 11:30 UTC this week (0 posts so far)",
+  "media_seen": 100,
+  "short_midday": "testing 05:30 UTC this week (20 posts so far)"
+ },
+ "updated": "2026-11-29T15:27Z"
+}

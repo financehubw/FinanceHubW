@@ -1,0 +1,65 @@
+name: Post magazine
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "social/magazine_queue.json"
+      - "social/daily_queue.json"
+  schedule:
+    - cron: "23 15,16,17 * * *"  # every day 8:53 PM IST: retries an edition that did not go out
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Preview only (don't post)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: social
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          filter: blob:none            # don't download the Short videos: this job never uses them
+          sparse-checkout: |
+            /*
+            !/site/media/shorts/*.mp4
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install requests numpy scipy pillow google-api-python-client google-auth
+      - name: Post editions that are ready
+        run: |
+          mkdir -p logs; set -o pipefail
+          python social/publish_magazine.py 2>&1 | tee logs/magazine.log
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          DRY_RUN: ${{ (inputs.dry_run || vars.SOCIAL_DRY_RUN == '1') && '1' || '' }}
+      - name: Save what was posted
+        if: always()
+        run: |
+          python social/build_archive.py || true
+          git config user.name "FinanceHubW"
+          git config user.email "bot@financehubw.invalid"
+          python social/site_index.py || true
+          for p in social/magazine_posted.json site/archive.json site/library.json logs/magazine.log; do [ -e "$p" ] && git add "$p"; done; true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Record posted magazine edition"
+          for i in 1 2 3; do
+            python3 social/git_save.py && exit 0
+            sleep 5
+          done
+          exit 1

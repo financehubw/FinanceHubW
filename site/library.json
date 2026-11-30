@@ -1,0 +1,447 @@
+{
+ "items": [
+  {
+   "type": "briefing",
+   "date": "2026-11-28",
+   "label": "Sat 28 Nov 2026",
+   "title": "Daily briefing · 3 stories",
+   "base": "media/digests/2026-11-28-daily-1795938956/",
+   "first": 0,
+   "slides": 5
+  },
+  {
+   "type": "briefing",
+   "date": "2026-11-27",
+   "label": "Fri 27 Nov 2026",
+   "title": "Daily briefing · 4 stories",
+   "base": "media/digests/2026-11-27-daily-1795854174/",
+   "first": 0,
+   "slides": 6
+  },
+  {
+   "type": "briefing",
+   "date": "2026-11-26",
+   "label": "Thu 26 Nov 2026",
+   "title": "Daily briefing · 6 stories",
+   "base": "media/digests/2026-11-26-daily-1795749172/",
+   "first": 0,
+   "slides": 8
+  },
+  {
+   "type": "daily",
+   "date": "2026-11-26",
+   "label": "Thu 26 Nov 2026",
+   "title": "The UK mortgage cost",
+   "summary": "Rising interest rates will force higher monthly payments for many households.",
+   "base": "media/daily/2026-11-26/",
+   "first": 1,
+   "slides": 7
+  },
+  {
+   "type": "briefing",
+   "date": "2026-11-24",
+   "label": "Tue 24 Nov 2026",
+   "title": "Daily briefing · 6 stories",
+   "base": "media/digests/2026-11-24-daily-1795574948/",
+   "first": 0,
+   "slides": 8
+  },
+  {
+   "type": "daily",
+   "date": "2026-11-24",
+   "label": "Tue 24 Nov 2026",
+   "title": "Nvidia CEO returns",
+   "summary": "Nvidia shares jumped after its board unanimously reinstated chief Jensen Huang.",
+   "base": "media/daily/2026-11-24/",
+   "first": 1,
+   "slides": 7
+  },
+  {
+   "type": "briefing",
+   "date": "2026-11-23",
+   "label": "Mon 23 Nov 2026",
+   "title": "Daily briefing · 4 stories",
+   "base": "media/digests/2026-11-23-daily-1795496571/",
+   "first": 0,
+   "slides": 6
+  },
+  {
+   "type": "briefing",
+   "date": "2026-11-21",
+   "label": "Sat 21 Nov 2026",
+   "title": "Daily briefing · 3 stories",
+   "base": "media/digests/2026-11-21-daily-1795315078/",
+   "first": 0,
+   "slides": 5
+  },
+  {
+   "type": "briefing",
+   "date": "2026-11-20",
+   "label": "Fri 20 Nov 2026",
+   "title": "Daily briefing · 5 stories",
+   "base": "media/digests/2026-11-20-daily-1795231814/",
+   "first": 0,
+   "slides": 7
+  },
+  {
+   "type": "briefing",
+   "date": "2026-11-19",
+   "label": "Thu 19 Nov 2026",
+   "title": "Daily briefing · 5 stories",
+   "base": "media/digests/2026-11-19-daily-1795146775/",
+   "first": 0,
+   "slides": 7
+  },
+  {
+   "type": "briefing",
+   "date": "2026-11-18",
+   "label": "Wed 18 Nov 2026",
+   "title": "Daily briefing · 7 stories",
+   "base": "media/digests/2026-11-18-daily-1795060633/",
+   "first": 0,
+   "slides": 9
+  },
+  {
+   "type": "briefing",
+   "date": "2026-11-17",
+   "label": "Tue 17 Nov 2026",
+   "title": "Daily briefing · 3 stories",
+   "base": "media/digests/2026-11-17-daily-1794974024/",
+   "first": 0,
+   "slides": 5
+  },
+  {
+   "type": "briefing",
+   "date": "2026-11-16",
+   "label": "Mon 16 Nov 2026",
+   "title": "Daily briefing · 5 stories",
+   "base": "media/digests/2026-11-16-daily-1794923730/",
+   "first": 0,
+   "slides": 7
+  },
+  {
+   "type": "briefing",
+   "date": "2026-11-15",
+   "label": "Sun 15 Nov 2026",
+   "title": "Daily briefing · 4 stories",
+   "base": "media/digests/2026-11-15-daily-1794813333/",
+   "first": 0,
+   "slides": 6
+  },
+  {
+   "type": "briefing",
+   "date": "2026-11-13",
+   "label": "Fri 13 Nov 2026",
+   "title": "Daily briefing · 4 stories",
+   "base": "media/digests/2026-11-13-daily-1794639845/",
+   "first": 0,
+   "slides": 6
+  },
+  {
+   "type": "daily",
+   "date": "2026-11-13",
+   "label": "Fri 13 Nov 2026",
+   "title": "US producer prices",
+   "summary": "Wholesale prices climbed in October at their highest annual rate in four years.",
+   "base": "media/daily/2026-11-13/",
+   "first": 1,
+   "slides": 7
+  },
+  {
+   "type": "briefing",
+   "date": "2026-11-12",
+   "label": "Thu 12 Nov 2026",
+   "title": "Daily briefing · 6 stories",
+   "base": "media/digests/2026-11-12-daily-1794554369/",
+   "first": 0,
+   "slides": 8
+  },
+  {
+   "type": "briefing",
+   "date": "2026-11-10",
+   "label": "Tue 10 Nov 2026",
+   "title": "Daily briefing · 7 stories",
+   "base": "media/digests/2026-11-10-daily-1794390642/",
+   "first": 0,
+   "slides": 9
+  },
+  {
+   "type": "briefing",
+   "date": "2026-11-09",
+   "label": "Mon 9 Nov 2026",
+   "title": "Daily briefing · 3 stories",
+   "base": "media/digests/2026-11-09-daily-1794279520/",
+   "first": 0,
+   "slides": 5
+  },
+  {
+   "type": "briefing",
+   "date": "2026-11-08",
+   "label": "Sun 8 Nov 2026",
+   "title": "Daily briefing · 6 stories",
+   "base": "media/digests/2026-11-08-daily-1794208335/",
+   "first": 0,
+   "slides": 8
+  },
+  {
+   "type": "briefing",
+   "date": "2026-11-07",
+   "label": "Sat 7 Nov 2026",
+   "title": "Daily briefing · 6 stories",
+   "base": "media/digests/2026-11-07-daily-1794120004/",
+   "first": 0,
+   "slides": 8
+  },
+  {
+   "type": "briefing",
+   "date": "2026-11-06",
+   "label": "Fri 6 Nov 2026",
+   "title": "Daily briefing · 6 stories",
+   "base": "media/digests/2026-11-06-daily-1794033252/",
+   "first": 0,
+   "slides": 8
+  },
+  {
+   "type": "daily",
+   "date": "2026-11-06",
+   "label": "Fri 6 Nov 2026",
+   "title": "US jobs report",
+   "summary": "The U.S. added 165,000 jobs in October as the unemployment rate slipped.",
+   "base": "media/daily/2026-11-06/",
+   "first": 1,
+   "slides": 7
+  },
+  {
+   "type": "briefing",
+   "date": "2026-11-05",
+   "label": "Thu 5 Nov 2026",
+   "title": "Daily briefing · 4 stories",
+   "base": "media/digests/2026-11-05-daily-1793933805/",
+   "first": 0,
+   "slides": 6
+  },
+  {
+   "type": "daily",
+   "date": "2026-11-05",
+   "label": "Thu 5 Nov 2026",
+   "title": "The AI wipeout",
+   "summary": "A drop in artificial intelligence shares sent Wall Street reeling.",
+   "base": "media/daily/2026-11-05/",
+   "first": 1,
+   "slides": 7
+  },
+  {
+   "type": "briefing",
+   "date": "2026-11-04",
+   "label": "Wed 4 Nov 2026",
+   "title": "Daily briefing · 5 stories",
+   "base": "media/digests/2026-11-04-daily-1793847007/",
+   "first": 0,
+   "slides": 7
+  },
+  {
+   "type": "briefing",
+   "date": "2026-11-03",
+   "label": "Tue 3 Nov 2026",
+   "title": "Daily briefing · 6 stories",
+   "base": "media/digests/2026-11-03-daily-1793775877/",
+   "first": 0,
+   "slides": 8
+  },
+  {
+   "type": "briefing",
+   "date": "2026-11-02",
+   "label": "Mon 2 Nov 2026",
+   "title": "Daily briefing · 4 stories",
+   "base": "media/digests/2026-11-02-daily-1793673942/",
+   "first": 0,
+   "slides": 6
+  },
+  {
+   "type": "daily",
+   "date": "2026-11-02",
+   "label": "Mon 2 Nov 2026",
+   "title": "Oil plunges 8%",
+   "summary": "Hopes of peace between the US and Iran eased fears over oil prices.",
+   "base": "media/daily/2026-11-02/",
+   "first": 1,
+   "slides": 7
+  },
+  {
+   "type": "briefing",
+   "date": "2026-11-01",
+   "label": "Sun 1 Nov 2026",
+   "title": "Daily briefing · 7 stories",
+   "base": "media/digests/2026-11-01-daily-1793603862/",
+   "first": 0,
+   "slides": 9
+  },
+  {
+   "type": "briefing",
+   "date": "2026-10-30",
+   "label": "Fri 30 Oct 2026",
+   "title": "Daily briefing · 6 stories",
+   "base": "media/digests/2026-10-30-daily-1793427141/",
+   "first": 0,
+   "slides": 8
+  },
+  {
+   "type": "briefing",
+   "date": "2026-10-29",
+   "label": "Thu 29 Oct 2026",
+   "title": "Daily briefing · 7 stories",
+   "base": "media/digests/2026-10-29-daily-1793341785/",
+   "first": 0,
+   "slides": 9
+  },
+  {
+   "type": "daily",
+   "date": "2026-10-29",
+   "label": "Thu 29 Oct 2026",
+   "title": "U.S. economy update",
+   "summary": "New figures show growth and rising inflation in the United States.",
+   "base": "media/daily/2026-10-29/",
+   "first": 1,
+   "slides": 7
+  },
+  {
+   "type": "briefing",
+   "date": "2026-10-28",
+   "label": "Wed 28 Oct 2026",
+   "title": "Daily briefing · 9 stories",
+   "base": "media/digests/2026-10-28-daily-1793243845/",
+   "first": 0,
+   "slides": 11
+  },
+  {
+   "type": "briefing",
+   "date": "2026-10-27",
+   "label": "Tue 27 Oct 2026",
+   "title": "Daily briefing · 10 stories",
+   "base": "media/digests/2026-10-27-daily-1793156274/",
+   "first": 0,
+   "slides": 12
+  },
+  {
+   "type": "briefing",
+   "date": "2026-10-26",
+   "label": "Mon 26 Oct 2026",
+   "title": "Daily briefing · 11 stories",
+   "base": "media/digests/2026-10-26-daily-1793070461/",
+   "first": 0,
+   "slides": 13
+  },
+  {
+   "type": "briefing",
+   "date": "2026-10-25",
+   "label": "Sun 25 Oct 2026",
+   "title": "Daily briefing · 8 stories",
+   "base": "media/digests/2026-10-25-daily-1792984076/",
+   "first": 0,
+   "slides": 10
+  },
+  {
+   "type": "daily",
+   "date": "2026-10-22",
+   "label": "Thu 22 Oct 2026",
+   "title": "US market drops",
+   "summary": "Stock futures fell before Wall Street opened for trading.",
+   "base": "media/daily/2026-10-22/",
+   "first": 1,
+   "slides": 7
+  },
+  {
+   "type": "briefing",
+   "date": "2026-10-21",
+   "label": "Wed 21 Oct 2026",
+   "title": "Daily briefing · 11 stories",
+   "base": "media/digests/2026-10-21-daily-1792638305/",
+   "first": 0,
+   "slides": 13
+  },
+  {
+   "type": "briefing",
+   "date": "2026-10-20",
+   "label": "Tue 20 Oct 2026",
+   "title": "Daily briefing · 11 stories",
+   "base": "media/digests/2026-10-20-daily-1792551827/",
+   "first": 0,
+   "slides": 13
+  },
+  {
+   "type": "briefing",
+   "date": "2026-10-19",
+   "label": "Mon 19 Oct 2026",
+   "title": "Daily briefing · 8 stories",
+   "base": "media/digests/2026-10-19-daily-1792465417/",
+   "first": 0,
+   "slides": 10
+  },
+  {
+   "type": "daily",
+   "date": "2026-10-19",
+   "label": "Mon 19 Oct 2026",
+   "title": "China's export boom",
+   "summary": "Selling goods abroad helped boost growth despite weak spending at home.",
+   "base": "media/daily/2026-10-19/",
+   "first": 1,
+   "slides": 7
+  },
+  {
+   "type": "briefing",
+   "date": "2026-10-18",
+   "label": "Sun 18 Oct 2026",
+   "title": "Daily briefing · 12 stories",
+   "base": "media/digests/2026-10-18-daily-1792379317/",
+   "first": 0,
+   "slides": 14
+  },
+  {
+   "type": "briefing",
+   "date": "2026-10-17",
+   "label": "Sat 17 Oct 2026",
+   "title": "Daily briefing · 10 stories",
+   "base": "media/digests/2026-10-17-daily-1792292433/",
+   "first": 0,
+   "slides": 12
+  },
+  {
+   "type": "briefing",
+   "date": "2026-10-16",
+   "label": "Fri 16 Oct 2026",
+   "title": "Daily briefing · 3 stories",
+   "base": "media/digests/2026-10-16-evening-1792151783/",
+   "first": 0,
+   "slides": 5
+  },
+  {
+   "type": "briefing",
+   "date": "2026-10-11",
+   "label": "Sun 11 Oct 2026",
+   "title": "Daily briefing · 8 stories",
+   "base": "media/digests/2026-10-11-evening-1791734283/",
+   "first": 0,
+   "slides": 10
+  },
+  {
+   "type": "daily",
+   "date": "2026-10-09",
+   "label": "Fri 9 Oct 2026",
+   "title": "The Iran promise",
+   "summary": "One sentence from Washington moved oil and shares around the world.",
+   "base": "media/daily/2026-10-09/",
+   "first": 1,
+   "slides": 7
+  },
+  {
+   "type": "weekly",
+   "date": "2026-10-09",
+   "label": "5-9 October 2026",
+   "title": "Issue 1: The $100 week",
+   "summary": "A hurricane, a war scare and a barrel of oil that refused to come down. How it travelled from the Gulf of Mexico to the bond market, Wall Street and bitcoin.",
+   "base": "media/magazine/issue-01/",
+   "first": 1,
+   "slides": 20
+  }
+ ]
+}

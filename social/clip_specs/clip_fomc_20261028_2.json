@@ -1,0 +1,24 @@
+{
+ "source": "fomc_20261028",
+ "tag": "FED WATCH",
+ "series": "Fed Watch",
+ "date": "Oct 28, 2026",
+ "tags": [
+  "#federalreserve",
+  "#interestrates",
+  "#inflation",
+  "#fed",
+  "#economy"
+ ],
+ "id": "clip_fomc_20261028_2",
+ "start": 497.7,
+ "end": 515.4,
+ "headline": "Fed Chair Warsh: no tolerating inflation 'somewhere in the *twos*'",
+ "quote": "We doubled down on the 2% inflation target. We said, we own it.",
+ "thumb": "\"We *own* it\"",
+ "title": "Fed Chair Warsh: \"We own\" the 2% inflation target",
+ "caption": "October 28, 2026 press conference: Chair Kevin Warsh says the Fed won't settle for inflation \"somewhere in the twos\".",
+ "context": "US inflation over the last 12 months: *{yoy:CPIAUCSL}%*.",
+ "context_secs": 4.0,
+ "comment": "Will the Fed get inflation back to 2%? 👇"
+}

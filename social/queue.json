@@ -1,0 +1,4796 @@
+{
+ "about": "Shorts waiting to be posted, oldest first. To add one: put the .mp4 in site/media/shorts/ and add an entry here. The publisher posts the first entry not yet in posted.json. Optional \"comment\": posted as the first comment on each platform.",
+ "items": [
+  {
+   "file": "clip_reagan82_debt.mp4",
+   "title": "Reagan warned about a $1 trillion US debt in 1982",
+   "caption": "October 1982: federal debt had just passed $1 trillion, and interest cost $110 billion a year. Today's figures are at the end (FRED data).\n\nFootage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_October_13,_1982.webm",
+   "tags": [
+    "#nationaldebt",
+    "#economy",
+    "#history",
+    "#money",
+    "#usdebt"
+   ],
+   "comment": "Should the US pay down its debt? 👇",
+   "thumb": "The *$1 trillion* debt",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-03",
+   "sources": [
+    "Footage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_October_13,_1982.webm"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_money47_gold.mp4",
+   "title": "How a 1947 film explained money (and what changed in 1971)",
+   "caption": "From \"What Is Money?\" (1947), a classroom film. Back then, US paper money was linked to gold.\n\nFootage: Prelinger Archives (public domain), via Internet Archive. https://archive.org/details/WhatIsMo1947",
+   "tags": [
+    "#money",
+    "#history",
+    "#gold",
+    "#dollar",
+    "#finance"
+   ],
+   "comment": "What do you think backs the dollar today? 👇",
+   "thumb": "Your dollar, backed by *gold*",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-03",
+   "sources": [
+    "Footage: Prelinger Archives (public domain), via Internet Archive. https://archive.org/details/WhatIsMo1947"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "car_payment.mp4",
+   "title": "Your car payment could cost you $78,000",
+   "caption": "$1,000 a month for 5 years is $60,000 in car payments.\nInvested instead at around 10% a year, the same money could have grown to about $78,000.\nThe car loses value. The investment can grow. (Returns are not guaranteed.)",
+   "tags": [
+    "#personalfinance",
+    "#money",
+    "#investing",
+    "#carloan",
+    "#compoundinterest",
+    "#financetips"
+   ],
+   "ai_voice": true,
+   "comment": "Would you still buy the car, or invest the payment instead? 👇",
+   "thumb": "Your car really costs *$78,000*",
+   "thumb_photo": "luxury car",
+   "thumb_tag": "CAR LOANS"
+  },
+  {
+   "file": "m1_ten_year_head_start.mp4",
+   "title": "Start investing at 20 or 30? The gap is $298,066",
+   "caption": "$100 a month at 8% a year, invested until 65.\nStart at 20: about $527,454. Start at 30: about $229,388.\nTen extra years of saving, just $12,000 more put in, is worth roughly $298,000.",
+   "tags": [
+    "#investing",
+    "#compoundinterest",
+    "#personalfinance",
+    "#money",
+    "#financetips",
+    "#wealth"
+   ],
+   "ai_voice": false,
+   "comment": "How old were you when you started investing? 👇",
+   "thumb": "Start at 20, not 30 *+$298K*",
+   "thumb_photo": "young investor laptop",
+   "thumb_tag": "INVESTING"
+  },
+  {
+   "file": "bank_spread.mp4",
+   "title": "Your bank pays you 0.5% and charges you 20%",
+   "caption": "A traditional savings account can pay as little as 0.5% a year.\nThe same bank's credit card can charge 20% or more.\nThat gap is how banks make money from you.",
+   "tags": [
+    "#banking",
+    "#creditcard",
+    "#savings",
+    "#personalfinance",
+    "#money",
+    "#financetips"
+   ],
+   "ai_voice": true,
+   "comment": "What interest does your savings account pay right now? 👇",
+   "thumb": "Pays you 0.5%. Charges you *20%*",
+   "thumb_photo": "bank building",
+   "thumb_tag": "BANKS"
+  },
+  {
+   "file": "bread_billion_marks.mp4",
+   "title": "When bread cost 200 billion marks",
+   "caption": "Germany, 1923. Prices doubled again and again until one loaf of bread cost about 200 billion marks.\nThis is what hyperinflation looks like.",
+   "tags": [
+    "#history",
+    "#inflation",
+    "#hyperinflation",
+    "#economics",
+    "#money",
+    "#germany"
+   ],
+   "ai_voice": true,
+   "comment": "Could hyperinflation happen again today? Yes or no 👇",
+   "thumb": "Bread cost *200 billion* marks",
+   "thumb_photo": "old banknotes",
+   "thumb_tag": "HYPERINFLATION"
+  },
+  {
+   "file": "m4_five_dollar_coffee.mp4",
+   "title": "Your $5 coffee could be worth $226,659",
+   "caption": "$5 a day is $1,825 a year.\nInvested instead for 30 years at 8% a year, compounded monthly, it grows to about $226,659.\nSmall habits, big numbers.",
+   "tags": [
+    "#money",
+    "#savingmoney",
+    "#investing",
+    "#compoundinterest",
+    "#personalfinance",
+    "#financetips"
+   ],
+   "ai_voice": false,
+   "comment": "Coffee or compounding: which one are you keeping? ☕👇",
+   "thumb": "Your coffee = *$226,659*",
+   "thumb_photo": "coffee cup cafe",
+   "thumb_tag": "COMPOUNDING"
+  },
+  {
+   "file": "manhattan_real.mp4",
+   "title": "The worst deal in history?",
+   "caption": "In 1626, Manhattan was traded for goods worth about $24.\nInvested at 6% a year for 400 years, that would be around $300 billion. At 8%, about $560 trillion, more than the whole world economy.\nThe returns are hypothetical, for illustration.",
+   "tags": [
+    "#compounding",
+    "#history",
+    "#personalfinance",
+    "#money",
+    "#investing",
+    "#financetips"
+   ],
+   "ai_voice": true,
+   "comment": "Worst deal ever, or not? Tell us what you think 👇",
+   "thumb": "Manhattan for *$24?*",
+   "thumb_photo": "manhattan skyline",
+   "thumb_tag": "HISTORY"
+  },
+  {
+   "file": "credit_card_20_years.mp4",
+   "title": "The $5,000 debt that lasts 20 years",
+   "caption": "$5,000 on a card at 24% APR, paying only the minimum (interest plus 1% of the balance, $25 floor).\nIt takes about 19.5 years to clear, and you pay back nearly $14,000.\nPay more than the minimum, every month. Terms vary by card.",
+   "tags": [
+    "#creditcard",
+    "#debt",
+    "#personalfinance",
+    "#money",
+    "#investing",
+    "#financetips"
+   ],
+   "ai_voice": true,
+   "comment": "Minimum payment or pay it off in full: what do you do? 👇",
+   "thumb": "$5,000 debt for *20 years*",
+   "thumb_photo": "credit cards",
+   "thumb_tag": "DEBT TRAP"
+  },
+  {
+   "file": "buffett_after_65.mp4",
+   "title": "Buffett's secret nobody talks about",
+   "caption": "According to Morgan Housel's The Psychology of Money, $81.5 billion of Warren Buffett's $84.5 billion fortune came after his 65th birthday.\nHe wasn't just a great investor. He was a great investor for 70 years.",
+   "tags": [
+    "#warrenbuffett",
+    "#compoundinterest",
+    "#personalfinance",
+    "#money",
+    "#investing",
+    "#financetips"
+   ],
+   "ai_voice": true,
+   "comment": "Did you know most of his wealth came after 65? 👇",
+   "thumb": "Buffett got rich *after 65*",
+   "thumb_photo": "stock exchange board numbers",
+   "thumb_tag": "WEALTH"
+  },
+  {
+   "file": "bitcoin_pizza.mp4",
+   "title": "The most expensive pizza ever bought",
+   "caption": "On May 22, 2010, a programmer paid 10,000 bitcoin for two pizzas, about $41 at the time.\nToday those coins are worth about $815 million.\nMay 22 is now Bitcoin Pizza Day.",
+   "tags": [
+    "#bitcoin",
+    "#crypto",
+    "#btc",
+    "#money",
+    "#investing",
+    "#history"
+   ],
+   "comment": "Would you have spent it on pizza? 🍕👇",
+   "thumb": "Two pizzas cost *10,000 BTC*",
+   "thumb_photo": "pizza",
+   "thumb_tag": "CRYPTO HISTORY",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "BitcoinTalk forum, Laszlo Hanyecz, May 2010",
+    "CoinDesk: Bitcoin Pizza Day",
+    "BTC price: Yahoo Finance, at render time"
+   ]
+  },
+  {
+   "file": "ronald_wayne.mp4",
+   "title": "Apple's forgotten co-founder sold 10% for $800",
+   "caption": "Apple had three founders in 1976. Ronald Wayne owned 10%.\nTwelve days later he sold his stake for $800.\n10% of Apple's value today is about $501 billion.",
+   "tags": [
+    "#apple",
+    "#stevejobs",
+    "#business",
+    "#money",
+    "#investing",
+    "#history"
+   ],
+   "comment": "Would you have kept the 10%? Be honest 👇",
+   "thumb": "He sold 10% of Apple for *$800*",
+   "thumb_photo": "vintage computer",
+   "thumb_tag": "FORGOTTEN FOUNDER",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Apple Computer partnership agreement, 1 April 1976",
+    "Ronald Wayne interviews (Reuters 2011, BBC 2013): sold for $800, no regrets",
+    "Apple market value: Yahoo Finance, at render time"
+   ]
+  },
+  {
+   "file": "hundred_a_month.mp4",
+   "title": "$100 a month could become $228,000",
+   "caption": "$100 a month, invested at an assumed 10% a year for 30 years.\nYou put in $36,000. It could be worth about $228,000.\nStart small. Start now. (Returns are not guaranteed.)",
+   "tags": [
+    "#compoundinterest",
+    "#personalfinance",
+    "#money",
+    "#investing",
+    "#financetips"
+   ],
+   "ai_voice": true,
+   "comment": "Could you set aside $100 a month? What would you cut? 👇",
+   "thumb": "$100 a month = *$228,000*",
+   "thumb_photo": "piggy bank coins",
+   "thumb_tag": "SAVING"
+  },
+  {
+   "file": "nvidia_2016.mp4",
+   "title": "$1,000 in Nvidia in 2016 is now worth this",
+   "caption": "In January 2016, Nvidia mostly made graphics cards for gamers.\n$1,000 in its shares then would be worth about $264,603 today (share price only, no dividends).",
+   "tags": [
+    "#nvidia",
+    "#ai",
+    "#stocks",
+    "#investing",
+    "#money",
+    "#tech"
+   ],
+   "comment": "What will be the next Nvidia? 👇",
+   "thumb": "$1,000 in Nvidia 2016 = *$264,603*",
+   "thumb_photo": "graphics card",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "NVIDIA share price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "penny_doubling.mp4",
+   "title": "A penny doubled for 30 days vs $1 million",
+   "caption": "A penny that doubles every day for 30 days:\nDay 10: $5.12\nDay 20: $5,243\nDay 30: $5.37 million.\nThat's compounding. The last days do most of the work.",
+   "tags": [
+    "#compounding",
+    "#money",
+    "#investing",
+    "#finance",
+    "#math",
+    "#wealth"
+   ],
+   "comment": "Be honest: would you have picked the million? 👇",
+   "thumb": "A penny doubled = *$5.37M*",
+   "thumb_photo": "penny coins",
+   "thumb_tag": "COMPOUNDING",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Math: $0.01 × 2^(day − 1)"
+   ]
+  },
+  {
+   "file": "dollar_41_cents.mp4",
+   "title": "Why your dollar will be worth 41 cents",
+   "caption": "At a steady 3% inflation rate, $1 buys only about 41 cents' worth of today's goods after 30 years.\nMoney that sits still loses value.",
+   "tags": [
+    "#inflation",
+    "#savings",
+    "#personalfinance",
+    "#money",
+    "#investing",
+    "#financetips"
+   ],
+   "ai_voice": true,
+   "comment": "How do you protect your savings from inflation? 👇",
+   "thumb": "Your dollar = *41 cents*",
+   "thumb_photo": "dollar bills",
+   "thumb_tag": "INFLATION"
+  },
+  {
+   "file": "amazon_1997.mp4",
+   "title": "$1,000 in Amazon in 1997 is now worth this",
+   "caption": "Amazon listed its shares in May 1997, when it mostly sold books.\n$1,000 at the first day's closing price would be worth about $2.6 million today (share price only, no dividends).",
+   "tags": [
+    "#amazon",
+    "#stocks",
+    "#investing",
+    "#money",
+    "#finance",
+    "#whatif"
+   ],
+   "comment": "Which stock do you wish you'd bought years ago? 👇",
+   "thumb": "$1,000 in Amazon 1997 = *$2.6 million*",
+   "thumb_photo": "books stack",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Amazon.com share price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "zimbabwe_100_trillion.mp4",
+   "title": "The 100 trillion dollar banknote",
+   "caption": "In 2009, Zimbabwe printed a 100 trillion dollar note.\nIn late 2008, prices were doubling about every day.\nWithin months, the country stopped using its own currency.",
+   "tags": [
+    "#inflation",
+    "#money",
+    "#economics",
+    "#history",
+    "#finance",
+    "#zimbabwe"
+   ],
+   "comment": "Could this happen to any currency? 👇",
+   "thumb": "A *100 TRILLION* dollar note",
+   "thumb_photo": "banknotes",
+   "thumb_tag": "HYPERINFLATION",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Steve Hanke & Nicholas Krus, World Hyperinflations (Cato Institute, 2012)",
+    "Reserve Bank of Zimbabwe, 2009"
+   ]
+  },
+  {
+   "file": "ten_percent_salary.mp4",
+   "title": "Save 10% and retire with $860,000",
+   "caption": "Save 10% of a $50,000 salary: $5,000 a year.\nInvested for 35 years at an assumed 8% a year, it could grow to about $860,000.\nPay yourself first. (Returns are not guaranteed.)",
+   "tags": [
+    "#retirement",
+    "#savingmoney",
+    "#personalfinance",
+    "#money",
+    "#investing",
+    "#financetips"
+   ],
+   "ai_voice": true,
+   "comment": "What % of your salary do you save? 👇",
+   "thumb": "Save 10% = *$860,000*",
+   "thumb_photo": "salary money envelope",
+   "thumb_tag": "RETIREMENT"
+  },
+  {
+   "file": "microsoft_ipo.mp4",
+   "title": "$1,000 in Microsoft's first trading day is now worth this",
+   "caption": "Microsoft started trading in 1986.\n$1,000 at the first day's closing price would be worth about $5.4 million today (share price only, no dividends).",
+   "tags": [
+    "#microsoft",
+    "#stocks",
+    "#investing",
+    "#money",
+    "#finance",
+    "#whatif"
+   ],
+   "comment": "Which company would you go back in time to buy? 👇",
+   "thumb": "$1,000 in Microsoft 1986 = *$5.4 million*",
+   "thumb_photo": "old computer keyboard",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Microsoft share price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "buffett_age_11.mp4",
+   "title": "Warren Buffett's first stock taught him this",
+   "caption": "At 11, Warren Buffett bought 3 shares of Cities Service at about $38.\nThey fell to $27. When they got back to $40, he sold.\nSoon after, they climbed to about $200. His lesson: patience.",
+   "tags": [
+    "#warrenbuffett",
+    "#investing",
+    "#stocks",
+    "#money",
+    "#finance",
+    "#patience"
+   ],
+   "comment": "What's the best investing lesson you learned the hard way? 👇",
+   "thumb": "Buffett's first stock at *AGE 11*",
+   "thumb_photo": "stock certificate",
+   "thumb_tag": "INVESTING LESSON",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Alice Schroeder, The Snowball: Warren Buffett and the Business of Life (2008)"
+   ]
+  },
+  {
+   "file": "apple_ipo.mp4",
+   "title": "$1,000 in Apple's first trading day is now worth this",
+   "caption": "Apple started trading in 1980.\n$1,000 at the first day's closing price would be worth about $2.7 million today (share price only, no dividends).",
+   "tags": [
+    "#apple",
+    "#stocks",
+    "#investing",
+    "#money",
+    "#finance",
+    "#whatif"
+   ],
+   "comment": "Which company would you go back in time to buy? 👇",
+   "thumb": "$1,000 in Apple 1980 = *$2.7 million*",
+   "thumb_photo": "apple computer",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Apple share price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "one_percent_fee.mp4",
+   "title": "A 1% fee costs more than you think",
+   "caption": "$100,000 invested for 30 years:\nAt 7% a year: $761,226\nAt 6% (after a 1% fee): $574,349\nThat 1% fee cost $186,876.\nAlways check the fees.",
+   "tags": [
+    "#investing",
+    "#fees",
+    "#money",
+    "#personalfinance",
+    "#finance",
+    "#mutualfunds"
+   ],
+   "comment": "Do you know what fees you pay? 👇",
+   "thumb": "A 1% fee cost *$186,876*",
+   "thumb_photo": "calculator",
+   "thumb_tag": "HIDDEN COST",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Math: 100,000 × 1.07^30 and 100,000 × 1.06^30"
+   ]
+  },
+  {
+   "file": "netflix_blockbuster.mp4",
+   "title": "Blockbuster could have bought Netflix for $50 million",
+   "caption": "In 2000, Netflix offered to sell itself to Blockbuster for $50 million.\nBlockbuster said no. Ten years later it filed for bankruptcy.\nToday Netflix is worth about $294 billion.",
+   "tags": [
+    "#netflix",
+    "#business",
+    "#investing",
+    "#money",
+    "#finance",
+    "#history"
+   ],
+   "comment": "Would you have bought Netflix for $50 million in 2000? 👇",
+   "thumb": "Netflix was for sale for *$50M*",
+   "thumb_photo": "dvd video store",
+   "thumb_tag": "BIGGEST MISTAKE",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-17",
+   "sources": [
+    "Marc Randolph, That Will Never Work (2019): the $50M offer",
+    "Blockbuster Chapter 11 filing, September 2010",
+    "Netflix market value: Yahoo Finance, at render time"
+   ]
+  },
+  {
+   "file": "kodak_digital_camera.mp4",
+   "title": "Kodak invented the digital camera, then went bankrupt | Money Stories #1",
+   "caption": "In 1975, a Kodak engineer named Steve Sasson built the first digital camera.\nKodak made most of its money selling film. Digital threatened all of it.\nSo it moved slowly. Rivals didn't.\nIn 2012, Kodak filed for bankruptcy.",
+   "tags": [
+    "#money",
+    "#finance",
+    "#history",
+    "#investing",
+    "#truestory",
+    "#business"
+   ],
+   "comment": "Can you name a company making the same mistake today? 👇 Part 2 tomorrow, follow so you don't miss it.",
+   "thumb": "Kodak invented the *digital camera*",
+   "thumb_photo": "old camera",
+   "thumb_tag": "BIG MISTAKE",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-27",
+   "sources": [
+    "Kodak bankruptcy filing, January 2012 (Reuters, BBC)",
+    "Steve Sasson / Kodak digital camera history (Kodak, IEEE)"
+   ]
+  },
+  {
+   "file": "pepsi_harrier_jet.mp4",
+   "title": "He tried to buy a fighter jet with Pepsi points | Money Stories #2",
+   "caption": "In 1996, a Pepsi ad showed a Harrier jet for seven million Pepsi points.\nPepsi let you buy extra points for ten cents each.\nA student, John Leonard, raised about seven hundred thousand dollars and sent a cheque.\nPepsi refused. A court ruled the ad was a joke, not an offer.",
+   "tags": [
+    "#money",
+    "#finance",
+    "#history",
+    "#investing",
+    "#truestory",
+    "#business"
+   ],
+   "comment": "Would you have tried it? 👇 Part 3 tomorrow, follow so you don't miss it.",
+   "thumb": "A fighter jet for *Pepsi points*",
+   "thumb_photo": "fighter jet",
+   "thumb_tag": "TRUE STORY",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-27",
+   "sources": [
+    "Leonard v. PepsiCo, Inc., 88 F. Supp. 2d 116 (S.D.N.Y. 1999)"
+   ]
+  },
+  {
+   "file": "newton_south_sea.mp4",
+   "title": "Isaac Newton lost a fortune in a stock bubble | Money Stories #3",
+   "caption": "In 1720, everyone in London wanted shares of the South Sea Company.\nIsaac Newton bought in, sold for a profit, then watched the price keep climbing.\nThen the bubble burst. Newton reportedly lost around twenty thousand pounds.\nHe is said to have written: I can calculate the motions of the heavenly bodies, but not the madness of people.",
+   "tags": [
+    "#money",
+    "#finance",
+    "#history",
+    "#investing",
+    "#truestory",
+    "#business"
+   ],
+   "comment": "Have you ever bought because everyone else was? 👇 Part 4 tomorrow, follow so you don't miss it.",
+   "thumb": "Newton *lost it all*",
+   "thumb_photo": "isaac newton",
+   "thumb_tag": "GENIUS vs MARKET",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-27",
+   "sources": [
+    "Andrew Odlyzko, 'Newton's financial misadventures in the South Sea Bubble' (Royal Society, 2019)"
+   ]
+  },
+  {
+   "file": "news_20261029.mp4",
+   "title": "Fed keeps interest rates steady at 3.75% to 4% (today's money news)",
+   "caption": "The US central bank kept interest rates unchanged in a 10-2 vote.\n$BTC\nHigher rates usually make loans costlier.",
+   "tags": [
+    "#news",
+    "#finance",
+    "#stockmarket",
+    "#money",
+    "#economy",
+    "#breaking"
+   ],
+   "comment": "Good news or bad news for your money? 👇",
+   "thumb": "*TODAY:* Fed keeps interest rates steady at 3.75%",
+   "thumb_photo": "bitcoin coin",
+   "thumb_tag": "NEWS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-29",
+   "sources": [
+    "US,  Cointelegraph.com News,  3 sources"
+   ]
+  },
+  {
+   "file": "ltcm_nobel_fund.mp4",
+   "title": "Nobel prize winners ran a fund that nearly broke Wall Street | Money Stories #4",
+   "caption": "Long-Term Capital Management had two Nobel prize winning economists.\nIt borrowed heavily to make tiny bets look huge.\nWhen Russia defaulted in 1998, the bets went wrong. It lost about four point six billion dollars in months.\nBanks put in three point six billion dollars, in a rescue organised by the Federal Reserve, to stop the damage spreading.",
+   "tags": [
+    "#money",
+    "#finance",
+    "#history",
+    "#investing",
+    "#truestory",
+    "#business"
+   ],
+   "comment": "Would you trust a genius with your money? 👇 Part 5 tomorrow, follow so you don't miss it.",
+   "thumb": "Nobel winners *lost $4.6 billion*",
+   "thumb_photo": "wall street",
+   "thumb_tag": "TRUE STORY",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-27",
+   "sources": [
+    "Federal Reserve History: 'Near Failure of Long-Term Capital Management'"
+   ]
+  },
+  {
+   "file": "mistakes_20s.mp4",
+   "title": "3 money mistakes in your 20s that cost the most",
+   "caption": "Mistake one. Waiting to invest. Time is the biggest ingredient, and your twenties have the most of it.\nOne hundred dollars a month in the S&P 500 since 2006 is now worth about $95,539.\nMistake two. Paying only the minimum on a credit card. Interest keeps growing on what you still owe.\nMistake three. Every raise turns into new spending, so savings never grow.",
+   "tags": [
+    "#moneymistakes",
+    "#personalfinance",
+    "#money",
+    "#investing",
+    "#finance",
+    "#moneytips"
+   ],
+   "comment": "Which one are you guilty of? 👇",
+   "thumb": "Your 20s: the *costly* mistakes",
+   "thumb_photo": "young people city",
+   "thumb_tag": "MONEY MISTAKES",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-30",
+   "sources": [
+    "S&P 500 ETF (SPY) price history, Yahoo Finance, at render time (price only, no dividends)"
+   ]
+  },
+  {
+   "file": "ratner_joke.mp4",
+   "title": "One joke wiped out £500 million | Money Stories #5",
+   "caption": "In 1991, jewellery boss Gerald Ratner gave a speech to business leaders.\nHe joked that some of his own products were total crap.\nCustomers stopped coming. About five hundred million pounds was wiped off the company's value.\nRatner lost his job. The company even changed its name.",
+   "tags": [
+    "#money",
+    "#finance",
+    "#history",
+    "#investing",
+    "#truestory",
+    "#business"
+   ],
+   "comment": "What's the worst business mistake you've seen? 👇 Part 6 tomorrow, follow so you don't miss it.",
+   "thumb": "One joke cost *£500 million*",
+   "thumb_photo": "jewelry shop",
+   "thumb_tag": "BIG MISTAKE",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-27",
+   "sources": [
+    "BBC News: 'Gerald Ratner: the speech that cost £500m'"
+   ]
+  },
+  {
+   "file": "paycheck_split.mp4",
+   "title": "How to split every paycheck (the 50/30/20 rule)",
+   "caption": "Fifty percent goes to needs. Rent, food, bills.\nThirty percent goes to wants. Eating out, trips, fun.\nTwenty percent goes to your future. Savings, investing, paying off debt.",
+   "tags": [
+    "#budgeting",
+    "#personalfinance",
+    "#money",
+    "#moneytips",
+    "#financetips",
+    "#saving"
+   ],
+   "comment": "What percentage do you actually save? 👇",
+   "thumb": "Split your paycheck *like this*",
+   "thumb_photo": "calculator",
+   "thumb_tag": "BUDGETING",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-30",
+   "sources": [
+    "50/30/20 budgeting rule (popularised by Elizabeth Warren, All Your Worth, 2005)"
+   ]
+  },
+  {
+   "file": "news_20261103.mp4",
+   "title": "US stocks rise as tech shares gain (today's money news)",
+   "caption": "Tech gains pushed US stock indexes higher ahead of midterm election results.\n\nRising stock markets often show growing confidence among investors.",
+   "tags": [
+    "#news",
+    "#finance",
+    "#stockmarket",
+    "#money",
+    "#economy",
+    "#breaking"
+   ],
+   "comment": "Good news or bad news for your money? 👇",
+   "thumb": "*TODAY:* US stocks rise as tech shares gain",
+   "thumb_photo": "wall street new york",
+   "thumb_tag": "NEWS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-03",
+   "sources": [
+    "US,  Reuters,  3 sources"
+   ]
+  },
+  {
+   "file": "news_20261104.mp4",
+   "title": "US stocks and Bitcoin surge after vote (today's money news)",
+   "caption": "The Dow jumped over 1,000 points and Bitcoin climbed toward $80,500 after election results.\nDow: +1,178 pts (+2.3%)",
+   "tags": [
+    "#news",
+    "#finance",
+    "#stockmarket",
+    "#money",
+    "#economy",
+    "#breaking"
+   ],
+   "comment": "Good news or bad news for your money? 👇",
+   "thumb": "*TODAY:* US stocks and Bitcoin surge after vote",
+   "thumb_photo": "bitcoin coin",
+   "thumb_tag": "NEWS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-04",
+   "sources": [
+    "US,  Mint,  11 sources"
+   ]
+  },
+  {
+   "file": "news_20261111.mp4",
+   "title": "OPEC oil output nears pre-war level (today's money news)",
+   "caption": "OPEC+ oil production rose to 41.23 million barrels per day in October.\n41.23M barrels/day",
+   "tags": [
+    "#news",
+    "#finance",
+    "#stockmarket",
+    "#money",
+    "#economy",
+    "#breaking"
+   ],
+   "comment": "Good news or bad news for your money? 👇",
+   "thumb": "*TODAY:* OPEC oil output nears pre-war level",
+   "thumb_photo": "oil refinery",
+   "thumb_tag": "NEWS",
+   "ai_voice": true,
+   "voice": "free",
+   "made": "2026-11-11",
+   "sources": [
+    "Global,  The Globe and Mail,  4 sources"
+   ]
+  },
+  {
+   "file": "news_20261112.mp4",
+   "title": "Fed to skip rate vote in October 2027 (today's money news)",
+   "caption": "The US Fed will not vote on interest rates at its October 2027 meeting.\nVoting meetings: 7\nCentral bank interest rates influence borrowing costs for everyday loans.",
+   "tags": [
+    "#news",
+    "#finance",
+    "#stockmarket",
+    "#money",
+    "#economy",
+    "#breaking"
+   ],
+   "comment": "Good news or bad news for your money? 👇",
+   "thumb": "*TODAY:* Fed to skip rate vote in October 2027",
+   "thumb_photo": "federal reserve building",
+   "thumb_tag": "NEWS",
+   "ai_voice": true,
+   "voice": "free",
+   "made": "2026-11-12",
+   "sources": [
+    "US,  CNBC,  5 sources"
+   ]
+  },
+  {
+   "file": "news_20261117.mp4",
+   "title": "Fed official says rate hikes likely needed (today's money news)",
+   "caption": "A US central bank official says several rate hikes (increases in borrowing costs) may be needed by spring.\nFour more rate hikes expected",
+   "tags": [
+    "#news",
+    "#finance",
+    "#stockmarket",
+    "#money",
+    "#economy",
+    "#breaking"
+   ],
+   "comment": "Good news or bad news for your money? 👇",
+   "thumb": "*TODAY:* Fed official says rate hikes likely need",
+   "thumb_photo": "federal reserve building",
+   "thumb_tag": "NEWS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-17",
+   "sources": [
+    "US,  Bloomberg.com,  10 sources"
+   ]
+  },
+  {
+   "file": "news_20261118.mp4",
+   "title": "UK inflation rises to 3.6% (today's money news)",
+   "caption": "UK inflation (the speed prices rise at) ticked up to 3.6% in October.\nInflation: 3.6%\nHigher inflation usually means everyday living costs go up.",
+   "tags": [
+    "#news",
+    "#finance",
+    "#stockmarket",
+    "#money",
+    "#economy",
+    "#breaking"
+   ],
+   "comment": "Good news or bad news for your money? 👇",
+   "thumb": "*TODAY:* UK inflation rises to 3.6%",
+   "thumb_photo": "london city skyline",
+   "thumb_tag": "NEWS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-18",
+   "sources": [
+    "UK,  Business,  5 sources"
+   ]
+  },
+  {
+   "file": "news_20261120.mp4",
+   "title": "Anthropic shares surge 34% in record nasdaq IPO (today's money news)",
+   "caption": "AI firm Anthropic launched on the Nasdaq stock market, with shares jumping 34%.\nAnthropic debut: +34%",
+   "tags": [
+    "#news",
+    "#finance",
+    "#stockmarket",
+    "#money",
+    "#economy",
+    "#breaking"
+   ],
+   "comment": "Good news or bad news for your money? 👇",
+   "thumb": "*TODAY:* Anthropic shares surge 34% in record nas",
+   "thumb_photo": "wall street new york",
+   "thumb_tag": "NEWS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-20",
+   "sources": [
+    "US,  Mint,  4 sources"
+   ]
+  },
+  {
+   "file": "news_20261124.mp4",
+   "title": "Gold and silver drop ahead of US inflation data (today's money news)",
+   "caption": "Gold fell 2% and silver dropped 5.3% ahead of key US inflation data.\nGold: -2%\nHigher interest rate expectations can reduce demand for precious metals.",
+   "tags": [
+    "#news",
+    "#finance",
+    "#stockmarket",
+    "#money",
+    "#economy",
+    "#breaking"
+   ],
+   "comment": "Good news or bad news for your money? 👇",
+   "thumb": "*TODAY:* Gold and silver drop ahead of US inflati",
+   "thumb_photo": "gold bars",
+   "thumb_tag": "NEWS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-24",
+   "sources": [
+    "US,  Around Prague,  6 sources"
+   ]
+  },
+  {
+   "file": "news_20261125.mp4",
+   "title": "Nasdaq futures plunge 3% as tech stocks fall (today's money news)",
+   "caption": "Nasdaq futures fell 3% as tech stocks faced renewed selling pressure.\nNasdaq futures: -3%",
+   "tags": [
+    "#news",
+    "#finance",
+    "#stockmarket",
+    "#money",
+    "#economy",
+    "#breaking"
+   ],
+   "comment": "Good news or bad news for your money? 👇",
+   "thumb": "*TODAY:* Nasdaq futures plunge 3% as tech stocks ",
+   "thumb_photo": "wall street new york",
+   "thumb_tag": "NEWS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-25",
+   "sources": [
+    "US,  Yahoo Finance,  4 sources"
+   ]
+  },
+  {
+   "file": "news_20261126.mp4",
+   "title": "European stocks rally on easing tariff fears (today's money news)",
+   "caption": "European stocks rose as tech and banking shares bounced back and tariff worries faded.",
+   "tags": [
+    "#news",
+    "#finance",
+    "#stockmarket",
+    "#money",
+    "#economy",
+    "#breaking"
+   ],
+   "comment": "Good news or bad news for your money? 👇",
+   "thumb": "*TODAY:* European stocks rally on easing tariff f",
+   "thumb_photo": "european union flags",
+   "thumb_tag": "NEWS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-26",
+   "sources": [
+    "Europe,  Reuters,  5 sources"
+   ]
+  },
+  {
+   "file": "news_20261127.mp4",
+   "title": "ECB says two rate hikes are not enough (today's money news)",
+   "caption": "An official says two rate hikes are not enough to bring inflation down to 2%.\nInflation target: 2%",
+   "tags": [
+    "#news",
+    "#finance",
+    "#stockmarket",
+    "#money",
+    "#economy",
+    "#breaking"
+   ],
+   "comment": "Good news or bad news for your money? 👇",
+   "thumb": "*TODAY:* ECB says two rate hikes are not enough",
+   "thumb_photo": "euro banknotes",
+   "thumb_tag": "NEWS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-27",
+   "sources": [
+    "Europe,  Bloomberg.com,  3 sources"
+   ]
+  },
+  {
+   "file": "news_20261113.mp4",
+   "title": "Fed says more rate hikes May be needed (today's money news)",
+   "caption": "A US central bank official says interest rates may need to go up again soon.\n\nHigher rates usually make borrowing money costlier.",
+   "tags": [
+    "#news",
+    "#finance",
+    "#stockmarket",
+    "#money",
+    "#economy",
+    "#breaking"
+   ],
+   "comment": "Good news or bad news for your money? 👇",
+   "thumb": "*TODAY:* Fed says more rate hikes May be needed",
+   "thumb_photo": "cryptocurrency",
+   "thumb_tag": "NEWS",
+   "ai_voice": true,
+   "voice": "free",
+   "made": "2026-11-13",
+   "sources": [
+    "US,  Crypto News,  5 sources"
+   ]
+  },
+  {
+   "file": "news_20261109.mp4",
+   "title": "Pnc bank tests usdc payments for firms (today's money news)",
+   "caption": "PNC Bank now lets big business clients accept stablecoin (cryptocurrency pegged to a real currency) payments.",
+   "tags": [
+    "#news",
+    "#finance",
+    "#stockmarket",
+    "#money",
+    "#economy",
+    "#breaking"
+   ],
+   "comment": "Good news or bad news for your money? 👇",
+   "thumb": "*TODAY:* Pnc bank tests usdc payments for firms",
+   "thumb_photo": "cryptocurrency",
+   "thumb_tag": "NEWS",
+   "ai_voice": true,
+   "voice": "free",
+   "made": "2026-11-09",
+   "sources": [
+    "US,  The Block,  4 sources"
+   ]
+  },
+  {
+   "file": "news_20261106.mp4",
+   "title": "Crypto etfs lose $530 million in one day (today's money news)",
+   "caption": "Investors pulled $530 million from Bitcoin and Ethereum funds in a single day.\n$BTC: $75,000",
+   "tags": [
+    "#news",
+    "#finance",
+    "#stockmarket",
+    "#money",
+    "#economy",
+    "#breaking"
+   ],
+   "comment": "Good news or bad news for your money? 👇",
+   "thumb": "*TODAY:* Crypto etfs lose $530 million in one day",
+   "thumb_photo": "bitcoin coin",
+   "thumb_tag": "NEWS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-06",
+   "sources": [
+    "Global,  CryptoSlate,  2 sources"
+   ]
+  },
+  {
+   "file": "news_20261105.mp4",
+   "title": "Pound hits highest level since 2016 brexit vote (today's money news)",
+   "caption": "The British pound reached its highest level since the Brexit referendum in 2016.\n\nA stronger currency usually makes buying foreign goods cheaper.",
+   "tags": [
+    "#news",
+    "#finance",
+    "#stockmarket",
+    "#money",
+    "#economy",
+    "#breaking"
+   ],
+   "comment": "Good news or bad news for your money? 👇",
+   "thumb": "*TODAY:* Pound hits highest level since 2016 brex",
+   "thumb_photo": "london city skyline",
+   "thumb_tag": "NEWS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-05",
+   "sources": [
+    "UK,  The Guardian,  10 sources"
+   ]
+  },
+  {
+   "file": "compound_1_snowball.mp4",
+   "title": "Compound interest explained in 20 seconds | Compound Interest #1",
+   "caption": "You earn interest on your money. Next year, you earn interest on that interest too.\nAt ten percent a year, one thousand dollars becomes about two thousand five hundred in ten years.\nIn thirty years, it's about seventeen thousand four hundred. Same thousand dollars. Just more time.",
+   "tags": [
+    "#compoundinterest",
+    "#investing",
+    "#money",
+    "#personalfinance",
+    "#wealth",
+    "#finance"
+   ],
+   "comment": "Part 2: the rule of 72. Follow so you don't miss it 👇",
+   "thumb": "Compound interest = *snowball*",
+   "thumb_photo": "snowball",
+   "thumb_tag": "COMPOUND #1",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-30",
+   "sources": [
+    "Arithmetic: 1000 × 1.1^10 = 2,594; 1000 × 1.1^30 = 17,449 (illustrative rate, not a promised return)"
+   ]
+  },
+  {
+   "file": "hard_drive_bitcoin.mp4",
+   "title": "He threw away a hard drive with 8,000 bitcoin | Money Stories #6",
+   "caption": "In 2013, James Howells, in Wales, threw out an old hard drive.\nHe says it held about eight thousand bitcoin he mined years earlier.\nIt went to a landfill. The city council has refused to let him dig it up.\nAt today's prices those coins would be worth about $646 million.",
+   "tags": [
+    "#money",
+    "#finance",
+    "#history",
+    "#investing",
+    "#truestory",
+    "#business"
+   ],
+   "comment": "Would you keep digging? 👇 Part 7 tomorrow, follow so you don't miss it.",
+   "thumb": "8,000 bitcoin *in the trash*",
+   "thumb_photo": "hard drive",
+   "thumb_tag": "TRUE STORY",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-27",
+   "sources": [
+    "BBC News reports on James Howells and Newport City Council (2013–2025)",
+    "Bitcoin price: Yahoo Finance, at render time"
+   ]
+  },
+  {
+   "file": "sp500_beginners.mp4",
+   "title": "How to invest in the S&P 500 (beginner, 30 seconds)",
+   "caption": "The S&P 500 is a list of about five hundred of the biggest companies in America.\nYou can't buy the index itself. People buy an index fund or ETF that copies it, in one purchase.\nOne thousand dollars in an S&P 500 fund in 2010 is now worth about $6,710.\nLook for low fees, invest regularly, and hold for years.",
+   "tags": [
+    "#sp500",
+    "#investingforbeginners",
+    "#indexfunds",
+    "#investing",
+    "#stocks",
+    "#money"
+   ],
+   "comment": "Do you own an S&P 500 fund? 👇",
+   "thumb": "S&P 500 in *30 seconds*",
+   "thumb_photo": "stock market screen",
+   "thumb_tag": "BEGINNERS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-30",
+   "sources": [
+    "S&P Dow Jones Indices (index definition)",
+    "S&P 500 ETF (SPY) price history, Yahoo Finance, at render time (price only, no dividends)"
+   ]
+  },
+  {
+   "file": "blow_10k_year.mp4",
+   "title": "How much a day blows $10,000 a year?",
+   "caption": "Just twenty-seven dollars and forty cents a day.\nCoffee, lunch, a ride, a snack. It adds up without you noticing.\nThat's ten thousand dollars a year. In ten years, a hundred thousand.",
+   "tags": [
+    "#moneymath",
+    "#saving",
+    "#money",
+    "#personalfinance",
+    "#budgeting",
+    "#moneytips"
+   ],
+   "comment": "What's your biggest daily spend? 👇",
+   "thumb": "$27 a day = *$10,000*",
+   "thumb_photo": "coffee shop",
+   "thumb_tag": "MONEY MATH",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-30",
+   "sources": [
+    "Arithmetic: $27.40 × 365 = $10,001"
+   ]
+  },
+  {
+   "file": "janitor_millionaire.mp4",
+   "title": "A janitor quietly left $8 million | Money Stories #7",
+   "caption": "Ronald Read worked at a gas station and as a janitor in Vermont.\nHe lived simply and bought shares of solid companies, then held them for decades.\nWhen he died in 2014, his estate was worth about eight million dollars.\nHe left about six million to his local library and hospital.",
+   "tags": [
+    "#money",
+    "#finance",
+    "#history",
+    "#investing",
+    "#truestory",
+    "#business"
+   ],
+   "comment": "Could you live this simply? 👇 Part 8 tomorrow, follow so you don't miss it.",
+   "thumb": "A janitor left *$8 MILLION*",
+   "thumb_photo": "janitor",
+   "thumb_tag": "SECRET MILLIONAIRE",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-27",
+   "sources": [
+    "The Wall Street Journal and Brattleboro Reformer reports on Ronald Read's estate (2015)"
+   ]
+  },
+  {
+   "file": "compound_2_rule72.mp4",
+   "title": "The rule of 72: how fast your money doubles | Compound Interest #2",
+   "caption": "Divide seventy-two by your yearly return. That's roughly how many years it takes to double.\nAt six percent, about twelve years. At nine percent, about eight. At twelve percent, about six.\nIt works backwards too. Inflation at three percent halves your cash's value in about twenty-four years.",
+   "tags": [
+    "#compoundinterest",
+    "#investing",
+    "#money",
+    "#personalfinance",
+    "#wealth",
+    "#finance"
+   ],
+   "comment": "Part 3: why starting early beats starting big 👇",
+   "thumb": "Your money *doubles* in…",
+   "thumb_photo": "calculator",
+   "thumb_tag": "COMPOUND #2",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-30",
+   "sources": [
+    "Rule of 72 (standard approximation for doubling time)"
+   ]
+  },
+  {
+   "file": "secretary_millionaire.mp4",
+   "title": "A secretary secretly built $9 million | Money Stories #8",
+   "caption": "Sylvia Bloom worked as a legal secretary in New York for sixty-seven years.\nWhen her bosses bought stocks, she quietly bought the same ones, in smaller amounts.\nShe died in 2016 with more than nine million dollars.\nShe left over six million to a charity that helps poor students go to college.",
+   "tags": [
+    "#money",
+    "#finance",
+    "#history",
+    "#investing",
+    "#truestory",
+    "#business"
+   ],
+   "comment": "What would you do with $9 million? 👇 Part 9 tomorrow, follow so you don't miss it.",
+   "thumb": "A secretary built *$9 MILLION*",
+   "thumb_photo": "office desk",
+   "thumb_tag": "SECRET MILLIONAIRE",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-27",
+   "sources": [
+    "The New York Times, 'A Secretary Amassed $9 Million. Then She Gave It Away.' (2018)"
+   ]
+  },
+  {
+   "file": "never_enough_money.mp4",
+   "title": "3 reasons you never have enough money",
+   "caption": "Reason one. You save what's left after spending, and nothing is ever left. Save first, on payday.\nReason two. Small subscriptions you forgot about keep charging every month.\nReason three. Interest on debt eats your income before you see it.",
+   "tags": [
+    "#budgeting",
+    "#personalfinance",
+    "#money",
+    "#moneytips",
+    "#financetips",
+    "#saving"
+   ],
+   "comment": "Which one is you? 👇",
+   "thumb": "Why you're *always broke*",
+   "thumb_photo": "empty wallet",
+   "thumb_tag": "MONEY HABITS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-30",
+   "sources": [
+    "General personal-finance guidance"
+   ]
+  },
+  {
+   "file": "compound_3_start_early.mp4",
+   "title": "Start at 25 or 35? The 10-year gap | Compound Interest #3",
+   "caption": "Two friends invest one hundred dollars a month at eight percent a year until sixty-five.\nThe one who starts at twenty-five ends with about three hundred and fifty thousand dollars.\nThe one who starts at thirty-five ends with about one hundred and fifty thousand.",
+   "tags": [
+    "#compoundinterest",
+    "#investing",
+    "#money",
+    "#personalfinance",
+    "#wealth",
+    "#finance"
+   ],
+   "comment": "How old were you when you started? 👇",
+   "thumb": "10 years late = *half the money*",
+   "thumb_photo": "young people city",
+   "thumb_tag": "COMPOUND #3",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-30",
+   "sources": [
+    "Arithmetic: future value of $100/month at 8%/yr compounded monthly (illustrative rate, not a promised return)"
+   ]
+  },
+  {
+   "file": "pets_com_crash.mp4",
+   "title": "This company went from IPO to closed in 268 days | Money Stories #9",
+   "caption": "Pets dot com sold pet food online and had a famous sock puppet mascot.\nIt went public in February 2000, at the peak of the dot-com boom.\nIt sold heavy bags of food below cost and paid for shipping.\nTwo hundred and sixty-eight days after the IPO, it shut down.",
+   "tags": [
+    "#money",
+    "#finance",
+    "#history",
+    "#investing",
+    "#truestory",
+    "#business"
+   ],
+   "comment": "Which company today reminds you of this? 👇 Part 10 tomorrow, follow so you don't miss it.",
+   "thumb": "IPO to dead in *268 DAYS*",
+   "thumb_photo": "dot com",
+   "thumb_tag": "DOT-COM CRASH",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-27",
+   "sources": [
+    "CNET / Wall Street Journal reports on Pets.com (2000)"
+   ]
+  },
+  {
+   "file": "mistakes_30s.mp4",
+   "title": "3 money mistakes in your 30s that are hard to undo",
+   "caption": "Mistake one. No emergency fund. One surprise bill becomes debt.\nMistake two. Buying the biggest house the bank will lend you, then having nothing left to invest.\nMistake three. No insurance while people depend on you.",
+   "tags": [
+    "#moneymistakes",
+    "#personalfinance",
+    "#money",
+    "#investing",
+    "#finance",
+    "#moneytips"
+   ],
+   "comment": "What would you add to this list? 👇",
+   "thumb": "Your 30s: *don't* do this",
+   "thumb_photo": "family house",
+   "thumb_tag": "MONEY MISTAKES",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-30",
+   "sources": [
+    "General personal-finance guidance (emergency fund of 3-6 months of expenses is a widely used rule of thumb)"
+   ]
+  },
+  {
+   "file": "lehman_collapse.mp4",
+   "title": "A 158-year-old bank collapsed in one weekend | Money Stories #10",
+   "caption": "Lehman Brothers was founded in 1850 and became a Wall Street giant.\nIt borrowed heavily and bet on mortgages. When house prices fell, the losses piled up.\nOn the fifteenth of September, 2008, it filed for bankruptcy, with about six hundred billion dollars in assets.\nMarkets around the world crashed in the weeks after.",
+   "tags": [
+    "#money",
+    "#finance",
+    "#history",
+    "#investing",
+    "#truestory",
+    "#business"
+   ],
+   "comment": "Where were you in 2008? 👇",
+   "thumb": "158 years, *gone in a weekend*",
+   "thumb_photo": "wall street",
+   "thumb_tag": "2008 CRASH",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-27",
+   "sources": [
+    "U.S. Bankruptcy Court SDNY filing, 15 September 2008",
+    "Federal Reserve History: 'The Great Recession and Its Aftermath'"
+   ]
+  },
+  {
+   "file": "realestate_vs_stocks.mp4",
+   "title": "Real estate vs stocks: $10,000 in 2010, who won?",
+   "caption": "Real estate here means a fund that owns lots of US property. Stocks means the S&P 500.\nHere's how they did, year by year.\nPrice growth only. Real estate funds pay big dividends, which this leaves out, so it narrows the gap.",
+   "tags": [
+    "#realestate",
+    "#stocks",
+    "#investing",
+    "#reits",
+    "#money",
+    "#versus"
+   ],
+   "comment": "Team property or team stocks? 👇",
+   "thumb": "Property vs stocks: *who won?*",
+   "thumb_photo": "house for sale",
+   "thumb_tag": "VS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-30",
+   "sources": [
+    "Vanguard Real Estate ETF (VNQ) and SPDR S&P 500 ETF (SPY) price history, Yahoo Finance, at render time"
+   ]
+  },
+  {
+   "file": "mistakes_40s.mp4",
+   "title": "3 money mistakes in your 40s you can still fix",
+   "caption": "Mistake one. Thinking it's too late to start. Even twenty years of steady investing can grow a lot.\nFor example, one thousand dollars in the S&P 500 in 2006 is now worth about $6,004.\nMistake two. Paying for everyone else's goals before your own retirement.\nMistake three. Not knowing where your money goes each month.",
+   "tags": [
+    "#moneymistakes",
+    "#personalfinance",
+    "#money",
+    "#investing",
+    "#finance",
+    "#moneytips"
+   ],
+   "comment": "How old were you when you started investing? 👇",
+   "thumb": "Your 40s: *fix this now*",
+   "thumb_photo": "office desk",
+   "thumb_tag": "MONEY MISTAKES",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-30",
+   "sources": [
+    "S&P 500 ETF (SPY) price history, Yahoo Finance, at render time (price only, no dividends)"
+   ]
+  },
+  {
+   "file": "news_20261030.mp4",
+   "title": "Tokyo inflation rises to 2.8% in october (today's money news)",
+   "caption": "Tokyo inflation (price growth) rose to 2.8% in October, above expectations.\nTokyo CPI: 2.8% (exp 2.7%)",
+   "tags": [
+    "#news",
+    "#finance",
+    "#stockmarket",
+    "#money",
+    "#economy",
+    "#breaking"
+   ],
+   "comment": "Good news or bad news for your money? 👇",
+   "thumb": "*TODAY:* Tokyo inflation rises to 2.8% in october",
+   "thumb_photo": "tokyo skyline",
+   "thumb_tag": "NEWS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-30",
+   "sources": [
+    "Japan,  investingLive,  2 sources"
+   ]
+  },
+  {
+   "file": "vs_amzn_wmt_2010.mp4",
+   "title": "Amazon vs Walmart: $1,000 in 2010, who wins?",
+   "caption": "$1,000 in Amazon or Walmart in 2010?\nAmazon: about $37,341\nWalmart: about $6,573\n(Price growth only, no dividends.)",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#finance",
+    "#versus",
+    "#amazon"
+   ],
+   "comment": "Team Amazon or team Walmart? 👇",
+   "thumb": "Amazon vs Walmart: *who won?*",
+   "thumb_photo": "cardboard boxes",
+   "thumb_tag": "VS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-17",
+   "sources": [
+    "Yahoo Finance price history (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "race_brands_2010.mp4",
+   "title": "$1,000 in each since 2010: who wins?",
+   "caption": "Famous brands race since 2010? $1,000 in each in 2010.\nWinner: Starbucks, now about $8,462.\nLast: Nike, about $2,273.\n(Price growth only, no dividends.)",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#finance",
+    "#race",
+    "#dataviz"
+   ],
+   "comment": "Did you guess the winner? 👇",
+   "thumb": "$1,000 since 2010: *who wins?*",
+   "thumb_photo": "shopping street",
+   "thumb_tag": "RACE",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-17",
+   "sources": [
+    "Yahoo Finance price history (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "vs_btcusd_gld_2016.mp4",
+   "title": "Bitcoin vs Gold: $1,000 in 2016, who wins?",
+   "caption": "$1,000 in Bitcoin or Gold in 2016?\nBitcoin: about $187,519\nGold: about $3,713\n(Price growth only, no dividends.)",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#finance",
+    "#versus",
+    "#bitcoin"
+   ],
+   "comment": "Team Bitcoin or team Gold? 👇",
+   "thumb": "Bitcoin vs Gold: *who won?*",
+   "thumb_photo": "stock market",
+   "thumb_tag": "VS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-17",
+   "sources": [
+    "Yahoo Finance price history (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "race_chips_2016.mp4",
+   "title": "$1,000 in each since 2016: who wins?",
+   "caption": "Chip makers since 2016? $1,000 in each in 2016.\nWinner: Nvidia, now about $264,603.\nLast: Intel, about $2,643.\n(Price growth only, no dividends.)",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#finance",
+    "#race",
+    "#dataviz"
+   ],
+   "comment": "Did you guess the winner? 👇",
+   "thumb": "$1,000 since 2016: *who wins?*",
+   "thumb_photo": "computer chip",
+   "thumb_tag": "RACE",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-17",
+   "sources": [
+    "Yahoo Finance price history (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "vs_gld_spy_2000.mp4",
+   "title": "Gold vs the S&P 500: $1,000 in 2000, who wins?",
+   "caption": "$1,000 in Gold or the S&P 500 in 2000?\nGold: about $8,608\nthe S&P 500: about $5,248\n(Price growth only, no dividends.)",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#finance",
+    "#versus",
+    "#gold"
+   ],
+   "comment": "Team Gold or team the S&P 500? 👇",
+   "thumb": "Gold vs the S&P 500: *who won?*",
+   "thumb_photo": "stock market",
+   "thumb_tag": "VS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-17",
+   "sources": [
+    "Yahoo Finance price history (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "race_safe_havens_2008.mp4",
+   "title": "$1,000 in each since 2008: who wins?",
+   "caption": "Since the 2008 crash? $1,000 in each in 2008.\nWinner: S&P 500, now about $5,266.\nLast: US bonds, about $848.\n(Price growth only, no dividends.)",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#finance",
+    "#race",
+    "#dataviz"
+   ],
+   "comment": "Did you guess the winner? 👇",
+   "thumb": "$1,000 since 2008: *who wins?*",
+   "thumb_photo": "gold bars",
+   "thumb_tag": "RACE",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-17",
+   "sources": [
+    "Yahoo Finance price history (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "vs_googl_meta_2013.mp4",
+   "title": "Google vs Meta: $1,000 in 2013, who wins?",
+   "caption": "$1,000 in Google or Meta in 2013?\nMeta: about $25,333\nGoogle: about $18,818\n(Price growth only, no dividends.)",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#finance",
+    "#versus",
+    "#google"
+   ],
+   "comment": "Team Google or team Meta? 👇",
+   "thumb": "Google vs Meta: *who won?*",
+   "thumb_photo": "search engine laptop",
+   "thumb_tag": "VS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-19",
+   "sources": [
+    "Yahoo Finance price history (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_amd_2016.mp4",
+   "title": "$1,000 in AMD in 2016 is now worth this",
+   "caption": "In 2016, AMD was a struggling chipmaker.\n$1,000 in it then would be worth about $190,884 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with AMD in 2016? 👇",
+   "thumb": "$1,000 in AMD 2016 = *$190,884*",
+   "thumb_photo": "computer processor",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-17",
+   "sources": [
+    "AMD price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "monthly_adbe_2000.mp4",
+   "title": "$100 a month into Adobe since 2000 is now worth this",
+   "caption": "$100 every month into Adobe since 2000.\nToday that would be worth about $180,862 (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in Adobe since 2000 = *$180,862*",
+   "thumb_photo": "graphic design",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-17",
+   "sources": [
+    "Adobe price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "vs_hd_low_2010.mp4",
+   "title": "Home Depot vs Lowe's: $1,000 in 2010, who wins?",
+   "caption": "$1,000 in Home Depot or Lowe's in 2010?\nHome Depot: about $10,800\nLowe's: about $8,522\n(Price growth only, no dividends.)",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#finance",
+    "#versus",
+    "#homedepot"
+   ],
+   "comment": "Team Home Depot or team Lowe's? 👇",
+   "thumb": "Home Depot vs Lowe's: *who won?*",
+   "thumb_photo": "stock market",
+   "thumb_tag": "VS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-19",
+   "sources": [
+    "Yahoo Finance price history (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_dis_1990.mp4",
+   "title": "$1,000 in Disney in 1990 is now worth this",
+   "caption": "In 1990, Disney was cartoons and theme parks.\n$1,000 in it then would be worth about $11,647 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Disney in 1990? 👇",
+   "thumb": "$1,000 in Disney 1990 = *$11,647*",
+   "thumb_photo": "theme park castle",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-17",
+   "sources": [
+    "Disney price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "monthly_ko_1990.mp4",
+   "title": "$100 a month into Coca-Cola since 1990 is now worth this",
+   "caption": "$100 every month into Coca-Cola since 1990.\nToday that would be worth about $180,634 (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in Coca-Cola since 1990 = *$180,634*",
+   "thumb_photo": "soda bottles",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-17",
+   "sources": [
+    "Coca-Cola price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "vs_mcd_sbux_2010.mp4",
+   "title": "McDonald's vs Starbucks: $1,000 in 2010, who wins?",
+   "caption": "$1,000 in McDonald's or Starbucks in 2010?\nStarbucks: about $8,462\nMcDonald's: about $3,870\n(Price growth only, no dividends.)",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#finance",
+    "#versus",
+    "#mcdonalds"
+   ],
+   "comment": "Team McDonald's or team Starbucks? 👇",
+   "thumb": "McDonald's vs Starbucks: *who won?*",
+   "thumb_photo": "stock market",
+   "thumb_tag": "VS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-19",
+   "sources": [
+    "Yahoo Finance price history (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_mcd_1990.mp4",
+   "title": "$1,000 in McDonald's in 1990 is now worth this",
+   "caption": "In 1990, McDonald's was selling burgers.\n$1,000 in it then would be worth about $27,868 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with McDonald's in 1990? 👇",
+   "thumb": "$1,000 in McDonald's 1990 = *$27,868*",
+   "thumb_photo": "burger fries",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-17",
+   "sources": [
+    "McDonald's price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "monthly_nvda_2010.mp4",
+   "title": "$100 a month into Nvidia since 2010 is now worth this",
+   "caption": "$100 every month into Nvidia since 2010.\nToday that would be worth about $4.4 million (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in Nvidia since 2010 = *$4.4 million*",
+   "thumb_photo": "gaming pc",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-17",
+   "sources": [
+    "Nvidia price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "vs_nflx_dis_2015.mp4",
+   "title": "Netflix vs Disney: $1,000 in 2015, who wins?",
+   "caption": "$1,000 in Netflix or Disney in 2015?\nNetflix: about $14,149\nDisney: about $1,180\n(Price growth only, no dividends.)",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#finance",
+    "#versus",
+    "#netflix"
+   ],
+   "comment": "Team Netflix or team Disney? 👇",
+   "thumb": "Netflix vs Disney: *who won?*",
+   "thumb_photo": "stock market",
+   "thumb_tag": "VS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-19",
+   "sources": [
+    "Yahoo Finance price history (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_adbe_2000.mp4",
+   "title": "$1,000 in Adobe in 2000 is now worth this",
+   "caption": "In 2000, Adobe was making Photoshop.\n$1,000 in it then would be worth about $14,960 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Adobe in 2000? 👇",
+   "thumb": "$1,000 in Adobe 2000 = *$14,960*",
+   "thumb_photo": "graphic design",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-19",
+   "sources": [
+    "Adobe price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "monthly_amd_2016.mp4",
+   "title": "$100 a month into AMD since 2016 is now worth this",
+   "caption": "$100 every month into AMD since 2016.\nToday that would be worth about $317,296 (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in AMD since 2016 = *$317,296*",
+   "thumb_photo": "computer processor",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-19",
+   "sources": [
+    "AMD price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "vs_nvda_amd_2016.mp4",
+   "title": "Nvidia vs AMD: $1,000 in 2016, who wins?",
+   "caption": "$1,000 in Nvidia or AMD in 2016?\nNvidia: about $264,603\nAMD: about $190,884\n(Price growth only, no dividends.)",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#finance",
+    "#versus",
+    "#nvidia"
+   ],
+   "comment": "Team Nvidia or team AMD? 👇",
+   "thumb": "Nvidia vs AMD: *who won?*",
+   "thumb_photo": "computer chip",
+   "thumb_tag": "VS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-19",
+   "sources": [
+    "Yahoo Finance price history (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_ko_1990.mp4",
+   "title": "$1,000 in Coca-Cola in 1990 is now worth this",
+   "caption": "In 1990, Coca-Cola was selling soda.\n$1,000 in it then would be worth about $19,262 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Coca-Cola in 1990? 👇",
+   "thumb": "$1,000 in Coca-Cola 1990 = *$19,262*",
+   "thumb_photo": "soda bottles",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-19",
+   "sources": [
+    "Coca-Cola price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "monthly_dis_1990.mp4",
+   "title": "$100 a month into Disney since 1990 is now worth this",
+   "caption": "$100 every month into Disney since 1990.\nToday that would be worth about $167,294 (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in Disney since 1990 = *$167,294*",
+   "thumb_photo": "theme park castle",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-19",
+   "sources": [
+    "Disney price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "vs_tsla_tm_2015.mp4",
+   "title": "Tesla vs Toyota: $1,000 in 2015, who wins?",
+   "caption": "$1,000 in Tesla or Toyota in 2015?\nTesla: about $24,262\nToyota: about $1,549\n(Price growth only, no dividends.)",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#finance",
+    "#versus",
+    "#tesla"
+   ],
+   "comment": "Team Tesla or team Toyota? 👇",
+   "thumb": "Tesla vs Toyota: *who won?*",
+   "thumb_photo": "electric car",
+   "thumb_tag": "VS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-19",
+   "sources": [
+    "Yahoo Finance price history (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_nvda_2010.mp4",
+   "title": "$1,000 in Nvidia in 2010 is now worth this",
+   "caption": "In 2010, Nvidia was making gaming chips.\n$1,000 in it then would be worth about $463,234 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Nvidia in 2010? 👇",
+   "thumb": "$1,000 in Nvidia 2010 = *$463,234*",
+   "thumb_photo": "gaming pc",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-19",
+   "sources": [
+    "Nvidia price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "monthly_mcd_1990.mp4",
+   "title": "$100 a month into McDonald's since 1990 is now worth this",
+   "caption": "$100 every month into McDonald's since 1990.\nToday that would be worth about $326,114 (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in McDonald's since 1990 = *$326,114*",
+   "thumb_photo": "burger fries",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-19",
+   "sources": [
+    "McDonald's price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "vs_cost_tgt_2010.mp4",
+   "title": "Costco vs Target: $1,000 in 2010, who wins?",
+   "caption": "$1,000 in Costco or Target in 2010?\nCostco: about $16,888\nTarget: about $3,146\n(Price growth only, no dividends.)",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#finance",
+    "#versus",
+    "#costco"
+   ],
+   "comment": "Team Costco or team Target? 👇",
+   "thumb": "Costco vs Target: *who won?*",
+   "thumb_photo": "stock market",
+   "thumb_tag": "VS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-26",
+   "sources": [
+    "Yahoo Finance price history (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_msft_2014.mp4",
+   "title": "$1,000 in Microsoft in 2014 is now worth this",
+   "caption": "In 2014, Microsoft was getting a new CEO.\n$1,000 in it then would be worth about $14,429 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Microsoft in 2014? 👇",
+   "thumb": "$1,000 in Microsoft 2014 = *$14,429*",
+   "thumb_photo": "office laptop",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-26",
+   "sources": [
+    "Microsoft price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "monthly_aapl_2007.mp4",
+   "title": "$100 a month into Apple since 2007 is now worth this",
+   "caption": "$100 every month into Apple since 2007.\nToday that would be worth about $496,238 (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in Apple since 2007 = *$496,238*",
+   "thumb_photo": "smartphone",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-26",
+   "sources": [
+    "Apple price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "vs_nke_lulu_2012.mp4",
+   "title": "Nike vs Lululemon: $1,000 in 2012, who wins?",
+   "caption": "$1,000 in Nike or Lululemon in 2012?\nLululemon: about $2,105\nNike: about $1,541\n(Price growth only, no dividends.)",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#finance",
+    "#versus",
+    "#nike"
+   ],
+   "comment": "Team Nike or team Lululemon? 👇",
+   "thumb": "Nike vs Lululemon: *who won?*",
+   "thumb_photo": "stock market",
+   "thumb_tag": "VS",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-26",
+   "sources": [
+    "Yahoo Finance price history (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_tsla_2013.mp4",
+   "title": "$1,000 in Tesla in 2013 is now worth this",
+   "caption": "In 2013, Tesla was a small electric car maker.\n$1,000 in it then would be worth about $157,899 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Tesla in 2013? 👇",
+   "thumb": "$1,000 in Tesla 2013 = *$157,899*",
+   "thumb_photo": "electric car charging",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-26",
+   "sources": [
+    "Tesla price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "monthly_amzn_2008.mp4",
+   "title": "$100 a month into Amazon since 2008 is now worth this",
+   "caption": "$100 every month into Amazon since 2008.\nToday that would be worth about $351,966 (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in Amazon since 2008 = *$351,966*",
+   "thumb_photo": "cardboard boxes",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-26",
+   "sources": [
+    "Amazon price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_v_2008.mp4",
+   "title": "$1,000 in Visa in 2008 is now worth this",
+   "caption": "In 2008, Visa was listing in a crisis.\n$1,000 in it then would be worth about $28,879 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Visa in 2008? 👇",
+   "thumb": "$1,000 in Visa 2008 = *$28,879*",
+   "thumb_photo": "credit card payment",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-26",
+   "sources": [
+    "Visa price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "monthly_ma_2006.mp4",
+   "title": "$100 a month into Mastercard since 2006 is now worth this",
+   "caption": "$100 every month into Mastercard since 2006.\nToday that would be worth about $363,030 (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in Mastercard since 2006 = *$363,030*",
+   "thumb_photo": "card payment terminal",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-10-26",
+   "sources": [
+    "Mastercard price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "tesla_ipo.mp4",
+   "title": "$1,000 in Tesla's first trading day is now worth this",
+   "caption": "Tesla started trading in 2010.\n$1,000 at the first day's closing price would be worth about $222,721 today (share price only, no dividends).",
+   "tags": [
+    "#tesla",
+    "#stocks",
+    "#investing",
+    "#money",
+    "#finance",
+    "#whatif"
+   ],
+   "comment": "Which company would you go back in time to buy? 👇",
+   "thumb": "$1,000 in Tesla 2010 = *$222,721*",
+   "thumb_photo": "electric car",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Tesla share price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "vs_aapl_msft_2015.mp4",
+   "title": "Apple vs Microsoft: $1,000 in 2015, who wins?",
+   "caption": "$1,000 in Apple or Microsoft in 2015?\nApple: about $12,566\nMicrosoft: about $11,314\n(Price growth only, no dividends.)",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#finance",
+    "#versus",
+    "#apple"
+   ],
+   "comment": "Team Apple or team Microsoft? 👇",
+   "thumb": "Apple vs Microsoft: *who won?*",
+   "thumb_photo": "smartphone",
+   "thumb_tag": "VS",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Yahoo Finance price history (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "doubling_17x.mp4",
+   "title": "How your money could grow 17x",
+   "caption": "At an assumed 10% a year, money doubles about every 7 years.\nIn 30 years, that's roughly 17 times what you started with.\nNo lottery. Just math. (Returns are not guaranteed.)",
+   "tags": [
+    "#compoundinterest",
+    "#ruleof72",
+    "#personalfinance",
+    "#money",
+    "#investing",
+    "#financetips"
+   ],
+   "ai_voice": true,
+   "comment": "How many years would you let your money grow? 👇",
+   "thumb": "Grow your money *17x*",
+   "thumb_photo": "stack of coins",
+   "thumb_tag": "GROWTH"
+  },
+  {
+   "file": "race_big_tech_2015.mp4",
+   "title": "$1,000 in each since 2015: who wins?",
+   "caption": "Big Tech race since 2015? $1,000 in each in 2015.\nWinner: Nvidia, now about $425,494.\nLast: Microsoft, about $11,314.\n(Price growth only, no dividends.)",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#finance",
+    "#race",
+    "#dataviz"
+   ],
+   "comment": "Did you guess the winner? 👇",
+   "thumb": "$1,000 since 2015: *who wins?*",
+   "thumb_photo": "technology",
+   "thumb_tag": "RACE",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Yahoo Finance price history (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "one_thousand_fifty_years.mp4",
+   "title": "What $1,000 becomes in 50 years",
+   "caption": "Put $1,000 away and don't touch it.\nAt an assumed 10% a year for 50 years, it could grow to about $117,000.\nPatience is the real superpower.",
+   "tags": [
+    "#compoundinterest",
+    "#longterminvesting",
+    "#personalfinance",
+    "#money",
+    "#investing",
+    "#financetips"
+   ],
+   "ai_voice": true,
+   "comment": "What would you do with $1,000 today? 👇",
+   "thumb": "$1,000 for *50 years*",
+   "thumb_photo": "gold coins stack",
+   "thumb_tag": "COMPOUNDING"
+  },
+  {
+   "file": "top5_companies_2026_10.mp4",
+   "title": "The 5 most valuable companies in the world (October 2026)",
+   "caption": "The 5 most valuable companies in the world right now, by market value:\n#1 Nvidia: about $5.2 trillion\n#2 Apple: about $5 trillion\n#3 Alphabet (Google): about $4.2 trillion\n#4 Microsoft: about $3.9 trillion\n#5 Amazon: about $2.7 trillion",
+   "tags": [
+    "#stocks",
+    "#business",
+    "#investing",
+    "#money",
+    "#top5",
+    "#companies"
+   ],
+   "comment": "Who will be #1 a year from now? 👇",
+   "thumb": "World's *TOP 5* companies",
+   "thumb_photo": "city skyline night",
+   "thumb_tag": "COUNTDOWN",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Market values: Yahoo Finance, at render time"
+   ]
+  },
+  {
+   "file": "monthly_cost_2000.mp4",
+   "title": "$100 a month into Costco since 2000 is now worth this",
+   "caption": "$100 every month into Costco since 2000.\nToday that would be worth about $386,172 (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in Costco since 2000 = *$386,172*",
+   "thumb_photo": "warehouse store",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Costco price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "rule_of_72_global.mp4",
+   "title": "The one-second trick that tells you when your money doubles",
+   "caption": "Divide 72 by your yearly return.\nSavings at 2%: about 36 years. Bonds at 6%: about 12 years. Stocks at an assumed 10%: about 7 years.\nSame money, totally different futures.",
+   "tags": [
+    "#ruleof72",
+    "#investing",
+    "#personalfinance",
+    "#money",
+    "#investing",
+    "#financetips"
+   ],
+   "ai_voice": true,
+   "comment": "Try it: what rate does your money earn, and when does it double? 👇",
+   "thumb": "When does your money *double?*",
+   "thumb_photo": "stock market chart",
+   "thumb_tag": "MONEY MATH"
+  },
+  {
+   "file": "vs_ko_pep_2010.mp4",
+   "title": "Coca-Cola vs Pepsi: $1,000 in 2010, who wins?",
+   "caption": "$1,000 in Coca-Cola or Pepsi in 2010?\nCoca-Cola: about $3,292\nPepsi: about $2,147\n(Price growth only, no dividends.)",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#finance",
+    "#versus",
+    "#coca-cola"
+   ],
+   "comment": "Team Coca-Cola or team Pepsi? 👇",
+   "thumb": "Coca-Cola vs Pepsi: *who won?*",
+   "thumb_photo": "stock market",
+   "thumb_tag": "VS",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Yahoo Finance price history (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "dollar_1970.mp4",
+   "title": "The dollar lost 85% since 1970",
+   "caption": "What cost $1 in 1970 cost about $6.67 in 2020, based on the US consumer price index.\nThat's about 85% of the dollar's buying power gone.\nNobody stole it. Inflation took it, a few cents at a time.",
+   "tags": [
+    "#inflation",
+    "#history",
+    "#personalfinance",
+    "#money",
+    "#investing",
+    "#financetips"
+   ],
+   "ai_voice": true,
+   "comment": "What did something cost when you were a kid vs now? 👇",
+   "thumb": "The dollar lost *85%*",
+   "thumb_photo": "vintage dollar",
+   "thumb_tag": "INFLATION"
+  },
+  {
+   "file": "race_btc_sp_gold_cash.mp4",
+   "title": "$1,000 in each since 2015: who wins?",
+   "caption": "Bitcoin, stocks, gold or cash? $1,000 in each in 2015.\nWinner: Bitcoin, now about $258,608.\nLast: Cash, about $1,000.\n(Price growth only, no dividends.)",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#finance",
+    "#race",
+    "#dataviz"
+   ],
+   "comment": "Did you guess the winner? 👇",
+   "thumb": "$1,000 since 2015: *who wins?*",
+   "thumb_photo": "bitcoin gold",
+   "thumb_tag": "RACE",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Yahoo Finance price history (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "coffee_million.mp4",
+   "title": "Your coffee could cost you nearly $1 million",
+   "caption": "$5 a day is about $152 a month.\nInvested at an assumed 10% a year for 40 years, that's roughly $969,000.\nDon't quit coffee. Just know what your habits really cost.",
+   "tags": [
+    "#savingmoney",
+    "#compoundinterest",
+    "#personalfinance",
+    "#money",
+    "#investing",
+    "#financetips"
+   ],
+   "ai_voice": true,
+   "comment": "Is this worth giving up your daily coffee for? ☕👇",
+   "thumb": "Coffee could cost you *$1 million*",
+   "thumb_photo": "latte coffee",
+   "thumb_tag": "COMPOUNDING"
+  },
+  {
+   "file": "monthly_meta_2012.mp4",
+   "title": "$100 a month into Facebook since 2012 is now worth this",
+   "caption": "$100 every month into Facebook since 2012.\nToday that would be worth about $114,524 (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in Facebook since 2012 = *$114,524*",
+   "thumb_photo": "social media phone",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Facebook price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "vs_v_ma_2010.mp4",
+   "title": "Visa vs Mastercard: $1,000 in 2010, who wins?",
+   "caption": "$1,000 in Visa or Mastercard in 2010?\nMastercard: about $24,039\nVisa: about $18,271\n(Price growth only, no dividends.)",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#finance",
+    "#versus",
+    "#visa"
+   ],
+   "comment": "Team Visa or team Mastercard? 👇",
+   "thumb": "Visa vs Mastercard: *who won?*",
+   "thumb_photo": "credit card",
+   "thumb_tag": "VS",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Yahoo Finance price history (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_sbux_1992.mp4",
+   "title": "$1,000 in Starbucks in 1992 is now worth this",
+   "caption": "In 1992, Starbucks was a coffee chain.\n$1,000 in it then would be worth about $290,292 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Starbucks in 1992? 👇",
+   "thumb": "$1,000 in Starbucks 1992 = *$290,292*",
+   "thumb_photo": "coffee shop",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Starbucks price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "race_crypto_2018.mp4",
+   "title": "$1,000 in each since 2018: who wins?",
+   "caption": "Crypto race since 2018? $1,000 in each in 2018.\nWinner: BNB, now about $81,467.\nLast: XRP, about $527.\n(Price growth only, no dividends.)",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#finance",
+    "#race",
+    "#dataviz"
+   ],
+   "comment": "Did you guess the winner? 👇",
+   "thumb": "$1,000 since 2018: *who wins?*",
+   "thumb_photo": "cryptocurrency",
+   "thumb_tag": "RACE",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Yahoo Finance price history (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "monthly_nke_1990.mp4",
+   "title": "$100 a month into Nike since 1990 is now worth this",
+   "caption": "$100 every month into Nike since 1990.\nToday that would be worth about $257,403 (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in Nike since 1990 = *$257,403*",
+   "thumb_photo": "running shoes",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Nike price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_cost_2000.mp4",
+   "title": "$1,000 in Costco in 2000 is now worth this",
+   "caption": "In 2000, Costco was a warehouse store.\n$1,000 in it then would be worth about $22,227 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Costco in 2000? 👇",
+   "thumb": "$1,000 in Costco 2000 = *$22,227*",
+   "thumb_photo": "warehouse store",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Costco price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "monthly_googl_2004.mp4",
+   "title": "$100 a month into Google since 2004 is now worth this",
+   "caption": "$100 every month into Google since 2004.\nToday that would be worth about $452,514 (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in Google since 2004 = *$452,514*",
+   "thumb_photo": "search engine laptop",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Google price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_meta_2012.mp4",
+   "title": "$1,000 in Facebook in 2012 is now worth this",
+   "caption": "In 2012, Facebook was a social network.\n$1,000 in it then would be worth about $18,554 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Facebook in 2012? 👇",
+   "thumb": "$1,000 in Facebook 2012 = *$18,554*",
+   "thumb_photo": "social media phone",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Facebook price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "monthly_nflx_2002.mp4",
+   "title": "$100 a month into Netflix since 2002 is now worth this",
+   "caption": "$100 every month into Netflix since 2002.\nToday that would be worth about $3 million (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in Netflix since 2002 = *$3 million*",
+   "thumb_photo": "dvd envelope",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Netflix price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_nke_1990.mp4",
+   "title": "$1,000 in Nike in 1990 is now worth this",
+   "caption": "In 1990, Nike was a shoe company.\n$1,000 in it then would be worth about $42,246 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Nike in 1990? 👇",
+   "thumb": "$1,000 in Nike 1990 = *$42,246*",
+   "thumb_photo": "running shoes",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Nike price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "monthly_sbux_1992.mp4",
+   "title": "$100 a month into Starbucks since 1992 is now worth this",
+   "caption": "$100 every month into Starbucks since 1992.\nToday that would be worth about $1 million (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in Starbucks since 1992 = *$1 million*",
+   "thumb_photo": "coffee shop",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Starbucks price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_googl_2004.mp4",
+   "title": "$1,000 in Google in 2004 is now worth this",
+   "caption": "In 2004, Google was a search engine with ads.\n$1,000 in it then would be worth about $135,639 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Google in 2004? 👇",
+   "thumb": "$1,000 in Google 2004 = *$135,639*",
+   "thumb_photo": "search engine laptop",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Google price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_nflx_2002.mp4",
+   "title": "$1,000 in Netflix in 2002 is now worth this",
+   "caption": "In 2002, Netflix was mailing DVDs.\n$1,000 in it then would be worth about $589,504 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Netflix in 2002? 👇",
+   "thumb": "$1,000 in Netflix 2002 = *$589,504*",
+   "thumb_photo": "dvd envelope",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "made": "2026-10-17",
+   "sources": [
+    "Netflix price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "monthly_tsla_2013.mp4",
+   "title": "$100 a month into Tesla since 2013 is now worth this",
+   "caption": "$100 every month into Tesla since 2013.\nToday that would be worth about $298,625 (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in Tesla since 2013 = *$298,625*",
+   "thumb_photo": "electric car charging",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-02",
+   "sources": [
+    "Tesla price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "top5_companies_2026_11.mp4",
+   "title": "The 5 most valuable companies in the world (November 2026)",
+   "caption": "The 5 most valuable companies in the world right now, by market value:\n#1 Apple: about $5 trillion\n#2 Nvidia: about $4.9 trillion\n#3 Microsoft: about $3.9 trillion\n#4 Alphabet (Google): about $3.4 trillion\n#5 Amazon: about $2.6 trillion",
+   "tags": [
+    "#stocks",
+    "#business",
+    "#investing",
+    "#money",
+    "#top5",
+    "#companies"
+   ],
+   "comment": "Who will be #1 a year from now? 👇",
+   "thumb": "World's *TOP 5* companies",
+   "thumb_photo": "city skyline night",
+   "thumb_tag": "COUNTDOWN",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-02",
+   "sources": [
+    "Market values: Yahoo Finance, at render time"
+   ]
+  },
+  {
+   "file": "whatif_aapl_2007.mp4",
+   "title": "$1,000 in Apple in 2007 is now worth this",
+   "caption": "In 2007, Apple was about to launch the iPhone.\n$1,000 in it then would be worth about $115,151 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Apple in 2007? 👇",
+   "thumb": "$1,000 in Apple 2007 = *$115,151*",
+   "thumb_photo": "smartphone",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-02",
+   "sources": [
+    "Apple price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_amzn_2008.mp4",
+   "title": "$1,000 in Amazon in 2008 is now worth this",
+   "caption": "In 2008, Amazon was selling online in a recession.\n$1,000 in it then would be worth about $49,943 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Amazon in 2008? 👇",
+   "thumb": "$1,000 in Amazon 2008 = *$49,943*",
+   "thumb_photo": "cardboard boxes",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-02",
+   "sources": [
+    "Amazon price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "clip_reagan81_36cents.mp4",
+   "title": "Reagan shows what inflation did to the dollar (1981)",
+   "caption": "February 5, 1981: President Reagan holds up a dollar and 36 cents to show how much buying power the dollar lost between 1960 and 1980.\n\nFootage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_February_5,_1981.webm",
+   "tags": [
+    "#inflation",
+    "#dollar",
+    "#reagan",
+    "#history",
+    "#money"
+   ],
+   "comment": "What did a dollar buy when you were a kid? 👇",
+   "thumb": "The *36-cent* dollar",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-03",
+   "sources": [
+    "Footage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_February_5,_1981.webm"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_fomc_20261028_1.mp4",
+   "title": "Fed Chair Warsh: Why not raise interest rates today?",
+   "caption": "October 28, 2026: a reporter asks why the Fed held rates steady when many officials seem to favor a hike in December. Chair Kevin Warsh answers.\n\nFootage: Federal Reserve Board (public domain). https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261028.htm",
+   "tags": [
+    "#federalreserve",
+    "#interestrates",
+    "#inflation",
+    "#fed",
+    "#economy"
+   ],
+   "comment": "Should the Fed raise rates in December? 👇",
+   "thumb": "Why no *rate hike* yet?",
+   "thumb_photo": "",
+   "thumb_tag": "FED WATCH",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-03",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain). https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261028.htm"
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_reagan82_rates.mp4",
+   "title": "When US interest rates hit 21.5% (Reagan, 1982)",
+   "caption": "October 1982: President Reagan says inflation was 12.4% in 1980 and interest rates had climbed as high as 21.5%. Mortgage rates topped 18% in 1981.\n\nFootage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_October_13,_1982.webm",
+   "tags": [
+    "#interestrates",
+    "#inflation",
+    "#history",
+    "#money",
+    "#economy"
+   ],
+   "comment": "Could you afford a mortgage at 18%? 👇",
+   "thumb": "Interest rates hit *21.5%*",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-03",
+   "sources": [
+    "Footage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_October_13,_1982.webm"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_gold33.mp4",
+   "title": "Gold was $33 an ounce in 1933 (real newsreel)",
+   "caption": "November 1933: the US government was raising the price it paid for gold, and amateur prospectors rushed to dig. In 1934 it fixed the price at $35.\n\nFootage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1933-11-06_City_Gold_Rush_Starts",
+   "tags": [
+    "#gold",
+    "#history",
+    "#investing",
+    "#money",
+    "#goldprice"
+   ],
+   "comment": "Would you rather own gold or stocks? 👇",
+   "thumb": "Gold: *$33* an ounce",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-03",
+   "sources": [
+    "Footage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1933-11-06_City_Gold_Rush_Starts"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_fomc_20261028_2.mp4",
+   "title": "Fed Chair Warsh: \"We own\" the 2% inflation target",
+   "caption": "October 28, 2026 press conference: Chair Kevin Warsh says the Fed won't settle for inflation \"somewhere in the twos\".\n\nFootage: Federal Reserve Board (public domain). https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261028.htm",
+   "tags": [
+    "#federalreserve",
+    "#interestrates",
+    "#inflation",
+    "#fed",
+    "#economy"
+   ],
+   "comment": "Will the Fed get inflation back to 2%? 👇",
+   "thumb": "\"We *own* it\"",
+   "thumb_photo": "",
+   "thumb_tag": "FED WATCH",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-03",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain). https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261028.htm"
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_oil73.mp4",
+   "title": "When oil prices quadrupled in 1973 (real 1975 film)",
+   "caption": "From \"When the Circuit Breaks: America's Energy Crisis\" (1975). The 1973 oil embargo sent prices from $3 to $12 a barrel.\n\nFootage: Prelinger Archives (public domain), via Internet Archive. https://archive.org/details/WhentheC1975",
+   "tags": [
+    "#oil",
+    "#history",
+    "#inflation",
+    "#energy",
+    "#money"
+   ],
+   "comment": "How much do you pay for gas right now? 👇",
+   "thumb": "Oil: *$3* to *$12*",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-03",
+   "sources": [
+    "Footage: Prelinger Archives (public domain), via Internet Archive. https://archive.org/details/WhentheC1975"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_fdr33_action.mp4",
+   "title": "FDR's first speech as president, during the 1933 bank panic",
+   "caption": "March 4, 1933: banks across America were failing as Franklin D. Roosevelt took office. Newsreel footage of his inaugural address.\n\nFootage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1933-03-05_Extra_Special_Roosevelt_Inaugurated",
+   "tags": [
+    "#history",
+    "#banking",
+    "#greatdepression",
+    "#fdr",
+    "#money"
+   ],
+   "comment": "Would you keep your savings in a bank in 1933? 👇",
+   "thumb": "\"*Action, and action now*\"",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-03",
+   "sources": [
+    "Footage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1933-03-05_Extra_Special_Roosevelt_Inaugurated"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_reagan81_inflation.mp4",
+   "title": "Reagan explains inflation in 14 seconds (1981)",
+   "caption": "February 5, 1981, when US inflation was running in double digits (12.4% in 1980).\n\nFootage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_February_5,_1981.webm",
+   "tags": [
+    "#inflation",
+    "#economics",
+    "#reagan",
+    "#history",
+    "#money"
+   ],
+   "comment": "Do you feel prices are still rising? 👇",
+   "thumb": "What *inflation* really is",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-03",
+   "sources": [
+    "Footage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_February_5,_1981.webm"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_jfk62_taxcut.mp4",
+   "title": "JFK explains his tax cut plan (1962 footage)",
+   "caption": "August 13, 1962: President Kennedy makes the case for cutting income taxes across the board.\n\nFootage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1962-08-13_Income_Tax_Cut",
+   "tags": [
+    "#taxes",
+    "#history",
+    "#jfk",
+    "#economy",
+    "#money"
+   ],
+   "comment": "Do tax cuts create jobs? 👇",
+   "thumb": "JFK's *tax cut* pitch",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-03",
+   "sources": [
+    "Footage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1962-08-13_Income_Tax_Cut"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_paint47.mp4",
+   "title": "Prices in 1947: a gallon of paint cost $2.98",
+   "caption": "From \"What Is Money?\" (1947): Tom gets a crisp new $5 bill to buy a $2.98 gallon of paint.\n\nFootage: Prelinger Archives (public domain), via Internet Archive. https://archive.org/details/WhatIsMo1947",
+   "tags": [
+    "#inflation",
+    "#history",
+    "#prices",
+    "#money",
+    "#1940s"
+   ],
+   "comment": "What does a gallon of paint cost where you live? 👇",
+   "thumb": "Paint: *$2.98* a gallon",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-03",
+   "sources": [
+    "Footage: Prelinger Archives (public domain), via Internet Archive. https://archive.org/details/WhatIsMo1947"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_reagan82_markets.mp4",
+   "title": "Reagan, 1982: \"Markets will go up and they will come down\"",
+   "caption": "October 1982, two months into a new bull market. The S&P 500 closed at 137 that day.\n\nFootage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_October_13,_1982.webm",
+   "tags": [
+    "#stockmarket",
+    "#investing",
+    "#sp500",
+    "#history",
+    "#money"
+   ],
+   "comment": "Would you have bought stocks in 1982? 👇",
+   "thumb": "\"The trend is *up*\"",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-03",
+   "sources": [
+    "Footage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_October_13,_1982.webm"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_reagan82_depression.mp4",
+   "title": "Reagan on the night his father lost his job (Great Depression)",
+   "caption": "From an October 1982 address on the economy: Reagan was 21 and looking for work in 1932.\n\nFootage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_October_13,_1982.webm",
+   "tags": [
+    "#greatdepression",
+    "#history",
+    "#jobs",
+    "#money",
+    "#economy"
+   ],
+   "comment": "Did your family live through a recession? 👇",
+   "thumb": "The night his father *lost his job*",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-03",
+   "sources": [
+    "Footage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_October_13,_1982.webm"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_bank47_loan.mp4",
+   "title": "What a $1,000 bank loan cost in 1947",
+   "caption": "From \"Using the Bank\" (1947): a shop owner borrows $1,000, repaid at $50 a month for 20 months.\n\nFootage: Prelinger Archives (public domain), via Internet Archive. https://archive.org/details/Usingthe1947",
+   "tags": [
+    "#loans",
+    "#interestrates",
+    "#banking",
+    "#history",
+    "#money"
+   ],
+   "comment": "What rate is your loan at? 👇",
+   "thumb": "A *$1,000* loan in 1947",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-03",
+   "sources": [
+    "Footage: Prelinger Archives (public domain), via Internet Archive. https://archive.org/details/Usingthe1947"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_reagan81_allowance.mp4",
+   "title": "Reagan's famous \"allowance\" line about government spending (1981)",
+   "caption": "February 5, 1981: President Reagan on cutting taxes to force spending down.\n\nFootage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_February_5,_1981.webm",
+   "tags": [
+    "#taxes",
+    "#government",
+    "#reagan",
+    "#history",
+    "#money"
+   ],
+   "comment": "Would this work on governments? 👇",
+   "thumb": "Cut the *allowance*",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-03",
+   "sources": [
+    "Footage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_February_5,_1981.webm"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_bonds41.mp4",
+   "title": "\"The best investment in the world\": 1941 US savings bonds",
+   "caption": "April 1941 newsreel, as the US prepared to launch Defense Savings Bonds.\n\nFootage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1941-04-17_Baby_Bonds_For_Defense",
+   "tags": [
+    "#bonds",
+    "#savings",
+    "#history",
+    "#investing",
+    "#money"
+   ],
+   "comment": "Do you own any bonds? 👇",
+   "thumb": "\"The best *investment* in the world\"",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-03",
+   "sources": [
+    "Footage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1941-04-17_Baby_Bonds_For_Defense"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "loop_500_a_month.mp4",
+   "title": "$500 a month can make you a millionaire",
+   "caption": "$500 a month is $6,000 a year.\nInvested at 8% a year for 35 years, that grows to about $1,033,901.\nStart early and let it compound.",
+   "tags": [
+    "#millionaire",
+    "#compoundinterest",
+    "#investing",
+    "#money",
+    "#personalfinance"
+   ],
+   "comment": "How much could you invest each month? 👇",
+   "thumb": "$500 a month = *$1 million*",
+   "thumb_photo": "piggy bank",
+   "thumb_tag": "MONEY RULE",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-03",
+   "sources": [
+    "Math: $6,000 a year at 8% for 35 years, end-of-year deposits: 6,000 × ((1.08^35 − 1) / 0.08) = 1,033,901"
+   ],
+   "loop": true,
+   "format": "micro",
+   "ig_trial": true
+  },
+  {
+   "file": "loop_7_dollars_a_day.mp4",
+   "title": "$7 a day could become $661,889",
+   "caption": "$7 a day is $2,555 a year.\nInvested at 8% a year for 40 years, that grows to about $661,889.\nSmall daily habits, huge totals.",
+   "tags": [
+    "#compoundinterest",
+    "#investing",
+    "#money",
+    "#savingmoney",
+    "#personalfinance"
+   ],
+   "comment": "What do you spend $7 a day on? 👇",
+   "thumb": "$7 a day = *$661,889*",
+   "thumb_photo": "coffee cup",
+   "thumb_tag": "MONEY RULE",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-03",
+   "sources": [
+    "Math: $2,555 a year (7 × 365) at 8% for 40 years, end-of-year deposits: 2,555 × ((1.08^40 − 1) / 0.08) = 661,889"
+   ],
+   "loop": true,
+   "format": "micro",
+   "ig_trial": true
+  },
+  {
+   "file": "loop_retire_25x.mp4",
+   "title": "How much do you need to retire? The 25x rule",
+   "caption": "The 25x rule comes from the 4% rule: if you can live on 4% of your savings a year, you need 25 times your yearly spending.\nSpend $40,000 a year? You need about $1,000,000.",
+   "tags": [
+    "#retirement",
+    "#fire",
+    "#financialindependence",
+    "#money",
+    "#personalfinance"
+   ],
+   "comment": "What's your number? 👇",
+   "thumb": "Your number: *spending × 25*",
+   "thumb_photo": "retirement",
+   "thumb_tag": "MONEY RULE",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-03",
+   "sources": [
+    "The 4% rule (Trinity study, 1998): withdrawing 4% a year means savings of 1 ÷ 0.04 = 25x yearly spending"
+   ],
+   "loop": true,
+   "format": "micro",
+   "ig_trial": true
+  },
+  {
+   "file": "loop_rule_of_72.mp4",
+   "title": "The Rule of 72 in 10 seconds",
+   "caption": "Divide 72 by your yearly return to see how many years your money takes to double.\nAt 8%: 72 ÷ 8 = 9 years.\nAt 12%: 6 years.",
+   "tags": [
+    "#ruleof72",
+    "#compoundinterest",
+    "#investing",
+    "#money",
+    "#personalfinance"
+   ],
+   "comment": "What return are you getting right now? 👇",
+   "thumb": "The *Rule of 72*",
+   "thumb_photo": "calculator",
+   "thumb_tag": "MONEY RULE",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-03",
+   "sources": [
+    "Rule of 72: years to double ≈ 72 ÷ annual return (%). 1.08^9 = 1.999"
+   ],
+   "loop": true,
+   "format": "micro",
+   "ig_trial": true
+  },
+  {
+   "file": "loop_50_30_20.mp4",
+   "title": "The 50/30/20 rule in 10 seconds",
+   "caption": "50% for needs, 30% for wants, 20% for savings and debt.\nEarn $4,000 a month? $2,000 / $1,200 / $800.",
+   "tags": [
+    "#budgeting",
+    "#503020",
+    "#money",
+    "#savingmoney",
+    "#personalfinance"
+   ],
+   "comment": "Which part is hardest for you? 👇",
+   "thumb": "Split every paycheck *50/30/20*",
+   "thumb_photo": "paycheck",
+   "thumb_tag": "MONEY RULE",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-03",
+   "sources": [
+    "The 50/30/20 budget (Elizabeth Warren and Amelia Warren Tyagi, All Your Worth, 2005). Math: 4,000 × 0.5 / 0.3 / 0.2"
+   ],
+   "loop": true,
+   "format": "micro",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_fomc_20200315_1.mp4",
+   "title": "Powell, Mar 2020: Economic outlook depends on virus spread",
+   "caption": "Fed Chair Jerome Powell explained why official economic projections were omitted during the emergency March 2020 press conference. He noted that the outlook changed daily depending on the virus's spread.\n\nFootage: Federal Reserve Board (public domain).",
+   "tags": [
+    "#Powell",
+    "#Fed",
+    "#COVID19",
+    "#Economy",
+    "#Finance"
+   ],
+   "comment": "How well did the Fed handle economic uncertainty at the start of the pandemic?",
+   "thumb": "*Virus spread* drives outlook",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain)."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_fomc_20200315_2.mp4",
+   "title": "Powell, Mar 2020: Conduct monetary policy independently",
+   "caption": "Fed Chair Jerome Powell addressed policy coordination between the Federal Reserve and the White House as COVID-19 hit. He emphasized that the Fed maintains clear independence in executing monetary policy.\n\nFootage: Federal Reserve Board (public domain).",
+   "tags": [
+    "#Powell",
+    "#Fed",
+    "#MonetaryPolicy",
+    "#Economy",
+    "#Finance"
+   ],
+   "comment": "Should central banks coordinate more closely with fiscal authorities during a crisis?",
+   "thumb": "*Independent* monetary policy",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain)."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_fomc_20220615_1.mp4",
+   "title": "Powell, Jun 2022: We're not trying to induce a recession",
+   "caption": "In June 2022, the Federal Reserve raised interest rates by 75 basis points to fight high inflation. Fed Chair Jerome Powell emphasized that the Fed's goal was bringing down inflation while keeping the labor market strong.\n\nFootage: Federal Reserve Board (public domain).",
+   "tags": [
+    "#JeromePowell",
+    "#Fed",
+    "#Inflation",
+    "#Recession",
+    "#Economy"
+   ],
+   "comment": "Do you think the Fed can curb inflation without triggering a recession?",
+   "thumb": "Not inducing a *recession*",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain)."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_fomc_20220615_2.mp4",
+   "title": "Powell, Jun 2022: Failing to lower inflation is not an option",
+   "caption": "During the June 2022 FOMC press conference, Jerome Powell declared price stability to be the bedrock of the economy. He warned that failing to restore lower inflation would erode wages and hurt workers.\n\nFootage: Federal Reserve Board (public domain).",
+   "tags": [
+    "#Fed",
+    "#JeromePowell",
+    "#Inflation",
+    "#Economy",
+    "#InterestRates"
+   ],
+   "comment": "Is restoring price stability worth the risk of slowing economic growth?",
+   "thumb": "Restoring *price stability*",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain)."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_fomc_20230322_1.mp4",
+   "title": "Powell, Mar 2023: Is the banking system sound after recent stress?",
+   "caption": "Fed Chair Jerome Powell addresses concerns about banking sector stability following recent financial institution collapses.\n\nFootage: Federal Reserve Board (public domain).",
+   "tags": [
+    "#BankingCrisis",
+    "#JeromePowell",
+    "#FederalReserve",
+    "#FinanceNews",
+    "#Economy2023"
+   ],
+   "comment": "Do you feel confident in the current safety of your deposits?",
+   "thumb": "Banking *system* is *sound*",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain)."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_fomc_20230322_2.mp4",
+   "title": "Powell, Mar 2023: Have deposit flows stabilized across lenders?",
+   "caption": "Powell notes that deposit movements across the banking sector have leveled off over the preceding week.\n\nFootage: Federal Reserve Board (public domain).",
+   "tags": [
+    "#BankDeposits",
+    "#Powell",
+    "#BankingSector",
+    "#Economy",
+    "#FinanceHubW"
+   ],
+   "comment": "Have you moved any of your money in response to recent news?",
+   "thumb": "*Deposit* flows have *stabilized*",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain)."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_fomc_20240918_1.mp4",
+   "title": "Powell, Sep 2024: Why a half-point rate cut now?",
+   "caption": "The Fed slashed interest rates by a half point in September 2024. Chair Powell explained the decision followed cooling inflation and labor data.\n\nFootage: Federal Reserve Board (public domain).",
+   "tags": [
+    "#FederalReserve",
+    "#JeromePowell",
+    "#InterestRates",
+    "#Economy",
+    "#FinanceHubW"
+   ],
+   "comment": "Did the Fed wait too long to cut rates?",
+   "thumb": "Fed cuts rates *50 bps*",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain)."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_fomc_20240918_2.mp4",
+   "title": "Powell, Sep 2024: Is a half-point cut the new normal?",
+   "caption": "Following a large half-point rate cut, Chair Powell clarified future reductions aren't guaranteed to match that size.\n\nFootage: Federal Reserve Board (public domain).",
+   "tags": [
+    "#FederalReserve",
+    "#JeromePowell",
+    "#InterestRates",
+    "#MonetaryPolicy",
+    "#FinanceHubW"
+   ],
+   "comment": "How large will the next rate cut be?",
+   "thumb": "Not the *new pace*",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain)."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_reagan_1985_tax_1.mp4",
+   "title": "President Reagan, 1985: Did tax rate cuts trigger the economic expansion?",
+   "caption": "President Reagan defended past tax rate reductions in a national address. He claimed the cuts contributed to falling inflation and economic growth.\n\nFootage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons.",
+   "tags": [
+    "#TaxReform",
+    "#EconomicHistory",
+    "#RonaldReagan",
+    "#Taxes",
+    "#FinanceHubW"
+   ],
+   "comment": "Do broad tax cuts consistently deliver long-term economic expansion?",
+   "thumb": "Reagan on *tax cuts*",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_reagan_1985_tax_2.mp4",
+   "title": "President Reagan, 1985: Why are tax system free rides ending?",
+   "caption": "The 1985 tax reform proposal aimed to target corporate and individual loopholes. President Reagan stated that those avoiding taxes would now be required to pay.\n\nFootage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons.",
+   "tags": [
+    "#TaxLoopholes",
+    "#TaxPolicy",
+    "#RonaldReagan",
+    "#BusinessTaxes",
+    "#FinanceHubW"
+   ],
+   "comment": "Should the tax code eliminate all special industry preferences?",
+   "thumb": "End of *tax loopholes*",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_reagan_trade_1.mp4",
+   "title": "President Ronald Reagan: 1987 warning on tariffs and trade wars",
+   "caption": "President Ronald Reagan discussed the dangers of protectionism during a 1987 radio address. He argued that tariffs lead directly to retaliatory trade wars.\n\nFootage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons.",
+   "tags": [
+    "#tariffs",
+    "#tradewar",
+    "#economy",
+    "#history",
+    "#reagan"
+   ],
+   "comment": "Do you think tariffs are ever an effective long-term economic strategy?",
+   "thumb": "Reagan on *trade wars*",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_reagan_trade_2.mp4",
+   "title": "President Ronald Reagan: 1987 speech on how tariffs hurt markets",
+   "caption": "Drawing on the history of the Great Depression, Reagan warned that protectionist policies cause markets to collapse and destroy jobs.\n\nFootage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons.",
+   "tags": [
+    "#jobs",
+    "#tariffs",
+    "#marketcrash",
+    "#finance",
+    "#economy"
+   ],
+   "comment": "How do modern tariffs compare to those of the 1930s?",
+   "thumb": "Tariffs destroy *jobs*",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_obama_2009_joint_1.mp4",
+   "title": "Obama, 2009: Why must we restart lending during the crisis?",
+   "caption": "President Obama addressed a joint session of Congress on the financial crisis. He emphasized that the flow of credit is essential for economic recovery.\n\nFootage: The White House (public domain), via Wikimedia Commons.",
+   "tags": [
+    "#Obama",
+    "#Economy",
+    "#FinanceHubW",
+    "#Banking",
+    "#History"
+   ],
+   "comment": "Did government intervention help restart lending fast enough?",
+   "thumb": "Restarting *lending* saves *economy*",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: The White House (public domain), via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_obama_2009_joint_2.mp4",
+   "title": "Obama, 2009: What is the true cost of economic inaction?",
+   "caption": "During the 2009 financial crisis, Obama warned Congress against delaying bold measures. He argued that inaction would lead to a prolonged economic slump.\n\nFootage: The White House (public domain), via Wikimedia Commons.",
+   "tags": [
+    "#Obama",
+    "#Economy",
+    "#FinanceHubW",
+    "#Recession",
+    "#Policy"
+   ],
+   "comment": "Was the scale of the 2009 recovery plan sufficient?",
+   "thumb": "Cost of *inaction* is *greater*",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: The White House (public domain), via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_bernanke_lecture_1_1.mp4",
+   "title": "Chairman Bernanke: What is a central bank?",
+   "caption": "Federal Reserve Chair Ben Bernanke explains the basic definition and role of a central bank.\n\nFootage: Federal Reserve Board (public domain), via Wikimedia Commons.",
+   "tags": [
+    "#FederalReserve",
+    "#BenBernanke",
+    "#CentralBank",
+    "#Economy",
+    "#FinanceHubW"
+   ],
+   "comment": "Did you know the Fed is a government agency?",
+   "thumb": "What is a *central bank*?",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain), via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_bernanke_lecture_1_2.mp4",
+   "title": "Chairman Bernanke: Two broad missions of central banks",
+   "caption": "Bernanke outlines macroeconomic stability and financial stability as the two core pillars.\n\nFootage: Federal Reserve Board (public domain), via Wikimedia Commons.",
+   "tags": [
+    "#FederalReserve",
+    "#BenBernanke",
+    "#MonetaryPolicy",
+    "#Banking",
+    "#FinanceHubW"
+   ],
+   "comment": "Which mission is more important today?",
+   "thumb": "Two broad missions of *central banks*",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain), via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_bernanke_lecture_1_3.mp4",
+   "title": "Chairman Bernanke: How the lender of last resort works",
+   "caption": "Bernanke describes how central banks provide liquidity during a traditional bank run.\n\nFootage: Federal Reserve Board (public domain), via Wikimedia Commons.",
+   "tags": [
+    "#FederalReserve",
+    "#BenBernanke",
+    "#BankingCrisis",
+    "#Liquidity",
+    "#FinanceHubW"
+   ],
+   "comment": "Would this have saved banks in the 1930s?",
+   "thumb": "The *lender of last resort* tool",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain), via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_fomc_20220921_1.mp4",
+   "title": "Powell, Sep 2022: There is no painless way to lower inflation",
+   "caption": "In September 2022, the Federal Reserve raised interest rates by 75 basis points for the third consecutive time. Chair Jerome Powell emphasized that bringing inflation back to the two percent goal requires restrictive policy.\n\nFootage: Federal Reserve Board (public domain).",
+   "tags": [
+    "#JeromePowell",
+    "#Fed",
+    "#Inflation",
+    "#InterestRates",
+    "#Economy"
+   ],
+   "comment": "Do you think the Fed's rate hikes were necessary to tame inflation?",
+   "thumb": "*No painless way* to cut inflation",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain)."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_fomc_20220921_2.mp4",
+   "title": "Powell, Sep 2022: Higher rates and slower growth cause economic pain",
+   "caption": "Fed Chair Jerome Powell explained the trade-offs of raising interest rates to curb high inflation. He noted that while policy tightening causes short-term hardship, failing to restore price stability would be far worse.\n\nFootage: Federal Reserve Board (public domain).",
+   "tags": [
+    "#JeromePowell",
+    "#Fed",
+    "#Economy",
+    "#InterestRates",
+    "#Inflation"
+   ],
+   "comment": "How have higher interest rates affected your financial decisions?",
+   "thumb": "The *economic pain* ahead",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain)."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_fomc_20221102_1.mp4",
+   "title": "Powell, Nov 2022: Very premature to think about pausing rate hikes",
+   "caption": "The Federal Reserve raised interest rates by 75 basis points in November 2022. Chair Jerome Powell emphasized that rates need to rise further to combat inflation.\n\nFootage: Federal Reserve Board (public domain).",
+   "tags": [
+    "#JeromePowell",
+    "#FederalReserve",
+    "#InterestRates",
+    "#Inflation",
+    "#Economy"
+   ],
+   "comment": "Do you think the Fed kept raising rates for too long?",
+   "thumb": "*Premature* to pause rate hikes",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain)."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_fomc_20221102_2.mp4",
+   "title": "Powell, Nov 2022: Path to a soft landing has narrowed",
+   "caption": "Fed Chair Jerome Powell addressed whether the U.S. economy can avoid a recession while raising rates. He noted higher interest rates make achieving a soft landing increasingly difficult.\n\nFootage: Federal Reserve Board (public domain).",
+   "tags": [
+    "#JeromePowell",
+    "#SoftLanding",
+    "#Recession",
+    "#FedPolicy",
+    "#USEconomy"
+   ],
+   "comment": "Will the Fed successfully bring down inflation without causing a recession?",
+   "thumb": "Path to *soft landing* narrows",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain)."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_fomc_20110427_1.mp4",
+   "title": "Bernanke, Apr 2011: Fed can't create more oil to lower gas prices",
+   "caption": "Fed Chair Ben Bernanke addressed rising gasoline and commodity prices during the Fed's first post-meeting press conference in April 2011. He explained that global supply disruptions and emerging market demand drive energy costs beyond central bank control.\n\nFootage: Federal Reserve Board (public domain).",
+   "tags": [
+    "#Bernanke",
+    "#Fed",
+    "#Inflation",
+    "#GasPrices",
+    "#Economy"
+   ],
+   "comment": "Do you think central banks get blamed unfairly for rising gas prices?",
+   "thumb": "Fed *can't control* gas",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain)."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_fomc_20110427_2.mp4",
+   "title": "Bernanke, Apr 2011: We will end $600B purchases without tapering",
+   "caption": "Ben Bernanke confirmed the Federal Reserve would complete its $600 billion asset purchase program by the end of June 2011. He noted that the policy move was fully telegraphed to prevent financial market disruptions.\n\nFootage: Federal Reserve Board (public domain).",
+   "tags": [
+    "#Bernanke",
+    "#Fed",
+    "#QE2",
+    "#Markets",
+    "#InterestRates"
+   ],
+   "comment": "Should central banks signal policy shifts months in advance?",
+   "thumb": "Ending QE2 *without tapering*",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain)."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_fdr_gold_1933_1.mp4",
+   "title": "FDR, 1933: U.S. will control the gold value of the dollar",
+   "caption": "In October 1933, President Roosevelt announced a major monetary shift to control the gold value of the U.S. dollar. He authorized the Reconstruction Finance Corporation to establish a domestic market to buy and sell gold.\n\nFootage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1933-10-23_President_Outlines_Recovery_Progress",
+   "tags": [
+    "#FDR",
+    "#GoldStandard",
+    "#Economics",
+    "#USHistory",
+    "#FinanceHubW"
+   ],
+   "comment": "Was taking direct control of gold markets the right move during the Great Depression?",
+   "thumb": "*Gold* value control",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1933-10-23_President_Outlines_Recovery_Progress"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_fdr_gold_1933_2.mp4",
+   "title": "FDR, 1933: Restoring price levels to stabilize dollar purchasing power",
+   "caption": "During his October 1933 fireside chat, President Roosevelt committed to restoring commodity prices across all agricultural goods. He stated that the ultimate goal was to maintain a stable purchasing power for future generations.\n\nFootage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1933-10-23_President_Outlines_Recovery_Progress",
+   "tags": [
+    "#FDR",
+    "#Inflation",
+    "#Economy",
+    "#USHistory",
+    "#FinanceHubW"
+   ],
+   "comment": "Can government policy effectively stabilize long-term currency purchasing power?",
+   "thumb": "Restoring *price* levels",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1933-10-23_President_Outlines_Recovery_Progress"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_fdr_fireside_1935_1.mp4",
+   "title": "President Roosevelt: Relief rolls are declining in 1935",
+   "caption": "In April 1935, President Franklin D. Roosevelt delivered a fireside chat on economic recovery. He emphasized that federal work relief programs aimed to return unemployed citizens to jobs.\n\nFootage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1935-04-29_FDR_Sees_Fear_Vanishing",
+   "tags": [
+    "#FDR",
+    "#Economy",
+    "#History",
+    "#Jobs",
+    "#1935"
+   ],
+   "comment": "What role should federal job programs play during economic downturns?",
+   "thumb": "Relief rolls *declining*",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1935-04-29_FDR_Sees_Fear_Vanishing"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_fdr_fireside_1935_2.mp4",
+   "title": "President Roosevelt: Social Security will prevent unemployment in 1935",
+   "caption": "President Roosevelt outlined a two-pronged strategy to address unemployment during the Great Depression. He distinguished between long-term protections like Social Security and immediate emergency work relief.\n\nFootage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1935-04-29_FDR_Sees_Fear_Vanishing",
+   "tags": [
+    "#FDR",
+    "#SocialSecurity",
+    "#Economy",
+    "#NewDeal",
+    "#1935"
+   ],
+   "comment": "How effectively did New Deal legislation address long-term unemployment?",
+   "thumb": "*Social Security* goals",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1935-04-29_FDR_Sees_Fear_Vanishing"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_fdr_bond_1941_1.mp4",
+   "title": "FDR (1941): Defense bonds will guarantee our security",
+   "caption": "In May 1941, President Franklin D. Roosevelt launched the U.S. Defense Savings Bond program. He urged citizens to invest in bonds and stamps to support national defense.\n\nFootage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1941-05-01_President_Buys_First_Bond",
+   "tags": [
+    "#FDR",
+    "#WWII",
+    "#USHistory",
+    "#Economy",
+    "#DefenseBonds"
+   ],
+   "comment": "Would you buy government savings bonds during a national crisis today?",
+   "thumb": "*Defense bonds* guarantee national security",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1941-05-01_President_Buys_First_Bond"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_understanding_dollar_1953_1.mp4",
+   "title": "1953 film: How does the price of soup change a dollar's value?",
+   "caption": "A 1953 educational film explains purchasing power using soup prices. The example shows how fewer goods purchased indicate a weaker dollar.\n\nFootage: Prelinger Archives (public domain), via Internet Archive. https://archive.org/details/Understandin_2",
+   "tags": [
+    "#inflation",
+    "#dollargov",
+    "#economics",
+    "#history",
+    "#money"
+   ],
+   "comment": "Does measuring currency against everyday items still work today?",
+   "thumb": "Dollar *value* in soup",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Prelinger Archives (public domain), via Internet Archive. https://archive.org/details/Understandin_2"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_understanding_dollar_1953_2.mp4",
+   "title": "1953 film: Why do wages always follow rising prices?",
+   "caption": "Archival footage from 1953 breaks down the concept of wage lag. Workers often see living costs rise long before their pay catches up.\n\nFootage: Prelinger Archives (public domain), via Internet Archive. https://archive.org/details/Understandin_2",
+   "tags": [
+    "#wages",
+    "#inflation",
+    "#labor",
+    "#economy",
+    "#finance"
+   ],
+   "comment": "How long is the typical wage lag in today's economy?",
+   "thumb": "Wages trail *inflation*",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Prelinger Archives (public domain), via Internet Archive. https://archive.org/details/Understandin_2"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_thrift_1948_1.mp4",
+   "title": "1948 educational film: How did teens budget an eight-dollar weekly income?",
+   "caption": "A 1948 educational film breaks down a teenager's weekly earnings from home chores and a library job.\n\nFootage: Prelinger Archives (public domain), via Internet Archive. https://archive.org/details/YourThri1948",
+   "tags": [
+    "#1948",
+    "#Budgeting",
+    "#PersonalFinance",
+    "#History",
+    "#MoneyTips"
+   ],
+   "comment": "Could you cover your weekly expenses on eight dollars today?",
+   "thumb": "Weekly *income* breakdown",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Prelinger Archives (public domain), via Internet Archive. https://archive.org/details/YourThri1948"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_thrift_1948_2.mp4",
+   "title": "1948 educational film: Is buying cheap products actually thrifty?",
+   "caption": "A 1948 film about saving money explains why purchasing low-quality goods can backfire.\n\nFootage: Prelinger Archives (public domain), via Internet Archive. https://archive.org/details/YourThri1948",
+   "tags": [
+    "#Thrifty",
+    "#SmartShopping",
+    "#1948",
+    "#FinanceTips",
+    "#ConsumerAdvice"
+   ],
+   "comment": "Do you prefer buying cheaper items or investing in quality?",
+   "thumb": "Why *cheap* items cost more",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Prelinger Archives (public domain), via Internet Archive. https://archive.org/details/YourThri1948"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_credit_wise_1.mp4",
+   "title": "Educational film: Does it cost more to buy things on credit?",
+   "caption": "An educational film breaks down the reality of borrowing costs. Understanding interest charges prevents unexpected debt burdens.\n\nFootage: Prelinger Archives (public domain), via Internet Archive. https://archive.org/details/wise_use_of_credit",
+   "tags": [
+    "#Credit",
+    "#Debt",
+    "#PersonalFinance",
+    "#InterestRates",
+    "#FinanceHubW"
+   ],
+   "comment": "Do you factor credit costs into your purchases?",
+   "thumb": "Does *credit* cost more?",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Prelinger Archives (public domain), via Internet Archive. https://archive.org/details/wise_use_of_credit"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_credit_wise_2.mp4",
+   "title": "Educational film: How do you build a credit rating?",
+   "caption": "A vintage educational film explains the foundational rules of borrowing. Building a strong credit history requires proven responsibility.\n\nFootage: Prelinger Archives (public domain), via Internet Archive. https://archive.org/details/wise_use_of_credit",
+   "tags": [
+    "#CreditScore",
+    "#Borrowing",
+    "#FinancialLiteracy",
+    "#MoneyTips",
+    "#FinanceHubW"
+   ],
+   "comment": "What steps are you taking to build your credit score?",
+   "thumb": "You must *earn* credit",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-04",
+   "sources": [
+    "Footage: Prelinger Archives (public domain), via Internet Archive. https://archive.org/details/wise_use_of_credit"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "monthly_v_2008.mp4",
+   "title": "$100 a month into Visa since 2008 is now worth this",
+   "caption": "$100 every month into Visa since 2008.\nToday that would be worth about $192,830 (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in Visa since 2008 = *$192,830*",
+   "thumb_photo": "credit card payment",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-05",
+   "sources": [
+    "Visa price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_brkb_1996.mp4",
+   "title": "$1,000 in Berkshire Hathaway in 1996 is now worth this",
+   "caption": "In 1996, Berkshire Hathaway was Warren Buffett's company.\n$1,000 in it then would be worth about $24,961 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Berkshire Hathaway in 1996? 👇",
+   "thumb": "$1,000 in Berkshire Hathaway 1996 = *$24,961*",
+   "thumb_photo": "omaha city",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-05",
+   "sources": [
+    "Berkshire Hathaway price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_ma_2006.mp4",
+   "title": "$1,000 in Mastercard in 2006 is now worth this",
+   "caption": "In 2006, Mastercard was a card network.\n$1,000 in it then would be worth about $146,235 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Mastercard in 2006? 👇",
+   "thumb": "$1,000 in Mastercard 2006 = *$146,235*",
+   "thumb_photo": "card payment terminal",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-05",
+   "sources": [
+    "Mastercard price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "clip_reagan81_mortgage.mp4",
+   "title": "When mortgage rates hit 15.4% (Reagan, 1981)",
+   "caption": "February 5, 1981: President Reagan compares mortgage rates with 1960.\n\nFootage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_February_5,_1981.webm",
+   "tags": [
+    "#mortgage",
+    "#interestrates",
+    "#reagan",
+    "#history",
+    "#money"
+   ],
+   "comment": "What's your mortgage rate? 👇",
+   "thumb": "Mortgage rates: *15.4%*",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-08",
+   "sources": [
+    "Footage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_February_5,_1981.webm"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "whatif_gld_2004.mp4",
+   "title": "$1,000 in gold in 2004 is now worth this",
+   "caption": "In 2004, gold was the first big gold ETF.\n$1,000 in it then would be worth about $8,394 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with gold in 2004? 👇",
+   "thumb": "$1,000 in gold 2004 = *$8,394*",
+   "thumb_photo": "gold bars",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-09",
+   "sources": [
+    "gold price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_qqq_1999.mp4",
+   "title": "$1,000 in the Nasdaq 100 in 1999 is now worth this",
+   "caption": "In 1999, the Nasdaq 100 was tech stocks, just before the crash.\n$1,000 in it then would be worth about $12,849 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with the Nasdaq 100 in 1999? 👇",
+   "thumb": "$1,000 in the Nasdaq 100 1999 = *$12,849*",
+   "thumb_photo": "nasdaq screen",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "free",
+   "made": "2026-11-09",
+   "sources": [
+    "the Nasdaq 100 price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_spy_1993.mp4",
+   "title": "$1,000 in the S&P 500 in 1993 is now worth this",
+   "caption": "In 1993, the S&P 500 was the first US index ETF.\n$1,000 in it then would be worth about $16,735 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with the S&P 500 in 1993? 👇",
+   "thumb": "$1,000 in the S&P 500 1993 = *$16,735*",
+   "thumb_photo": "wall street",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "free",
+   "made": "2026-11-09",
+   "sources": [
+    "the S&P 500 price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "monthly_qqq_1999.mp4",
+   "title": "$100 a month into the Nasdaq 100 since 1999 is now worth this",
+   "caption": "$100 every month into the Nasdaq 100 since 1999.\nToday that would be worth about $335,530 (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in the Nasdaq 100 since 1999 = *$335,530*",
+   "thumb_photo": "nasdaq screen",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "voice": "free",
+   "made": "2026-11-12",
+   "sources": [
+    "the Nasdaq 100 price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_btcusd_2015.mp4",
+   "title": "$1,000 in Bitcoin in 2015 is now worth this",
+   "caption": "In 2015, Bitcoin was a niche internet money.\n$1,000 in it then would be worth about $231,895 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Bitcoin in 2015? 👇",
+   "thumb": "$1,000 in Bitcoin 2015 = *$231,895*",
+   "thumb_photo": "bitcoin coin",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "free",
+   "made": "2026-11-12",
+   "sources": [
+    "Bitcoin price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_ethusd_2017.mp4",
+   "title": "$1,000 in Ethereum in 2017 is now worth this",
+   "caption": "In 2017, Ethereum was a new crypto network.\n$1,000 in it then would be worth about $6,301 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Ethereum in 2017? 👇",
+   "thumb": "$1,000 in Ethereum 2017 = *$6,301*",
+   "thumb_photo": "ethereum coin",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "free",
+   "made": "2026-11-12",
+   "sources": [
+    "Ethereum price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "monthly_nvo_2015.mp4",
+   "title": "$100 a month into Novo Nordisk since 2015 is now worth this",
+   "caption": "$100 every month into Novo Nordisk since 2015.\nToday that would be worth about $16,043 (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in Novo Nordisk since 2015 = *$16,043*",
+   "thumb_photo": "pharmacy medicine",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-19",
+   "sources": [
+    "Novo Nordisk price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_asml_2010.mp4",
+   "title": "$1,000 in ASML in 2010 is now worth this",
+   "caption": "In 2010, ASML was making chip machines.\n$1,000 in it then would be worth about $30,997 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with ASML in 2010? 👇",
+   "thumb": "$1,000 in ASML 2010 = *$30,997*",
+   "thumb_photo": "semiconductor machine",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-19",
+   "sources": [
+    "ASML price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_lly_2015.mp4",
+   "title": "$1,000 in Eli Lilly in 2015 is now worth this",
+   "caption": "In 2015, Eli Lilly was an old drug maker.\n$1,000 in it then would be worth about $19,737 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Eli Lilly in 2015? 👇",
+   "thumb": "$1,000 in Eli Lilly 2015 = *$19,737*",
+   "thumb_photo": "medicine pills",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-19",
+   "sources": [
+    "Eli Lilly price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_nvo_2015.mp4",
+   "title": "$1,000 in Novo Nordisk in 2015 is now worth this",
+   "caption": "In 2015, Novo Nordisk was a diabetes drug maker.\n$1,000 in it then would be worth about $1,856 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Novo Nordisk in 2015? 👇",
+   "thumb": "$1,000 in Novo Nordisk 2015 = *$1,856*",
+   "thumb_photo": "pharmacy medicine",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-19",
+   "sources": [
+    "Novo Nordisk price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_tsm_2010.mp4",
+   "title": "$1,000 in TSMC in 2010 is now worth this",
+   "caption": "In 2010, TSMC was making other companies' chips.\n$1,000 in it then would be worth about $31,314 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with TSMC in 2010? 👇",
+   "thumb": "$1,000 in TSMC 2010 = *$31,314*",
+   "thumb_photo": "chip factory",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-19",
+   "sources": [
+    "TSMC price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_wmt_1990.mp4",
+   "title": "$1,000 in Walmart in 1990 is now worth this",
+   "caption": "In 1990, Walmart was a discount store.\n$1,000 in it then would be worth about $64,862 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Walmart in 1990? 👇",
+   "thumb": "$1,000 in Walmart 1990 = *$64,862*",
+   "thumb_photo": "supermarket",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-19",
+   "sources": [
+    "Walmart price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "clip_bernanke_lecture_2_1.mp4",
+   "title": "Fed Chair Bernanke: Why central banks must remain independent",
+   "caption": "Former Fed Chair Ben Bernanke highlighted the historical significance of central bank independence from political influence. He explained that independence allows policy makers to focus on long-term economic stability rather than short-term election cycles.\n\nFootage: Federal Reserve Board (public domain), via Wikimedia Commons.",
+   "tags": [
+    "#Bernanke",
+    "#FederalReserve",
+    "#Economics",
+    "#Inflation",
+    "#Finance"
+   ],
+   "comment": "Do you think central banks should remain independent of political influence?",
+   "thumb": "*independent* central banks",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-22",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain), via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_bernanke_lecture_2_2.mp4",
+   "title": "Fed Chair Bernanke: Mortgage rates reached 18.5 percent in the 1980s",
+   "caption": "Ben Bernanke recalled his personal experience shopping for a home in the early 1980s during Paul Volcker's tenure at the Fed. Severe rate hikes pushed 30-year fixed mortgage rates to 18.5% to suppress high inflation.\n\nFootage: Federal Reserve Board (public domain), via Wikimedia Commons.",
+   "tags": [
+    "#Bernanke",
+    "#MortgageRates",
+    "#HousingMarket",
+    "#FedHistory",
+    "#Economy"
+   ],
+   "comment": "How would an 18.5% mortgage rate impact today's housing market?",
+   "thumb": "*18.5%* mortgage rates",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-22",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain), via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_bernanke_lecture_2_3.mp4",
+   "title": "Fed Chair Bernanke: Mortgage standards collapsed leading into 2008",
+   "caption": "Ben Bernanke detailed the severe decline in underwriting standards prior to the 2008 financial crisis. He noted that by 2007, 60% of non-prime mortgages were issued with little to no financial documentation.\n\nFootage: Federal Reserve Board (public domain), via Wikimedia Commons.",
+   "tags": [
+    "#Bernanke",
+    "#2008Crisis",
+    "#HousingBubble",
+    "#Mortgages",
+    "#Finance"
+   ],
+   "comment": "Were lax lending standards the primary cause of the 2008 housing crash?",
+   "thumb": "*no-doc* mortgages",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-22",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain), via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_bernanke_lecture_3_1.mp4",
+   "title": "Bernanke: Why subprime mortgage losses sparked a market panic",
+   "caption": "Former Fed Chair Ben Bernanke explains that total subprime mortgage losses were relatively small compared to daily stock market fluctuations. However, widespread uncertainty over where those toxic assets were held triggered a systemic panic.\n\nFootage: Federal Reserve Board (public domain), via Wikimedia Commons.",
+   "tags": [
+    "#Bernanke",
+    "#FinancialCrisis",
+    "#Subprime",
+    "#Fed",
+    "#Economics"
+   ],
+   "comment": "Did you realize subprime mortgage losses were relatively small before the panic spread?",
+   "thumb": "Subprime *losses* explained",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-22",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain), via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_bernanke_lecture_3_2.mp4",
+   "title": "Bernanke: How money market funds suffered a classic bank run",
+   "caption": "Ben Bernanke outlines how the collapse of Lehman Brothers caused money market funds to break the buck. Nervous investors panicked and rushed to withdraw cash just like 19th-century bank depositors.\n\nFootage: Federal Reserve Board (public domain), via Wikimedia Commons.",
+   "tags": [
+    "#Bernanke",
+    "#BankRun",
+    "#FinancialCrisis",
+    "#LehmanBrothers",
+    "#Investing"
+   ],
+   "comment": "Have you ever used a money market fund assuming it was completely risk-free?",
+   "thumb": "Modern *bank run*",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-22",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain), via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_bernanke_lecture_3_3.mp4",
+   "title": "Bernanke: Why too big to fail creates massive risk",
+   "caption": "Ben Bernanke argues that implicit government bailouts distort financial incentives by encouraging mega-firms to take extreme risks. He warns that a system allowing 'too big to fail' institutions cannot be tolerated.\n\nFootage: Federal Reserve Board (public domain), via Wikimedia Commons.",
+   "tags": [
+    "#Bernanke",
+    "#Bailouts",
+    "#TooBigToFail",
+    "#Banking",
+    "#Economy"
+   ],
+   "comment": "Do you think modern megabanks are still too big to fail?",
+   "thumb": "Too *big* to fail",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-22",
+   "sources": [
+    "Footage: Federal Reserve Board (public domain), via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true
+  },
+  {
+   "file": "monthly_wmt_1990.mp4",
+   "title": "$100 a month into Walmart since 1990 is now worth this",
+   "caption": "$100 every month into Walmart since 1990.\nToday that would be worth about $521,547 (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in Walmart since 1990 = *$521,547*",
+   "thumb_photo": "supermarket",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-23",
+   "sources": [
+    "Walmart price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_hd_1990.mp4",
+   "title": "$1,000 in Home Depot in 1990 is now worth this",
+   "caption": "In 1990, Home Depot was a hardware store.\n$1,000 in it then would be worth about $184,095 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Home Depot in 1990? 👇",
+   "thumb": "$1,000 in Home Depot 1990 = *$184,095*",
+   "thumb_photo": "hardware tools",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-23",
+   "sources": [
+    "Home Depot price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_nflx_2012.mp4",
+   "title": "$1,000 in Netflix in 2012 is now worth this",
+   "caption": "In 2012, Netflix was recovering from a stock crash.\n$1,000 in it then would be worth about $55,669 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Netflix in 2012? 👇",
+   "thumb": "$1,000 in Netflix 2012 = *$55,669*",
+   "thumb_photo": "streaming tv",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-23",
+   "sources": [
+    "Netflix price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_aapl_2003.mp4",
+   "title": "$1,000 in Apple in 2003 is now worth this",
+   "caption": "In 2003, Apple was selling iPods.\n$1,000 in it then would be worth about $1.3 million today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Apple in 2003? 👇",
+   "thumb": "$1,000 in Apple 2003 = *$1.3 million*",
+   "thumb_photo": "music player",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-26",
+   "sources": [
+    "Apple price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_amzn_2001.mp4",
+   "title": "$1,000 in Amazon in 2001 is now worth this",
+   "caption": "In 2001, Amazon was surviving the dot-com crash.\n$1,000 in it then would be worth about $352,332 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Amazon in 2001? 👇",
+   "thumb": "$1,000 in Amazon 2001 = *$352,332*",
+   "thumb_photo": "cardboard boxes",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-26",
+   "sources": [
+    "Amazon price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_msft_2000.mp4",
+   "title": "$1,000 in Microsoft in 2000 is now worth this",
+   "caption": "In 2000, Microsoft was at the dot-com peak.\n$1,000 in it then would be worth about $8,406 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Microsoft in 2000? 👇",
+   "thumb": "$1,000 in Microsoft 2000 = *$8,406*",
+   "thumb_photo": "office computer",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-11-26",
+   "sources": [
+    "Microsoft price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "clip_reagan_1981_economy_1.mp4",
+   "title": "President Reagan: Deficit spending and borrowing drive inflation",
+   "caption": "President Ronald Reagan explained how government deficit spending drives up inflation through borrowing and money printing. He warned that both methods hurt consumers and drive up interest rates.\n\nFootage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_February_5,_1981.webm",
+   "tags": [
+    "#Reagan",
+    "#Inflation",
+    "#Economy",
+    "#Finance",
+    "#USHistory"
+   ],
+   "comment": "Does deficit spending still drive inflation today?",
+   "thumb": "What causes *inflation*",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-29",
+   "sources": [
+    "Footage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_February_5,_1981.webm"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_reagan_1981_economy_2.mp4",
+   "title": "President Reagan: Proposal for 10% income tax cuts over 3 years",
+   "caption": "President Ronald Reagan announced a proposal for a 10 percent annual reduction in personal income tax rates over three years. He stated the plan aimed to stimulate business investment and job creation.\n\nFootage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_February_5,_1981.webm",
+   "tags": [
+    "#Reagan",
+    "#TaxCuts",
+    "#Economy",
+    "#Finance",
+    "#USHistory"
+   ],
+   "comment": "Do across-the-board tax cuts help boost the economy?",
+   "thumb": "Proposed *tax relief*",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-29",
+   "sources": [
+    "Footage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_February_5,_1981.webm"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  }
+ ]
+}

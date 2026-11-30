@@ -1,0 +1,27 @@
+/home/runner/work/FinanceHubW/FinanceHubW/magazine/daily_free.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  d = dt.datetime.utcnow().date()          # today's edition (published the same evening, Mon-Fri)
+101/171 sources returned news, 945 recent items
+  big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  big: story #39 failed in 88s
+  big #28 draft 1: Groq GPT-OSS: PASS - All factual claims in the slide are directly supported by the source text. | Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the source. | Groq Qwen: PASS - All factual claims regarding the sentence, the individual, the company, the amount, and the method (ChatGPT) are supported by the source text.
+  big: story #28 ok in 13s
+  pol #3 draft 1: Groq GPT-OSS: PASS - Guardian article confirms the surcharge increase from 3% to 6% for 15 months, the £1.5bn cost, and the BoE warning banks may pass it to customers. | Groq GPT-OSS 20B: PASS - All factual claims are supported by the sources. | Groq Qwen: PASS - All factual claims regarding the tax increase details (3% to 6%, 15 months), the cost (£1.5bn), and the Bank of England's warning are supported by the Guardian source.
+  pol: story #3 ok in 69s
+  biz: rejected: biz_stats needs exactly two figures
+  biz: rejected: these numbers are not in the source: 0
+  biz: rejected: biz_stats needs exactly two figures
+  biz: story #5 failed in 53s
+  biz #21 draft 1: Groq GPT-OSS: PASS - All numbers and details (accepted amount, cut‑off price, yields for 6.57% GS 2033 and 7.63% GS 2056) are directly shown in the RBI auction result tables. | Groq GPT-OSS 20B: PASS - All numerical and factual claims match the source data. | Groq Qwen: PASS - All factual claims regarding the notified amount, cut-off price, and yield for the 6.57% GS 2033 and 7.63% GS 2056 bonds are supported by the RBI sources.
+  biz: story #21 ok in 20s
+  up #11 draft 1: Groq GPT-OSS: PASS - All claims about the Dec 15 Hoodi testnet schedule and October security halt are confirmed by the cited sources. | Groq GPT-OSS 20B: PASS - All claims are supported by the sources. | Groq Qwen: PASS - All factual claims regarding the upgrade name, testnet, date, and the reason for the previous delay are supported by the provided sources.
+  up: story #11 ok in 39s
+  r1 #35 draft 1: Groq GPT-OSS: PASS - All claims (Brazilian markets rallied and Lula appointing Bradesco chairman as finance chief) are supported by the cited sources. | Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply) | Groq Qwen: PASS - The slide text accurately reflects the headlines from both sources regarding the market rally and the appointment of the Bradesco chairman as finance chief by Lula. | Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca) | OpenRouter: PASS - Every claim in the slide is directly supported by the source headlines, with only tense differences.
+  r1: story #35 ok in 115s
+  r2 #37 draft 1: Groq GPT-OSS: PASS - The slide's claim that China's stocks surged after Beijing pledged stronger market support is directly supported by both cited sources. | Groq GPT-OSS 20B: PASS - Both sources confirm that China’s stocks surged following Beijing’s pledge of stronger market support. | Groq Qwen: PASS - The slide's claim that China's stocks surged after Beijing vowed stronger market support is directly supported by the Business Recorder source, and the surge is corroborated by the Seoul Economic Dail
+  r2: story #37 ok in 54s
+  r3 #12 draft 1: Groq GPT-OSS: PASS - All claims about the US goods trade deficit widening by over 10% in October are supported by the cited sources. | Groq GPT-OSS 20B: FAIL - The slide claims the deficit widened by more than 10%, but the sources report a 10% increase, not a figure exceeding 10%.
+  r3 #12 draft 2: Groq GPT-OSS: PASS - Source titles confirm the US goods trade deficit in October was over 10% | Groq GPT-OSS 20B: PASS - The slide’s claim that the U.S. goods trade deficit was over 10% in October is directly supported by the cited Globe and Mail and NTD News articles. | Groq Qwen: PASS - The slide's claim that the US goods trade deficit in October was more than 10% is directly supported by the Globe and Mail source, which states 'October deficit of more than 10%'.
+  r3: story #12 ok in 49s
+Draft ready for review: magazine/daily/2026-11-27/edition.json (not published)

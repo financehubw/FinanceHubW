@@ -1,0 +1,702 @@
+{
+ "posted": [
+  {
+   "key": "2026-10-11-evening",
+   "ids": [
+    "web-44cac3fbf676",
+    "web-3125c862d835",
+    "web-fdb8b9baa6c0",
+    "web-adad4ad308c3",
+    "web-f23c5d48d960",
+    "web-663486b10e16",
+    "web-c6b26f778c5d",
+    "web-36ab609fdcd0"
+   ],
+   "ig": "18118152053094511",
+   "t": 1791735242.238822
+  },
+  {
+   "key": "2026-10-17-morning",
+   "ids": [
+    "web-33144350cbc3",
+    "web-7944a7540f95",
+    "web-31d6e9a395ab",
+    "web-f4ff2f14308d",
+    "web-86302466e899",
+    "web-2081c38fc938"
+   ],
+   "ig": "18105695300172167",
+   "t": 1792228659.777691
+  },
+  {
+   "key": "2026-10-16-morning",
+   "ids": [
+    "web-3cf8bb27aa79",
+    "web-5e68d2970cc3",
+    "web-842f84563295",
+    "web-313ac1354244",
+    "web-06f86e023f7e",
+    "web-557751de50d3",
+    "web-20affc10d39e",
+    "web-f186de9c6358"
+   ],
+   "ig": "17961945453214532",
+   "t": 1792230802.800722
+  },
+  {
+   "key": "2026-10-16-evening",
+   "ids": [
+    "web-d8fbe11b3772",
+    "web-9e579ffc1197",
+    "web-3cf8bb27aa79"
+   ],
+   "ig": "17917050705525224",
+   "t": 1792232103.0298169
+  },
+  {
+   "key": "2026-10-13-morning",
+   "ids": [
+    "web-f69c092ea086",
+    "web-b220998d06c0",
+    "web-bb9a55a73c6f",
+    "web-2a1c93c8b583",
+    "web-68304c2fe4e4",
+    "web-e2a223153dfb",
+    "web-1ac383cc8ac2",
+    "web-b03667a34578"
+   ],
+   "skipped": "missed its slot (Meta outage)",
+   "t": 1792238084.9526067
+  },
+  {
+   "key": "2026-10-13-evening",
+   "ids": [
+    "web-af874fa0ece7",
+    "web-2c8c6f6b3804",
+    "web-111e91938878",
+    "web-ff143a8e2b22",
+    "web-c6ccba90f672"
+   ],
+   "skipped": "missed its slot (Meta outage)",
+   "t": 1792238084.9527285
+  },
+  {
+   "key": "2026-10-12-evening",
+   "ids": [
+    "web-d546088a825d",
+    "web-435c586ea313",
+    "web-a5ce41662494"
+   ],
+   "skipped": "missed its slot (Meta outage)",
+   "t": 1792238084.9529026
+  },
+  {
+   "key": "2026-10-12-morning",
+   "ids": [
+    "web-d546088a825d",
+    "web-435c586ea313",
+    "web-a5ce41662494",
+    "web-c1b80115e50e",
+    "web-9c2f6e950141",
+    "web-168954cea20f"
+   ],
+   "skipped": "missed its slot (Meta outage)",
+   "t": 1792238084.9531186
+  },
+  {
+   "key": "2026-10-15-evening",
+   "ids": [
+    "web-557751de50d3",
+    "web-20affc10d39e",
+    "web-f186de9c6358",
+    "web-b3b1fbde45bb",
+    "web-83da4dae11c0"
+   ],
+   "skipped": "missed its slot (Meta outage)",
+   "t": 1792238084.953209
+  },
+  {
+   "key": "2026-10-15-morning",
+   "ids": [
+    "web-24693c20f05f",
+    "web-fe8ea2158631",
+    "web-ff752e9fcffd",
+    "web-05c74ce532fc",
+    "web-89fd4dae8ae3",
+    "web-db8d6cf2ce51",
+    "web-cc81b7ed3797",
+    "web-78771a1dff98"
+   ],
+   "skipped": "missed its slot (Meta outage)",
+   "t": 1792238084.953333
+  },
+  {
+   "key": "2026-10-14-evening",
+   "ids": [
+    "web-db8d6cf2ce51",
+    "web-cc81b7ed3797",
+    "web-78771a1dff98",
+    "web-92a785d47d81",
+    "web-f40c27af1c1b"
+   ],
+   "skipped": "missed its slot (Meta outage)",
+   "t": 1792238084.9534385
+  },
+  {
+   "key": "2026-10-14-morning",
+   "ids": [
+    "web-d3f6d699af6a",
+    "web-926ee18167a3",
+    "web-f2ea3ee8fc89",
+    "web-0a9e87017869",
+    "web-d1770a379aa4",
+    "web-69d92c6651d9",
+    "web-2c8c6f6b3804",
+    "web-111e91938878"
+   ],
+   "skipped": "missed its slot (Meta outage)",
+   "t": 1792238084.9536407
+  },
+  {
+   "key": "2026-10-17-evening",
+   "ids": [
+    "web-94a9b22b8fd5",
+    "web-c914da62a47a",
+    "web-fd72a6037841",
+    "web-8260f60358ac"
+   ],
+   "ig": "18156676879525848",
+   "t": 1792256485.5031755
+  },
+  {
+   "key": "2026-10-17-daily",
+   "ids": [
+    "web-9ecb787f1266",
+    "web-37d8d8ff65af",
+    "web-3d05cb9eac75",
+    "web-f8d8d0e87af9",
+    "web-46abad035d81",
+    "web-94a9b22b8fd5",
+    "web-c914da62a47a",
+    "web-fd72a6037841",
+    "web-8260f60358ac",
+    "web-33144350cbc3"
+   ],
+   "ig": "17977090542136979",
+   "t": 1792299843.805584
+  },
+  {
+   "key": "2026-10-18-daily",
+   "ids": [
+    "web-c4c564a1292c",
+    "web-9d448345ce0c",
+    "web-d6996ae75d49",
+    "web-52b53fbba65c",
+    "web-850a9c2e7208",
+    "web-74232db64d22",
+    "web-0b4fe4d95fdc",
+    "web-7ada5c39b06e",
+    "web-0c49377c0014",
+    "web-bfc4580dae6e",
+    "web-849e01554039",
+    "web-5ccdeb0feb1c"
+   ],
+   "ig": "18440689612181685",
+   "t": 1792386679.2606416
+  },
+  {
+   "key": "2026-10-19-daily",
+   "ids": [
+    "web-61642ac57410",
+    "web-412ee7911d3a",
+    "web-7ec88179866a",
+    "web-cccb49fddd08",
+    "web-446b97a69b96",
+    "web-03fda35ce9a2",
+    "web-082c1ee4903d",
+    "web-6438ce99ba31"
+   ],
+   "ig": "17974228059159390",
+   "t": 1792473152.5965536
+  },
+  {
+   "key": "2026-10-20-daily",
+   "ids": [
+    "web-b19041a9e74f",
+    "web-4459119e6c00",
+    "web-5903bb0f9936",
+    "web-61447f007039",
+    "web-8d5cd180ce1a",
+    "web-4938447c4472",
+    "web-e38b7f99e3c2",
+    "web-9166110bcdaf",
+    "web-6698a8d44e7b",
+    "web-8cd362abdc30",
+    "web-74ebd626faae"
+   ],
+   "ig": "17929093068181428",
+   "t": 1792559110.8805969
+  },
+  {
+   "key": "2026-10-21-daily",
+   "ids": [
+    "web-d0a941fda4ed",
+    "web-d4837433bd33",
+    "web-ba79414177cd",
+    "web-6cc35c8836b3",
+    "web-8eefa235e3af",
+    "web-229d191de022",
+    "web-898650400b59",
+    "web-00a6ceaeef70",
+    "web-cd39bd1ac7b2",
+    "web-a28c4935d429",
+    "web-8b4b57885b90"
+   ],
+   "ig": "18149147275564202",
+   "t": 1792645662.158557
+  },
+  {
+   "key": "2026-10-25-daily",
+   "ids": [
+    "web-8033c6f18eff",
+    "web-12f78d2d4ad9",
+    "web-e947e610202b",
+    "web-44feff3825b8",
+    "web-3df693ef479a",
+    "web-6e17eef491a1",
+    "web-2a1fb7a832e7",
+    "web-915d11fa890b"
+   ],
+   "ig": "18368378020246796",
+   "t": 1792984178.1662507
+  },
+  {
+   "key": "2026-10-26-daily",
+   "ids": [
+    "web-f1e984d8da48",
+    "web-f3c1e37eeded",
+    "web-a0c9134be618",
+    "web-2d0a7258bcad",
+    "web-0a034c57d477",
+    "web-e66257aa4227",
+    "web-1115fcddb437",
+    "web-8f837082e74d",
+    "web-308690092564",
+    "web-48c0de5be0c5",
+    "web-aea1812cec1a"
+   ],
+   "ig": "18119044348786575",
+   "t": 1793070577.6064503
+  },
+  {
+   "key": "2026-10-27-daily",
+   "ids": [
+    "web-a2d071575288",
+    "web-a3ac83439e7b",
+    "web-1a79ff3bbb03",
+    "web-46b3d24ec5b8",
+    "web-36bb321093ff",
+    "web-43b9139e6689",
+    "web-9304154cf27e",
+    "web-9434bc47b15e",
+    "web-c710e433cac7",
+    "web-f6968f0ad105"
+   ],
+   "ig": "18114087524162201",
+   "t": 1793156373.5392892
+  },
+  {
+   "key": "2026-10-28-daily",
+   "ids": [
+    "web-ca784623ab30",
+    "web-d58c289d1c91",
+    "web-14f676bb3217",
+    "web-caebe537f3d2",
+    "web-00224da3ae63",
+    "web-0be7d7faef74",
+    "web-6fe26bf78617",
+    "web-8ec5cf064636",
+    "web-2a8e6fcc596c"
+   ],
+   "ig": "18129475795840991",
+   "t": 1793243964.0850072
+  },
+  {
+   "key": "2026-10-29-daily",
+   "ids": [
+    "web-6c124a1d12cb",
+    "web-740648b56149",
+    "web-879953befce9",
+    "web-fcbb26cb2615",
+    "web-ac6075855203",
+    "web-17b19f8a48ab",
+    "web-5d8fa3d01bdd"
+   ],
+   "ig": "18118142678469288",
+   "t": 1793341905.3393793
+  },
+  {
+   "key": "2026-10-30-daily",
+   "ids": [
+    "web-00b3e4aef375",
+    "web-279d6469faa8",
+    "web-69186c577df5",
+    "web-5496fc0ae0bd",
+    "web-53487032465d",
+    "web-ef3b3159211c"
+   ],
+   "ig": "18135787957709901",
+   "t": 1793427228.5210593
+  },
+  {
+   "key": "2026-10-31-daily",
+   "ids": [
+    "web-a3c3382f7de8",
+    "web-1565ee9a14e6",
+    "web-b35e5c8e106a",
+    "web-639a2aaa9c07",
+    "web-9509f890f975"
+   ],
+   "skipped": "missed its slot",
+   "t": 1793547022.1451607
+  },
+  {
+   "key": "2026-11-01-daily",
+   "ids": [
+    "web-23d722397b35",
+    "web-10bfb479f6ab",
+    "web-eddc3079ff69",
+    "web-ba24deae907b",
+    "web-19cc997ec502",
+    "web-55d4703b8e37",
+    "web-dddebc997e0c"
+   ],
+   "ig": "18087396890323371",
+   "t": 1793613444.6186502
+  },
+  {
+   "key": "2026-11-02-daily",
+   "ids": [
+    "web-b4081a02e584",
+    "web-0732e19cf29e",
+    "web-a96c603deff3",
+    "web-6049c102b517"
+   ],
+   "ig": "18105598190135871",
+   "t": 1793674020.6818938
+  },
+  {
+   "key": "2026-11-03-daily",
+   "ids": [
+    "web-5edb4979bf5f",
+    "web-6f87b28da8fd",
+    "web-b23f4af42c63",
+    "web-993e5edfc1ee",
+    "web-e20a10c6bc82",
+    "web-511ea4668e67"
+   ],
+   "ig": "18135118576671623",
+   "t": 1793810171.7537322
+  },
+  {
+   "key": "2026-11-04-daily",
+   "ids": [
+    "web-f267701a7ebb",
+    "web-d7cc270da0aa",
+    "web-e3738938c2b7",
+    "web-d31c6bad234c",
+    "web-22b8e70dfa09"
+   ],
+   "ig": "17977446618137812",
+   "t": 1793847105.6382859
+  },
+  {
+   "key": "2026-11-05-daily",
+   "ids": [
+    "web-173d833afefe",
+    "web-2a37ca4f50d7",
+    "web-cba97d73abf3",
+    "web-3a1866b5e17f"
+   ],
+   "ig": "18078946961439274",
+   "t": 1793933873.2394135
+  },
+  {
+   "key": "2026-11-06-daily",
+   "ids": [
+    "web-d9a8156a4608",
+    "web-c02edbb34697",
+    "web-fcad6a53fc63",
+    "web-54ab62928a81",
+    "web-86e97c97ddbd",
+    "web-04ca2e72f0ae"
+   ],
+   "ig": "18017468429763070",
+   "t": 1794033358.2272108
+  },
+  {
+   "key": "2026-11-07-daily",
+   "ids": [
+    "web-c32f4aab719e",
+    "web-f270d798ab4a",
+    "web-2ce6327b7eff",
+    "web-1583ea5e3dcc",
+    "web-61f07cdaecea",
+    "web-863996b042ac"
+   ],
+   "ig": "18419777131083717",
+   "t": 1794120113.0397382
+  },
+  {
+   "key": "2026-11-08-daily",
+   "ids": [
+    "web-933742521392",
+    "web-2699ad30a35a",
+    "web-7005e9efdfc4",
+    "web-2a989ff2499a",
+    "web-d1c511cfd271",
+    "web-db226dae0fc7"
+   ],
+   "ig": "18018624545954609",
+   "t": 1794208451.884222
+  },
+  {
+   "key": "2026-11-09-daily",
+   "ids": [
+    "web-d4a201bfaf51",
+    "web-e7bb5f0078bf",
+    "web-c63ed0cf2e1b"
+   ],
+   "ig": "18108764240526478",
+   "t": 1794279584.8598409
+  },
+  {
+   "key": "2026-11-10-daily",
+   "ids": [
+    "web-1d1260bdc2b6",
+    "web-b9375cd7d279",
+    "web-1fa3146c3fca",
+    "web-29dd66da6ab5",
+    "web-2ea5eab6de9f",
+    "web-cfd0d703a2ee",
+    "web-4d20efc12b98"
+   ],
+   "ig": "18226037005339460",
+   "t": 1794420278.1091056
+  },
+  {
+   "key": "2026-11-11-daily",
+   "ids": [
+    "web-58c937f0f55a",
+    "web-f30c410473ab",
+    "web-6efcfd8dd8b5",
+    "web-4f1886fdc98c",
+    "web-76fe2aae42c8"
+   ],
+   "skipped": "missed its slot",
+   "t": 1794527381.4517252
+  },
+  {
+   "key": "2026-11-12-daily",
+   "ids": [
+    "web-fed4fc590678",
+    "web-bb2896ac0c8a",
+    "web-38e4f7ed44d2",
+    "web-c4f17fa95a2f",
+    "web-f9016f774b2c",
+    "web-036e2fa702f3"
+   ],
+   "ig": "18136852225664060",
+   "t": 1794554465.945327
+  },
+  {
+   "key": "2026-11-13-daily",
+   "ids": [
+    "web-5d1e26db33cf",
+    "web-4b8141087182",
+    "web-55369b98634f",
+    "web-92c93ff56624"
+   ],
+   "ig": "18211829989371406",
+   "t": 1794639921.7905145
+  },
+  {
+   "key": "2026-11-14-daily",
+   "ids": [
+    "web-59f07f3d293d",
+    "web-99abfde26857",
+    "web-938f7daae72a",
+    "web-8cf63748a298",
+    "web-9df6afb0948f"
+   ],
+   "skipped": "missed its slot",
+   "t": 1794783981.7571485
+  },
+  {
+   "key": "2026-11-15-daily",
+   "ids": [
+    "web-cb75911c5793",
+    "web-7a0ac871b797",
+    "web-9a18a7c41233",
+    "web-401e8bbbe060"
+   ],
+   "ig": "18166051339497112",
+   "t": 1794813424.2296534
+  },
+  {
+   "key": "2026-11-16-daily",
+   "ids": [
+    "web-d63989cc3965",
+    "web-5c9ecc30320a",
+    "web-abab68821041",
+    "web-b94c69363474",
+    "web-8493f7b9b26b"
+   ],
+   "ig": "18683162953032640",
+   "t": 1794923838.878666
+  },
+  {
+   "key": "2026-11-17-daily",
+   "ids": [
+    "web-f9a66b4218cb",
+    "web-aa52a4008f2c",
+    "web-146ba2bcddc8"
+   ],
+   "ig": "18017352986989849",
+   "t": 1794974119.8927581
+  },
+  {
+   "key": "2026-11-18-daily",
+   "ids": [
+    "web-6a6b236c1b01",
+    "web-2c27c267ab76",
+    "web-c454443302a9",
+    "web-6ca241dab3d6",
+    "web-e0c1536622b6",
+    "web-06867a5a5322",
+    "web-7a0e5c9029ed"
+   ],
+   "ig": "18198311158403558",
+   "t": 1795060768.5967655
+  },
+  {
+   "key": "2026-11-19-daily",
+   "ids": [
+    "web-ad95042435c4",
+    "web-15550fb6453e",
+    "web-029e0f94db9e",
+    "web-3b26a3cfbf6c",
+    "web-43a46e229c1b"
+   ],
+   "ig": "18149116882602270",
+   "t": 1795146914.8700147
+  },
+  {
+   "key": "2026-11-20-daily",
+   "ids": [
+    "web-81dfef00b39b",
+    "web-f19e97477e4f",
+    "web-1665d1f4b782",
+    "web-ae00f7e89fe2",
+    "web-7c84213b7040"
+   ],
+   "ig": "18121392883787930",
+   "t": 1795231928.3741517
+  },
+  {
+   "key": "2026-11-21-daily",
+   "ids": [
+    "web-0d5fd3390000",
+    "web-208f463f5e21",
+    "web-c5b3d6784f2e"
+   ],
+   "ig": "18156515029532017",
+   "t": 1795315151.412429
+  },
+  {
+   "key": "2026-11-22-daily",
+   "ids": [
+    "web-6fb913707813",
+    "web-ce2680eeaf99",
+    "web-988101825b73",
+    "web-e9d2270654d9",
+    "web-3835bdbb9334"
+   ],
+   "skipped": "missed its slot",
+   "t": 1795465900.4936366
+  },
+  {
+   "key": "2026-11-23-daily",
+   "ids": [
+    "web-65b9f12f8472",
+    "web-3d82ce943292",
+    "web-ba01913bb235",
+    "web-158cde7101b2"
+   ],
+   "ig": "18121440404092018",
+   "t": 1795496672.130951
+  },
+  {
+   "key": "2026-11-24-daily",
+   "ids": [
+    "web-dec6dd29deca",
+    "web-338a018a1646",
+    "web-1cfb81d0b80f",
+    "web-8fb53f89bba0",
+    "web-47b81cef59b2",
+    "web-48b28698b33d"
+   ],
+   "ig": "18120062123109986",
+   "t": 1795575069.265599
+  },
+  {
+   "key": "2026-11-25-daily",
+   "ids": [
+    "web-3344812bc488",
+    "web-6e07d6c5aa9c",
+    "web-385539f08805",
+    "web-6c196f4b1609",
+    "web-dbf03fa75a77",
+    "web-595766a5b502",
+    "web-67e66ce6b3df",
+    "web-20b5cafd30dc"
+   ],
+   "skipped": "missed its slot",
+   "t": 1795749219.4010608
+  },
+  {
+   "key": "2026-11-26-daily",
+   "ids": [
+    "web-43fdabd9f02b",
+    "web-a5daf735eaf0",
+    "web-1ce0724ca786",
+    "web-3344812bc488",
+    "web-6e07d6c5aa9c",
+    "web-385539f08805"
+   ],
+   "ig": "18659683900010236",
+   "t": 1795749304.525752
+  },
+  {
+   "key": "2026-11-27-daily",
+   "ids": [
+    "web-f7bb973381ee",
+    "web-d9c925d63108",
+    "web-437543ec0acb",
+    "web-789b7c196dee"
+   ],
+   "ig": "18345362023276516",
+   "t": 1795885940.5510874
+  },
+  {
+   "key": "2026-11-28-daily",
+   "ids": [
+    "web-d9b01bade6e0",
+    "web-acf1b2f83144",
+    "web-384e0ee414f4"
+   ],
+   "ig": "18654388876011886",
+   "t": 1795972429.9369442
+  }
+ ]
+}

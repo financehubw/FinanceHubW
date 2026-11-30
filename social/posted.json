@@ -1,0 +1,1727 @@
+{
+ "posted": [
+  {
+   "file": "car_payment.mp4",
+   "title": "Your car payment could cost you $78,000",
+   "date": "2026-10-10T17:58:25Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/yNfP99LSP4E",
+    "Instagram": "18106557770352717",
+    "Facebook": "1407285561551286"
+   },
+   "failed": [],
+   "thumbs": {
+    "YouTube": "ok",
+    "Facebook": "no Page token: {'message': 'Cannot call API for app 962003666958759 on behalf of user 122105669487498583', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'A97HtpGZc9eympQCVeZ2-mn'}"
+   }
+  },
+  {
+   "file": "m1_ten_year_head_start.mp4",
+   "title": "Start investing at 20 or 30? The gap is $298,066",
+   "date": "2026-10-11T13:33:01Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/rQPTKTejUpM",
+    "Instagram": "18217453030349457",
+    "Facebook": "1407767294284788"
+   },
+   "failed": [
+    "Facebook"
+   ],
+   "thumbs": {
+    "YouTube": "ok",
+    "Facebook": "no Page token: {'message': 'Cannot call API for app 962003666958759 on behalf of user 122105669487498583', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'A0J6dzP1Mjg9aUo2ICfDeCt'}"
+   }
+  },
+  {
+   "file": "bank_spread.mp4",
+   "title": "Your bank pays you 0.5% and charges you 20%",
+   "date": "2026-10-12T14:03:41Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/757-gKWyCDQ",
+    "Instagram": "18195847615404924",
+    "Facebook": "1124806963383002"
+   },
+   "failed": [
+    "Instagram",
+    "Facebook"
+   ],
+   "errors": {
+    "Instagram": "container not created: {'message': 'Cannot call API for app 962003666958759 on behalf of user 122105669487498583', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'AOK1em68wf5WAw6fmcC4DW4'}",
+    "Facebook": "no Page token: {'message': 'Cannot call API for app 962003666958759 on behalf of user 122105669487498583', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'AGinYcKa-uHzh_gEQlFdQhE'}"
+   },
+   "thumbs": {
+    "YouTube": "ok"
+   }
+  },
+  {
+   "file": "bread_billion_marks.mp4",
+   "title": "When bread cost 200 billion marks",
+   "date": "2026-10-13T14:00:28Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/rs7xO5MRc3U",
+    "Instagram": "18090251510677988",
+    "Facebook": "1673532007826197"
+   },
+   "failed": [
+    "Instagram",
+    "Facebook"
+   ],
+   "errors": {
+    "Instagram": "container not created: {'message': 'Cannot call API for app 962003666958759 on behalf of user 122105669487498583', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'AcprrAPe5CfKzIHdWbHioHR'}",
+    "Facebook": "no Page token: {'message': 'Cannot call API for app 962003666958759 on behalf of user 122105669487498583', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'A68qbmqi-lzJh_e2--cKRlw'}"
+   }
+  },
+  {
+   "file": "m4_five_dollar_coffee.mp4",
+   "title": "Your $5 coffee could be worth $226,659",
+   "date": "2026-10-14T14:09:06Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/kWeIUBxcdy4",
+    "Instagram": "18132723043729755",
+    "Facebook": "1094414403446907"
+   },
+   "failed": [
+    "Instagram",
+    "Facebook"
+   ],
+   "errors": {
+    "Instagram": "container not created: {'message': 'Cannot call API for app 962003666958759 on behalf of user 122105669487498583', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'Aho6x-hPAnfmTXusozSL2kx'}",
+    "Facebook": "no Page token: {'message': 'Cannot call API for app 962003666958759 on behalf of user 122105669487498583', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'A2Y_OUXukusg76Tt1SgpVdb'}"
+   }
+  },
+  {
+   "file": "manhattan_real.mp4",
+   "title": "The worst deal in history?",
+   "date": "2026-10-15T14:15:18Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/em5KMILUGl0",
+    "Instagram": "18468072538186588",
+    "Facebook": "1572644198049645"
+   },
+   "failed": [
+    "Instagram",
+    "Facebook"
+   ],
+   "errors": {
+    "Instagram": "container not created: {'message': 'Cannot call API for app 962003666958759 on behalf of user 122105669487498583', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'AxrqTvgcrtPU-oAfrvnf0cx'}",
+    "Facebook": "no Page token: {'message': 'Cannot call API for app 962003666958759 on behalf of user 122105669487498583', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'A0Qio-EBmGdUt95v2byFkFJ'}"
+   }
+  },
+  {
+   "file": "credit_card_20_years.mp4",
+   "title": "The $5,000 debt that lasts 20 years",
+   "date": "2026-10-16T14:12:11Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/0fvp4V_448w",
+    "Instagram": "18152767675492133",
+    "Facebook": "1614368037034326"
+   },
+   "failed": [
+    "Instagram",
+    "Facebook"
+   ],
+   "errors": {
+    "Instagram": "container not created: {'message': 'Cannot call API for app 962003666958759 on behalf of user 122105669487498583', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'AsO6VmHNnRvlmPAYeyghtwr'}",
+    "Facebook": "no Page token: {'message': 'Cannot call API for app 962003666958759 on behalf of user 122105669487498583', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'AyzlpIdYyusJPXRLF3tYYpD'}"
+   }
+  },
+  {
+   "file": "netflix_blockbuster.mp4",
+   "title": "Blockbuster could have bought Netflix for $50 million",
+   "date": "2026-10-17T14:03:40Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/kOdjU6X2fjw",
+    "Instagram": "17937597264127925",
+    "Facebook": "1096917819932352"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "buffett_after_65.mp4",
+   "title": "Buffett's secret nobody talks about",
+   "date": "2026-10-18T14:04:13Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/Zes-1A7ubsw",
+    "Instagram": "18127855594842774",
+    "Facebook": "1436544181767540"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "bitcoin_pizza.mp4",
+   "title": "The most expensive pizza ever bought",
+   "date": "2026-10-19T05:31:39Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/2oHoMvAixbE",
+    "Instagram": "18136081498635464",
+    "Facebook": "1123260186948687"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "ronald_wayne.mp4",
+   "title": "Apple's forgotten co-founder sold 10% for $800",
+   "date": "2026-10-19T14:21:45Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/sh0-7SWR2bc",
+    "Instagram": "17950643124337997",
+    "Facebook": "1118541173891900"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "hundred_a_month.mp4",
+   "title": "$100 a month could become $228,000",
+   "date": "2026-10-20T05:32:23Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/umkVPMMBWHk",
+    "Instagram": "18021144632942075",
+    "Facebook": "1801416867804628"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "nvidia_2016.mp4",
+   "title": "$1,000 in Nvidia in 2016 is now worth this",
+   "date": "2026-10-20T14:16:54Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/0mWiSY_ziw8",
+    "Instagram": "17875998291586461",
+    "Facebook": "2344787099591699"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "penny_doubling.mp4",
+   "title": "A penny doubled for 30 days vs $1 million",
+   "date": "2026-10-21T05:31:43Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/Es8bf9MbWKs",
+    "Instagram": "17994067749059357",
+    "Facebook": "28904480002568841"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "dollar_41_cents.mp4",
+   "title": "Why your dollar will be worth 41 cents",
+   "date": "2026-10-21T14:18:15Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/zdkxDvl4iFo",
+    "Instagram": "18085030925521396",
+    "Facebook": "1095588336656290"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "amazon_1997.mp4",
+   "title": "$1,000 in Amazon in 1997 is now worth this",
+   "date": "2026-10-22T05:32:17Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/T-slk2ixlrI",
+    "Instagram": "18087867554296074",
+    "Facebook": "1754124218976466"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "zimbabwe_100_trillion.mp4",
+   "title": "The 100 trillion dollar banknote",
+   "date": "2026-10-22T14:17:20Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/foeMNx2xc10",
+    "Instagram": "18120099734038885",
+    "Facebook": "2065837104042864"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "ten_percent_salary.mp4",
+   "title": "Save 10% and retire with $860,000",
+   "date": "2026-10-25T15:05:09Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/2oHmnrWN3H4",
+    "Instagram": "18116422874606194",
+    "Facebook": "2157107048261291"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "microsoft_ipo.mp4",
+   "title": "$1,000 in Microsoft's first trading day is now worth this",
+   "date": "2026-10-26T06:31:38Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/ILroImlP6go",
+    "Instagram": "18133212331682721",
+    "Facebook": "1096736212979099"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "buffett_age_11.mp4",
+   "title": "Warren Buffett's first stock taught him this",
+   "date": "2026-10-26T15:22:27Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/dFxZ2gKHrn0",
+    "Instagram": "17917653879266103",
+    "Facebook": "1549542843528266"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "apple_ipo.mp4",
+   "title": "$1,000 in Apple's first trading day is now worth this",
+   "date": "2026-10-27T06:32:11Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/-qTry0G9T1Y",
+    "Instagram": "18147904885559721",
+    "Facebook": "1125041530030851"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "one_percent_fee.mp4",
+   "title": "A 1% fee costs more than you think",
+   "date": "2026-10-27T15:28:13Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/4qhcdQ8mtr8",
+    "Instagram": "17990727774070840",
+    "Facebook": "1577445624070814"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "kodak_digital_camera.mp4",
+   "title": "Kodak invented the digital camera, then went bankrupt | Money Stories #1",
+   "date": "2026-10-28T06:32:24Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/fiddrA5mOqM",
+    "Instagram": "18112718525467838",
+    "Facebook": "2246471959248224"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "pepsi_harrier_jet.mp4",
+   "title": "He tried to buy a fighter jet with Pepsi points | Money Stories #2",
+   "date": "2026-10-28T15:31:25Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/R0WZMF3ZNr4",
+    "Instagram": "17914549863287120",
+    "Facebook": "29301796019436999"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "newton_south_sea.mp4",
+   "title": "Isaac Newton lost a fortune in a stock bubble | Money Stories #3",
+   "date": "2026-10-29T06:31:37Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/aQ6DUSIjmxU",
+    "Instagram": "18496810348109065",
+    "Facebook": "1768160350921226"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "news_20261029.mp4",
+   "title": "Fed keeps interest rates steady at 3.75% to 4% (today's money news)",
+   "date": "2026-10-29T15:31:34Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/vxDzuaNJulo",
+    "Instagram": "18113334058874045",
+    "Facebook": "1700498065017489"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "ltcm_nobel_fund.mp4",
+   "title": "Nobel prize winners ran a fund that nearly broke Wall Street | Money Stories #4",
+   "date": "2026-11-02T07:08:13Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/4szkjKSn-jA",
+    "Instagram": "18347593342283790",
+    "Facebook": "2051015432266232"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "mistakes_20s.mp4",
+   "title": "3 money mistakes in your 20s that cost the most",
+   "date": "2026-11-02T17:30:50Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/oBo8QbBT8Tw",
+    "Instagram": "18131034361882804",
+    "Facebook": "1810173660383817"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "ratner_joke.mp4",
+   "title": "One joke wiped out £500 million | Money Stories #5",
+   "date": "2026-11-03T07:19:07Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/bd5aJuyjo8Y",
+    "Instagram": "17935907982148229",
+    "Facebook": "1710469647162987"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "paycheck_split.mp4",
+   "title": "How to split every paycheck (the 50/30/20 rule)",
+   "date": "2026-11-03T15:15:12Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/B4YeM3XlOwk",
+    "Instagram": "18106993448324438",
+    "Facebook": "4536276576616003"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_reagan81_36cents.mp4",
+   "title": "Reagan shows what inflation did to the dollar (1981)",
+   "date": "2026-11-03T18:38:45Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/wQ6Ed_6ahj8",
+    "Instagram": "18190919926408223",
+    "Facebook": "3794734927344914"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "news_20261103.mp4",
+   "title": "US stocks rise as tech shares gain (today's money news)",
+   "date": "2026-11-03T22:32:53Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/6i3033fF3B4",
+    "Instagram": "18144836800719694",
+    "Facebook": "1860362175321204"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "loop_500_a_month.mp4",
+   "title": "$500 a month can make you a millionaire",
+   "date": "2026-11-04T06:32:24Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/QTETFzWwr1c",
+    "Instagram": "18125547433932578",
+    "Facebook": "3925884520884763"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "micro"
+  },
+  {
+   "file": "hard_drive_bitcoin.mp4",
+   "title": "He threw away a hard drive with 8,000 bitcoin | Money Stories #6",
+   "date": "2026-11-04T14:02:18Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/kGavwRgGC1E",
+    "Instagram": "18015229148974376",
+    "Facebook": "1609385110476079"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "news_20261104.mp4",
+   "title": "US stocks and Bitcoin surge after vote (today's money news)",
+   "date": "2026-11-04T22:32:02Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/KuVzYKh8lJQ",
+    "Instagram": "17933073384416741",
+    "Facebook": "3797493257070164"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_fomc_20261028_1.mp4",
+   "title": "Fed Chair Warsh: Why not raise interest rates today?",
+   "date": "2026-11-05T11:33:04Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/SIoj4UTQfH4",
+    "Instagram": "18124175866938263",
+    "Facebook": "1332319192254625"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "janitor_millionaire.mp4",
+   "title": "A janitor quietly left $8 million | Money Stories #7",
+   "date": "2026-11-05T19:11:40Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/-C8VeufkIY4",
+    "Instagram": "17943490236370118",
+    "Facebook": "1845862483252229"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_reagan82_rates.mp4",
+   "title": "When US interest rates hit 21.5% (Reagan, 1982)",
+   "date": "2026-11-06T11:32:02Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/cNuvUk5yHjI",
+    "Instagram": "18113118674266689",
+    "Facebook": "1678494550390600"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "compound_1_snowball.mp4",
+   "title": "Compound interest explained in 20 seconds | Compound Interest #1",
+   "date": "2026-11-06T15:28:01Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/2c487mK0xTw",
+    "Instagram": "18112604186351216",
+    "Facebook": "965311469604317"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "loop_7_dollars_a_day.mp4",
+   "title": "$7 a day could become $661,889",
+   "date": "2026-11-07T11:33:08Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/q6F3GK0qS4A",
+    "Instagram": "18108122966202927",
+    "Facebook": "1184179967274412"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "micro"
+  },
+  {
+   "file": "clip_gold33.mp4",
+   "title": "Gold was $33 an ounce in 1933 (real newsreel)",
+   "date": "2026-11-07T15:14:51Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/plzfW_L_v3I",
+    "Instagram": "18383501122239680",
+    "Facebook": "1781535713977198"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "secretary_millionaire.mp4",
+   "title": "A secretary secretly built $9 million | Money Stories #8",
+   "date": "2026-11-07T18:32:06Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/jTcVc7oNh3w",
+    "Instagram": "18098257433463619",
+    "Facebook": "29608046972152902"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_fomc_20261028_2.mp4",
+   "title": "Fed Chair Warsh: \"We own\" the 2% inflation target",
+   "date": "2026-11-07T22:32:03Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/Ly0PaMVa7_M",
+    "Instagram": "18247290139313977",
+    "Facebook": "1706912937659684"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "loop_retire_25x.mp4",
+   "title": "How much do you need to retire? The 25x rule",
+   "date": "2026-11-08T11:32:12Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/QMC1VKVXkn0",
+    "Instagram": "18417191602093618",
+    "Facebook": "1123441307102656"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "micro"
+  },
+  {
+   "file": "clip_reagan82_debt.mp4",
+   "title": "Reagan warned about a $1 trillion US debt in 1982",
+   "date": "2026-11-08T14:03:04Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/niYcJfFmCiI",
+    "Instagram": "18068330546789664",
+    "Facebook": "1634263624757161"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "sp500_beginners.mp4",
+   "title": "How to invest in the S&P 500 (beginner, 30 seconds)",
+   "date": "2026-11-08T16:17:35Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/lFeNNxqha8A",
+    "Instagram": "18167722951511638",
+    "Facebook": "4103306063305634"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_money47_gold.mp4",
+   "title": "How a 1947 film explained money (and what changed in 1971)",
+   "date": "2026-11-08T18:32:26Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/g7yZiMNcFhI",
+    "Instagram": "17877703251584880",
+    "Facebook": "1763477738284805"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "loop_rule_of_72.mp4",
+   "title": "The Rule of 72 in 10 seconds",
+   "date": "2026-11-08T22:32:14Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/vxpIpg17p5s",
+    "Instagram": "18378737482214277",
+    "Facebook": "1500109592039171"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "micro"
+  },
+  {
+   "file": "clip_oil73.mp4",
+   "title": "When oil prices quadrupled in 1973 (real 1975 film)",
+   "date": "2026-11-09T09:32:50Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/Z3e6KDOoK08",
+    "Instagram": "18131492911812451",
+    "Facebook": "4372777253032761"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "pets_com_crash.mp4",
+   "title": "This company went from IPO to closed in 268 days | Money Stories #9",
+   "date": "2026-11-09T14:02:30Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/ffrZdrw-rf0",
+    "Instagram": "18101591285078971",
+    "Facebook": "1468044885524195"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_fdr33_action.mp4",
+   "title": "FDR's first speech as president, during the 1933 bank panic",
+   "date": "2026-11-09T16:17:22Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/aJQ1JZGvrNU",
+    "Instagram": "17905974198600516",
+    "Facebook": "1492548569657323"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "loop_50_30_20.mp4",
+   "title": "The 50/30/20 rule in 10 seconds",
+   "date": "2026-11-09T18:32:11Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/HjPrsUlRweA",
+    "Instagram": "18084939611338592",
+    "Facebook": "1814425639863626"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "micro"
+  },
+  {
+   "file": "clip_reagan81_inflation.mp4",
+   "title": "Reagan explains inflation in 14 seconds (1981)",
+   "date": "2026-11-10T09:32:11Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/El_OfTHnQyU",
+    "Instagram": "17942345190391237",
+    "Facebook": "2206750363384283"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "blow_10k_year.mp4",
+   "title": "How much a day blows $10,000 a year?",
+   "date": "2026-11-10T14:11:11Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/EkbQ6tmeDFo",
+    "Instagram": "18083359799415779",
+    "Facebook": "1134584192657306"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_jfk62_taxcut.mp4",
+   "title": "JFK explains his tax cut plan (1962 footage)",
+   "date": "2026-11-10T16:17:34Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/U-9joXvQYkc",
+    "Instagram": "18064113515796446",
+    "Facebook": "29268155749519073"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "lehman_collapse.mp4",
+   "title": "A 158-year-old bank collapsed in one weekend | Money Stories #10",
+   "date": "2026-11-10T18:32:36Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/_0reUDS6vM4",
+    "Instagram": "18108638213350003",
+    "Facebook": "2881590215545109"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_paint47.mp4",
+   "title": "Prices in 1947: a gallon of paint cost $2.98",
+   "date": "2026-11-10T22:33:59Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/qra-B1eMmi4",
+    "Instagram": "17968191027239194",
+    "Facebook": "1445893164402273"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "compound_2_rule72.mp4",
+   "title": "The rule of 72: how fast your money doubles | Compound Interest #2",
+   "date": "2026-11-11T09:32:22Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/9PSLhMSJLdU",
+    "Instagram": "18174307474464959",
+    "Facebook": "1143206824824960"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "news_20261111.mp4",
+   "title": "OPEC oil output nears pre-war level (today's money news)",
+   "date": "2026-11-11T22:32:20Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/nnY5A1giww8",
+    "Instagram": "18096508190673533",
+    "Facebook": "1306058904994606"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_reagan82_markets.mp4",
+   "title": "Reagan, 1982: \"Markets will go up and they will come down\"",
+   "date": "2026-11-12T09:32:14Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/pjeQE5bODvo",
+    "Instagram": "18198309304399046",
+    "Facebook": "4153839984909605"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "never_enough_money.mp4",
+   "title": "3 reasons you never have enough money",
+   "date": "2026-11-12T14:03:37Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/XBmTRh1J0zU",
+    "Instagram": "17911404522333523",
+    "Facebook": "1174891111542995"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_reagan82_depression.mp4",
+   "title": "Reagan on the night his father lost his job (Great Depression)",
+   "date": "2026-11-12T16:17:43Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/mxM_MXFUDFI",
+    "Instagram": "18023042894952648",
+    "Facebook": "2470930823713052"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "realestate_vs_stocks.mp4",
+   "title": "Real estate vs stocks: $10,000 in 2010, who won?",
+   "date": "2026-11-12T18:34:14Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/xwAo9DVueJw",
+    "Instagram": "18647891608003362",
+    "Facebook": "28701128232921013"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "news_20261112.mp4",
+   "title": "Fed to skip rate vote in October 2027 (today's money news)",
+   "date": "2026-11-12T22:32:46Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/h06trBkfycA",
+    "Instagram": "18144522721591967",
+    "Facebook": "1932520277733503"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_bank47_loan.mp4",
+   "title": "What a $1,000 bank loan cost in 1947",
+   "date": "2026-11-13T09:32:47Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/-dB0U05_Nm0",
+    "Instagram": "18150722152492129",
+    "Facebook": "1815418536012131"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "compound_3_start_early.mp4",
+   "title": "Start at 25 or 35? The 10-year gap | Compound Interest #3",
+   "date": "2026-11-13T14:02:16Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/fI2aN7uRhfg",
+    "Instagram": "18013322714771419",
+    "Facebook": "2414241525646644"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_reagan81_allowance.mp4",
+   "title": "Reagan's famous \"allowance\" line about government spending (1981)",
+   "date": "2026-11-13T16:16:59Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/T47fznQt5Io",
+    "Instagram": "18097234877261023",
+    "Facebook": "1641452386844087"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "mistakes_30s.mp4",
+   "title": "3 money mistakes in your 30s that are hard to undo",
+   "date": "2026-11-13T18:32:24Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/t49Uwn-ldvI",
+    "Instagram": "17977716141169663",
+    "Facebook": "1104897878835719"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_bonds41.mp4",
+   "title": "\"The best investment in the world\": 1941 US savings bonds",
+   "date": "2026-11-14T09:32:59Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/CFSjBDy_91w",
+    "Instagram": "18137816323709019",
+    "Facebook": "1459999885588298"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "vs_amzn_wmt_2010.mp4",
+   "title": "Amazon vs Walmart: $1,000 in 2010, who wins?",
+   "date": "2026-11-14T14:02:15Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/2LJp3UL9wKQ",
+    "Instagram": "18642430900045512",
+    "Facebook": "1631199851189633"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_fomc_20200315_1.mp4",
+   "title": "Powell, Mar 2020: Economic outlook depends on virus spread",
+   "date": "2026-11-14T16:17:48Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/w6VlTSNxGpI",
+    "Instagram": "18144371737618945",
+    "Facebook": "1864266434572994"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "mistakes_40s.mp4",
+   "title": "3 money mistakes in your 40s you can still fix",
+   "date": "2026-11-14T18:33:26Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/nlyrpYNHYWM",
+    "Instagram": "18086752271527277",
+    "Facebook": "1797511472377523"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_fomc_20200315_2.mp4",
+   "title": "Powell, Mar 2020: Conduct monetary policy independently",
+   "date": "2026-11-14T22:33:20Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/0jwpQesVFlA",
+    "Instagram": "18116509541594878",
+    "Facebook": "1332268005643720"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "doubling_17x.mp4",
+   "title": "How your money could grow 17x",
+   "date": "2026-11-15T09:33:02Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/tcO1pHYsX9U",
+    "Instagram": "18182070892438183",
+    "Facebook": "1477517400967312"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_fomc_20220615_1.mp4",
+   "title": "Powell, Jun 2022: We're not trying to induce a recession",
+   "date": "2026-11-15T14:02:34Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/riuZMPaOess",
+    "Instagram": "17964986655218169",
+    "Facebook": "1636862891523575"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "one_thousand_fifty_years.mp4",
+   "title": "What $1,000 becomes in 50 years",
+   "date": "2026-11-15T16:17:39Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/HRij5YllozU",
+    "Instagram": "18188566915412119",
+    "Facebook": "1704817241269081"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_fomc_20220615_2.mp4",
+   "title": "Powell, Jun 2022: Failing to lower inflation is not an option",
+   "date": "2026-11-15T18:32:28Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/Kgn4jKFFiCA",
+    "Instagram": "17913693057304517",
+    "Facebook": "2357368058413994"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "race_brands_2010.mp4",
+   "title": "$1,000 in each since 2010: who wins?",
+   "date": "2026-11-15T22:32:14Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/bUaPEjNSdqk",
+    "Instagram": "17954542626051545",
+    "Facebook": "1120618877346075"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_fomc_20230322_1.mp4",
+   "title": "Powell, Mar 2023: Is the banking system sound after recent stress?",
+   "date": "2026-11-16T09:32:44Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/Q93s3qrgHD0",
+    "Instagram": "18034052381884193",
+    "Facebook": "29618529947759496"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "vs_btcusd_gld_2016.mp4",
+   "title": "Bitcoin vs Gold: $1,000 in 2016, who wins?",
+   "date": "2026-11-16T14:45:45Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/J4HFcIi0B2c",
+    "Instagram": "18656545063021335",
+    "Facebook": "1496865225757631"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_fomc_20230322_2.mp4",
+   "title": "Powell, Mar 2023: Have deposit flows stabilized across lenders?",
+   "date": "2026-11-16T18:33:14Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/HJ7CkcjRDpI",
+    "Instagram": "18653585083050442",
+    "Facebook": "964788823380037"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "rule_of_72_global.mp4",
+   "title": "The one-second trick that tells you when your money doubles",
+   "date": "2026-11-17T09:32:29Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/mRH1tk5s11s",
+    "Instagram": "18151613323544831",
+    "Facebook": "4069486010022701"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_fomc_20240918_1.mp4",
+   "title": "Powell, Sep 2024: Why a half-point rate cut now?",
+   "date": "2026-11-17T16:17:11Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/fJgniGe5Tus",
+    "Instagram": "17961344985018995",
+    "Facebook": "1782442323043657"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "dollar_1970.mp4",
+   "title": "The dollar lost 85% since 1970",
+   "date": "2026-11-17T18:33:00Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/LKqWxZIVv3A",
+    "Instagram": "18137795422584884",
+    "Facebook": "1161841496301410"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "news_20261117.mp4",
+   "title": "Fed official says rate hikes likely needed (today's money news)",
+   "date": "2026-11-17T22:32:13Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/umrF7U8jrfQ",
+    "Instagram": "18145637323523893",
+    "Facebook": "2289337185132399"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_fomc_20240918_2.mp4",
+   "title": "Powell, Sep 2024: Is a half-point cut the new normal?",
+   "date": "2026-11-18T09:32:57Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/mGqqtqysuDc",
+    "Instagram": "18116318984053811",
+    "Facebook": "2031731367525114"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "race_chips_2016.mp4",
+   "title": "$1,000 in each since 2016: who wins?",
+   "date": "2026-11-18T14:03:32Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/dhdTk5uzAQc",
+    "Instagram": "18136187548670947",
+    "Facebook": "1494711312591192"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_reagan_1985_tax_1.mp4",
+   "title": "President Reagan, 1985: Did tax rate cuts trigger the economic expansion?",
+   "date": "2026-11-18T16:16:51Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/mLr_yZMhawU",
+    "Instagram": "18120191480148270",
+    "Facebook": "1131548299774306"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "coffee_million.mp4",
+   "title": "Your coffee could cost you nearly $1 million",
+   "date": "2026-11-18T18:32:10Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/C8Zm-LiVFoI",
+    "Instagram": "18350372371248621",
+    "Facebook": "1467696095470365"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "news_20261118.mp4",
+   "title": "UK inflation rises to 3.6% (today's money news)",
+   "date": "2026-11-18T22:32:33Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/9ue5L-phIW4",
+    "Instagram": "18433642351145230",
+    "Facebook": "2584859681978351"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_reagan_1985_tax_2.mp4",
+   "title": "President Reagan, 1985: Why are tax system free rides ending?",
+   "date": "2026-11-19T09:32:34Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/gGEIA_b5DOE",
+    "Instagram": "17957457684039110",
+    "Facebook": "946876515026022"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "clip_reagan_trade_1.mp4",
+   "title": "President Ronald Reagan: 1987 warning on tariffs and trade wars",
+   "date": "2026-11-19T14:02:44Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/7hVcj52Y9nw",
+    "Instagram": "17909761632668453",
+    "Facebook": "1652729159674466"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "vs_gld_spy_2000.mp4",
+   "title": "Gold vs the S&P 500: $1,000 in 2000, who wins?",
+   "date": "2026-11-19T16:19:42Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/almkdxfCoZE",
+    "Instagram": "18104957192533130",
+    "Facebook": "3099499287062432"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_reagan_trade_2.mp4",
+   "title": "President Ronald Reagan: 1987 speech on how tariffs hurt markets",
+   "date": "2026-11-19T18:33:15Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/f3qAnUogcyY",
+    "Instagram": "18258648541309228",
+    "Facebook": "1709210217477044"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "clip_obama_2009_joint_1.mp4",
+   "title": "Obama, 2009: Why must we restart lending during the crisis?",
+   "date": "2026-11-19T22:33:44Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/OFZ9UPC9SPQ",
+    "Instagram": "18122140421058045",
+    "Facebook": "1119735664005915"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "race_safe_havens_2008.mp4",
+   "title": "$1,000 in each since 2008: who wins?",
+   "date": "2026-11-20T09:32:10Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/CLdAktRxrO0",
+    "Instagram": "17896199274618178",
+    "Facebook": "1491779792866361"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_obama_2009_joint_2.mp4",
+   "title": "Obama, 2009: What is the true cost of economic inaction?",
+   "date": "2026-11-20T14:03:10Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/OIc5UhQByCc",
+    "Instagram": "18114677249269151",
+    "Facebook": "2086174692076221"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "clip_bernanke_lecture_1_1.mp4",
+   "title": "Chairman Bernanke: What is a central bank?",
+   "date": "2026-11-20T16:17:52Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/1FilavureBU",
+    "Instagram": "18103346495417579",
+    "Facebook": "1128880499884996"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "vs_googl_meta_2013.mp4",
+   "title": "Google vs Meta: $1,000 in 2013, who wins?",
+   "date": "2026-11-20T18:32:03Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/emtp1zxd_g0",
+    "Instagram": "18028454093941199",
+    "Facebook": "1459941175657745"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "news_20261120.mp4",
+   "title": "Anthropic shares surge 34% in record nasdaq IPO (today's money news)",
+   "date": "2026-11-20T22:31:58Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/fNDw-hwVp5g",
+    "Instagram": "18645363361045324",
+    "Facebook": "1151772174382037"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_bernanke_lecture_1_2.mp4",
+   "title": "Chairman Bernanke: Two broad missions of central banks",
+   "date": "2026-11-21T09:32:31Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/tm7mLLhkFLQ",
+    "Instagram": "18076732949774891",
+    "Facebook": "29870057975952468"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "clip_bernanke_lecture_1_3.mp4",
+   "title": "Chairman Bernanke: How the lender of last resort works",
+   "date": "2026-11-21T14:02:01Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/iU-6Jcs0sWw",
+    "Instagram": "18195497947404576",
+    "Facebook": "1662343822298478"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "whatif_amd_2016.mp4",
+   "title": "$1,000 in AMD in 2016 is now worth this",
+   "date": "2026-11-21T16:17:07Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/mCngp94mPmk",
+    "Instagram": "18150731785563119",
+    "Facebook": "999831462624956"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_fomc_20220921_1.mp4",
+   "title": "Powell, Sep 2022: There is no painless way to lower inflation",
+   "date": "2026-11-21T18:31:22Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/w0aZ7Sz8NKQ",
+    "Facebook": "1453168009647712",
+    "Instagram": "18011872424780409"
+   },
+   "failed": [
+    "Instagram"
+   ],
+   "errors": {
+    "Instagram": "Instagram could not process the video: Error: Media upload has failed with error code 2207077"
+   },
+   "format": "clip"
+  },
+  {
+   "file": "clip_fomc_20220921_2.mp4",
+   "title": "Powell, Sep 2022: Higher rates and slower growth cause economic pain",
+   "date": "2026-11-22T09:32:31Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/O4OsaIPp9y0",
+    "Instagram": "17936450574419108",
+    "Facebook": "1173773328851784"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "monthly_adbe_2000.mp4",
+   "title": "$100 a month into Adobe since 2000 is now worth this",
+   "date": "2026-11-22T14:02:02Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/2u61RdbD4Pc",
+    "Instagram": "18122892686101373",
+    "Facebook": "3299461283777779"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_fomc_20221102_1.mp4",
+   "title": "Powell, Nov 2022: Very premature to think about pausing rate hikes",
+   "date": "2026-11-22T16:17:54Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/nBIa8CNB1CY",
+    "Instagram": "18355067065270356",
+    "Facebook": "2470658620134343"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "clip_fomc_20221102_2.mp4",
+   "title": "Powell, Nov 2022: Path to a soft landing has narrowed",
+   "date": "2026-11-22T18:32:00Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/2VYVt0ZGEWw",
+    "Instagram": "18156888778540143",
+    "Facebook": "1669746274816636"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "vs_hd_low_2010.mp4",
+   "title": "Home Depot vs Lowe's: $1,000 in 2010, who wins?",
+   "date": "2026-11-22T22:32:26Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/SyuZFnOULCI",
+    "Instagram": "18600194878070525",
+    "Facebook": "1478040347628422"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_fomc_20110427_1.mp4",
+   "title": "Bernanke, Apr 2011: Fed can't create more oil to lower gas prices",
+   "date": "2026-11-23T07:32:17Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/xjAsxHAnUwo",
+    "Instagram": "18127408876909177",
+    "Facebook": "1709012594122890"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "clip_fomc_20110427_2.mp4",
+   "title": "Bernanke, Apr 2011: We will end $600B purchases without tapering",
+   "date": "2026-11-23T15:03:12Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/lAc8CEqwnCM",
+    "Instagram": "18110563655576507",
+    "Facebook": "1773496437087663"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "whatif_dis_1990.mp4",
+   "title": "$1,000 in Disney in 1990 is now worth this",
+   "date": "2026-11-23T18:32:51Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/7m1AzPnHXp0",
+    "Instagram": "18099579494673357",
+    "Facebook": "1155298026985151"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_fdr_gold_1933_1.mp4",
+   "title": "FDR, 1933: U.S. will control the gold value of the dollar",
+   "date": "2026-11-23T20:40:03Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/vPhWDpvTxL0",
+    "Instagram": "17999430216024273",
+    "Facebook": "1668976384600602"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "clip_fdr_gold_1933_2.mp4",
+   "title": "FDR, 1933: Restoring price levels to stabilize dollar purchasing power",
+   "date": "2026-11-24T07:32:24Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/zWy-H1HD014",
+    "Instagram": "17966657769255942",
+    "Facebook": "1166680372474645"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "monthly_ko_1990.mp4",
+   "title": "$100 a month into Coca-Cola since 1990 is now worth this",
+   "date": "2026-11-24T15:02:10Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/FgcjOYFwxkc",
+    "Instagram": "18097647548263534",
+    "Facebook": "1029714806841076"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_fdr_fireside_1935_1.mp4",
+   "title": "President Roosevelt: Relief rolls are declining in 1935",
+   "date": "2026-11-24T18:32:41Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/QCojAkrl1Ts",
+    "Instagram": "18658003255035693",
+    "Facebook": "2907031213000338"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "news_20261124.mp4",
+   "title": "Gold and silver drop ahead of US inflation data (today's money news)",
+   "date": "2026-11-24T22:31:59Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/mU5XkhPRfI0",
+    "Instagram": "18123549934755833",
+    "Facebook": "1463019439229740"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_fdr_fireside_1935_2.mp4",
+   "title": "President Roosevelt: Social Security will prevent unemployment in 1935",
+   "date": "2026-11-25T07:32:04Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/9aFY0PgS-bM",
+    "Instagram": "18048959519834389",
+    "Facebook": "1751015099926641"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "clip_fdr_bond_1941_1.mp4",
+   "title": "FDR (1941): Defense bonds will guarantee our security",
+   "date": "2026-11-25T15:02:33Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/udwAgdB3IQA",
+    "Instagram": "17920991436466577",
+    "Facebook": "1006510952524459"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "vs_mcd_sbux_2010.mp4",
+   "title": "McDonald's vs Starbucks: $1,000 in 2010, who wins?",
+   "date": "2026-11-25T20:16:06Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/GatCN64Vh9I",
+    "Instagram": "18116898707335719",
+    "Facebook": "1859637608794678"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "news_20261125.mp4",
+   "title": "Nasdaq futures plunge 3% as tech stocks fall (today's money news)",
+   "date": "2026-11-25T22:32:48Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/4tlKMaoB95U",
+    "Instagram": "18116612903224328",
+    "Facebook": "1462362728691537"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_understanding_dollar_1953_1.mp4",
+   "title": "1953 film: How does the price of soup change a dollar's value?",
+   "date": "2026-11-26T07:32:55Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/CLNGqxcjc0o",
+    "Instagram": "18160401961520288",
+    "Facebook": "1596197295522173"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "clip_understanding_dollar_1953_2.mp4",
+   "title": "1953 film: Why do wages always follow rising prices?",
+   "date": "2026-11-26T15:02:13Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/3rRPnsNKDAw",
+    "Instagram": "18013391318989637",
+    "Facebook": "935531239528201"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "whatif_mcd_1990.mp4",
+   "title": "$1,000 in McDonald's in 1990 is now worth this",
+   "date": "2026-11-26T18:32:11Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/dp3GZxNrj8o",
+    "Instagram": "17867647737696830",
+    "Facebook": "1409728397648515"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "news_20261126.mp4",
+   "title": "European stocks rally on easing tariff fears (today's money news)",
+   "date": "2026-11-26T22:31:52Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/zT3ibTk71uI",
+    "Instagram": "18102264587533839",
+    "Facebook": "1434498982099377"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_thrift_1948_1.mp4",
+   "title": "1948 educational film: How did teens budget an eight-dollar weekly income?",
+   "date": "2026-11-27T07:32:04Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/T1i9TLYtcfw",
+    "Instagram": "17916018978558244",
+    "Facebook": "2346855229499345"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "clip_thrift_1948_2.mp4",
+   "title": "1948 educational film: Is buying cheap products actually thrifty?",
+   "date": "2026-11-27T15:02:33Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/wbI_ul__OF4",
+    "Instagram": "17969523969212697",
+    "Facebook": "2437372113671413"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "monthly_nvda_2010.mp4",
+   "title": "$100 a month into Nvidia since 2010 is now worth this",
+   "date": "2026-11-27T18:32:23Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/5XhtQtBiHw0",
+    "Instagram": "18101849069407047",
+    "Facebook": "1624713692209583"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "news_20261127.mp4",
+   "title": "ECB says two rate hikes are not enough (today's money news)",
+   "date": "2026-11-27T22:32:05Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/Dru4ZPvXqXQ",
+    "Instagram": "17897608143436337",
+    "Facebook": "2325894778260330"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_credit_wise_1.mp4",
+   "title": "Educational film: Does it cost more to buy things on credit?",
+   "date": "2026-11-28T07:33:03Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/yrQcBF6gjIM",
+    "Instagram": "18121570516797427",
+    "Facebook": "3267503180105975"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "clip_credit_wise_2.mp4",
+   "title": "Educational film: How do you build a credit rating?",
+   "date": "2026-11-28T15:02:50Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/jmKRAvBt5KU",
+    "Instagram": "18098085602180917",
+    "Facebook": "2208833160028797"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "vs_nflx_dis_2015.mp4",
+   "title": "Netflix vs Disney: $1,000 in 2015, who wins?",
+   "date": "2026-11-28T21:56:50Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/nh1o9Emc-sE",
+    "Instagram": "18111440204251883",
+    "Facebook": "2673853823045969"
+   },
+   "failed": [],
+   "errors": {}
+  },
+  {
+   "file": "clip_reagan81_mortgage.mp4",
+   "title": "When mortgage rates hit 15.4% (Reagan, 1981)",
+   "date": "2026-11-29T07:32:01Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/Ow0ICXsmf5M",
+    "Instagram": "18109815806526244",
+    "Facebook": "1096290933399153"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "clip_bernanke_lecture_2_1.mp4",
+   "title": "Fed Chair Bernanke: Why central banks must remain independent",
+   "date": "2026-11-29T15:02:34Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/37gBCiCLY2o",
+    "Instagram": "18111650873247711",
+    "Facebook": "4514735392120802"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
+  },
+  {
+   "file": "whatif_adbe_2000.mp4",
+   "title": "$1,000 in Adobe in 2000 is now worth this",
+   "date": "2026-11-29T20:59:17Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/IxB41HOymNg",
+    "Instagram": "18135097312838074",
+    "Facebook": "1418400567032839"
+   },
+   "failed": [],
+   "errors": {}
+  }
+ ]
+}

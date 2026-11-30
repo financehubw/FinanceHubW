@@ -1,0 +1,64 @@
+name: Make Shorts
+
+# Writes up to 12 new what-if scripts (code, live prices) and renders new voiced Shorts from social/shorts_scripts/*.json (free: edge-tts voice, Pixabay photos,
+# live prices from Yahoo Finance) and adds them to the posting queue. Runs Mondays, or on demand.
+on:
+  schedule:
+    - cron: "17 4 * * 1,4"   # Mondays and Thursdays: enough new Shorts for 3 a day
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Script names to (re)render, space separated (empty = all new ones)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: make-shorts
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng >/dev/null
+      - run: pip install -q requests pillow numpy scipy yfinance edge-tts
+      - name: Free open-source voice (Kokoro, CPU-only torch)
+        continue-on-error: true            # if this fails the Short still gets the Edge voice
+        run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q kokoro soundfile
+      - uses: actions/cache@v4             # keep the ~330 MB voice model between runs
+        with:
+          path: ~/.cache/huggingface
+          key: kokoro-82m-v1
+      - name: Write this week's scripts (6 new formats + 6 what-ifs)
+        if: github.event_name == 'schedule' || inputs.only == ''
+        run: python social/formats.py 6 && python social/whatif.py 3
+      - name: Render
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVEN_VOICE_ID: ${{ vars.ELEVEN_VOICE_ID }}
+          PYTHONUNBUFFERED: "1"
+        run: |
+          mkdir -p logs
+          python social/shorts_factory.py ${{ inputs.only }} 2>&1 | tee logs/make_shorts.log
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "FinanceHubW"
+          git config user.email "bot@financehubw.invalid"
+          for p in logs/make_shorts.log social/queue.json social/shorts_scripts site/media/shorts; do [ -e "$p" ] && git add "$p"; done; true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "New Shorts rendered"
+          for i in 1 2 3; do
+            python3 social/git_save.py && exit 0
+            sleep 5
+          done
+          exit 1
