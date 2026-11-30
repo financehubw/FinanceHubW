@@ -4791,6 +4791,56 @@
    "format": "clip",
    "series": "Money History, in Real Footage",
    "ig_trial": true
+  },
+  {
+   "file": "clip_reagan_1982_economy_1.mp4",
+   "title": "President Reagan: Inflation falls while 11 million remain unemployed",
+   "caption": "President Reagan delivered an address on the U.S. economy in October 1982. He noted lower inflation and interest rates alongside persistent high unemployment.\n\nFootage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_October_13,_1982.webm",
+   "tags": [
+    "#Reagan",
+    "#Inflation",
+    "#Economy",
+    "#Unemployment",
+    "#USHistory"
+   ],
+   "comment": "Do you think economic recovery indicators usually precede job growth?",
+   "thumb": "*Dollar* up, *inflation* down",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-30",
+   "sources": [
+    "Footage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_October_13,_1982.webm"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_reagan_1982_economy_2.mp4",
+   "title": "President Reagan: Fed cuts key interest rate below double digits",
+   "caption": "The Federal Reserve lowered its discount rate to 9.5 percent in October 1982. This marked the fifth discount rate cut in four months during the economic recovery.\n\nFootage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_October_13,_1982.webm",
+   "tags": [
+    "#FederalReserve",
+    "#InterestRates",
+    "#Inflation",
+    "#Reagan",
+    "#Economy"
+   ],
+   "comment": "How significantly do Federal Reserve discount rate cuts affect inflation expectations?",
+   "thumb": "Fed *lowers* discount rate",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-11-30",
+   "sources": [
+    "Footage: Ronald Reagan Presidential Library (CC BY 3.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:President_Reagan%27s_Address_to_the_Nation_on_the_Economy,_October_13,_1982.webm"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
   }
  ]
 }
