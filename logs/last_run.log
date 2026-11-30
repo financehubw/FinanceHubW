@@ -1,3 +1,75 @@
+=== run 2026-11-30T12:23:55Z
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 6
+112/171 sources returned news, 1184 recent items
+274 new trusted stories, posting up to 3 this run
+---
+🇺🇸 US STOCK FUTURES RISE AS AI STOCKS RECOVER
+
+📌 US stock futures rose up to 1.1% as AI-linked tech shares gained value.
+📊 Nasdaq Futures: +1.1%
+
+📍 US · 📰 Yahoo Finance · ✅ 6 sources
+https://news.google.com/rss/articles/CBMikwFBVV95cUxQTkM3cC1adnBaWnU5NjRONTRSdU9mdDIxalcxVGhEdURWSTdnNzlhMnkyQlhDV0tjLWhLU3p4ZHFDa1E2ckRiUWZfbmtSSnpGZ0g4bEdXN1FIdmRSSjY0MVE5YmxYSzh5ekJKdnBOTzBaTWlvQ2tkSUlkRlZFUFZUOWI3WG9DODlhX1dtY1lRZ0dxNG8?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about futures rising up to 1.1% and Nasdaq futures +1.1% are directly supported by the Yahoo Finance source.
+  Groq GPT-OSS 20B: FAIL - Number of sources claim unsupported
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN MARKETS LOG BEST NOVEMBER IN 21 YEARS
+
+📌 India's main stock market indexes jumped 12% in November.
+📊 Sensex & Nifty: +12% in Nov
+
+📍 India · 📰 Fortune India · ✅ 5 sources
+https://news.google.com/rss/articles/CBMizgFBVV95cUxPTk9NbnZHZl8tend2OFIwOWFHSDJIcjEtcndyOVpudkRpUGNxUzJTamdtWXhpbWI5clNmdExjT3RiX0FvNlBJQjd0dm1CMVRfUHQxekxnUlVmeFBqaW5nRDBiek92ZDNSdk1vdWdWaTZ3N0lnajdfRzRieVdjSlZ1NktYLXptWHZMMmhxOFF6UFVTTU5jSFgyUkpFaTBBeHF1QjNPSWs2WmUzN3FoN2F5NUFPSUNhcS1vTDMxenBRSjdWckRJUzBlZzI5VlMwQdIB2wFBVV95cUxPeW43QXBxZW96cThRWGZ1ZEtKSXU0SVpCVjcxX0daamIydE5DMWQ2bE8yVDdERlhkeWRoYlJ1aENTeUV0RkxTZEhSQ3BkbEtPM2ZjOGNaWEJlZ0RydXVMZUdTSjdwbXVyWi1hdmZZcDFsZy1yNzg4QlBLYmdaZlVLaWlFOWpZNFFSWVZsTTRUUkdxM05vVkJzRHVYdU9RdTZXMjVaV3hVYUVkVlA4ZkV3Y2pXNkt2UTlGRUlPRmxOZGZDY3FwRUFoMWs0Q0xrN0E1WFdRUDFuVmFRa2s?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about a 12% rise and best November in 21 years are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the listed sources.
+  Groq Qwen: PASS - All factual claims regarding the 12% gain, the 21-year record, and the specific indices are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-2f2b83f42b00
+---
+🌐 GLOBAL MARKETS RALLY AS TECH STOCKS REBOUND
+
+📌 Tech stocks rebounded, helping the S&P 500 rise 1.6% as global markets rallied.
+📊 S&P 500: +1.6%
+
+📍 Global · 📰 Bloomberg.com · ✅ 4 sources
+https://news.google.com/rss/articles/CBMiswFBVV95cUxPSkxNVkZxVEFNQktONWwzRWc1bjhZQVR4RTUxNDNlaElRNXFja2hSekpuLTdYY3VJbzJKZHF5UEtyMlNlejVxSVhBWWstY3UyUmpkQzZPTEdTdEFiZFlpVnVDd2xUY0pQQXdDOC10ajJEUmgwZnI0WlRpNEQwOW9Bb1JaR0pmdTU1RENsdC1QVnNPenpnQ1NsNEV5T0FtVU4xV2d0NWlYY29qYkFob1pwVTRBdw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about tech rebound and S&P 500 +1.6% are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the listed sources.
+  Groq Qwen: PASS - The S&P 500 gain of 1.6% and the tech stock rebound are directly supported by the sources, and the global context is consistent with the provided headlines.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-89acb736d2c0
+---
+🇮🇳 RBI LIKELY TO RAISE INTEREST RATES IN DECEMBER
+
+📌 Economists expect RBI to raise interest rates by 0.25% to 0.50% in December.
+📊 Forecast hike: 25 to 50 bps
+
+📍 India · 📰 Fortune India · ✅ 5 sources
+https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmtmZ0c3RFpZdXhMMHJLSE5LVzVYSFMzdGZIaE1lcmxNUE5RVkpEeXF2TS1pUU0teVpCUlllTnVReTYtN0FmcjZ2bFZWMTN2V0VuMGloUUZvdEZYY0NqU2ZpNXI4ZUVJSnk5X1BfLWF2al9uODdhS1ZROERTZzVkYk1QVmpwbUVqb0ptU2E0TEZhaWNlYnRYMDdzY05uQVBXODE4aWpIV0R4T2VNcXdmQk5DZElFQkhZeEg4NVF30gHLAUFVX3lxTFBWT3hoNDZLb1hsM0RpTGVsdi12RTNDZlpEUVRraXM4N1dEWUF1ejVKYkEtM1BRckhVNjB0VEtQb1N3TlR1MUNONUJKeXdGX3A1RkNUYkYxZ0R0S1JQc1FvTXNYNVVyYmFEWkpQSU5aX3BqaVNWX0ZhdUZKWE5YWWRkRTl0UEQtdXoxeTVNUTkyOVJqTjljUGx3bFVOUWRTa2I2cEhickR2NHhJNXhfejZuUHR3emliOEU0T2V5S1J4RGhEZXg3V0hjZjgw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about a likely RBI rate hike of 25‑50 bps in December are directly supported by the cited Fortune India and other sources.
+  Groq GPT-OSS 20B: FAIL - Contains a prediction that RBI will raise rates, which is not a factual claim supported by the sources.
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN RUPEE SEES BEST MONTH IN EIGHT YEARS
+
+📌 The Indian rupee had its best month in 8 years as over $16B entered stocks.
+📊 Foreign stock inflows: Over $16 billion
+
+📍 India · 📰 Economic Times · ✅ 4 sources
+https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about the rupee's best month in eight years and $16 billion foreign stock inflows are directly supported by the source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Economic Times article.
+  Groq Qwen: PASS - All factual claims regarding the rupee's performance, the $16 billion inflow, and the source attribution are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-396fa8f90c77
+done: 3 post(s) this run
 === run 2026-11-30T00:42:58Z
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
 daily cap: 12, room left in the last 24h: 7
@@ -1426,75 +1498,3 @@ models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, Open
 daily cap: 12, room left in the last 24h: 4
 --- special
 📺 Markets moving fast? Get the full breakdown in minutes on our YouTube.
-
-Daily Shorts + deep dives on stocks, crypto and policy 👇
-https://www.youtube.com/@FinanceHubW
-published to: website, Instagram Story
-95/171 sources returned news, 828 recent items
-200 new trusted stories, posting up to 3 this run
----
-🇺🇸 US DOLLAR HOVERS NEAR 19-MONTH HIGH
-
-📌 The US dollar traded near a 19-month high after Federal Reserve comments.
-📊 US dollar: Near 19-month high
-
-📍 US · 📰 Economic Times · ✅ 5 sources
-https://economictimes.indiatimes.com/markets/forex/forex-news/us-dollar-hovers-near-19-month-high-aussie-falls-after-soft-jobs-data/articleshow/135975502.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the Economic Times source
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited source.
-  Groq Qwen: PASS - All factual claims regarding the US dollar's position and the cause (Fed comments) are directly supported by the sources, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-c454443302a9
----
-🇮🇳 INDIAN MARKETS SET FOR SUBDUED OPENING
-
-📌 Weak global signals and a lower GIFT Nifty point to a muted start on Thursday.
-#Nifty
-
-📍 India · 📰 Mint · ✅ 3 sources
-https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-coal-india-jio-financial-nalco-bharat-forge-sky-gold-dalmia-bharat-and-7-others-in-focus-11795052380903.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about weak global cues, lower GIFT Nifty and a subdued Indian market opening on Thursday are directly supported by the Livemint article.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited Mint article.
-  Groq Qwen: PASS - All factual claims regarding market sentiment, GIFT Nifty direction, day of the week, and source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-2c27c267ab76
-skip (off-topic or nothing new): Gold recovers from one-year low as markets assess Fed rate outlook
----
-🇺🇸 CRYPTO FEAR RISES ON RATE HIKE
-
-📌 Cryptocurrencies stay low as a US interest rate hike looks likely in December.
-💡 Higher rates usually make borrowing costlier and riskier assets less popular.
-#Crypto
-
-📍 US · 📰 CryptoRank · ✅ 2 sources
-https://news.google.com/rss/articles/CBMilAFBVV95cUxOWnJpLTQ5bVhocWFZZE5pSXVnZGZGNVdNemJWMTFZTjV0bmxWT0c2V3IxNXF5WkNMUzdiS1BteDhFWWpoY1dtMjd1LXpHR3FtalNZaFE0SkhQRW1aUkd1SHVRYUdpbTNOcjdNLWdPMEh0NWlTSXFMTWd2YWlmNFozNjVzMkdkNHFxcFh1RjZoMmJRZ1N0?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about low crypto prices and a likely December US rate hike are supported by the cited sources, and the general explanation is accurate.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - The post accurately reflects the sources' reporting on crypto market sentiment (fear/subdued) and the likelihood of a December US rate hike, with the general explanation being factually correct.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: PASS - All claims match the sources: crypto subdued/low, December US rate hike likely, fear at extreme levels, and the 💡 line is a correct general explanation; place, source name, and 2-source count are accu
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-6a6b236c1b01
-done: 4 post(s) this run
-=== run 2026-11-18T22:16:35Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 5
-78/171 sources returned news, 729 recent items
-170 new trusted stories, posting up to 1 this run
----
-🇺🇸 US STOCKS END MIXED
-
-📌 The Dow fell 566 points after Nvidia results and Fed signals.
-📊 Dow: 50,193 (-1.1%)
-#Fed
-
-📍 US · 📰 The Straits Times World News · ✅ 6 sources
-https://www.straitstimes.com/business/companies-markets/wall-street-ends-mixed-after-nvidia-earnings-fed-minutes
-  written by Gemini
-  Groq GPT-OSS: PASS - All numbers, percentages, and attributions are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source.
-  Groq Qwen: PASS - All factual claims regarding the Dow's point drop, percentage change, closing value, and the cited sources are directly supported by the provided text.
-published to: website, Instagram Story
