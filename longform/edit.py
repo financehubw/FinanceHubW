@@ -679,12 +679,11 @@ def main(name):
     joined, final = work / "joined.mp4", out / f"{name}.mp4"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(joined)],
                    check=True, cwd=work)
-    drone = ("aevalsrc='0.5*sin(2*PI*55*t)*(0.6+0.4*sin(2*PI*0.05*t))+0.35*sin(2*PI*82.41*t)*(0.6+0.4*sin(2*PI*0.031*t))"
-             "+0.25*sin(2*PI*110*t)*(0.5+0.5*sin(2*PI*0.023*t))+0.12*sin(2*PI*164.81*t)*(0.5+0.5*sin(2*PI*0.017*t))'"
-             f":s=48000:d={t0 + 1:.0f},lowpass=f=700,aecho=0.8:0.7:900:0.35,volume=0.05,afade=t=in:d=4,"
-             f"afade=t=out:st={max(0, t0 - 6):.1f}:d=6")
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(joined), "-f", "lavfi", "-i", drone, "-filter_complex",
-                    "[1:a]aformat=channel_layouts=stereo[m];[0:a][m]amix=inputs=2:duration=first:normalize=0[a]",
+    music = soundtrack(work, chapters, t0)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(joined), "-i", str(music), "-filter_complex",
+                    "[0:a]asplit=2[v][sc];[1:a]aformat=channel_layouts=stereo,volume=0.32[m];"
+                    "[m][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[md];"
+                    "[v][md]amix=inputs=2:duration=first:normalize=0[a]",
                     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
                     "-movflags", "+faststart", str(final)], check=True)
     (out / f"{name}.srt").write_text("".join(f"{k + 1}\n{R.srt_time(a)} --> {R.srt_time(b)}\n{t}\n\n"
@@ -696,11 +695,65 @@ def main(name):
             + "\n".join(f"{stamp(t)} {c}" for t, c in chapters) + "\n\nSources\n" + "\n".join(mod.SOURCES)
             + "\n\nFootage: Pexels (free licence) and public-domain films from the Internet Archive.\n"
             + ("Photos: " + "; ".join(dict.fromkeys(CREDITS)) + "\n" if CREDITS else "")
+            + ("Music: " + ", ".join(f'"{m}"' for m in dict.fromkeys(MUSIC_CREDITS)) + " by Kevin MacLeod (incompetech.com), "
+               "licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)\n"
+               if MUSIC_CREDITS else "")
             + "This video is for education and information only, not financial advice. If anything here is wrong, "
               "tell us in the comments and we will correct it.\n\n#CentralBankOfIndia #Banking #IndianEconomy #RBI")
     (out / f"{name}_description.txt").write_text(desc, encoding="utf-8")
     thumb(work, out / f"{name}_thumb.jpg")
     print("done", final, f"{t0 / 60:.1f} min")
+
+
+# Cinematic tracks by Kevin MacLeod (incompetech.com), CC BY 4.0: free to use with the credit line in the description.
+TRACKS = ["Lightless Dawn", "Investigations", "Hidden Agenda", "Long Note Four", "Dark Times", "Darkest Child",
+          "Disquiet", "Echoes of Time v2", "Ossuary 6 - Air", "Mesmerize"]
+MUSIC_CREDITS: list = []
+
+
+def soundtrack(work, chapters, total):
+    """One track per chapter (looped to fit, crossfaded); a synthesised drone if the downloads fail."""
+    got = []
+    for name in TRACKS:
+        f = work / f"music_{re.sub('[^a-z0-9]+', '_', name.lower())}.mp3"
+        if not f.exists():
+            try:
+                url = "https://incompetech.com/music/royalty-free/mp3-royaltyfree/" + urllib.parse.quote(name) + ".mp3"
+                data = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=120).read()
+                if len(data) > 100_000:
+                    f.write_bytes(data)
+            except Exception as e:
+                print("  music failed:", name, e)
+        if f.exists():
+            got.append((name, f))
+    out = work / "music.m4a"
+    if not got:
+        drone = ("aevalsrc='0.5*sin(2*PI*55*t)*(0.6+0.4*sin(2*PI*0.05*t))+0.35*sin(2*PI*82.41*t)*(0.6+0.4*sin(2*PI*0.031*t))'"
+                 f":s=48000:d={total + 1:.0f},lowpass=f=700,volume=0.15")
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", drone, str(out)], check=True)
+        return out
+    print(f"music: {len(got)} tracks", flush=True)
+    bounds = [c[0] for c in chapters] + [total]
+    if bounds[0] > 0:
+        bounds = [0.0] + bounds
+    parts = []
+    for k in range(len(bounds) - 1):
+        name, f = got[k % len(got)]
+        MUSIC_CREDITS.append(name)
+        seg = work / f"music_seg{k:02}.wav"
+        d = bounds[k + 1] - bounds[k] + 2
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-stream_loop", "-1", "-i", str(f), "-t", f"{d:.2f}", "-af",
+                        f"afade=t=in:d=2,afade=t=out:st={max(0, d - 2.5):.2f}:d=2.5,aresample=48000",
+                        "-ac", "2", str(seg)], check=True)
+        parts.append((bounds[k], seg))
+    inputs, filt = [], []
+    for k, (st, seg) in enumerate(parts):
+        inputs += ["-i", str(seg)]
+        filt.append(f"[{k}:a]adelay={int(st * 1000)}|{int(st * 1000)}[p{k}]")
+    filt.append("".join(f"[p{k}]" for k in range(len(parts))) + f"amix=inputs={len(parts)}:normalize=0,atrim=0:{total:.2f}[o]")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", ";".join(filt), "-map", "[o]",
+                    "-c:a", "aac", "-b:a", "192k", str(out)], check=True)
+    return out
 
 
 def thumb(work, path):
