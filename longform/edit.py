@@ -171,8 +171,44 @@ def archive(query: str, dest: Path) -> Path | None:
     return None
 
 
-def get_footage(i: int, query: str, work: Path) -> str | None:
+CREDITS: list = []
+
+
+def commons_photo(query: str, dest: Path) -> Path | None:
+    """A free-licence photo from Wikimedia Commons, turned into a 12 s slow-zoom clip; credit is recorded."""
+    try:
+        api = "https://commons.wikimedia.org/w/api.php?"
+        hdr = {"User-Agent": "FinanceHubW/1.0 (financehubw@gmail.com)"}
+        r = json.loads(urllib.request.urlopen(urllib.request.Request(api + urllib.parse.urlencode(
+            {"action": "query", "generator": "search", "gsrsearch": f"{query} filetype:bitmap", "gsrnamespace": 6,
+             "gsrlimit": 8, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 2400,
+             "format": "json"}), headers=hdr), timeout=60).read())
+        pages = sorted(r.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+        for pg in pages:
+            ii = pg["imageinfo"][0]; em = ii.get("extmetadata", {})
+            lic = re.sub("<[^>]+>", "", em.get("LicenseShortName", {}).get("value", ""))
+            if not re.search(r"public domain|PD|CC0|CC BY", lic, re.I) or ii.get("width", 0) < 700:
+                continue
+            img = dest.with_suffix(".jpg")
+            img.write_bytes(urllib.request.urlopen(urllib.request.Request(ii.get("thumburl") or ii["url"], headers=hdr),
+                                                   timeout=120).read())
+            artist = re.sub("<[^>]+>", "", em.get("Artist", {}).get("value", "unknown"))[:80].strip()
+            CREDITS.append(f"{pg['title'].removeprefix('File:')} by {artist} ({lic}), Wikimedia Commons")
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", str(img), "-t", "12", "-vf",
+                            f"scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2:color=0x101012,"
+                            "format=yuv420p", "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", str(dest)], check=True)
+            return dest
+    except Exception as e:
+        print("  commons failed:", query, e)
+    return None
+
+
+def get_footage(i: int, query: str, work: Path, photo: str | None = None) -> str | None:
     dest = work / f"{i:03}_clip.mp4"
+    if photo and not dest.exists():
+        got = commons_photo(photo, dest)
+        if got:
+            return str(got)
     if dest.exists() and dest.stat().st_size > 50_000:
         return str(dest)
     if query.startswith("archive:"):
@@ -599,7 +635,8 @@ def main(name):
     out = HERE / "out"; work = out / f"{name}_work"; work.mkdir(parents=True, exist_ok=True)
     print("pexels key present:", bool(os.environ.get("PEXELS_API_KEY")), flush=True)
     pool = ThreadPoolExecutor(4)
-    futs = [pool.submit(get_footage, i, mod.BROLL[i], work) for i in range(len(mod.SCENES))]
+    photos = getattr(mod, "PHOTOS", {})
+    futs = [pool.submit(get_footage, i, mod.BROLL[i], work, photos.get(i)) for i in range(len(mod.SCENES))]
     jobs, chapter, chapters, t0, cues = [], "", [], 0.0, []
     for i, (vis, say) in enumerate(mod.SCENES):
         kind, *args = vis.split("|")
@@ -619,7 +656,8 @@ def main(name):
         dur = R.dur(mp3) + (0.9 if kind == "title" else 0.45)
         jobs.append({"i": i, "kind": kind, "args": args, "chapter": "" if kind == "title" else chapter, "dur": dur,
                      "mp3": str(mp3), "out": str(work / f"{i:03}.mp4"), "doc": mod.DOCS.get(i),
-                     "map": mod.MAPS.get(i), "places": mod.PLACES, "archive": mod.BROLL[i].startswith("archive:")})
+                     "map": mod.MAPS.get(i), "places": mod.PLACES,
+                     "archive": mod.BROLL[i].startswith("archive:") or i in getattr(mod, "PHOTOS", {})})
         group = []
         for w in words:
             group.append(w)
@@ -657,7 +695,8 @@ def main(name):
             "sourced below; allegations are labelled as allegations.\n\nChapters\n"
             + "\n".join(f"{stamp(t)} {c}" for t, c in chapters) + "\n\nSources\n" + "\n".join(mod.SOURCES)
             + "\n\nFootage: Pexels (free licence) and public-domain films from the Internet Archive.\n"
-              "This video is for education and information only, not financial advice. If anything here is wrong, "
+            + ("Photos: " + "; ".join(dict.fromkeys(CREDITS)) + "\n" if CREDITS else "")
+            + "This video is for education and information only, not financial advice. If anything here is wrong, "
               "tell us in the comments and we will correct it.\n\n#CentralBankOfIndia #Banking #IndianEconomy #RBI")
     (out / f"{name}_description.txt").write_text(desc, encoding="utf-8")
     thumb(work, out / f"{name}_thumb.jpg")
