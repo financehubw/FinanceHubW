@@ -1,0 +1,33 @@
+name: Long-form documentary
+
+# Renders longform/<name>/script.py to a 1080p video with voice, subtitles, chapters and a thumbnail,
+# then attaches everything to the `longform` release for review before anything is uploaded.
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: "Script folder under longform/ (e.g. cboi)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
+      - run: pip install -q pillow matplotlib "edge-tts>=6.1"
+      - run: python longform/render.py "${{ inputs.name }}"
+      - name: Attach to the longform release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view longform >/dev/null 2>&1 || gh release create longform --title "Long-form videos" --notes "Rendered documentaries, for review before upload." --latest=false
+          n="${{ inputs.name }}"
+          gh release upload longform longform/out/$n.mp4 longform/out/$n.srt longform/out/${n}_thumb.jpg longform/out/${n}_description.txt --clobber
