@@ -400,3 +400,34 @@ ART = [
     "a quiet library desk with newspapers, RBI documents and a lamp, end credits mood",
 ]
 assert len(ART) == len(SCENES), (len(ART), len(SCENES))
+
+# ------------------------------------------------------------------ the edit (real footage + motion graphics)
+# B-roll per scene: a Pexels search (modern footage) or "archive:<search>" for public-domain archive film.
+BROLL = [
+    "rupee notes counting", "office files archive", "bank closed shutter night", "mumbai skyline",
+    "documents desk reading", "mumbai street night", "archive:bombay india 1930s", "archive:british india 1920s",
+    "archive:india street 1920s", "old books library", "archive:british india colonial", "spinning wheel cotton",
+    "archive:bombay 1930s", "old coins", "archive:india 1930s market", "old ship sea", "candle dark",
+    "archive:india 1960s", "yangon street", "archive:india 1969", "indian village farmers", "government office files",
+    "credit card payment", "london night traffic", "stock trading screens", "london street fog", "empty office papers",
+    "prison bars", "courtroom", "money falling", "construction site abandoned", "money vault",
+    "flashlight dark warehouse", "stock market graph", "storm lightning city", "accounting calculator",
+    "scales justice", "red alarm light", "police tape", "padlock chain door", "coins pouring", "rain window city", "sunrise city",
+    "empty bank vault", "mumbai traffic", "corporate buildings night", "diamonds", "telecom tower",
+    "court building", "chennai street", "judge gavel", "signing documents", "steel factory", "empty boardroom",
+    "supreme court india", "textile factory", "unfinished building mumbai", "files cabinet office",
+    "investigation board", "reserve bank india", "house keys contract", "phone scam message", "smartphone sms",
+    "government documents", "id documents office", "rupee notes", "for sale sign", "parliament india",
+    "stock market screen", "closed shops street", "protest crowd india", "train station india", "mumbai sunrise",
+    "growth chart", "stock ticker", "magnifying glass", "balance scale", "gears machine", "newspaper reading",
+]
+assert len(BROLL) == len(SCENES), len(BROLL)
+
+# Scenes shown as real-looking paper documents (with an optional stamp slammed on), and as animated maps.
+DOCS = {28: "ACQUITTED", 35: "", 36: "", 38: "RESTRICTED", 42: "LIFTED", 47: "FRAUD", 49: "", 50: "CONVICTED",
+        51: "", 53: "", 54: "DISCHARGED", 55: "", 56: "", 57: "NO EVIDENCE", 60: "PENALTY", 61: "PENALTY",
+        62: "PENALTY", 63: "PENALTY", 64: "PENALTY", 69: "", 26: "LIQUIDATED", 27: ""}
+PLACES = {"Bombay": (72.88, 19.08), "London": (-0.13, 51.51), "Rangoon": (96.16, 16.84),
+          "Dar es Salaam": (39.28, -6.80), "Delhi": (77.21, 28.61), "Lagos": (3.38, 6.52), "Khartoum": (32.56, 15.50)}
+MAPS = {15: ("Bombay", ["London", "Rangoon"]), 18: ("Bombay", ["Rangoon"]), 24: ("London", ["Lagos", "Khartoum"]),
+        25: ("London", ["Bombay"]), 52: ("Bombay", ["Dar es Salaam"])}

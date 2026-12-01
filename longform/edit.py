@@ -1,0 +1,687 @@
+"""Documentary editor: real footage under hand-built motion graphics, like a human-cut faceless channel.
+
+    python longform/edit.py cboi
+
+Footage: Pexels videos (free licence, needs the PEXELS_API_KEY secret) for modern B-roll, and public-domain films
+from archive.org for history. Graphics, all drawn here: kinetic headlines, paper documents with highlighter sweeps
+and rubber stamps, animated maps with routes drawing in, number counters, growing bar charts and timelines.
+Look: newsroom black, off-white paper and deep red, Oswald / Inter / Courier Prime type.
+"""
+from __future__ import annotations
+
+import asyncio
+import importlib.util
+import json
+import math
+import os
+import random
+import re
+import subprocess
+import sys
+import urllib.parse
+import urllib.request
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+sys.path.insert(0, str(HERE))
+import render as R  # noqa: E402  (voice, subtitles helpers)
+
+W, H, FPS = 1920, 1080, 25
+INK, PAPER, RED, GREY, WHITE = (14, 14, 16), (236, 231, 219), (196, 28, 36), (125, 125, 130), (250, 250, 248)
+FD = HERE / "fonts"
+_F: dict = {}
+SYM = set("₹→≈")
+
+
+def font(kind: str, size: int):
+    key = (kind, size)
+    if key not in _F:
+        if kind in ("head", "head_m"):
+            f = ImageFont.truetype(str(FD / "Oswald[wght].ttf"), size)
+            f.set_variation_by_name("Bold" if kind == "head" else "Medium")
+        elif kind in ("body", "body_b"):
+            f = ImageFont.truetype(str(FD / "Inter[opsz,wght].ttf"), size)
+            f.set_variation_by_name("SemiBold" if kind == "body_b" else "Regular")
+        elif kind == "type":
+            f = ImageFont.truetype(str(FD / "CourierPrime-Regular.ttf"), size)
+        elif kind == "type_b":
+            f = ImageFont.truetype(str(FD / "CourierPrime-Bold.ttf"), size)
+        else:
+            f = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", size)
+        _F[key] = f
+    return _F[key]
+
+
+def runs(s):
+    cur, sym = "", None
+    for ch in s:
+        k = ch in SYM
+        if sym is not None and k != sym:
+            yield cur, sym; cur = ""
+        cur += ch; sym = k
+    if cur:
+        yield cur, bool(sym)
+
+
+def tw(d, s, f):
+    fb = font("sym", f.size)
+    return sum(d.textlength(r, font=fb if k else f) for r, k in runs(s))
+
+
+def put(d, xy, s, f, fill, center=False):
+    x, y = xy
+    if center:
+        x -= tw(d, s, f) / 2
+    fb = font("sym", int(f.size * 0.86))
+    for r, k in runs(s):
+        ff = fb if k else f
+        yy = y + (f.getbbox("0")[3] - ff.getbbox("₹")[3]) if k else y
+        d.text((x, yy), r, font=ff, fill=fill)
+        x += d.textlength(r, font=ff)
+
+
+def wrap(d, s, f, width):
+    out, cur = [], ""
+    for w in s.split():
+        t = (cur + " " + w).strip()
+        if tw(d, t, f) <= width or not cur:
+            cur = t
+        else:
+            out.append(cur); cur = w
+    return out + ([cur] if cur else [])
+
+
+def ease(t):
+    t = min(1.0, max(0.0, t)); return 1 - (1 - t) ** 3
+
+
+def ease_back(t):
+    t = min(1.0, max(0.0, t)); c = 1.7
+    return 1 + (c + 1) * (t - 1) ** 3 + c * (t - 1) ** 2
+
+
+def rgba(w=W, h=H):
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); return im, ImageDraw.Draw(im)
+
+
+def arr(im):
+    return np.asarray(im).astype(np.float32) / 255
+
+
+def comp(frame, ov, a=1.0, dx=0, dy=0):
+    """Alpha-composite an RGBA float layer onto the frame, shifted by (dx, dy)."""
+    if a <= 0:
+        return frame
+    if dx or dy:
+        ov = np.roll(ov, (int(dy), int(dx)), axis=(0, 1))
+        if dy > 0: ov[:int(dy)] = 0
+        if dy < 0: ov[int(dy):] = 0
+        if dx > 0: ov[:, :int(dx)] = 0
+        if dx < 0: ov[:, int(dx):] = 0
+    al = ov[..., 3:] * a
+    return frame * (1 - al) + ov[..., :3] * 255 * al
+
+
+# ------------------------------------------------------------------ footage
+def pexels(query: str, dest: Path) -> Path | None:
+    key = os.environ.get("PEXELS_API_KEY")
+    if not key:
+        return None
+    try:
+        req = urllib.request.Request("https://api.pexels.com/videos/search?" + urllib.parse.urlencode(
+            {"query": query, "orientation": "landscape", "size": "medium", "per_page": 8}), headers={"Authorization": key})
+        vids = json.loads(urllib.request.urlopen(req, timeout=60).read())["videos"]
+        random.Random(query).shuffle(vids)
+        for v in vids:
+            files = [f for f in v["video_files"] if (f.get("width") or 0) >= 1280 and f.get("file_type") == "video/mp4"]
+            if not files or v.get("duration", 0) < 5:
+                continue
+            f = min(files, key=lambda f: abs(f["width"] - 1920))
+            dest.write_bytes(urllib.request.urlopen(f["link"], timeout=180).read())
+            return dest
+    except Exception as e:
+        print("  pexels failed:", query, e)
+    return None
+
+
+def archive(query: str, dest: Path) -> Path | None:
+    """A public-domain film from archive.org (licence checked), first 400 MB-or-smaller mp4."""
+    try:
+        q = f"({query}) AND mediatype:movies AND licenseurl:(*publicdomain*)"
+        u = "https://archive.org/advancedsearch.php?" + urllib.parse.urlencode(
+            {"q": q, "fl[]": "identifier", "rows": 10, "output": "json", "sort[]": "downloads desc"})
+        docs = json.loads(urllib.request.urlopen(u, timeout=60).read())["response"]["docs"]
+        for d in docs:
+            meta = json.loads(urllib.request.urlopen(f"https://archive.org/metadata/{d['identifier']}", timeout=60).read())
+            files = [f for f in meta.get("files", []) if f["name"].lower().endswith(".mp4") and int(f.get("size", 0) or 0) < 4e8]
+            if not files:
+                continue
+            f = min(files, key=lambda f: int(f.get("size", 0) or 0))
+            url = f"https://archive.org/download/{d['identifier']}/{urllib.parse.quote(f['name'])}"
+            dest.write_bytes(urllib.request.urlopen(url, timeout=300).read())
+            print("  archive film:", d["identifier"])
+            return dest
+    except Exception as e:
+        print("  archive failed:", query, e)
+    return None
+
+
+def get_footage(i: int, query: str, work: Path) -> str | None:
+    dest = work / f"{i:03}_clip.mp4"
+    if dest.exists() and dest.stat().st_size > 50_000:
+        return str(dest)
+    if query.startswith("archive:"):
+        got = archive(query[8:], dest) or pexels(query[8:].replace("1930s", "").replace("1920s", ""), dest)
+    else:
+        got = pexels(query, dest)
+    return str(got) if got else None
+
+
+def probe_len(p):
+    try:
+        return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p],
+                                    capture_output=True, text=True).stdout.strip())
+    except ValueError:
+        return 0.0
+
+
+def footage_frames(clip: str | None, dur: float, seed: int, archive_look: bool):
+    """Yield graded 1920x1080 float frames of the clip (looped), or of a moving paper/ink texture if none."""
+    n = int(dur * FPS) + 1
+    if clip:
+        L = probe_len(clip)
+        start = random.Random(seed).uniform(0, max(0.0, L - dur - 1)) if L > dur + 2 else 0
+        grade = "eq=saturation=0.0:contrast=1.15" if archive_look else "eq=saturation=0.72:contrast=1.08:brightness=-0.02"
+        vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},{grade},"
+              f"zoompan=z='1.0+0.05*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS}")
+        p = subprocess.Popen(["ffmpeg", "-v", "error", "-stream_loop", "-1", "-ss", f"{start:.2f}", "-i", clip, "-t",
+                              f"{dur + 0.2:.2f}", "-vf", vf, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                             stdout=subprocess.PIPE)
+        sz, k = W * H * 3, 0
+        last = None
+        while k < n:
+            b = p.stdout.read(sz)
+            if len(b) < sz:
+                break
+            last = np.frombuffer(b, np.uint8).reshape(H, W, 3).astype(np.float32)
+            yield last; k += 1
+        p.stdout.close(); p.wait()
+        while k < n:
+            yield last if last is not None else np.full((H, W, 3), 20, np.float32); k += 1
+        return
+    rng = np.random.default_rng(seed)       # no footage: dark ink texture with a drifting light
+    base = rng.normal(0, 1, (H // 8, W // 8)).astype(np.float32)
+    import cv2
+    base = cv2.GaussianBlur(cv2.resize(base, (W, H)), (0, 0), 30)
+    base = (base - base.min()) / (base.max() - base.min() + 1e-6)
+    for k in range(n):
+        t = k / FPS
+        x = np.linspace(0, 1, W)[None, :]; y = np.linspace(0, 1, H)[:, None]
+        light = np.exp(-(((x - 0.3 - 0.2 * math.sin(t / 5)) ** 2) + (y - 0.4) ** 2) * 3)
+        v = 16 + 26 * base * 0.6 + 34 * light
+        yield np.repeat(v[..., None], 3, axis=2).astype(np.float32)
+
+
+# ------------------------------------------------------------------ graphics
+def chrome(chapter):
+    im, d = rgba()
+    if chapter:
+        d.rectangle((90, 70, 98, 104), fill=RED)
+        put(d, (112, 66), chapter.upper(), font("head_m", 32), WHITE)
+    f = font("head", 30)
+    put(d, (W - 90 - tw(d, "FINANCEHUBW", f), 66), "FINANCEHUBW", f, (220, 220, 220))
+    return arr(im)
+
+
+def headline_layers(head, lines):
+    """Kinetic lower third: red tab + white headline bar, then points sliding in."""
+    layers = []
+    im, d = rgba()
+    hf = font("head", 92)
+    hl = wrap(d, head.upper(), hf, 1500)[:2]
+    lf = font("body_b", 44)
+    wrapped = [wrap(d, l, lf, 1400) for l in lines]
+    total = len(hl) * 150 + 40 + sum(len(w) * 58 + 22 for w in wrapped)
+    y = H - 110 - total
+    top0 = y
+    for l in hl:
+        wdt = tw(d, l, hf)
+        bb = d.textbbox((0, 0), l, font=hf)
+        d.rectangle((90, y, 90 + wdt + 60, y + bb[3] + 22), fill=PAPER)
+        put(d, (120, y + 6), l, hf, INK)
+        y += bb[3] + 30
+    d.rectangle((90, top0, 104, y - 8), fill=RED)
+    layers.append(("wipe", arr(im), 90, 90 + 1700))
+    y += 30
+    for w in wrapped:
+        im, d = rgba()
+        d.rectangle((96, y + 18, 112, y + 34), fill=RED)
+        for l in w:
+            put(d, (136, y), l, lf, WHITE); y += 58
+        y += 22
+        layers.append(("slide", arr(im), 0, 0))
+    return layers
+
+
+def paper_doc(head, lines, stamp, seed):
+    """A paper document (A4-ish card) with typewriter text; returns (doc RGBA, highlight boxes, stamp RGBA)."""
+    rng = random.Random(seed)
+    dw, dh = 1100, 860
+    im = Image.new("RGBA", (dw, dh), PAPER + (255,))
+    noise = (np.random.default_rng(seed).normal(0, 6, (dh, dw, 1))).clip(-18, 18)
+    a = np.asarray(im).astype(np.float32); a[..., :3] += noise; im = Image.fromarray(a.clip(0, 255).astype(np.uint8))
+    d = ImageDraw.Draw(im)
+    d.rectangle((0, 0, dw - 1, dh - 1), outline=(200, 194, 180), width=3)
+    put(d, (70, 60), "CASE FILE  ·  CENTRAL BANK OF INDIA", font("type_b", 26), (90, 86, 78))
+    d.line((70, 104, dw - 70, 104), fill=(170, 165, 150), width=2)
+    hf = font("type_b", 52)
+    y = 140
+    for l in wrap(d, head.upper(), hf, dw - 140)[:2]:
+        put(d, (70, y), l, hf, INK); y += 62
+    y += 30
+    bf = font("type", 38)
+    boxes = []
+    for k, line in enumerate(lines):
+        for l in wrap(d, line, bf, dw - 140):
+            boxes.append((70, y - 4, 70 + tw(d, l, bf), y + 46, k))
+            put(d, (70, y), l, bf, (30, 30, 32)); y += 54
+        y += 18
+    st = None
+    if stamp:
+        sf = font("head", 120)
+        s_im, sd = rgba(int(tw(ImageDraw.Draw(im), stamp, sf) + 120), 230)
+        sd.rectangle((10, 10, s_im.width - 10, 220), outline=RED + (235,), width=12)
+        put(sd, (60, 30), stamp, sf, RED + (235,))
+        st = s_im.rotate(rng.uniform(-14, -6), expand=True, resample=Image.BICUBIC)
+    shadow = Image.new("RGBA", (dw + 80, dh + 80), (0, 0, 0, 0))
+    ImageDraw.Draw(shadow).rectangle((40, 50, dw + 40, dh + 50), fill=(0, 0, 0, 150))
+    shadow = shadow.filter(ImageFilter.GaussianBlur(22))
+    shadow.alpha_composite(im, (40, 40))
+    return shadow, [(x0 + 40, y0 + 40, x1 + 40, y1 + 40, k) for x0, y0, x1, y1, k in boxes], st
+
+
+_GEO = [None]
+
+
+def world():
+    if _GEO[0] is None:
+        _GEO[0] = json.loads((HERE / "ne_countries.geojson").read_text())["features"]
+    return _GEO[0]
+
+
+def map_frame(origin, dests, places, t, dur):
+    """Animated map: camera framed on the route, routes draw from the origin, pins pop."""
+    pts = [places[origin]] + [places[x] for x in dests]
+    lons = [p[0] for p in pts]; lats = [p[1] for p in pts]
+    cx, cy = (min(lons) + max(lons)) / 2, (min(lats) + max(lats)) / 2
+    span = max(max(lons) - min(lons), (max(lats) - min(lats)) * 1.8, 30) * 1.5
+    span *= 1.12 - 0.12 * ease(t / max(dur, 1))          # slow push in
+    sc = W / span
+
+    def P(lon, lat):
+        return (W / 2 + (lon - cx) * sc, H / 2 - (lat - cy) * sc)
+    im = Image.new("RGB", (W, H), (18, 20, 24))
+    d = ImageDraw.Draw(im)
+    for x in range(-180, 181, 10):
+        d.line([P(x, -80), P(x, 85)], fill=(28, 30, 35), width=1)
+    for y in range(-80, 86, 10):
+        d.line([P(-180, y), P(180, y)], fill=(28, 30, 35), width=1)
+    hot = {"India", "United Kingdom", "Myanmar", "Tanzania", "Nigeria", "Sudan"}
+    for ft in world():
+        g = ft["geometry"]; name = ft["properties"].get("NAME", "")
+        polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
+        for poly in polys:
+            ring = [P(x, y) for x, y in poly[0]]
+            if len(ring) > 2:
+                d.polygon(ring, fill=(70, 72, 78) if name in hot else (44, 46, 52), outline=(90, 92, 98))
+    ox, oy = P(*places[origin])
+    for k, name in enumerate(dests):
+        e = ease((t - 0.6 - k * 0.8) / 1.6)
+        if e <= 0:
+            continue
+        tx, ty = P(*places[name])
+        mx, my = (ox + tx) / 2, min(oy, ty) - abs(tx - ox) * 0.22
+        steps = max(2, int(80 * e))
+        curve = [((1 - s) ** 2 * ox + 2 * (1 - s) * s * mx + s * s * tx, (1 - s) ** 2 * oy + 2 * (1 - s) * s * my + s * s * ty)
+                 for s in [j / 80 for j in range(steps + 1)]]
+        d.line(curve, fill=RED, width=6, joint="curve")
+        if e >= 1:
+            r = 12 * ease_back((t - 0.6 - k * 0.8 - 1.6) / 0.4)
+            d.ellipse((tx - r, ty - r, tx + r, ty + r), fill=WHITE, outline=RED, width=4)
+            put(d, (tx + 22, ty - 26), name.upper(), font("head", 44), WHITE)
+    r = 16 * ease_back(t / 0.5)
+    d.ellipse((ox - r, oy - r, ox + r, oy + r), fill=RED, outline=WHITE, width=4)
+    put(d, (ox + 26, oy - 30), origin.upper(), font("head", 52), WHITE)
+    return np.asarray(im).astype(np.float32)
+
+
+NUM = re.compile(r"^(\D*?)(\d[\d,]*(?:\.\d+)?)(\D*)$")
+
+
+def stat_img(shown, label, note, big_ref):
+    im, d = rgba()
+    f = font("head", 250)
+    while tw(d, big_ref, f) > 1700 and f.size > 100:
+        f = font("head", f.size - 10)
+    put(d, (W / 2, 230), shown, f, WHITE, True)
+    y = 230 + d.textbbox((0, 0), big_ref, font=f)[3] + 50
+    d.rectangle((W / 2 - 70, y - 26, W / 2 + 70, y - 18), fill=RED)
+    y += 10
+    lf = font("body_b", 56)
+    for l in wrap(d, label, lf, 1500)[:2]:
+        put(d, (W / 2, y), l, lf, WHITE, True); y += 70
+    if note:
+        put(d, (W / 2, y + 26), note.upper(), font("head_m", 34), (190, 190, 190), True)
+    return arr(im)
+
+
+def chart_img(title, labels, values, note, p):
+    im, d = rgba()
+    put(d, (110, 150), title.upper(), font("head", 70), WHITE)
+    labels = labels.split(","); vals = [float(v) for v in values.split(",")]
+    x0, x1, top, bot = 150, W - 150, 300, 900
+    lo, hi = min(0, min(vals)), max(0, max(vals))
+    sc = (bot - top) / (hi - lo)
+    zero = top + hi * sc
+    d.line((x0, zero, x1, zero), fill=(200, 200, 200), width=3)
+    bw = (x1 - x0) / len(vals)
+    for k, (lab, v) in enumerate(zip(labels, vals)):
+        e = ease((p - k * 0.06) / 0.5)
+        if e <= 0:
+            continue
+        bx = x0 + k * bw + bw * 0.18
+        h = v * sc * e
+        d.rectangle((bx, min(zero, zero - h), bx + bw * 0.64, max(zero, zero - h)), fill=RED if v < 0 else PAPER)
+        lf = font("head_m", 30)
+        put(d, (bx + bw * 0.32, zero + 14 if v >= 0 else zero - 50), lab, lf, (200, 200, 200), True)
+        if e > 0.95:
+            vf = font("head", 34)
+            put(d, (bx + bw * 0.32, zero - h - 46 if v >= 0 else zero - h + 10), f"{v:,.0f}", vf, WHITE, True)
+    if note:
+        put(d, (110, 980), note, font("body", 28), (170, 170, 170))
+    return arr(im)
+
+
+def timeline_layers(items):
+    pairs = list(zip(items[::2], items[1::2]))
+    out = []
+    n = len(pairs)
+    for k, (yr, ev) in enumerate(pairs):
+        im, d = rgba()
+        x = 160 + k * (1600 / max(1, n - 1) if n > 1 else 0)
+        d.ellipse((x - 14, 520 - 14, x + 14, 520 + 14), fill=RED, outline=WHITE, width=4)
+        put(d, (x, 420), yr, font("head", 64), WHITE, True)
+        ef = font("body_b", 30)
+        yy = 570
+        for l in wrap(d, ev, ef, 1500 / max(1, n) + 40)[:4]:
+            put(d, (x, yy), l, ef, (225, 225, 225), True); yy += 40
+        out.append(arr(im))
+    return out
+
+
+def chapter_layers(num, title):
+    im, d = rgba()
+    put(d, (W / 2, 330), num.upper(), font("head_m", 60), RED, True)
+    im2, d2 = rgba()
+    f = font("head", 170)
+    ls = wrap(d2, title.upper(), f, 1700)
+    y = 430
+    for l in ls[:2]:
+        put(d2, (W / 2, y), l, f, WHITE, True); y += 190
+    return arr(im), arr(im2)
+
+
+# ------------------------------------------------------------------ one scene
+def render_scene(job):
+    import cv2
+    i, kind, args, dur, out = job["i"], job["kind"], job["args"], job["dur"], job["out"]
+    rng = np.random.default_rng(i)
+    grain = [cv2.resize(rng.normal(0, 6, (H // 2, W // 2)).astype(np.float32), (W, H))[..., None] for _ in range(5)]
+    x = np.linspace(-1, 1, W)[None, :]; y = np.linspace(-1, 1, H)[:, None]
+    vign = (1 - np.clip((x ** 2 + y ** 2) * 0.28, 0, 0.5)).astype(np.float32)[..., None]
+    ch = chrome(job["chapter"])
+    is_map = job.get("map")
+    doc = job.get("doc")
+    if kind == "card" and doc is None:
+        mode = "lower"
+        dim = np.clip(0.55 + 0.45 * (1 - np.clip((y + 0.2) / 1.0, 0, 1)), 0, 1)[..., None] * vign
+        dim = (0.85 * dim).astype(np.float32)
+        layers = headline_layers(args[0], args[1:])
+    else:
+        mode = kind
+        dim = (0.42 * vign).astype(np.float32)
+        layers = []
+    if doc is not None:
+        dimg, boxes, stamp = paper_doc(args[0], list(args[1:]) if kind == "card" else [args[0]] + list(args[1:]), doc, i)
+        dlayer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ang = random.Random(i).uniform(-3, 3)
+        dimg_r = dimg.rotate(ang, expand=True, resample=Image.BICUBIC)
+        ox, oy = (W - dimg_r.width) // 2, (H - dimg_r.height) // 2 + 20
+        dlayer.alpha_composite(dimg_r, (ox, oy))
+        D = arr(dlayer)
+        hl = []
+        key_line = 1 if len(set(b[4] for b in boxes)) > 1 else 0
+        for (x0, y0, x1, y1, k) in boxes:
+            if k == key_line:
+                hl.append((x0, y0, x1, y1))
+        S = None
+        if stamp is not None:
+            sl = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            sl.alpha_composite(stamp, (W // 2 + 60 - stamp.width // 2, H // 2 + 120 - stamp.height // 2))
+            S = arr(sl)
+        # rotation of highlight boxes is small; draw highlights on the unrotated doc then rotate the same way
+        def doc_with_hl(p):
+            im = dimg.copy(); mk = Image.new("RGBA", im.size, (0, 0, 0, 0)); dd = ImageDraw.Draw(mk)
+            for (x0, y0, x1, y1) in hl:
+                if p > 0:
+                    dd.rectangle((x0 - 6, y0 + 6, x0 - 6 + (x1 - x0 + 12) * p, y1), fill=(255, 214, 0, 95))
+            im.alpha_composite(mk)
+            r = im.rotate(ang, expand=True, resample=Image.BICUBIC)
+            L = Image.new("RGBA", (W, H), (0, 0, 0, 0)); L.alpha_composite(r, (ox, oy)); return arr(L)
+        hl_cache = {}
+    stat_cache, chart_cache = {}, {}
+    if kind == "stat":
+        mb = NUM.match(args[0])
+        if mb and re.search(r"\d", mb.group(3)):
+            mb = None
+    if kind == "timeline":
+        tl = timeline_layers(args)
+    if kind == "title":
+        if args[0].lower().startswith("chapter"):
+            c1, c2 = chapter_layers(args[0], args[1])
+        else:
+            c1, c2 = chapter_layers(args[1] if len(args) > 1 else "", args[0])
+    n = len(layers)
+    starts = [0.2 + k * min(1.3, max(0.6, dur * 0.55 / max(1, n))) for k in range(n)]
+    frames = int(dur * FPS) + 1
+    bg_iter = None if is_map or kind == "chart" else footage_frames(job["clip"], dur, i, job["archive"])
+    if kind == "chart":
+        bg_iter = footage_frames(job["clip"], dur, i, job["archive"])
+        dim = (0.22 * vign).astype(np.float32)
+    proc = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+                             "-r", str(FPS), "-i", "-", "-i", job["mp3"], "-filter_complex",
+                             f"[1:a]apad=pad_dur=3,atrim=0:{dur:.3f},aresample=48000[a]", "-map", "0:v", "-map", "[a]",
+                             "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",
+                             "-c:a", "aac", "-b:a", "160k", out], stdin=subprocess.PIPE)
+    for fno in range(frames):
+        t = fno / FPS
+        if is_map:
+            frame = map_frame(is_map[0], is_map[1], job["places"], t, dur)
+        else:
+            frame = next(bg_iter) * dim
+        if mode == "lower":
+            for k, (style, L, *_r) in enumerate(layers):
+                e = ease((t - starts[k]) / 0.55)
+                if e <= 0:
+                    continue
+                if style == "wipe":       # headline bar wipes in left to right
+                    cut = int(80 + (W - 80) * e)
+                    Lw = L.copy(); Lw[:, cut:] = 0
+                    frame = comp(frame, Lw)
+                else:
+                    frame = comp(frame, L, e, dx=-(1 - e) * 60)
+        if doc is not None:
+            e = ease_back((t - 0.15) / 0.7)
+            hp = round(ease((t - 1.2) / 1.0) * 16) / 16
+            if hp not in hl_cache:
+                hl_cache[hp] = doc_with_hl(hp) if hl else D
+            frame = comp(frame, hl_cache[hp], min(1, e * 1.5), dy=(1 - e) * 500)
+            if S is not None:
+                ts = t - max(1.6, min(2.6, dur * 0.45))
+                if ts > 0:
+                    s = 1 + 1.2 * (1 - ease(ts / 0.18))
+                    if s > 1.01:
+                        Ss = cv2.resize(S, None, fx=s, fy=s)
+                        hh, ww = Ss.shape[:2]
+                        y0, x0 = (hh - H) // 2, (ww - W) // 2
+                        Ss = Ss[y0:y0 + H, x0:x0 + W]
+                        frame = comp(frame, Ss, min(1, ts / 0.1))
+                    else:
+                        frame = comp(frame, S)
+                    if ts < 0.12:
+                        frame = frame * (1 + 0.25 * (1 - ts / 0.12))   # impact flash
+        if kind == "stat":
+            if mb:
+                pre, num, suf = mb.groups(); val = float(num.replace(",", ""))
+                dec = len(num.split(".")[1]) if "." in num else 0
+                cur = val * ease(t / 1.6)
+                shown = (f"{pre}{cur:,.{dec}f}{suf}" if "," in num else f"{pre}{cur:.{dec}f}{suf}")
+            else:
+                shown = args[0]
+            key = shown
+            if key not in stat_cache:
+                stat_cache[key] = stat_img(shown, args[1] if len(args) > 1 else "", args[2] if len(args) > 2 else "", args[0])
+            frame = comp(frame, stat_cache[key], ease(t / 0.3), dy=(1 - ease(t / 0.5)) * 30)
+        if kind == "chart":
+            q = round(ease(t / 2.6) * 30) / 30
+            if q not in chart_cache:
+                chart_cache[q] = chart_img(args[0], args[1], args[2], args[4] if len(args) > 4 else "", q * 1.8)
+            frame = comp(frame, chart_cache[q])
+        if kind == "timeline":
+            e = ease(t / 1.2)
+            line = np.zeros((H, W, 4), np.float32)
+            line[518:523, 160:int(160 + 1600 * e)] = [1, 1, 1, 0.8]
+            frame = comp(frame, line)
+            for k, L in enumerate(tl):
+                ek = ease((t - 0.4 - k * min(1.6, dur * 0.6 / len(tl))) / 0.5)
+                frame = comp(frame, L, ek, dy=(1 - ek) * 30)
+        if kind == "quote":
+            pass
+        if kind == "title":
+            e1 = ease((t - 0.1) / 0.5); e2 = ease((t - 0.35) / 0.6)
+            frame = comp(frame, c1, e1)
+            sc_ = 1.08 - 0.08 * e2
+            C2 = c2 if sc_ <= 1.001 else cv2.resize(c2, None, fx=sc_, fy=sc_)[
+                int((H * sc_ - H) / 2):int((H * sc_ - H) / 2) + H, int((W * sc_ - W) / 2):int((W * sc_ - W) / 2) + W]
+            frame = comp(frame, C2, e2)
+            bar = np.zeros((H, W, 4), np.float32)
+            bw_ = int(240 * ease((t - 0.5) / 0.6))
+            bar[418:426, W // 2 - bw_ // 2:W // 2 + bw_ // 2] = [RED[0] / 255, RED[1] / 255, RED[2] / 255, 1]
+            frame = comp(frame, bar)
+        frame = comp(frame, ch)
+        frame = frame + grain[fno % 5]
+        if t < 0.12:
+            frame = frame * (t / 0.12)
+        proc.stdin.write(np.clip(frame, 0, 255).astype(np.uint8).tobytes())
+    proc.stdin.close(); proc.wait()
+    return out
+
+
+# ------------------------------------------------------------------ whole film
+def main(name):
+    spec = importlib.util.spec_from_file_location("script", HERE / name / "script.py")
+    mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    out = HERE / "out"; work = out / f"{name}_work"; work.mkdir(parents=True, exist_ok=True)
+    print("pexels key present:", bool(os.environ.get("PEXELS_API_KEY")), flush=True)
+    pool = ThreadPoolExecutor(4)
+    futs = [pool.submit(get_footage, i, mod.BROLL[i], work) for i in range(len(mod.SCENES))]
+    jobs, chapter, chapters, t0, cues = [], "", [], 0.0, []
+    for i, (vis, say) in enumerate(mod.SCENES):
+        kind, *args = vis.split("|")
+        if kind == "title" and args[0].lower().startswith("chapter"):
+            chapter = f"{args[0]} · {args[1]}"; chapters.append((t0, args[1]))
+        elif kind == "title" and not chapters:
+            chapters.append((0.0, "Intro"))
+        mp3, js = work / f"{i:03}.mp3", work / f"{i:03}.json"
+        if not (mp3.exists() and js.exists()):
+            try:
+                words = R.speak_kokoro(say, mp3)
+            except Exception as e:
+                print("kokoro failed, edge-tts:", e)
+                words = asyncio.run(R.speak(say, mp3))
+            js.write_text(json.dumps(words))
+        words = json.loads(js.read_text())
+        dur = R.dur(mp3) + (0.9 if kind == "title" else 0.45)
+        jobs.append({"i": i, "kind": kind, "args": args, "chapter": "" if kind == "title" else chapter, "dur": dur,
+                     "mp3": str(mp3), "out": str(work / f"{i:03}.mp4"), "doc": mod.DOCS.get(i),
+                     "map": mod.MAPS.get(i), "places": mod.PLACES, "archive": mod.BROLL[i].startswith("archive:")})
+        group = []
+        for w in words:
+            group.append(w)
+            if len(group) >= 8 or w["w"].endswith((".", "?", "!")):
+                cues.append((t0 + group[0]["t"], t0 + group[-1]["t"] + group[-1]["d"], " ".join(g["w"] for g in group))); group = []
+        if group:
+            cues.append((t0 + group[0]["t"], t0 + group[-1]["t"] + group[-1]["d"], " ".join(g["w"] for g in group)))
+        t0 += dur
+        print(f"voice {i + 1}/{len(mod.SCENES)}  {t0 / 60:.1f} min", flush=True)
+    clips = [f.result() for f in futs]
+    print(f"footage: {sum(1 for c in clips if c)}/{len(clips)} scenes", flush=True)
+    for j, c in zip(jobs, clips):
+        j["clip"] = c
+    with ProcessPoolExecutor(2) as ex:
+        for k, _ in enumerate(ex.map(render_scene, jobs)):
+            print(f"scene {k + 1}/{len(jobs)} rendered", flush=True)
+    lst = work / "list.txt"
+    lst.write_text("".join(f"file '{Path(j['out']).name}'\n" for j in jobs))
+    joined, final = work / "joined.mp4", out / f"{name}.mp4"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(joined)],
+                   check=True, cwd=work)
+    drone = ("aevalsrc='0.5*sin(2*PI*55*t)*(0.6+0.4*sin(2*PI*0.05*t))+0.35*sin(2*PI*82.41*t)*(0.6+0.4*sin(2*PI*0.031*t))"
+             "+0.25*sin(2*PI*110*t)*(0.5+0.5*sin(2*PI*0.023*t))+0.12*sin(2*PI*164.81*t)*(0.5+0.5*sin(2*PI*0.017*t))'"
+             f":s=48000:d={t0 + 1:.0f},lowpass=f=700,aecho=0.8:0.7:900:0.35,volume=0.05,afade=t=in:d=4,"
+             f"afade=t=out:st={max(0, t0 - 6):.1f}:d=6")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(joined), "-f", "lavfi", "-i", drone, "-filter_complex",
+                    "[1:a]aformat=channel_layouts=stereo[m];[0:a][m]amix=inputs=2:duration=first:normalize=0[a]",
+                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                    "-movflags", "+faststart", str(final)], check=True)
+    (out / f"{name}.srt").write_text("".join(f"{k + 1}\n{R.srt_time(a)} --> {R.srt_time(b)}\n{t}\n\n"
+                                             for k, (a, b, t) in enumerate(cues)), encoding="utf-8")
+    stamp = lambda t: f"{int(t // 60)}:{int(t % 60):02}"
+    desc = (f"{mod.TITLE}\n\nThe full story of India's first fully Indian-owned bank: founded in 1911, nationalised in "
+            "1969, then record losses, five years of RBI restrictions, fraud cases and repeated fines. Every claim is "
+            "sourced below; allegations are labelled as allegations.\n\nChapters\n"
+            + "\n".join(f"{stamp(t)} {c}" for t, c in chapters) + "\n\nSources\n" + "\n".join(mod.SOURCES)
+            + "\n\nFootage: Pexels (free licence) and public-domain films from the Internet Archive.\n"
+              "This video is for education and information only, not financial advice. If anything here is wrong, "
+              "tell us in the comments and we will correct it.\n\n#CentralBankOfIndia #Banking #IndianEconomy #RBI")
+    (out / f"{name}_description.txt").write_text(desc, encoding="utf-8")
+    thumb(work, out / f"{name}_thumb.jpg")
+    print("done", final, f"{t0 / 60:.1f} min")
+
+
+def thumb(work, path):
+    im = Image.new("RGB", (1280, 720), INK)
+    clip = work / "000_clip.mp4"
+    if clip.exists():
+        fr = work / "thumb_src.jpg"
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", "2", "-i", str(clip), "-frames:v", "1", "-vf",
+                        "scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,eq=saturation=0.6", str(fr)])
+        if fr.exists():
+            im = Image.eval(Image.open(fr).convert("RGB"), lambda v: int(v * 0.45))
+    d = ImageDraw.Draw(im)
+    d.rectangle((60, 70, 76, 330), fill=RED)
+    put(d, (100, 60), "CENTRAL BANK", font("head", 130), WHITE)
+    put(d, (100, 200), "OF INDIA", font("head", 130), WHITE)
+    d.rectangle((60, 400, 1000, 560), fill=PAPER)
+    put(d, (90, 405), "₹6,430 CR LOST", font("head", 130), INK)
+    put(d, (90, 600), "IN ONE YEAR. HOW?", font("head", 70), WHITE)
+    im.save(path, quality=92)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])
