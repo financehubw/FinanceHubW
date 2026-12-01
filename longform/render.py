@@ -90,12 +90,38 @@ def fit(d, s, name, width, max_lines, start, low=34):
     return f, wrap(d, s, f, width)[:max_lines]
 
 
+ART: list = [None]        # current scene's background picture (set per scene by main)
+LAYOUT = ["left"]          # left: dark gradient behind left-side text; center: vignette; blur: chart backdrop
+
+
+def art_bg() -> Image.Image:
+    from PIL import ImageEnhance, ImageFilter
+    if ART[0] is None:
+        img = Image.new("RGB", (W, H), BG)
+        d = ImageDraw.Draw(img)
+        for i in range(H):
+            a = max(0, 1 - abs(i - H * 0.35) / (H * 0.9))
+            d.line([(0, i), (W, i)], fill=tuple(int(BG[k] + (PANEL[k] - BG[k]) * a) for k in range(3)))
+        return img
+    img = ART[0].convert("RGB").resize((W, H))
+    if LAYOUT[0] == "blur":
+        return ImageEnhance.Brightness(img.filter(ImageFilter.GaussianBlur(28))).enhance(0.28)
+    img = ImageEnhance.Brightness(img).enhance(0.8)
+    shade = Image.new("L", (W, H))
+    sd = ImageDraw.Draw(shade)
+    if LAYOUT[0] == "left":       # dark on the left where the text sits, the picture shows on the right
+        for x in range(W):
+            sd.line([(x, 0), (x, H)], fill=int(235 * max(0.0, min(1.0, 1.25 - x / (W * 0.75)))))
+    else:                         # centre text: dark band through the middle, picture at the edges
+        for y in range(H):
+            sd.line([(0, y), (W, y)], fill=int(205 * max(0.25, 1 - abs(y - H * 0.47) / (H * 0.62))))
+    dark = Image.new("RGB", (W, H), (6, 9, 18))
+    return Image.composite(dark, img, shade)
+
+
 def base(chapter: str) -> tuple[Image.Image, ImageDraw.ImageDraw]:
-    img = Image.new("RGB", (W, H), BG)
+    img = art_bg()
     d = ImageDraw.Draw(img)
-    for i in range(H):     # soft vertical glow
-        a = max(0, 1 - abs(i - H * 0.35) / (H * 0.9))
-        d.line([(0, i), (W, i)], fill=tuple(int(BG[k] + (PANEL[k] - BG[k]) * a) for k in range(3)))
     d.rectangle((0, 0, W, 8), fill=AMBER)
     if chapter:
         text(d, (90, 60), chapter.upper(), font(SEMI, 30), MUTED)
@@ -223,6 +249,43 @@ KINDS = {"title": v_title, "card": v_card, "stat": v_stat, "quote": v_quote, "ti
          "chart": v_chart}
 
 
+_KP = [None]
+KOKORO_VOICE = "bm_george"        # deep British documentary narrator (Kokoro-82M, Apache-2.0, free on CPU)
+
+
+def speak_kokoro(say: str, mp3: Path) -> list[dict]:
+    import numpy as np
+    import soundfile as sf
+    sys.path.insert(0, str(ROOT / "social"))
+    from shorts_factory import _kokoro_join
+    if _KP[0] is None:
+        from kokoro import KPipeline
+        _KP[0] = KPipeline(lang_code="b", repo_id="hexgrad/Kokoro-82M")
+    return _kokoro_join(_KP[0](say, voice=KOKORO_VOICE, speed=0.96), mp3, np, sf)
+
+
+def fetch_art(prompt: str, seed: int, path: Path) -> Image.Image | None:
+    """Free AI picture from Pollinations (FLUX, no key). None if it fails: the scene falls back to the plain backdrop."""
+    import time
+    import urllib.parse
+    import urllib.request
+    if path.exists() and path.stat().st_size > 20_000:
+        return Image.open(path)
+    url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(prompt)
+           + f"?width=1920&height=1080&nologo=true&seed={seed}&model=flux")
+    for attempt in range(4):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "FinanceHubW/1.0"})
+            data = urllib.request.urlopen(req, timeout=180).read()
+            if len(data) > 20_000:
+                path.write_bytes(data)
+                return Image.open(path)
+        except Exception as e:
+            print("  art retry", attempt + 1, e)
+        time.sleep(8 * (attempt + 1))
+    return None
+
+
 async def speak(say: str, mp3: Path) -> list[dict]:
     import edge_tts
     words = []
@@ -260,21 +323,34 @@ def main(name: str):
         elif kind == "title" and not chapters:
             chapters.append((0.0, "Intro"))
         png, mp3, mp4 = work / f"{i:03}.png", work / f"{i:03}.mp3", work / f"{i:03}.mp4"
+        art = getattr(mod, "ART", None)
+        ART[0] = fetch_art(f"{art[i]}, {mod.STYLE}", 1000 + i, work / f"{i:03}_art.jpg") if art else None
+        LAYOUT[0] = "blur" if kind == "chart" else "left" if kind in ("card", "timeline") else "center"
         KINDS[kind](chapter, *args).save(png)
         if not mp3.exists():
-            for attempt in range(4):
-                try:
-                    words = asyncio.run(speak(say, mp3)); break
-                except Exception as e:      # flaky network: retry
-                    print("tts retry", i, e)
+            words = None
+            try:
+                words = speak_kokoro(say, mp3)
+            except Exception as e:
+                print("kokoro failed, using edge-tts:", e)
+                for attempt in range(4):
+                    try:
+                        words = asyncio.run(speak(say, mp3)); break
+                    except Exception as e2:      # flaky network: retry
+                        print("tts retry", i, e2)
             (work / f"{i:03}.json").write_text(json.dumps(words))
         words = json.loads((work / f"{i:03}.json").read_text())
         hold = 0.9 if kind == "title" else 0.5
         d = dur(mp3) + hold
         n = int(d * FPS) + 1
-        # slow push-in: 0 -> 4% over the scene
-        vf = (f"scale=2304:1296,zoompan=z='1+0.04*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
-              f":d={n}:s={W}x{H}:fps={FPS},format=yuv420p")
+        # documentary camera: alternate slow push-in, pull-out and drifts so no two cuts move the same way
+        moves = [("1+0.06*on/{n}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),
+                 ("1.06-0.06*on/{n}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),
+                 ("1.07", "(iw-iw/zoom)*on/{n}", "ih/2-(ih/zoom/2)"),
+                 ("1.07", "(iw-iw/zoom)*(1-on/{n})", "ih/2-(ih/zoom/2)")]
+        z, x, y = (m.format(n=n) for m in moves[i % 4])
+        vf = (f"scale=2304:1296,zoompan=z='{z}':x='{x}':y='{y}'"
+              f":d={n}:s={W}x{H}:fps={FPS},fade=t=in:d=0.25,format=yuv420p")
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", str(png), "-i", str(mp3),
                         "-filter_complex", f"[0:v]{vf}[v];[1:a]apad=pad_dur={hold},aresample=48000[a]",
                         "-map", "[v]", "-map", "[a]", "-t", f"{d:.3f}", "-c:v", "libx264", "-preset", "veryfast",
@@ -293,8 +369,18 @@ def main(name: str):
     lst = work / "list.txt"
     lst.write_text("".join(f"file '{c.name}'\n" for c in clips))
     final = out / f"{name}.mp4"
+    joined = work / "joined.mp4"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy",
-                    "-movflags", "+faststart", str(final)], check=True, cwd=work)
+                    str(joined)], check=True, cwd=work)
+    # music bed: a slow, dark ambient drone synthesised here (no licences, no Content ID), ducked under the voice
+    drone = ("aevalsrc='0.5*sin(2*PI*55*t)*(0.6+0.4*sin(2*PI*0.05*t))+0.35*sin(2*PI*82.41*t)*(0.6+0.4*sin(2*PI*0.031*t))"
+             "+0.25*sin(2*PI*110*t)*(0.5+0.5*sin(2*PI*0.023*t))+0.12*sin(2*PI*164.81*t)*(0.5+0.5*sin(2*PI*0.017*t))'"
+             f":s=48000:d={t0 + 1:.0f},lowpass=f=700,aecho=0.8:0.7:900:0.35,volume=0.05,afade=t=in:d=4,"
+             f"afade=t=out:st={max(0, t0 - 6):.1f}:d=6")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(joined), "-f", "lavfi", "-i", drone,
+                    "-filter_complex", "[1:a]aformat=channel_layouts=stereo[m];[0:a][m]amix=inputs=2:duration=first:normalize=0[a]",
+                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                    "-movflags", "+faststart", str(final)], check=True)
     (out / f"{name}.srt").write_text("".join(f"{k + 1}\n{srt_time(a)} --> {srt_time(b)}\n{t}\n\n"
                                              for k, (a, b, t) in enumerate(cues)), encoding="utf-8")
     stamp = lambda t: f"{int(t // 60)}:{int(t % 60):02}"
@@ -305,14 +391,16 @@ def main(name: str):
             + "\n\nThis video is for education and information only, not financial advice. If anything here is wrong, "
               "tell us in the comments and we will correct it.\n\n#CentralBankOfIndia #Banking #IndianEconomy #RBI")
     (out / f"{name}_description.txt").write_text(desc, encoding="utf-8")
-    thumb(mod, out / f"{name}_thumb.jpg")
+    thumb(mod, out / f"{name}_thumb.jpg", work / "000_art.jpg")
     print("done", final, f"{t0 / 60:.1f} min")
 
 
-def thumb(mod, path: Path):
+def thumb(mod, path: Path, art: Path | None = None):
     img = Image.new("RGB", (1280, 720), BG)
+    if art and art.exists():
+        ART[0], LAYOUT[0] = Image.open(art), "left"
+        img = art_bg().resize((1280, 720))
     d = ImageDraw.Draw(img)
-    d.rectangle((0, 0, 1280, 720), fill=BG)
     d.rectangle((0, 0, 22, 720), fill=AMBER)
     text(d, (70, 70), "CENTRAL BANK", font(BOLD, 112), WHITE)
     text(d, (70, 190), "OF INDIA", font(BOLD, 112), WHITE)

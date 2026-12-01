@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
-      - run: pip install -q pillow matplotlib "edge-tts>=6.1"
+      - run: sudo apt-get install -y -qq espeak-ng >/dev/null; pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q pillow matplotlib "edge-tts>=6.1" kokoro soundfile
       - run: python longform/render.py "${{ inputs.name }}"
       - name: Attach to the longform release
         env:
