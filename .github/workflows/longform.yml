@@ -17,6 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 330
     steps:
+      - name: Free disk space
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL; df -h /
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
@@ -24,19 +26,34 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
       - run: sudo apt-get install -y -qq espeak-ng >/dev/null; pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q pillow matplotlib "edge-tts>=6.1" kokoro soundfile transformers opencv-python-headless
       - name: Reuse voice, pictures and footage from earlier runs
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: |
             longform/out/${{ inputs.name }}_work/*.mp3
             longform/out/${{ inputs.name }}_work/*.json
             longform/out/${{ inputs.name }}_work/*_clip.mp4
             longform/out/${{ inputs.name }}_work/music_*.mp3
+            longform/out/${{ inputs.name }}_work/[0-9][0-9][0-9].mp4
+            longform/out/${{ inputs.name }}_work/[0-9][0-9][0-9].key
           key: longform-${{ inputs.name }}-${{ github.run_id }}
           restore-keys: longform-${{ inputs.name }}-
       - run: python longform/edit.py "${{ inputs.name }}"
+        id: render
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      - name: Keep finished scenes even if the runner dies
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            longform/out/${{ inputs.name }}_work/*.mp3
+            longform/out/${{ inputs.name }}_work/*.json
+            longform/out/${{ inputs.name }}_work/*_clip.mp4
+            longform/out/${{ inputs.name }}_work/music_*.mp3
+            longform/out/${{ inputs.name }}_work/[0-9][0-9][0-9].mp4
+            longform/out/${{ inputs.name }}_work/[0-9][0-9][0-9].key
+          key: longform-${{ inputs.name }}-${{ github.run_id }}
       - name: Attach to the longform release
         env:
           GH_TOKEN: ${{ github.token }}

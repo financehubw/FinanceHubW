@@ -550,6 +550,11 @@ def chapter_layers(num, title):
 def render_scene(job):
     import cv2
     i, kind, args, dur, out = job["i"], job["kind"], job["args"], job["dur"], job["out"]
+    import hashlib, json as _j
+    sig = hashlib.sha1(_j.dumps({k: v for k, v in job.items() if k != "out"}, sort_keys=True, default=str).encode()).hexdigest()
+    keyf = Path(out).with_suffix(".key")
+    if Path(out).exists() and keyf.exists() and keyf.read_text() == sig:
+        return out  # already rendered by an earlier (interrupted) run
     rng = np.random.default_rng(i)
     grain = [cv2.resize(rng.normal(0, 6, (H // 2, W // 2)).astype(np.float32), (W, H))[..., None] for _ in range(5)]
     x = np.linspace(-1, 1, W)[None, :]; y = np.linspace(-1, 1, H)[:, None]
@@ -706,6 +711,8 @@ def render_scene(job):
             frame = frame * (t / 0.12)
         proc.stdin.write(np.clip(frame, 0, 255).astype(np.uint8).tobytes())
     proc.stdin.close(); proc.wait()
+    if proc.returncode == 0:
+        keyf.write_text(sig)
     return out
 
 
