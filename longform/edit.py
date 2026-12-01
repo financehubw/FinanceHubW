@@ -623,7 +623,14 @@ def render_scene(job):
         if is_map:
             frame = map_frame(is_map[0], is_map[1], job["places"], t, dur)
         else:
-            frame = next(bg_iter) * dim
+            fr = next(bg_iter)
+            if dur > 16 and not is_map and kind not in ("chart",):
+                seg = int(t // 11)            # punch in on every new 11 s segment: a visual change without a new shot
+                if seg % 2 == 1:
+                    zz = 1.14
+                    fr = cv2.resize(fr, None, fx=zz, fy=zz)[int(H * (zz - 1) / 2):int(H * (zz - 1) / 2) + H,
+                                                             int(W * (zz - 1) / 2):int(W * (zz - 1) / 2) + W]
+            frame = fr * dim
         if mode == "lower":
             for k, (style, L, *_r) in enumerate(layers):
                 e = ease((t - starts[k]) / 0.55)
@@ -727,7 +734,8 @@ def main(name):
                 words = asyncio.run(R.speak(say, mp3))
             js.write_text(json.dumps(words))
         words = json.loads(js.read_text())
-        dur = R.dur(mp3) + (0.9 if kind == "title" else 0.45)
+        # pacing: 1.6 s on chapter cards (music swells), ~1 s after big reveals, 0.4 s between ordinary beats
+        dur = R.dur(mp3) + (1.6 if kind == "title" else 1.0 if kind in ("stat", "chart") or i in mod.DOCS else 0.4)
         jobs.append({"i": i, "kind": kind, "args": args, "chapter": "" if kind == "title" else chapter, "dur": dur,
                      "mp3": str(mp3), "out": str(work / f"{i:03}.mp4"), "doc": mod.DOCS.get(i),
                      "map": mod.MAPS.get(i), "places": mod.PLACES,

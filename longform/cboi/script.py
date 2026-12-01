@@ -72,7 +72,7 @@ SCENES = [
      "Before the Second World War it even had a branch in Rangoon, in Burma, financing trade between Burma and India."),
     ("card|Sir Sorabji|Knighted in 1934 for services to banking|Died 4 July 1937",
      "Pochkhanawala became managing director, was knighted in 1934 for his services to Indian banking, and died in July 1937. "
-     "He left behind exactly what he had wanted: a large, Indian-run bank. What happened to it next is where the trouble begins."),
+     "He left behind exactly what he had wanted: a large, Indian-run bank. What happened to it next is where the trouble begins. Because within thirty years, the bank would no longer belong to the people who built it."),
 
     # ------------------------------------------------------------------ chapter 2: government takes over
     ("title|Chapter 2|The Government Takes Over",
@@ -91,7 +91,7 @@ SCENES = [
      "the government appoints its bosses, can influence who gets loans, and in the end, it is the taxpayer who covers the losses."),
     ("timeline|1976|Merchant Banking Cell|1980|Centralcard, with Visa: one of India's first credit cards|1989|Cent Bank Home Finance, Bhopal|1994|Quick Cheque Collection service",
      "For a while, the bank still led on products. In 1980 it was one of the first banks in India to issue a credit card, in partnership with Visa. "
-     "In 1989 it set up a housing finance subsidiary. But at the same time, something was going badly wrong in London."),
+     "In 1989 it set up a housing finance subsidiary. But at the same time, something was going badly wrong in London. A young trader was about to drag three Indian banks into one of the strangest cases of the decade."),
 
     # ------------------------------------------------------------------ chapter 3: Sethia
     ("title|Chapter 3|The London Affair",
@@ -112,7 +112,7 @@ SCENES = [
      "Here is the twist. The case dragged on for thirty-four years. In August 2019, a Delhi court acquitted Sethia of all charges, "
      "saying the CBI had not produced a single witness or any incriminating evidence in all that time. "
      "Sethia himself has claimed the case was political. That is his claim, and it has not been proven. "
-     "What is a matter of record is that an Indian bank lost its London presence, and the criminal case behind it went nowhere for three and a half decades."),
+     "What is a matter of record is that an Indian bank lost its London presence, and the criminal case behind it went nowhere for three and a half decades. But London was a warm-up. The real damage was still twenty years away, and it would be measured in thousands of crores."),
 
     # ------------------------------------------------------------------ chapter 4: the bad loan bomb
     ("title|Chapter 4|The Bad Loan Bomb",
@@ -141,7 +141,7 @@ SCENES = [
      "Once the RBI's numbers were applied, the bank's loss for that year went from five thousand six hundred and forty one crore rupees "
      "to six thousand four hundred and thirty crore. It had already found divergence in the year before as well. "
      "Underreporting bad loans is not automatically fraud. Banks and regulators can honestly disagree. But when it happens two years running, "
-     "people are entitled to ask how much they were being told."),
+     "people are entitled to ask how much they were being told. And the regulator was about to step in."),
 
     # ------------------------------------------------------------------ chapter 5: PCA
     ("title|Chapter 5|Five Years on a Leash",
@@ -161,7 +161,7 @@ SCENES = [
      "Indian Overseas Bank and UCO Bank got out of PCA in September 2021. The Central Bank of India was left as the last one standing."),
     ("card|20 September 2022|RBI lifts PCA restrictions|Net NPA down to 3.93%|Capital ratio up to 13.33%|'Subject to certain conditions and continuous monitoring'",
      "Finally, on the twentieth of September, 2022, the RBI lifted the restrictions. Net bad loans had come down to under four percent, and the capital ratio had risen above thirteen percent. "
-     "But even then, the RBI said the bank remained subject to certain conditions and continuous monitoring, and the bank had to commit in writing to keep meeting the rules."),
+     "But even then, the RBI said the bank remained subject to certain conditions and continuous monitoring, and the bank had to commit in writing to keep meeting the rules. So the bank survived. But that still leaves the obvious question: who borrowed all that money, and why didn't they pay it back?"),
 
     # ------------------------------------------------------------------ chapter 6: who didn't pay
     ("title|Chapter 6|Who Didn't Pay It Back",
@@ -179,7 +179,7 @@ SCENES = [
      "These are businesses whose promoters left India while banks were left holding the losses."),
     ("card|December 2025: Reliance Telecom|Central Bank classifies the loan accounts of Reliance Telecom (an RCom subsidiary) as fraud|RCom says it relates to the period before insolvency",
      "In December 2025, Reliance Communications told the stock exchanges that the Central Bank of India had classified the loan accounts of its subsidiary, Reliance Telecom, as fraud. "
-     "RCom said the transactions related to the period before the company entered insolvency, and that the resolution plan would decide how they are handled."),
+     "RCom said the transactions related to the period before the company entered insolvency, and that the resolution plan would decide how they are handled. Defaults are one thing. But some of these loans ended up in front of judges."),
 
     # ------------------------------------------------------------------ chapter 7: the cases
     ("title|Chapter 7|The Cases",
@@ -217,7 +217,7 @@ SCENES = [
     ("card|The pattern|Bank officials convicted: Chennai case|Ex-chairman: discharged|HDIL: no bank officials' role found|Borrowers: cases still running",
      "So what's the pattern? In the cases we looked at, bank staff were convicted in one old case. In the others, the bank's people were cleared, "
      "and the borrowers are the ones accused. That is a less dramatic story than 'the bank is a criminal organisation'. "
-     "But it raises a different question: how did so many bad borrowers get so much money in the first place?"),
+     "But it raises a different question: how did so many bad borrowers get so much money in the first place? And while the courts moved slowly, the regulator kept finding problems of its own."),
 
     # ------------------------------------------------------------------ chapter 8: the regulator's fines
     ("title|Chapter 8|What the Regulator Found",
@@ -240,7 +240,7 @@ SCENES = [
      "and opened extra basic savings accounts for people who already had one, which the rules do not allow."),
     ("stat|≈ ₹3.8 crore|in RBI fines across these five orders|2020 to 2026",
      "Add those five orders together and it comes to about three point eight crore rupees in fines. "
-     "For a bank this size, that is small money. What matters more is the pattern: the same failure, not refunding fraud victims on time, appears twice, two years apart."),
+     "For a bank this size, that is small money. What matters more is the pattern: the same failure, not refunding fraud victims on time, appears twice, two years apart. Then the government made an announcement that put the bank's very future in doubt."),
 
     # ------------------------------------------------------------------ chapter 9: staff and sale
     ("title|Chapter 9|For Sale, and At War With Its Staff",

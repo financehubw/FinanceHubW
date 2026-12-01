@@ -261,7 +261,7 @@ def speak_kokoro(say: str, mp3: Path) -> list[dict]:
     if _KP[0] is None:
         from kokoro import KPipeline
         _KP[0] = KPipeline(lang_code="b", repo_id="hexgrad/Kokoro-82M")
-    return _kokoro_join(_KP[0](say, voice=KOKORO_VOICE, speed=0.96), mp3, np, sf)
+    return _kokoro_join(_KP[0](say, voice=KOKORO_VOICE, speed=1.0), mp3, np, sf)
 
 
 def fetch_art(prompt: str, seed: int, path: Path) -> Image.Image | None:
