@@ -1,0 +1,42 @@
+name: 3D B-roll shots
+
+# Builds the procedural 3D shot library (longform/blender/shots.py) with Blender, one job per shot in parallel,
+# and attaches each 10-second clip to the `broll3d` release. Long-form videos use them where no footage exists.
+on:
+  workflow_dispatch:
+    inputs:
+      shots:
+        description: "Shots to build (JSON list)"
+        default: '["coins","notes","bank","vault","bars","notes_fall","archive","gavel","lock","skyline","scales"]'
+
+permissions:
+  contents: write
+
+jobs:
+  shot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        shot: ${{ fromJSON(inputs.shots) }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libsm6 >/dev/null
+      - run: pip install -q "bpy==4.2.0"
+      - name: Render
+        run: |
+          mkdir -p frames
+          python longform/blender/shots.py ${{ matrix.shot }} frames 250 16
+          ffmpeg -y -v error -framerate 12.5 -pattern_type glob -i "frames/${{ matrix.shot }}_*.png" \
+            -vf "minterpolate=fps=25:mi_mode=mci:mc_mode=aobmc:vsbmc=1,scale=1920:1080:flags=lanczos,format=yuv420p" \
+            -c:v libx264 -preset slow -crf 18 "${{ matrix.shot }}.mp4"
+      - name: Attach to the broll3d release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view broll3d >/dev/null 2>&1 || gh release create broll3d --title "3D B-roll library" --notes "Procedural 3D shots made in Blender (longform/blender/shots.py)." --latest=false || true
+          gh release upload broll3d "${{ matrix.shot }}.mp4" --clobber

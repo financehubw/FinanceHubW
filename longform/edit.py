@@ -250,6 +250,29 @@ def commons_photo(query: str, dest: Path) -> Path | None:
     return None
 
 
+# Procedural 3D shots (Blender, longform/blender/shots.py) for scenes no footage source could fill.
+SHOT_FOR = [("coin", "coins"), ("rupee", "notes"), ("money", "notes_fall"), ("vault", "vault"), ("bank", "bank"),
+            ("reserve bank", "bank"), ("graph", "bars"), ("chart", "bars"), ("stock", "bars"), ("file", "archive"),
+            ("document", "archive"), ("archive", "archive"), ("library", "archive"), ("court", "gavel"),
+            ("judge", "gavel"), ("gavel", "gavel"), ("prison", "lock"), ("lock", "lock"), ("tape", "lock"),
+            ("alarm", "lock"), ("city", "skyline"), ("building", "skyline"), ("mumbai", "skyline"),
+            ("london", "skyline"), ("night", "skyline"), ("scale", "scales"), ("justice", "scales")]
+DEFAULT_3D = ["notes", "archive", "coins", "skyline", "vault", "bank", "scales", "bars", "notes_fall", "gavel", "lock"]
+
+
+def shot3d(i: int, query: str, dest: Path) -> Path | None:
+    q = query.lower()
+    name = next((s for k, s in SHOT_FOR if k in q), DEFAULT_3D[i % len(DEFAULT_3D)])
+    repo = os.environ.get("GITHUB_REPOSITORY", "financehubw/FinanceHubW")
+    try:
+        data = urllib.request.urlopen(f"https://github.com/{repo}/releases/download/broll3d/{name}.mp4", timeout=120).read()
+        if len(data) > 50_000:
+            dest.write_bytes(data); print("  3d shot:", i, name); return dest
+    except Exception as e:
+        print("  3d shot missing:", name, e)
+    return None
+
+
 def get_footage(i: int, query: str, work: Path, photo: str | None = None) -> str | None:
     dest = work / f"{i:03}_clip.mp4"
     if photo and not dest.exists():
@@ -264,6 +287,7 @@ def get_footage(i: int, query: str, work: Path, photo: str | None = None) -> str
             or pexels(re.sub(r"\b1\d{3}s?\b", "", q), dest)
     else:
         got = pexels(query, dest) or pixabay(query, dest) or commons_video(query, dest) or archive(query, dest)
+    got = got or shot3d(i, query, dest)
     return str(got) if got else None
 
 
