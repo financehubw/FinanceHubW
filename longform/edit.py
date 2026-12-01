@@ -149,6 +149,53 @@ def pexels(query: str, dest: Path) -> Path | None:
     return None
 
 
+def pixabay(query: str, dest: Path) -> Path | None:
+    key = os.environ.get("PIXABAY_API_KEY")
+    if not key:
+        return None
+    try:
+        u = "https://pixabay.com/api/videos/?" + urllib.parse.urlencode(
+            {"key": key, "q": query[:90], "per_page": 10, "safesearch": "true"})
+        hits = json.loads(urllib.request.urlopen(u, timeout=60).read()).get("hits", [])
+        random.Random(query).shuffle(hits)
+        for h in hits:
+            v = h["videos"].get("large") or {}
+            if not v.get("url") or (v.get("width") or 0) < 1280:
+                v = h["videos"].get("medium") or {}
+            if v.get("url") and (v.get("width") or 0) >= 1280 and h.get("duration", 0) >= 5:
+                dest.write_bytes(urllib.request.urlopen(v["url"], timeout=180).read())
+                return dest
+    except Exception as e:
+        print("  pixabay failed:", query, e)
+    return None
+
+
+def commons_video(query: str, dest: Path) -> Path | None:
+    """Free-licence video from Wikimedia Commons (no key needed), converted to mp4."""
+    try:
+        hdr = {"User-Agent": "FinanceHubW/1.0 (financehubw@gmail.com)"}
+        r = json.loads(urllib.request.urlopen(urllib.request.Request("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(
+            {"action": "query", "generator": "search", "gsrsearch": f"{query} filetype:video", "gsrnamespace": 6,
+             "gsrlimit": 8, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "format": "json"}), headers=hdr),
+            timeout=60).read())
+        for pg in sorted(r.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99)):
+            ii = pg["imageinfo"][0]; em = ii.get("extmetadata", {})
+            lic = re.sub("<[^>]+>", "", em.get("LicenseShortName", {}).get("value", ""))
+            if not re.search(r"public domain|PD|CC0|CC BY", lic, re.I) or ii.get("size", 0) > 3e8 or ii.get("width", 0) < 640:
+                continue
+            raw = dest.with_suffix(".src")
+            raw.write_bytes(urllib.request.urlopen(urllib.request.Request(ii["url"], headers=hdr), timeout=300).read())
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(raw), "-t", "60", "-an", "-c:v", "libx264",
+                            "-preset", "veryfast", str(dest)], check=True)
+            raw.unlink(missing_ok=True)
+            artist = re.sub("<[^>]+>", "", em.get("Artist", {}).get("value", "unknown"))[:80].strip()
+            CREDITS.append(f"{pg['title'].removeprefix('File:')} by {artist} ({lic}), Wikimedia Commons")
+            return dest
+    except Exception as e:
+        print("  commons video failed:", query, e)
+    return None
+
+
 def archive(query: str, dest: Path) -> Path | None:
     """A public-domain film from archive.org (licence checked), first 400 MB-or-smaller mp4."""
     try:
@@ -212,9 +259,11 @@ def get_footage(i: int, query: str, work: Path, photo: str | None = None) -> str
     if dest.exists() and dest.stat().st_size > 50_000:
         return str(dest)
     if query.startswith("archive:"):
-        got = archive(query[8:], dest) or pexels(query[8:].replace("1930s", "").replace("1920s", ""), dest)
+        q = query[8:]
+        got = archive(q, dest) or commons_video(q, dest) or pixabay(re.sub(r"\b1\d{3}s?\b", "", q), dest) \
+            or pexels(re.sub(r"\b1\d{3}s?\b", "", q), dest)
     else:
-        got = pexels(query, dest)
+        got = pexels(query, dest) or pixabay(query, dest) or commons_video(query, dest) or archive(query, dest)
     return str(got) if got else None
 
 
@@ -633,7 +682,7 @@ def main(name):
     spec = importlib.util.spec_from_file_location("script", HERE / name / "script.py")
     mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
     out = HERE / "out"; work = out / f"{name}_work"; work.mkdir(parents=True, exist_ok=True)
-    print("pexels key present:", bool(os.environ.get("PEXELS_API_KEY")), flush=True)
+    print("pexels key:", bool(os.environ.get("PEXELS_API_KEY")), "pixabay key:", bool(os.environ.get("PIXABAY_API_KEY")), flush=True)
     pool = ThreadPoolExecutor(4)
     photos = getattr(mod, "PHOTOS", {})
     futs = [pool.submit(get_footage, i, mod.BROLL[i], work, photos.get(i)) for i in range(len(mod.SCENES))]
@@ -693,7 +742,7 @@ def main(name):
             "1969, then record losses, five years of RBI restrictions, fraud cases and repeated fines. Every claim is "
             "sourced below; allegations are labelled as allegations.\n\nChapters\n"
             + "\n".join(f"{stamp(t)} {c}" for t, c in chapters) + "\n\nSources\n" + "\n".join(mod.SOURCES)
-            + "\n\nFootage: Pexels (free licence) and public-domain films from the Internet Archive.\n"
+            + "\n\nFootage: Pexels and Pixabay (free licences), Wikimedia Commons and public-domain films from the Internet Archive.\n"
             + ("Photos: " + "; ".join(dict.fromkeys(CREDITS)) + "\n" if CREDITS else "")
             + ("Music: " + ", ".join(f'"{m}"' for m in dict.fromkeys(MUSIC_CREDITS)) + " by Kevin MacLeod (incompetech.com), "
                "licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)\n"
