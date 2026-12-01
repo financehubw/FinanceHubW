@@ -1,27 +1,45 @@
 /home/runner/work/FinanceHubW/FinanceHubW/magazine/daily_free.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   d = dt.datetime.utcnow().date()          # today's edition (published the same evening, Mon-Fri)
-101/171 sources returned news, 945 recent items
-  big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  big: story #39 failed in 88s
-  big #28 draft 1: Groq GPT-OSS: PASS - All factual claims in the slide are directly supported by the source text. | Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the source. | Groq Qwen: PASS - All factual claims regarding the sentence, the individual, the company, the amount, and the method (ChatGPT) are supported by the source text.
-  big: story #28 ok in 13s
-  pol #3 draft 1: Groq GPT-OSS: PASS - Guardian article confirms the surcharge increase from 3% to 6% for 15 months, the £1.5bn cost, and the BoE warning banks may pass it to customers. | Groq GPT-OSS 20B: PASS - All factual claims are supported by the sources. | Groq Qwen: PASS - All factual claims regarding the tax increase details (3% to 6%, 15 months), the cost (£1.5bn), and the Bank of England's warning are supported by the Guardian source.
-  pol: story #3 ok in 69s
-  biz: rejected: biz_stats needs exactly two figures
-  biz: rejected: these numbers are not in the source: 0
-  biz: rejected: biz_stats needs exactly two figures
-  biz: story #5 failed in 53s
-  biz #21 draft 1: Groq GPT-OSS: PASS - All numbers and details (accepted amount, cut‑off price, yields for 6.57% GS 2033 and 7.63% GS 2056) are directly shown in the RBI auction result tables. | Groq GPT-OSS 20B: PASS - All numerical and factual claims match the source data. | Groq Qwen: PASS - All factual claims regarding the notified amount, cut-off price, and yield for the 6.57% GS 2033 and 7.63% GS 2056 bonds are supported by the RBI sources.
-  biz: story #21 ok in 20s
-  up #11 draft 1: Groq GPT-OSS: PASS - All claims about the Dec 15 Hoodi testnet schedule and October security halt are confirmed by the cited sources. | Groq GPT-OSS 20B: PASS - All claims are supported by the sources. | Groq Qwen: PASS - All factual claims regarding the upgrade name, testnet, date, and the reason for the previous delay are supported by the provided sources.
-  up: story #11 ok in 39s
-  r1 #35 draft 1: Groq GPT-OSS: PASS - All claims (Brazilian markets rallied and Lula appointing Bradesco chairman as finance chief) are supported by the cited sources. | Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply) | Groq Qwen: PASS - The slide text accurately reflects the headlines from both sources regarding the market rally and the appointment of the Bradesco chairman as finance chief by Lula. | Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca) | OpenRouter: PASS - Every claim in the slide is directly supported by the source headlines, with only tense differences.
-  r1: story #35 ok in 115s
-  r2 #37 draft 1: Groq GPT-OSS: PASS - The slide's claim that China's stocks surged after Beijing pledged stronger market support is directly supported by both cited sources. | Groq GPT-OSS 20B: PASS - Both sources confirm that China’s stocks surged following Beijing’s pledge of stronger market support. | Groq Qwen: PASS - The slide's claim that China's stocks surged after Beijing vowed stronger market support is directly supported by the Business Recorder source, and the surge is corroborated by the Seoul Economic Dail
-  r2: story #37 ok in 54s
-  r3 #12 draft 1: Groq GPT-OSS: PASS - All claims about the US goods trade deficit widening by over 10% in October are supported by the cited sources. | Groq GPT-OSS 20B: FAIL - The slide claims the deficit widened by more than 10%, but the sources report a 10% increase, not a figure exceeding 10%.
-  r3 #12 draft 2: Groq GPT-OSS: PASS - Source titles confirm the US goods trade deficit in October was over 10% | Groq GPT-OSS 20B: PASS - The slide’s claim that the U.S. goods trade deficit was over 10% in October is directly supported by the cited Globe and Mail and NTD News articles. | Groq Qwen: PASS - The slide's claim that the US goods trade deficit in October was more than 10% is directly supported by the Globe and Mail source, which states 'October deficit of more than 10%'.
-  r3: story #12 ok in 49s
-Draft ready for review: magazine/daily/2026-11-27/edition.json (not published)
+102/171 sources returned news, 1110 recent items
+  big #9 draft 1: Groq GPT-OSS: FAIL - The claim that Bitcoin is near $60,000 after a 25% drop is not supported; sources cite a 23% drop with that price level.
+  big #9 draft 2: Groq GPT-OSS: PASS - All numeric, date, and quoted claims are directly supported by the cited sources. | Groq GPT-OSS 20B: PASS - All factual claims are supported by the cited sources. | Groq Qwen: PASS - All factual claims regarding the price drop, current price level, historical comparison, and CEO's statement are supported by the provided sources.
+  big: story #9 ok in 137s
+  pol: rejected: pol_body must be 1-170 characters (it is 171); pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  pol: rejected: these numbers are not in the source: 0
+  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  pol: story #7 failed in 2s
+  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  pol: story #28 failed in 2s
+  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  pol: rejected: pol_headline must be 1-30 characters (it is 31); pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  pol: rejected: pol_headline must be 1-30 characters (it is 31); pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  pol: story #13 failed in 3s
+  pol #14 draft 1: Groq GPT-OSS: PASS - All claims about moving 7,500 BTC from the SAFU emergency fund and replacing it with $500 million USDC are supported by the cited sources. | Groq GPT-OSS 20B: PASS - All factual claims are supported by the cited sources. | Groq Qwen: PASS - The slide accurately reflects the source details regarding the quantity of bitcoin (7,500), the replacement asset (500 million USDC), and the nature of the transaction (moving out of the emergency fun
+  pol: story #14 ok in 3s
+  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
+  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
+  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
+  biz: story #28 failed in 3s
+  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
+  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); these numbers are not in the source: 50.0
+  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
+  biz: story #13 failed in 22s
+  biz #4 draft 1: Groq GPT-OSS: PASS - All numbers, direction, and cause (dollar strength) are directly stated in the source article | Groq GPT-OSS 20B: FAIL - The slide adds an explanatory claim that gold becomes more expensive for holders of other currencies when the dollar strengthens, which is not directly supported by the cited source.
+  biz #4 draft 2: Groq GPT-OSS: PASS - All numbers and statements about gold price declines match the Economic Times source. | Groq GPT-OSS 20B: PASS - All numerical and factual statements match the source. | Groq Qwen: PASS - The slide accurately reflects the source's report that gold prices fell due to a stronger dollar, with spot gold down 0.4% and futures down 0.8%.
+  biz: story #4 ok in 191s
+  up #1 draft 1: Groq GPT-OSS: PASS - All claims about gold falling below $3,600, Fed rate‑hike expectations, and higher rates pressuring gold are confirmed by the cited articles. | Groq GPT-OSS 20B: PASS - All factual claims are supported by the cited sources. | Groq Qwen: PASS - The slide's claims regarding the price drop below $3,600 and the cause (rising December Fed rate-hike expectations) are directly supported by the source titles.
+  up: story #1 ok in 2s
+  r1 #19 draft 1: Groq GPT-OSS: PASS - Both the KOSPI rise of 6.2% and foreign investors buying 2.9 trillion won are directly stated in the cited Seoul Economic Daily article. | Groq GPT-OSS 20B: FAIL - Contradictory source reports a different figure for foreign investors' purchases.
+  r1 #19 draft 2: Groq GPT-OSS: PASS - The claim of foreign investors buying a net 3.3 trillion won in a day is directly supported by the BigGo Finance source. | Groq GPT-OSS 20B: PASS - The claim that foreign investors bought a net 3.3 trillion won in a day in South Korea is directly supported by the BigGo Finance source. | Groq Qwen: PASS - The claim that foreign investors bought a net 3.3 trillion won in a day in South Korea is directly supported by the BigGo Finance source.
+  r1: story #19 ok in 5s
+  r2: rejected: region text must be 1-100 characters
+  r2: rejected: region text must be 1-100 characters
+  r2: rejected: region text must be 1-100 characters
+  r2: story #18 failed in 2s
+  r2 #2 draft 1: Groq GPT-OSS: PASS - All claims about KOSPI and Taiex rising and Nikkei falling are directly supported by the cited articles. | Groq GPT-OSS 20B: PASS - All stated market movements are directly reported in the cited sources. | Groq Qwen: PASS - The slide accurately reflects the source text regarding the performance of the KOSPI, Taiex, and Nikkei indices.
+  r2: story #2 ok in 2s
+  r3 #26 draft 1: Groq GPT-OSS: PASS - All claims about the fraudulent online statements and the £21.9bn asset sale are supported by the cited Guardian and other articles. | Groq GPT-OSS 20B: PASS - All claims are supported by the sources. | Groq Qwen: PASS - The slide accurately reflects the sources, which state that Scottish Mortgage Investment Trust called online statements regarding a £21.9bn asset sale and liquidation fraudulent.
+  r3: story #26 ok in 6s
+Draft ready for review: magazine/daily/2026-12-01/edition.json (not published)

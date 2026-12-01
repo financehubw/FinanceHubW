@@ -1,0 +1,127 @@
+{
+ "writer": "Gemini",
+ "regions": [
+  {
+   "name": "ASIA-PACIFIC",
+   "text": "Foreign investors bought a net 3.3 trillion won in a day in South Korea."
+  },
+  {
+   "name": "ASIA",
+   "text": "South Korea's KOSPI and Taiwan's Taiex rose. Japan's Nikkei fell."
+  },
+  {
+   "name": "EUROPE",
+   "text": "Scottish Mortgage Investment Trust called online statements about a £21.9bn asset sale fraudulent."
+  }
+ ],
+ "story_ids": [
+  9,
+  14,
+  4,
+  1,
+  19,
+  2,
+  26
+ ],
+ "review": [
+  {
+   "slot": "big",
+   "story": 9,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "pol",
+   "story": 14,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "biz",
+   "story": 4,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "up",
+   "story": 1,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r1",
+   "story": 19,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r2",
+   "story": 2,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r3",
+   "story": 26,
+   "free_checkers": "passed"
+  }
+ ],
+ "cover_title": "Bitcoin's big drop",
+ "cover_dek": "The digital currency bitcoin is heading for its worst month since June 2022.",
+ "big_headline": "Bitcoin, a digital currency, is on course for its worst month since June 2022.",
+ "big_body": "The price is hovering near $60,000 after a 23% monthly drop. Coinbase chief executive Brian Armstrong says it has probably seen the bottom.",
+ "big_stat": "23%",
+ "big_stat_l1": "Bitcoin fell by this much",
+ "big_stat_l2": "in a monthly drop",
+ "pol_headline": "Binance changes emergency fund",
+ "pol_body": "The exchange moved its last 7,500 bitcoin, which are digital coins, out of an emergency fund and replaced them with 500 million USDC, which is a digital dollar token.",
+ "pol_stat": "7,500",
+ "pol_stat_l1": "bitcoin, which are digital",
+ "pol_stat_l2": "coins, moved by Binance",
+ "biz_headline": "Gold prices decline",
+ "biz_body": "The price of gold fell as the dollar strengthened, seeing a decline in spot gold and futures.",
+ "biz_stats": [
+  {
+   "value": "-0.4%",
+   "name": "Spot gold",
+   "note": "current market"
+  },
+  {
+   "value": "-0.8%",
+   "name": "Gold futures",
+   "note": "future contracts"
+  }
+ ],
+ "up_headline": "Spot gold falls below threshold",
+ "up_body": "Spot gold falls below $3,600 as rising December Fed rate-hike expectations weigh, meaning higher interest rates lower the metal's price.",
+ "cover_photo": "bitcoin",
+ "big_photo": "dollars",
+ "pol_photo": "whitehouse",
+ "biz_photo": "rocket",
+ "up_photo": "gold",
+ "sources_used": [
+  "BigGo Finance",
+  "Bitcoin Magazine",
+  "BusinessToday Malaysia",
+  "City AM",
+  "CoinDesk: Bitcoin, Ethereum, Crypto News",
+  "CryptoRank",
+  "Decrypt",
+  "Economic Times"
+ ],
+ "market": {
+  "title": "Shares, gold, bitcoin",
+  "rows": [
+   {
+    "chg": "+0.6%",
+    "color": "#0B6B3A",
+    "text": "<strong>US shares</strong> (the S&amp;P 500) last closed at 7,345."
+   },
+   {
+    "chg": "+0.1%",
+    "color": "#0B6B3A",
+    "text": "<strong>Gold</strong> trades at about $3,642 an ounce."
+   },
+   {
+    "chg": "+0.5%",
+    "color": "#0B6B3A",
+    "text": "<strong>Bitcoin</strong> trades at about $60,266."
+   }
+  ]
+ },
+ "status": "published"
+}
