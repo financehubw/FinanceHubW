@@ -1,3 +1,92 @@
+=== run 2026-12-01T03:07:57Z
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 9
+91/171 sources returned news, 875 recent items
+212 new trusted stories, posting up to 3 this run
+---
+🌏 ASIAN STOCKS MIXED AS INVESTORS WATCH TECH AND RATES
+
+📌 South Korea and Taiwan stocks rose, while Japan's Nikkei index fell.
+
+📍 Asia · 📰 The Straits Times World News · ✅ 9 sources
+https://www.straitstimes.com/business/asia-stocks-pause-dollar-supported-as-ai-fed-risks-in-focus
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about South Korea, Taiwan, and Japan stock movements are directly confirmed by the cited Straits Times article.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the movement of South Korean, Taiwanese, and Japanese stocks are directly supported by the source text, and the location and source attribution are correct.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: FAIL - The post claims '✅ 9 sources' but only six are listed (five unique).
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN STOCKS HIT 11-MONTH HIGH
+
+📌 India's main stock market indexes climbed to an 11-month high.
+📊 Nifty record high: 26,373
+💡 Higher stock markets often reflect rising investor confidence.
+#Nifty
+
+📍 India · 📰 Mint · ✅ 3 sources
+https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-1-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796085221564.html
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims Nifty hit a record high of 26,373, but the source only says it could move toward that level, not that it reached it.
+  -> blocked by fact-check
+---
+🇺🇸 US DOLLAR STAYS NEAR 20-MONTH HIGH
+
+📌 The US dollar sits near a 20-month high ahead of key US job reports.
+📊 $USD: Near 20-month high
+
+📍 US · 📰 Economic Times · ✅ 6 sources
+https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-hovers-near-20-month-high-ahead-of-us-labour-data/articleshow/136311305.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited Economic Times article.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: SKIP - unavailable (HTTP 404: {"error":{"message":"The model `qwen/qwen3-32b` does not exist or you do not have access to it.","type":"invalid_request_error","code":"mode)
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: PASS - Every claim (dollar near a 20-month high ahead of US labour data) matches the Economic Times source, and the US location tag is correct with no added numbers, advice, or predictions.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-dfec07a7d0ad
+---
+🌐 GOLD PRICES DROP AS US DOLLAR STRENGTHENS
+
+📌 Spot gold fell 0.4% as a strong dollar and US rate hike bets weighed.
+📊 Spot gold: -0.4%
+
+📍 Global · 📰 Economic Times · ✅ 2 sources
+https://economictimes.indiatimes.com/markets/commodities/news/gold-eases-as-firm-dollar-fed-hike-bets-weigh/articleshow/136311265.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about spot gold falling 0.4% due to a strong dollar and Fed‑hike bets are directly supported by the Economic Times article.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
+  Groq Qwen: PASS - All factual claims regarding the 0.4% drop in spot gold, the strengthening dollar, and Fed hike bets are directly supported by the sources, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-96389ae53942
+---
+🇮🇳 INDIAN SHARES SET FOR QUIET START AFTER RALLY
+
+📌 Indian shares are expected to open steady. GIFT Nifty futures were at 26,094.
+📊 GIFT Nifty: 26,094
+
+📍 India · 📰 Mint · ✅ 3 sources
+https://www.livemint.com/market/stock-market-news/indian-shares-to-open-muted-after-november-rally-strong-gdp-growth-supports-sentiment-11796093478615.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (quiet start, GIFT Nifty at 26,094) are directly supported by the Mint article.
+  Groq GPT-OSS 20B: FAIL - The post claims Indian shares will open steady and cites 3 sources, but the Mint article states the shares will open muted and the source count is inaccurate; the claim about 'steady' is not directly 
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN STOCKS SEE BIGGEST MONTHLY GAIN IN OVER 6 YEARS
+
+📌 Sensex and Nifty 50 had their biggest monthly jump in over 6 years.
+📊 Power Grid borrowing: ₹45,000 crore
+
+📍 India · 📰 Mint · ✅ 3 sources
+https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-hdfc-bank-tata-group-cos-tech-mahindra-power-grid-ncc-dr-reddy-s-in-focus-on-1-december-11796090198753.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about the Sensex/Nifty monthly gain and Power Grid borrowing are directly supported by the Mint article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint source.
+  Groq Qwen: PASS - All factual claims regarding the market gains and Power Grid borrowing are directly supported by the Mint source, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-4d8e8e790026
+done: 3 post(s) this run
 === run 2026-11-30T12:23:55Z
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
 daily cap: 12, room left in the last 24h: 6
@@ -1409,92 +1498,3 @@ https://www.bbc.co.uk/news/articles/c6742m39xgzxo?at_medium=RSS&at_campaign=rss
   Groq GPT-OSS: FAIL - The claim that Anthropic raised $81 billion in its stock debut is not supported by the cited sources and is factually incorrect.
   -> blocked by fact-check
 ---
-🌐 BITCOIN HOLDS ABOVE $63,750
-
-📌 Bitcoin stays above $63,750 despite rising worries about interest rates.
-📊 $BTC: $63,750
-#Crypto
-
-📍 Global · 📰 CoinDesk: Bitcoin, Ethereum, Crypto News · ✅ 3 sources
-https://www.coindesk.com/markets/2026/11/19/bitcoin-holds-above-usd63-750-but-fed-rate-hike-threats-loom-large
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about Bitcoin price and Fed rate concerns are directly supported by the CoinDesk article.
-  Groq GPT-OSS 20B: FAIL - The post claims there are 3 sources, but the listed sources include four distinct references.
-  -> blocked by fact-check
----
-🇬🇧 ANTHROPIC LAUNCHES RECORD $300M UK SHARE SALE
-
-📌 British retail investors bought $300m of Anthropic shares ahead of its public market debut.
-📊 UK retail sales: $300m
-
-📍 UK · 📰 Mint · ✅ 13 sources
-https://www.livemint.com/money/personal-finance/anthropic-ipo-groww-opens-pre-order-facility-ahead-of-nasdaq-debut-heres-how-indian-investors-can-buy-shares-11795087602853.html
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post includes unsupported claims (e.g., UK retail sales $300m) and mismatched source attribution (Mint article about Indian investors, not UK retail investors).
-  -> blocked by fact-check
-skip (off-topic or nothing new): Should Holders of iShares 20+ Year Treasury Bond ETF (NASDAQ:TLT) Be Concerned by a 5.07% Ten Year and 5.41% Thirty Year Yield?
-skip (off-topic or nothing new): Tech stocks rise as Anthropic to start trading after record IPO
-skip (off-topic or nothing new): Bitcoin ETF outflows show waning crypto appetite ahead of Anthropic's Nasdaq debut
----
-🇮🇳 SENSEX SURGES NEARLY 1,000 POINTS
-
-📌 Indian stock markets jumped, adding ₹5.53 lakh crore in wealth as Nifty crossed 25,500.
-📊 Sensex: +990 pts
-
-📍 India · 📰 DhanamOnline · ✅ 5 sources
-https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQTB2MVN5SEg2Q2RLeGF2NWl5eFBRd05YZHBiT0F0VGNaeTI1X1FCYVloN1VSSHltQmVjMERjRWFLdFBmR0VQZTdyT2VobzExMmoxbVNxSWNrc1VGYkR2RmRLRDhXV29mcDNuMlUzdWV5MnR1aVJ6d1JIOUNkOGRZblpqeGoxaEJZclBqcUo5VGdVdUxweko0TGJSSThUWGRZVEl2dlhoX085Q1hwWTdsLXBpWGFyOE0wQUlVYmo0RUVGYjdBNV9MbFpfYWZHOUlzNE43VHp3dUdCTHV4bG5pS2JJNG3SAeQBQVVfeXFMTkEwdjFTeUhINkNkS3hhdjVpeXhQUXdOWGRwYk9BdFRjWnkyNV9RQmFZaDdVUkh5bUJlYzBEY0VhS3RQZkdFUGU3ck9laG8xMTJqMW1TcUlja3NVRmJEdkZkS0Q4V1dvZnAzbjJVM3VleTJ0dWlSendSSDlDZDhkWW5aanhqMWhCWXJQanFKOVRnVXVMcHpKNExiUkk4VFhkWVRJdnZYaF9POUNYcFk3bC1waVhhcjhNMEFJVWJqNEVFRmI3QTVfTGxaX2FmRzlJczRON1R6d3VHQkx1eGxuaUtiSTRt?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited sources
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the listed sources.
-  Groq Qwen: PASS - All factual claims regarding the Sensex gain, Nifty level, and wealth addition are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-43a46e229c1b
-skip (off-topic or nothing new): Fed minutes name the AI buildout as a reason more rate hikes are coming
-skip (off-topic or nothing new): US stock market today: Anthropic IPO share price hits $83 as Dow, S&P 500 and Nasdaq futures rise; when do
----
-🇮🇳 NLC INDIA RENEWABLES FILES FOR IPO
-
-📌 NLC India Renewables filed papers to launch an initial public offering (selling shares to the public for the first time) worth Rs 3,300 crore.
-
-📍 India · 📰 Moneycontrol.com · ✅ 4 sources
-https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWFVSYVQtRi0zcW9uUHlwWUNWakQ4Z2NXRzR3ZzhCQnZ5OFBsRlc1UjhyMTJIRXY3ZVRmeVF1SE13OVNaT0RLaDVsbnY1YW55NXh2ZjlnSThnX25uUlA0U2hMREp1TmUxcFhPYzc4M3lDYWpBU1hFS2dyVm9ieW1oWjVFZTNlN2lnbEttenEtOVdDRVhyU0JFZXFrUHBNUHhNOEw5aGx2aXhfU3BZRTloajVpQzgyOEVJM2tUOHd5YWhaSUcxdW1aWDZpQjVMT0g0a0J6bXloZDRiWkNrNU9xRVFn0gHnAUFVX3lxTE1nQUxGbVFMMm9iVUlwMmhFUktENjNDaGU5bmxsM3ptdlJBNDdpeERTTENRUU5QUjdnNmhXQlJyZjFBbnZHaklkeExrdWMtVVBFQXRHU1pta0o2OVV4QUY2MlFDeUdMNXFueVduaG4yYl9lV1N4Y1EwVEVkSG5tTHBkcjZzb0pUY2xzQlpRaExhMzBlY3hNZXhjTlQ5SnJNUnF5TWFoZDFJeTZuV0laXy1rT1MyLVhXejRsSnFxeDI0ZVBJMGpZdlE0MkdDQm1nZm16OUFObjZHRk01SXVhT3lhck1tOUVyUQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (IPO filing, amount Rs 3,300 crore, location India, source Moneycontrol.com) are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the company name, action (filing for IPO), amount (Rs 3,300 crore), location, and source are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-3b26a3cfbf6c
----
-🌐 GOLD PRICES FALL FOR EIGHT DAYS
-
-📌 Gold prices dropped in an eight-day losing streak as US rate fears grew.
-#Gold
-
-📍 Global · 📰 Free Press Journal · ✅ 2 sources
-https://news.google.com/rss/articles/CBMitgFBVV95cUxNbVA0MTVIR2F5QkNCckViRkUwcE9wbXFMb091RmdNbzJPUWhjam9yZEp2c1d2NkZxYjZkeXdDa2tKckNVdG9yN2RyT2R6WXhielJTWmFMcHZ1dDgxUW9mblpPUkZYcjZyLWRhdzdDT3p3R21KaWpKTDBHUDJyOXVtZ1Y1SF9XOFUtdGdsRVZLNkVYbzdhWWhvYjBkeTUwS3VwZEJCb0lOWGx2NVBNR2p4UGFTaWxwd9IBuwFBVV95cUxQRWlGa1ZrNFZCeVlPamlDZ3J5NXhmbmY0ZmlsMElRM3cwU1Y1UFFuNmhObDVtazltUmZySVQ1Tk9ZcHNDN1Q3bjZtYVM3YjgwV3pJM3h3MDkwZXZMMGJmamFOc2R3WUJiaWtqVTlPMWoyMFgzQlZaenZMNXgwSE9FWTV4c1I4VHNUVzBlNjlPcXFValMtUzI0VDFNb0FZLXplSmZhSVNDd0ozalY5QWRxZ3dsMFdhNkNkcGdB?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about an eight‑day gold price decline and US rate‑hike fears are directly confirmed by the cited articles.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - The claim of an eight-day losing streak is supported by the Rediff source, and the attribution to US rate fears is supported by the Free Press Journal source.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: FAIL - The location 'Global' is not supported by the provided sources.
-  -> blocked by fact-check
----
-🇺🇸 FED MINTUES WARN AI MAY BOOST INFLATION
-
-📌 US central bank notes say artificial intelligence could drive up prices.
-💡 Higher inflation usually keeps borrowing costs high for everyone.
-#Fed
-
-📍 US · 📰 Hindustan Times · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiggJBVV95cUxPOU1qMGxDcnlJbjg4eEJzbU82Z1pWSndxeUJSMXlPR1pRVmVMRlZUSUFfSFNlRU42RUxna3RPTUtuM1RURURWZlVaZHBmOFJPTVJDdU1KeWJYZUdhb0dLMmE5U2w1NzlPRWx1QjNNNUNvMUdnQ3JkblRhTXVuNnJEdnJZcWpZLUtJY3RPbWlZWURFNm5SV29QbkFQbTVqMTZTcWdOaVE4Wl9Rck9tYXIzOFQ2ZnlMZm5BY2d4YmtsZTBneXY3a3lGMHZTLU9kbjFKRC1ySlJtTkxqX2pSVnJfc29odEd0czVvRlJmNXVJcjJ6RjMtSHl5NGJJYnFfOGlwdUHSAYcCQVVfeXFMTXRtYTJOalJZLWhaaDFhUFJGdFh6d0xTV1VCcDV3amU0eUNYV0RFVWpjT01jTXZZOUxQbk91Y1MzanhvUmxQeVI5blN2LU9XVzU3UXRTS1VObjdJZ2xpNHlHMG03UlY2U1hwZGphbmREQlBsWm0tSnlDczZESU1GX3ZfaW5aSG1XU3FOWVk5c0F4U0hIQ3J3S3pVSmZra2ZSNk1FbTdZaGs3a3FGa2NlTmMydms4aTVlZE1IUEhXMEtMYm5jUDhYTVBnUmhDLW9QdGp4S19yNUt6NnZGdkhWeXJnUnFLV3NkTExINllKcWxZX2hMVzVfeDI5bUQ3ejRyMTFYWjNhSWM?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the Hindustan Times article.
-  Groq GPT-OSS 20B: FAIL - (plain-text verdict)
-  -> blocked by fact-check
-done: 2 post(s) this run
-=== run 2026-11-19T03:57:11Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 4
---- special
-📺 Markets moving fast? Get the full breakdown in minutes on our YouTube.
