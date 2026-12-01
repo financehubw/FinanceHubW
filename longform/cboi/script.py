@@ -1,0 +1,316 @@
+"""Central Bank of India: the long documentary. Every claim is sourced (see SOURCES at the bottom).
+
+Each scene is (visual, narration). Visual kinds:
+  title(text, sub)            chapter title card
+  card(head, lines)           heading with up to 5 lines
+  stat(big, label, note)      one huge number
+  chart(title, labels, values, unit, note)   bar chart (negative bars in red)
+  quote(text, source)         a quoted line from a document
+  timeline(items)             list of (year, event)
+  image(commons_title, caption, credit)      public-domain picture from Wikimedia Commons
+"""
+
+TITLE = "Central Bank of India: The Rise, The Fall, and The Scandals"
+
+SCENES = [
+    # ------------------------------------------------------------------ cold open
+    ("stat|₹6,430 crore|Central Bank of India's loss in a single year|FY 2018-19, after RBI's own review",
+     "Six thousand, four hundred and thirty crore rupees. That is how much money one Indian bank lost in a single year. "
+     "Not a startup. Not a shady finance company operating out of a back room. A bank founded during the freedom movement, "
+     "owned mostly by the Government of India, holding the savings of millions of ordinary families."),
+    ("stat|19.29%|of all its loans had gone bad|Gross NPA ratio, March 2019",
+     "By March 2019, almost one in every five rupees this bank had lent out had turned into a bad loan. "
+     "Its own reported loss was already enormous, and then the Reserve Bank of India checked the books and said the real picture was even worse."),
+    ("stat|5 years|under the RBI's emergency restrictions|June 2017 to September 2022",
+     "For more than five years, the regulator kept it on a short leash, under a framework called Prompt Corrective Action. "
+     "It was the very last public sector bank to be let out."),
+    ("card|Central Bank of India|Founded 1911 as India's first fully Indian-owned bank|Nationalised in 1969|Today: about 4,600 branches and 34,000 employees",
+     "This is the story of the Central Bank of India. It is a story that starts with a young clerk who wanted Indians to run their own money, "
+     "and ends with frauds, fugitive diamond traders, court cases, angry unions, and a bank the government once wanted to sell."),
+    ("card|What this video is|Documented facts: RBI orders, court rulings, annual results|Allegations are called allegations|Every source is listed at the end",
+     "Before we start, one promise. Everything in this video comes from public records: Reserve Bank of India press releases, court rulings, "
+     "the bank's own results, and reporting by established newspapers. Where something is only an allegation, we will say so clearly. "
+     "Where a court cleared someone, we will tell you that too. You can judge for yourself how shady it really was."),
+    ("title|Central Bank of India|The Rise, The Fall, and The Scandals",
+     "Let's begin."),
+
+    # ------------------------------------------------------------------ chapter 1: the founding
+    ("title|Chapter 1|A Bank for Indians",
+     "Chapter one. A bank for Indians."),
+    ("card|Bombay, 1880s|Banking in India was run by British-owned banks|Indian traders had few places of their own to save and borrow",
+     "To understand why this bank exists, you have to go back to Bombay at the end of the nineteenth century. "
+     "Banking in India was dominated by British-owned institutions. Indians deposited money in them, but Indians did not run them."),
+    ("card|Sorabji Pochkhanawala|Born 9 August 1881, Bombay|His father died when he was six|The family lost most of its savings in a bank failure",
+     "Sorabji Nusserwanji Pochkhanawala was born in Bombay on the ninth of August, 1881. "
+     "His father died when he was six years old, and the family lost most of its savings when a bank failed. "
+     "So from childhood, he knew exactly what it meant when a bank let people down."),
+    ("card|A clerk on ₹20 a month|Joined the Chartered Bank of India, Australia and China|First Indian Certificated Associate of the Institute of Bankers, London",
+     "He failed his first university exams and left college. His elder brother got him a job as a clerk at the Chartered Bank of India, Australia and China, "
+     "on a salary of twenty rupees a month. He taught himself banking from a journal published by the Institute of Bankers in London, "
+     "sat its exams, and became the first Indian to qualify as a Certificated Associate of that institute."),
+    ("card|Seeing the ceiling|Racism inside British banks|1905: leaves to join the new Bank of India as accountant",
+     "But he kept running into a ceiling. Inside the British banks, Indians were clerks, not decision makers, and he later described the racism he met there. "
+     "In 1905, after seven years, he resigned and joined the newly formed Bank of India as its accountant."),
+    ("card|The swadeshi idea|Buy Indian, build Indian|Why not bank Indian too?",
+     "This was the era of the swadeshi movement: buy Indian goods, build Indian industry. "
+     "Pochkhanawala asked a simple question. If Indians should make their own cloth, why shouldn't they run their own banks?"),
+    ("card|December 1911|Central Bank of India opens in Bombay|Chairman: Sir Pherozeshah Mehta|Capital: ₹50 lakh in ₹50 shares",
+     "With money from a business associate, Kalianji Vardhaman Jetsey, he put together a board of Hindu, Muslim and Parsi merchants. "
+     "Sir Pherozeshah Mehta, one of the most famous public figures in Bombay, agreed to be chairman. "
+     "In December 1911, the Central Bank of India opened its doors, with a capital of fifty lakh rupees in fifty-rupee shares."),
+    ("stat|70+ accounts|opened in the first week|₹1.5 lakh deposited",
+     "In its first week, more than seventy accounts were opened, with about one and a half lakh rupees deposited. "
+     "It was the first commercial bank in India that was wholly owned and managed by Indians."),
+    ("timeline|1921|Home Savings Safe Deposit Scheme|1924|A separate department for women customers|1926|Safe deposit lockers and Rupee Travellers' Cheques|1929|Executor and Trustee Department|1932|Deposit Insurance Benefit Scheme",
+     "And it didn't just exist. It innovated. In 1921 it launched a home savings scheme to get ordinary families saving. "
+     "In 1924 it opened a separate department just for women customers, at a time when that was almost unheard of. "
+     "In 1926 it introduced safe deposit lockers and rupee travellers' cheques. Later came a trustee department and a deposit insurance scheme, "
+     "decades before India had a national deposit insurance system."),
+    ("card|Growing up fast|1923: takes over the Tata Industrial Bank|1936: helps set up the Central Exchange Bank in London|Branches as far as Rangoon",
+     "It grew quickly. In 1923, after the collapse of the Alliance Bank of Simla shook the banking world, it took over the Tata Industrial Bank. "
+     "In 1936 it helped create the Central Exchange Bank of India in London, the first Indian exchange bank abroad, which Barclays bought two years later. "
+     "Before the Second World War it even had a branch in Rangoon, in Burma, financing trade between Burma and India."),
+    ("card|Sir Sorabji|Knighted in 1934 for services to banking|Died 4 July 1937",
+     "Pochkhanawala became managing director, was knighted in 1934 for his services to Indian banking, and died in July 1937. "
+     "He left behind exactly what he had wanted: a large, Indian-run bank. What happened to it next is where the trouble begins."),
+
+    # ------------------------------------------------------------------ chapter 2: government takes over
+    ("title|Chapter 2|The Government Takes Over",
+     "Chapter two. The government takes over."),
+    ("card|1963: Burma|The Burmese government nationalises the bank's operations there|They become People's Bank No. 1",
+     "The first warning that a bank can lose things it does not control came from Burma. In 1963, Burma's military government nationalised the bank's Burmese business. "
+     "Overnight it became People's Bank Number One."),
+    ("card|19 July 1969|Indira Gandhi's government nationalises 14 major banks|Central Bank of India is one of them",
+     "Six years later, it happened at home. On the nineteenth of July, 1969, Prime Minister Indira Gandhi's government nationalised fourteen of India's biggest private banks. "
+     "The Central Bank of India was one of them. A bank founded so that Indians would control their own money was now controlled by the Indian government."),
+    ("card|Why nationalise?|Push credit to farmers, small business and villages|Stop a few industrial families controlling deposits",
+     "The official reasons sounded good: banks had mostly lent to big industrial houses, and the government wanted credit to reach farmers, small businesses and villages. "
+     "And in many ways it worked. Branches spread into rural India on a scale private banks had never attempted."),
+    ("card|The side effect|Lending decisions could be shaped by politics|Top bosses appointed by the government|Losses eventually covered by taxpayers",
+     "But nationalisation also created the problem that runs through the rest of this story. When the government owns a bank, "
+     "the government appoints its bosses, can influence who gets loans, and in the end, it is the taxpayer who covers the losses."),
+    ("timeline|1976|Merchant Banking Cell|1980|Centralcard, with Visa: one of India's first credit cards|1989|Cent Bank Home Finance, Bhopal|1994|Quick Cheque Collection service",
+     "For a while, the bank still led on products. In 1980 it was one of the first banks in India to issue a credit card, in partnership with Visa. "
+     "In 1989 it set up a housing finance subsidiary. But at the same time, something was going badly wrong in London."),
+
+    # ------------------------------------------------------------------ chapter 3: Sethia
+    ("title|Chapter 3|The London Affair",
+     "Chapter three. The London affair."),
+    ("card|Rajendra Sethia|London-based commodities trader|Built a trading empire in the late 1970s and early 1980s",
+     "In the early 1980s, a young Indian commodities trader in London named Rajendra Sethia was being called a billionaire. "
+     "His trading company, ESAL Commodities, dealt in sugar and other goods across Africa and beyond."),
+    ("card|The banks behind him|London branches of:|Punjab National Bank|Central Bank of India|Union Bank of India",
+     "His business ran on credit, and much of that credit came from the London branches of three Indian public sector banks: "
+     "Punjab National Bank, Union Bank of India, and the Central Bank of India."),
+    ("card|1984: Collapse|ESAL Commodities goes into liquidation|Huge debts left behind|Regulators force all three banks to close their London branches",
+     "Then it collapsed. After coups in Nigeria and Sudan wrecked his trade, ESAL went into liquidation in 1984, leaving huge debts. "
+     "Managers at the London branches were accused of approving dubious loans, and regulators in Britain and India forced all three banks to shut their London branches."),
+    ("card|1 March 1985|CBI arrests Sethia in India|Charges: cheating, forgery, conspiracy with bank staff|He spends time in Tihar Jail",
+     "In March 1985, India's Central Bureau of Investigation arrested Sethia. He was charged with defrauding the banks and conspiring with bank employees at those London branches, "
+     "and he spent time in Delhi's Tihar Jail."),
+    ("card|August 2019: Acquitted|After 34 years, a Delhi court acquits him of all charges|The court said the CBI produced no witness and no incriminating evidence",
+     "Here is the twist. The case dragged on for thirty-four years. In August 2019, a Delhi court acquitted Sethia of all charges, "
+     "saying the CBI had not produced a single witness or any incriminating evidence in all that time. "
+     "Sethia himself has claimed the case was political. That is his claim, and it has not been proven. "
+     "What is a matter of record is that an Indian bank lost its London presence, and the criminal case behind it went nowhere for three and a half decades."),
+
+    # ------------------------------------------------------------------ chapter 4: the bad loan bomb
+    ("title|Chapter 4|The Bad Loan Bomb",
+     "Chapter four. The bad loan bomb."),
+    ("card|2008 to 2014|Banks lend heavily to power, steel, roads and telecom|Many projects stall|Loans quietly go bad",
+     "Fast forward to the boom years after 2008. Indian public sector banks lent huge sums to power plants, steel mills, roads, and telecom companies. "
+     "Many of those projects stalled. Some borrowers struggled honestly. Others, investigators would later allege, moved the money somewhere else entirely."),
+    ("card|2009|Central Bank of India is one of 12 public sector banks given fresh government capital",
+     "Even in 2009, the government had to put fresh capital into the bank, as one of twelve public sector banks recapitalised that year. "
+     "But the real storm was still coming."),
+    ("card|The Asset Quality Review|2015: RBI forces banks to stop hiding bad loans|Loans that were 'restructured' had to be called what they were",
+     "In 2015, the Reserve Bank of India ran what it called an Asset Quality Review. It told banks to stop dressing up failing loans as restructured, "
+     "and to recognise them as bad. Across the system, the hidden damage came pouring out."),
+    ("chart|Central Bank of India: net profit (₹ crore)|FY15,FY16,FY17,FY18,FY19,FY20,FY21,FY22,FY23,FY24,FY25,FY26|606,-1418,-2439,-5105,-5641,-1121,-888,1045,1582,2549,3785,4369|₹ crore|Standalone, as reported. Source: company results via Screener",
+     "Look at this chart. In financial year 2015, the bank made a profit of about six hundred crore rupees. "
+     "The next year it lost over fourteen hundred crore. Then over two thousand four hundred crore. Then over five thousand one hundred crore. "
+     "Then five thousand six hundred and forty crore. Six years of losses in a row."),
+    ("stat|21.48%|gross bad loans, March 2018|Then 19.29% in March 2019",
+     "At the worst point, in March 2018, more than twenty one percent of everything the bank had lent was classified as non-performing. "
+     "A year later it was still above nineteen percent. For comparison, a healthy bank usually keeps this figure in the low single digits."),
+    ("card|The RBI's 'divergence' finding|The bank reported net bad loans of ₹11,333 crore|RBI's own assessment: ₹13,898 crore|A gap of ₹2,565 crore",
+     "And here is where it gets uncomfortable. For financial year 2019, the bank reported net bad loans of about eleven thousand three hundred crore rupees. "
+     "When the RBI did its own inspection, it said the real figure was about thirteen thousand nine hundred crore. "
+     "A gap of more than two and a half thousand crore. In banking language, this is called divergence."),
+    ("stat|₹5,641 cr → ₹6,430 cr|FY19 loss, before and after the RBI's review|Disclosed November 2019",
+     "Once the RBI's numbers were applied, the bank's loss for that year went from five thousand six hundred and forty one crore rupees "
+     "to six thousand four hundred and thirty crore. It had already found divergence in the year before as well. "
+     "Underreporting bad loans is not automatically fraud. Banks and regulators can honestly disagree. But when it happens two years running, "
+     "people are entitled to ask how much they were being told."),
+
+    # ------------------------------------------------------------------ chapter 5: PCA
+    ("title|Chapter 5|Five Years on a Leash",
+     "Chapter five. Five years on a leash."),
+    ("card|June 2017: Prompt Corrective Action|Triggered by: high net bad loans and negative return on assets|Net NPA in March 2017: 10.20%",
+     "In June 2017, the RBI placed the Central Bank of India under its Prompt Corrective Action framework. "
+     "The triggers were high net bad loans, over ten percent, and a negative return on assets. In plain words, the bank was losing money on what it owned."),
+    ("card|What PCA means|Limits on big new loans|No dividends|Curbs on expenses and expansion|Closer RBI monitoring",
+     "Prompt Corrective Action is the regulator's emergency brake. A bank under it faces limits on large new loans, cannot pay dividends, "
+     "has its spending and expansion restricted, and is watched far more closely. It is designed to stop a weak bank from digging itself deeper."),
+    ("card|The taxpayer steps in|Sept 2018: ₹2,350 crore via recapitalisation bonds|March 2021: part of ₹14,500 crore for four weak banks|Zero-coupon bonds, which ratings agencies questioned",
+     "And who paid to keep it alive? The government, which means taxpayers. In September 2018, the government put in two thousand three hundred and fifty crore rupees "
+     "through recapitalisation bonds. In March 2021, it was one of four weak banks sharing fourteen thousand five hundred crore. "
+     "Those later bonds paid no interest at all, and rating agencies questioned how much real capital they actually created."),
+    ("card|Other banks escape|Many weak public banks were merged into stronger ones|IOB and UCO Bank exit PCA in September 2021|Central Bank is left alone",
+     "While this was happening, many other weak public sector banks were merged into bigger ones and their problems disappeared from view. "
+     "Indian Overseas Bank and UCO Bank got out of PCA in September 2021. The Central Bank of India was left as the last one standing."),
+    ("card|20 September 2022|RBI lifts PCA restrictions|Net NPA down to 3.93%|Capital ratio up to 13.33%|'Subject to certain conditions and continuous monitoring'",
+     "Finally, on the twentieth of September, 2022, the RBI lifted the restrictions. Net bad loans had come down to under four percent, and the capital ratio had risen above thirteen percent. "
+     "But even then, the RBI said the bank remained subject to certain conditions and continuous monitoring, and the bank had to commit in writing to keep meeting the rules."),
+
+    # ------------------------------------------------------------------ chapter 6: who didn't pay
+    ("title|Chapter 6|Who Didn't Pay It Back",
+     "Chapter six. Who didn't pay it back."),
+    ("stat|₹1.44 lakh crore|in loan defaults the bank is chasing|4,903 recovery cases filed, as of January 2026",
+     "So where did the money go? According to a report in The Pioneer in 2026, the Central Bank of India is chasing loan defaults of about one point four four lakh crore rupees, "
+     "and had filed four thousand nine hundred and three recovery cases against defaulters by January 2026."),
+    ("chart|Largest dues named in the report (₹ crore)|Videocon,RCom group,Dunn Foods,Punj Lloyd,Coastal Energen,Lanco,Rolta,S Kumars,Gitanjali|25299,4402,4191,4055,3630,3543,3422,3146,2815|₹ crore|As reported by The Pioneer, 2026. Many are in insolvency; amounts are dues, not proven fraud",
+     "The names on that list read like a who's who of Indian corporate collapses. The Videocon group, with about twenty five thousand crore. "
+     "Anil Ambani's Reliance Communications group companies, about four thousand four hundred crore. Punj Lloyd, Lanco Infratech, Rolta India, S Kumars. "
+     "An important point: being on this list means a company owes money and has defaulted. Many are in insolvency proceedings. It does not by itself mean fraud."),
+    ("card|The diamond connection|Gitanjali Gems: ₹2,815 crore (Mehul Choksi)|Winsome Diamonds: about ₹1,400 crore (Jatin Mehta)|Forever Precious Diamonds: ₹1,267 crore",
+     "But some names do carry a darker history. Gitanjali Gems, linked to Mehul Choksi, the fugitive at the centre of the Punjab National Bank scam, owes about two thousand eight hundred crore. "
+     "Winsome Diamonds, linked to the diamond trader Jatin Mehta, about fourteen hundred crore. "
+     "These are businesses whose promoters left India while banks were left holding the losses."),
+    ("card|December 2025: Reliance Telecom|Central Bank classifies the loan accounts of Reliance Telecom (an RCom subsidiary) as fraud|RCom says it relates to the period before insolvency",
+     "In December 2025, Reliance Communications told the stock exchanges that the Central Bank of India had classified the loan accounts of its subsidiary, Reliance Telecom, as fraud. "
+     "RCom said the transactions related to the period before the company entered insolvency, and that the resolution plan would decide how they are handled."),
+
+    # ------------------------------------------------------------------ chapter 7: the cases
+    ("title|Chapter 7|The Cases",
+     "Chapter seven. The cases. Now let's look at specific criminal cases connected to the bank, and, importantly, how each one actually ended."),
+    ("card|Case 1: Chennai, 1996|Nungambakkam branch|Loans to Sujatha Films and G.V. Films|Forged documents, more than ₹10.19 crore lost",
+     "Case one. Chennai. In October 1996, the bank's own Nungambakkam branch complained to the CBI. Loans had been given to two film companies, "
+     "Sujatha Films and G.V. Films, using forged documents, with officials allegedly abusing their positions. The loss to the bank was more than ten crore rupees."),
+    ("card|Verdict: August 2025|Two former branch managers: 9 years rigorous imprisonment each|A private person: 6 years|G.V. Films Ltd fined",
+     "The verdict came in August 2025, almost twenty nine years later. Two former branch managers, T.R. Venkatraman and P. Swaminathan, were each sentenced to nine years of rigorous imprisonment. "
+     "A private person got six years, and the company was fined. Four other accused, including the main accused and three bank officials, had died before the verdict, so the charges against them lapsed."),
+    ("quote|Bank officials 'abused their official positions' causing 'wrongful loss to the bank'|CBI, on the Chennai case conviction, 2025",
+     "This one is not an allegation anymore. It is a conviction. Bank managers, inside the bank, helped cause a loss to the bank. "
+     "But notice the timeline. Twenty nine years from complaint to verdict, and four of the accused never faced judgement at all."),
+    ("card|Case 2: Electrotherm, 2010-11|Loans for a steel plant in Tanzania|Export packing credit of ₹330 crore, ₹247.5 crore disbursed|CBI alleges the money was diverted to other banks and builders",
+     "Case two. Electrotherm India. In 2010 and 2011, the bank gave this company loan facilities to build a steel plant in Tanzania. "
+     "The CBI alleged that two hundred and forty seven and a half crore rupees, given as export credit for raw materials, was instead moved to the company's accounts at other banks and to builders. "
+     "The total alleged scam was put at about four hundred and thirty seven crore rupees."),
+    ("card|The ex-chairman is charged|2014: CBI charge-sheets seven people|Including the bank's former Chairman and MD, S. Sridhar",
+     "In 2014, the CBI charge-sheeted seven people, including the bank's own former Chairman and Managing Director, Srinivas Sridhar. "
+     "The allegation was that the loan proposal was pushed through at unusual speed."),
+    ("quote|'Mere suspicion against him is not enough to frame a charge'|Supreme Court of India, October 2024",
+     "But the courts disagreed. The Gujarat High Court discharged him, and in October 2024 the Supreme Court dismissed the CBI's challenge. "
+     "The judges said there was no material showing he had any role in sanctioning the loan, that fast processing alone is not a crime, and that mere suspicion is not enough. "
+     "So the former chairman is cleared. The question of where that money went is a separate one."),
+    ("card|Case 3: S Kumars Nationwide|April 2022: CBI books the textile company and 14 others|Alleged loss to a bank consortium: ₹1,245 crore|Funds allegedly diverted 2012-2018",
+     "Case three. In April 2022, the CBI booked the textile company S Kumars Nationwide and fourteen others, including its promoters and directors, "
+     "for an alleged fraud of about one thousand two hundred and forty five crore rupees on a consortium led by IDBI Bank. "
+     "The Central Bank of India was one of the lenders. Funds were allegedly misused between 2012 and 2018. This case is about the borrower, not bank staff."),
+    ("card|Case 4: HDIL|Loan of ₹346.62 crore from Central Bank of India|Bank alleges a loss of ₹57.58 crore|Accused: HDIL and the Wadhawans",
+     "Case four. HDIL, the real estate company of Rakesh and Sarang Wadhawan, the same family at the centre of the PMC Bank collapse. "
+     "It borrowed three hundred and forty six crore rupees from the Central Bank of India, and the bank alleged a wrongful loss of about fifty eight crore."),
+    ("card|September 2026|CBI finds 'no evidence' of bank officials' complicity|Corruption charges dropped|Cheating case against HDIL continues",
+     "In September 2026, the CBI told a special court it had found no evidence that any bank official was involved, and the corruption charges were dropped. "
+     "The cheating case against HDIL and the Wadhawans continues in a magistrate's court."),
+    ("card|The pattern|Bank officials convicted: Chennai case|Ex-chairman: discharged|HDIL: no bank officials' role found|Borrowers: cases still running",
+     "So what's the pattern? In the cases we looked at, bank staff were convicted in one old case. In the others, the bank's people were cleared, "
+     "and the borrowers are the ones accused. That is a less dramatic story than 'the bank is a criminal organisation'. "
+     "But it raises a different question: how did so many bad borrowers get so much money in the first place?"),
+
+    # ------------------------------------------------------------------ chapter 8: the regulator's fines
+    ("title|Chapter 8|What the Regulator Found",
+     "Chapter eight. What the regulator found. The Reserve Bank of India has fined the Central Bank of India several times in recent years. "
+     "These are not allegations. They are official findings, and they tell you how the bank treated its own customers."),
+    ("card|November 2020: ₹50 lakh|Broke RBI rules on housing loans paid out upfront to builders|Found during an off-site check of home loans",
+     "November 2020. Fifty lakh rupees. For breaking RBI rules on housing loans paid out upfront, rules meant to protect home buyers from builders taking their money before construction."),
+    ("card|April 2022: ₹36 lakh|Customers reported unauthorised electronic transactions|Bank failed to credit the disputed money within 10 working days",
+     "April 2022. Thirty six lakh rupees. When customers reported fraudulent electronic transactions on their accounts, the RBI's rules say the money must be credited back, temporarily, within ten working days. "
+     "The bank did not do that."),
+    ("card|May 2023: ₹84.5 lakh|Did not report fraud accounts to RBI within 7 days|Charged customers a flat SMS alert fee instead of actual usage",
+     "May 2023. Eighty four and a half lakh rupees. Two failures. It did not report certain accounts as fraud to the RBI within the required seven days after lenders decided they were frauds. "
+     "And it charged customers a flat fee for SMS alerts, instead of charging based on actual use."),
+    ("card|June 2024: ₹1.455 crore|Lent against subsidies a corporation expected from the government|Again failed to refund disputed fraud amounts in 10 days|Failed to settle complaints within 90 days",
+     "June 2024. One crore, forty five and a half lakh rupees, its biggest fine in this list. It gave a loan to a corporation secured only against subsidies the corporation was expecting from the government, "
+     "which RBI rules restrict. And once again, it failed to refund customers hit by unauthorised electronic transactions within ten days, "
+     "and failed to resolve their complaints and pay compensation within ninety days."),
+    ("card|March 2026: ₹63.6 lakh|Did not upload customers' KYC records to the central registry on time|Opened extra basic savings accounts for customers who already had one",
+     "March 2026. Sixty three point six lakh rupees. It did not upload customers' KYC records to the central registry on time, "
+     "and opened extra basic savings accounts for people who already had one, which the rules do not allow."),
+    ("stat|≈ ₹3.8 crore|in RBI fines across these five orders|2020 to 2026",
+     "Add those five orders together and it comes to about three point eight crore rupees in fines. "
+     "For a bank this size, that is small money. What matters more is the pattern: the same failure, not refunding fraud victims on time, appears twice, two years apart."),
+
+    # ------------------------------------------------------------------ chapter 9: staff and sale
+    ("title|Chapter 9|For Sale, and At War With Its Staff",
+     "Chapter nine. For sale, and at war with its own staff."),
+    ("card|February 2021: the Budget|Government announces it will privatise two public sector banks|June 2021: NITI Aayog recommends Central Bank of India and Indian Overseas Bank",
+     "In the February 2021 Budget, Finance Minister Nirmala Sitharaman announced that the government would privatise two public sector banks. "
+     "In June 2021, reports said the government's think tank, NITI Aayog, had recommended the Central Bank of India and Indian Overseas Bank. "
+     "The bank Pochkhanawala built for Indians was now a candidate for sale."),
+    ("card|What happened next?|Shares jumped about 20% on the news|The sale has not happened|The government still owned 81.19% in June 2026",
+     "The shares jumped about twenty percent on the news. And then, nothing. The privatisation never happened. As of June 2026, the government still owned over eighty one percent of the bank."),
+    ("card|May 2022: 600 branches?|Reuters reports a plan to shut or merge about 600 branches, 13% of the network|The bank says there is 'no decision as of now' to close a large number",
+     "In May 2022, Reuters reported that the bank planned to shut or merge about six hundred loss-making branches, around thirteen percent of its network, to get out of PCA. "
+     "The bank publicly said there was no decision as of now to close a large number of branches. Unions did not believe it."),
+    ("card|The transfer fight|April 2022: about 3,300 clerical staff transferred|Unions call it a breach of their settlement|Strikes in May and September 2022",
+     "Around the same time, about three thousand three hundred clerical employees were transferred, many far from home. "
+     "The All India Bank Employees Association said this broke a signed settlement that limited such transfers, and called it vindictive. "
+     "Staff went on strike in May 2022 and again for two days in September 2022."),
+    ("card|972 appeals|About 250 from women employees|Unions say a May 2022 agreement to re-transfer them was not honoured",
+     "Nine hundred and seventy two employees appealed, around two hundred and fifty of them women. The unions said management agreed in May 2022 to fix the transfers, "
+     "and then did not. Management's side of that dispute was not reported in detail. But a bank fighting its own staff while trying to escape regulatory restrictions is not a sign of a healthy institution."),
+
+    # ------------------------------------------------------------------ chapter 10: today
+    ("title|Chapter 10|The Comeback?",
+     "Chapter ten. The comeback?"),
+    ("card|The numbers look better|Profit every year since FY22|FY26 net profit: ₹4,369 crore|Gross NPA down to 2.39% (Sept 2026)",
+     "Here's the part most angry videos leave out. Today, on paper, the bank looks far healthier. It has made a profit every year since 2022, "
+     "four thousand three hundred and sixty nine crore rupees in financial year 2026. Its gross bad loan ratio fell to about two point four percent by September 2026."),
+    ("card|But look closer|Share price about ₹34, below its book value of about ₹45|10-year share price return: about -9% a year|Taxpayers still own 81%",
+     "But look closer. The share price is around thirty four rupees, below the bank's book value, which tells you investors still do not fully trust it. "
+     "Over ten years, the share price has fallen around nine percent a year. And taxpayers still own most of it."),
+    ("card|Is it 'shady'?|Bank staff convicted in at least one case|Billions lent to borrowers who later defaulted or allegedly diverted funds|Bad loans under-reported two years running|Repeated RBI fines",
+     "So, is the Central Bank of India shady? Here's what the record shows. Bank managers were convicted for helping cause a loss in at least one case. "
+     "Enormous sums went to borrowers who defaulted, and in some cases are accused of diverting the money. The RBI found bad loans were under-reported two years running. "
+     "And the regulator has fined it repeatedly, including for failing customers who were victims of fraud."),
+    ("card|And the other side|Ex-chairman cleared by the Supreme Court|No bank officials' role found in the HDIL case|Sethia acquitted after 34 years|Recovered from 6 years of losses",
+     "And on the other side: its former chairman was cleared by the Supreme Court. Investigators found no role for bank officials in the HDIL case. "
+     "The man at the centre of the London scandal was acquitted. And the bank did crawl back from six straight years of losses."),
+    ("card|The real story|Weak lending decisions|Slow, toothless prosecutions|Political ownership|Taxpayers paying for it",
+     "Maybe the honest answer is that the biggest problem isn't one villain. It's a system. Loans that should never have been given. "
+     "Criminal cases that take thirty years. A bank owned by the government, run by government appointees, and rescued with public money whenever it fails. "
+     "Sorabji Pochkhanawala founded this bank because his family lost their savings when a bank failed. A century later, the people paying for this bank's failures were, once again, ordinary Indians."),
+    ("card|Sources|RBI press releases (2020-2026)|Supreme Court and CBI court reports|Business Standard, Reuters, The Pioneer, PTI|Company results and Wikipedia|Full list in the description",
+     "All the sources for this video are listed in the description. If we got something wrong, tell us in the comments and we will correct it. "
+     "And if you want more stories about how money really works in India, subscribe to FinanceHubW."),
+]
+
+SOURCES = [
+    "Central Bank of India, history: https://centralbank.bank.in/en/about-us/profile",
+    "Wikipedia, Central Bank of India: https://en.wikipedia.org/wiki/Central_Bank_of_India",
+    "Wikipedia, Sorabji Pochkhanawala: https://en.wikipedia.org/wiki/Sorabji_Pochkhanawala",
+    "Newslaundry, Rajendra Sethia interview (2019): https://www.newslaundry.com/2019/10/01/rajendra-sethia-interview",
+    "Business Standard, Q4 FY19 loss and NPA ratios: https://www.business-standard.com/amp/article/pti-stories/central-bank-of-india-q4-loss-widens-to-rs-2-477cr-on-high-provisioning-119051501354_1.html",
+    "Business Standard, FY19 loss after NPA divergence: https://business-standard.com/amp/article/pti-stories/central-bank-of-india-reports-higher-rs-6-430cr-loss-for-fy19-due-to-npa-divergence-119111901428_1.html",
+    "Screener, annual net profit: https://www.screener.in/company/CENTRALBK/",
+    "Business Standard, RBI removes bank from PCA (2022): https://www.business-standard.com/amp/article/finance/rbi-takes-central-bank-of-india-out-of-pca-framework-122092001068_1.html",
+    "Business Standard, Rs 2,350 crore recapitalisation (2018): https://www.business-standard.com/amp/article/finance/psb-recapitalisation-govt-to-inject-rs-23-5-bn-into-central-bank-of-india-118092000016_1.html",
+    "Business Standard, Rs 14,500 crore zero-coupon bonds (2021): https://www.business-standard.com/amp/article/finance/govt-to-infuse-rs-14-500-crore-in-4-banks-issue-recapitalisation-bonds-121033100308_1.html",
+    "The Pioneer via Kotak Neo, Rs 1.44 lakh crore defaults (2026): https://www.kotakneo.com/news/market-news/central-bank-india-bad-loans-recovery-cases-psu-banks/",
+    "Angel One, Reliance Telecom accounts classified as fraud (2025): https://www.angelone.in/news/stocks/central-bank-of-india-declares-rcom-subsidiary-reliance-telecom-loan-accounts-as-fraud",
+    "Prokerala/IANS, Chennai CBI court conviction (2025): https://www.prokerala.com/news/articles/a1668298.html",
+    "ETV Bharat, Supreme Court on ex-CMD S. Sridhar (2024): https://www.etvbharat.com/en/!bharat/sc-rejects-cbi-plea-challenging-discharge-of-central-bank-of-indias-ex-cmd-in-loan-fraud-case-enn24101606637",
+    "Business Standard/PTI, S Kumars Rs 1,245 crore case (2022): https://www.business-standard.com/amp/article/companies/cbi-books-textile-major-s-kumars-in-rs-1-245-crore-loan-fraud-case-122041301070_1.html",
+    "Free Press Journal, HDIL case (2026): https://www.freepressjournal.in/mumbai/mumbai-cbi-finds-no-bank-officials-role-in-5758-crore-hdil-loan-fraud-case",
+    "RBI penalty, Nov 2020: https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=50645",
+    "RBI penalty, Apr 2022: https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=53603",
+    "RBI penalty, May 2023: https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=55742",
+    "RBI penalty, Jun 2024: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=58104",
+    "RBI penalty, Mar 2026: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62453",
+    "Business Today, NITI Aayog privatisation recommendation (2021): https://www.businesstoday.in/latest/economy-politics/story/niti-aayog-recommends-privatisation-of-central-bank-indian-overseas-bank-297891-2021-06-07",
+    "Business Recorder/Reuters, 600 branches report (2022): https://www.brecorder.com/news/amp/40171453",
+    "The Statesman, staff strike over transfers (2022): https://www.thestatesman.com/business/central-bank-of-india-staff-on-strike-protesting-against-vindictive-mass-transfers-1503112793.html",
+    "National Herald, AIBEA strike call (2022): https://www.nationalheraldindia.com/amp/story/india/600-branches-closed-down-central-bank-of-india-employees-to-go-on-two-day-strike-on-may-30-31",
+]
