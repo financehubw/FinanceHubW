@@ -1,0 +1,47 @@
+{
+ "id": "news_20261201",
+ "title": "Global markets rally as tech stocks rebound (today's money news)",
+ "thumb": "*TODAY:* Global markets rally as tech stocks rebo",
+ "thumb_photo": "wall street new york",
+ "thumb_tag": "NEWS",
+ "caption": "Tech stocks rebounded, helping the S&P 500 rise 1.6% as global markets rallied.\nS&P 500: +1.6%",
+ "comment": "Good news or bad news for your money? 👇",
+ "tags": [
+  "#news",
+  "#finance",
+  "#stockmarket",
+  "#money",
+  "#economy",
+  "#breaking"
+ ],
+ "sources": [
+  "Global,  Bloomberg.com,  4 sources"
+ ],
+ "scenes": [
+  {
+   "say": "Today in money. Global markets rally as tech stocks rebound.",
+   "chat": "Global markets rally as tech stocks rebound."
+  },
+  {
+   "say": "Tech stocks rebounded, helping the S&P 500 rise 1.6% as global markets rallied.",
+   "photo": "wall street new york",
+   "clip": {
+    "kicker": "Global",
+    "year": "1 Dec",
+    "text": "Global markets rally as tech stocks rebound"
+   }
+  },
+  {
+   "say": "S&P 500: +1.6%.",
+   "photo": "wall street new york",
+   "big": "+1.6%",
+   "sub": "S&P 500"
+  },
+  {
+   "say": "Follow for the day's money news in under a minute.",
+   "photo": "newspaper",
+   "big": "Follow",
+   "sub": "daily money news"
+  }
+ ]
+}
