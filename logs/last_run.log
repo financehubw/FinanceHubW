@@ -1,3 +1,9 @@
+=== run 2026-12-01T23:01:02Z
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 9
+92/171 sources returned news, 891 recent items
+207 new trusted stories, posting up to 0 this run
+done: 0 post(s) this run
 === run 2026-12-01T03:07:57Z
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
 daily cap: 12, room left in the last 24h: 9
@@ -1492,9 +1498,3 @@ daily cap: 12, room left in the last 24h: 7
 📊 Money raised: $81 billion
 💡 Going public lets a company sell shares to everyday investors.
 
-📍 US · 📰 BBC News · ✅ 10 sources
-https://www.bbc.co.uk/news/articles/c6742m39xgzxo?at_medium=RSS&at_campaign=rss
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim that Anthropic raised $81 billion in its stock debut is not supported by the cited sources and is factually incorrect.
-  -> blocked by fact-check
----
