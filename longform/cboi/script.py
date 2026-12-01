@@ -431,3 +431,10 @@ PLACES = {"Bombay": (72.88, 19.08), "London": (-0.13, 51.51), "Rangoon": (96.16,
           "Dar es Salaam": (39.28, -6.80), "Delhi": (77.21, 28.61), "Lagos": (3.38, 6.52), "Khartoum": (32.56, 15.50)}
 MAPS = {15: ("Bombay", ["London", "Rangoon"]), 18: ("Bombay", ["Rangoon"]), 24: ("London", ["Lagos", "Khartoum"]),
         25: ("London", ["Bombay"]), 52: ("Bombay", ["Dar es Salaam"])}
+
+# Real photographs (Wikimedia Commons, public domain or CC, credited in the description) used as the scene's footage.
+PHOTOS = {8: "Sorabji Pochkhanawala", 9: "Sorabji Pochkhanawala", 12: "Pherozeshah Mehta", 16: "Sorabji Pochkhanawala",
+          3: "Central Bank of India building Mumbai", 19: "Indira Gandhi 1969", 7: "Bombay 1890s street",
+          6: "Bombay 1900 photograph", 11: "Swadeshi movement 1905", 18: "Rangoon 1960s", 47: "Reliance Communications",
+          58: "Reserve Bank of India building", 59: "Reserve Bank of India headquarters Mumbai",
+          53: "Supreme Court of India building", 67: "Nirmala Sitharaman budget"}
