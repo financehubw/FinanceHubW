@@ -156,14 +156,15 @@ def pixabay(query: str, dest: Path) -> Path | None:
     try:
         u = "https://pixabay.com/api/videos/?" + urllib.parse.urlencode(
             {"key": key, "q": query[:90], "per_page": 10, "safesearch": "true"})
-        hits = json.loads(urllib.request.urlopen(u, timeout=60).read()).get("hits", [])
+        ua = {"User-Agent": "Mozilla/5.0 (FinanceHubW documentary bot)"}
+        hits = json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=ua), timeout=60).read()).get("hits", [])
         random.Random(query).shuffle(hits)
         for h in hits:
             v = h["videos"].get("large") or {}
             if not v.get("url") or (v.get("width") or 0) < 1280:
                 v = h["videos"].get("medium") or {}
             if v.get("url") and (v.get("width") or 0) >= 1280 and h.get("duration", 0) >= 5:
-                dest.write_bytes(urllib.request.urlopen(v["url"], timeout=180).read())
+                dest.write_bytes(urllib.request.urlopen(urllib.request.Request(v["url"], headers=ua), timeout=180).read())
                 return dest
     except Exception as e:
         print("  pixabay failed:", query, e)
@@ -286,7 +287,7 @@ def get_footage(i: int, query: str, work: Path, photo: str | None = None) -> str
         got = archive(q, dest) or commons_video(q, dest) or pixabay(re.sub(r"\b1\d{3}s?\b", "", q), dest) \
             or pexels(re.sub(r"\b1\d{3}s?\b", "", q), dest)
     else:
-        got = pexels(query, dest) or pixabay(query, dest) or commons_video(query, dest) or archive(query, dest)
+        got = pexels(query, dest) or pixabay(query, dest) or commons_video(query, dest)
     got = got or shot3d(i, query, dest)
     return str(got) if got else None
 
