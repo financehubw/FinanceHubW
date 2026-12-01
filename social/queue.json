@@ -4933,6 +4933,56 @@
    "sources": [
     "JPMorgan price history, Yahoo Finance (split-adjusted), at render time"
    ]
+  },
+  {
+   "file": "clip_fdr_inaugural_1933_1.mp4",
+   "title": "President Roosevelt: Stricken nation requires rapid recovery measures",
+   "caption": "Franklin D. Roosevelt took office during the depth of the Great Depression in March 1933. He committed to submitting immediate recovery proposals to Congress for rapid approval.\n\nFootage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1933-03-05_Extra_Special_Roosevelt_Inaugurated",
+   "tags": [
+    "#FDR",
+    "#GreatDepression",
+    "#Economy",
+    "#USHistory",
+    "#NewDeal"
+   ],
+   "comment": "Which early New Deal policy had the biggest economic impact?",
+   "thumb": "Emergency *measures* for nation",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-01",
+   "sources": [
+    "Footage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1933-03-05_Extra_Special_Roosevelt_Inaugurated"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_fdr_inaugural_1933_2.mp4",
+   "title": "President Roosevelt: Crisis requires wartime executive power",
+   "caption": "During his inaugural address, Roosevelt warned that the national economic crisis remained critical. He declared he would seek wartime executive powers if Congress failed to act.\n\nFootage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1933-03-05_Extra_Special_Roosevelt_Inaugurated",
+   "tags": [
+    "#Roosevelt",
+    "#ExecutivePower",
+    "#Inauguration",
+    "#EconomicCrisis",
+    "#History"
+   ],
+   "comment": "Should presidents have wartime powers during peacetime economic emergencies?",
+   "thumb": "Broad *executive power*",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-01",
+   "sources": [
+    "Footage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1933-03-05_Extra_Special_Roosevelt_Inaugurated"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
   }
  ]
 }
