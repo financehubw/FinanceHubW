@@ -23,7 +23,9 @@ jobs:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
       - run: sudo apt-get install -y -qq espeak-ng >/dev/null; pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q pillow matplotlib "edge-tts>=6.1" kokoro soundfile transformers opencv-python-headless
-      - run: python longform/animate.py "${{ inputs.name }}"
+      - run: python longform/edit.py "${{ inputs.name }}"
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
       - name: Attach to the longform release
         env:
           GH_TOKEN: ${{ github.token }}
