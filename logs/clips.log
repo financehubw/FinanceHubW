@@ -1,9 +1,8 @@
-  pick 26-48s: President Reagan lists key *economic metrics* amid 11 million unemployed
-  quote not in the moment, dropped: the Federal Reserve Bank decided to lower its discount rate
-  pick 953-979s: President Reagan announces Federal Reserve *interest rate* cut
-clip: clip_reagan_1982_economy_1
-  -> clip_reagan_1982_economy_1.mp4 | President Reagan: Inflation falls while 11 million remain unemployed
-clip: clip_reagan_1982_economy_2
-  -> clip_reagan_1982_economy_2.mp4 | President Reagan: Fed cuts key interest rate below double digits
+  pick 206-234s: President Roosevelt pledges *speedy adoption* of emergency measures
+  pick 235-272s: President Roosevelt asks for *broad executive power* to combat crisis
+clip: clip_fdr_inaugural_1933_1
+  -> clip_fdr_inaugural_1933_1.mp4 | President Roosevelt: Stricken nation requires rapid recovery measures
+clip: clip_fdr_inaugural_1933_2
+  -> clip_fdr_inaugural_1933_2.mp4 | President Roosevelt: Crisis requires wartime executive power
 clips made: 2
 campaign sources to clip: none (add campaigns to social/campaigns.json)
