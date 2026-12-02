@@ -551,7 +551,7 @@ def render_scene(job):
     import cv2
     i, kind, args, dur, out = job["i"], job["kind"], job["args"], job["dur"], job["out"]
     import hashlib, json as _j
-    sig = hashlib.sha1(_j.dumps({k: v for k, v in job.items() if k != "out"}, sort_keys=True, default=str).encode()).hexdigest()
+    sig = hashlib.sha1(_j.dumps({k: v for k, v in job.items() if k not in ("out", "clip", "mp3")}, sort_keys=True, default=str).encode()).hexdigest()
     keyf = Path(out).with_suffix(".key")
     if Path(out).exists() and keyf.exists() and keyf.read_text() == sig:
         return out  # already rendered by an earlier (interrupted) run
@@ -621,7 +621,7 @@ def render_scene(job):
     proc = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                              "-r", str(FPS), "-i", "-", "-i", job["mp3"], "-filter_complex",
                              f"[1:a]apad=pad_dur=3,atrim=0:{dur:.3f},aresample=48000[a]", "-map", "0:v", "-map", "[a]",
-                             "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",
+                             "-threads", "2", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",
                              "-c:a", "aac", "-b:a", "160k", out], stdin=subprocess.PIPE)
     for fno in range(frames):
         t = fno / FPS
@@ -724,7 +724,12 @@ def main(name):
     print("pexels key:", bool(os.environ.get("PEXELS_API_KEY")), "pixabay key:", bool(os.environ.get("PIXABAY_API_KEY")), flush=True)
     pool = ThreadPoolExecutor(4)
     photos = getattr(mod, "PHOTOS", {})
-    futs = [pool.submit(get_footage, i, mod.BROLL[i], work, photos.get(i)) for i in range(len(mod.SCENES))]
+    # Split mode so no single runner works for hours: STAGE=voice | PART=k/N (render every N-th scene) | JOIN=1
+    stage, part, join = os.environ.get("STAGE"), os.environ.get("PART"), os.environ.get("JOIN")
+    pk, pn = (int(x) for x in part.split("/")) if part else (0, 1)
+    mine = lambda i: i % pn == pk
+    futs = [pool.submit(get_footage, i, mod.BROLL[i], work, photos.get(i)) if (mine(i) and not stage and not join) else None
+            for i in range(len(mod.SCENES))]
     jobs, chapter, chapters, t0, cues = [], "", [], 0.0, []
     for i, (vis, say) in enumerate(mod.SCENES):
         kind, *args = vis.split("|")
@@ -756,13 +761,21 @@ def main(name):
             cues.append((t0 + group[0]["t"], t0 + group[-1]["t"] + group[-1]["d"], " ".join(g["w"] for g in group)))
         t0 += dur
         print(f"voice {i + 1}/{len(mod.SCENES)}  {t0 / 60:.1f} min", flush=True)
-    clips = [f.result() for f in futs]
+    if stage == "voice":
+        print("voice done", f"{t0 / 60:.1f} min"); return
+    clips = [f.result() if f else None for f in futs]
     print(f"footage: {sum(1 for c in clips if c)}/{len(clips)} scenes", flush=True)
     for j, c in zip(jobs, clips):
         j["clip"] = c
+    todo = [j for j in jobs if mine(j["i"])]
     with ProcessPoolExecutor(2) as ex:
-        for k, _ in enumerate(ex.map(render_scene, jobs)):
-            print(f"scene {k + 1}/{len(jobs)} rendered", flush=True)
+        for k, _ in enumerate(ex.map(render_scene, todo)):
+            print(f"scene {k + 1}/{len(todo)} rendered", flush=True)
+    if part:
+        (work / f"credits_{pk}.json").write_text(json.dumps(CREDITS))
+        print("part done", part); return
+    for f in sorted(work.glob("credits_*.json")):
+        CREDITS.extend(c for c in json.loads(f.read_text()) if c not in CREDITS)
     lst = work / "list.txt"
     lst.write_text("".join(f"file '{Path(j['out']).name}'\n" for j in jobs))
     joined, final = work / "joined.mp4", out / f"{name}.mp4"
