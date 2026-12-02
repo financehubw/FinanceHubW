@@ -159,7 +159,11 @@ def pixabay(query: str, dest: Path) -> Path | None:
         ua = {"User-Agent": "Mozilla/5.0 (FinanceHubW documentary bot)"}
         hits = json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=ua), timeout=60).read()).get("hits", [])
         random.Random(query).shuffle(hits)
+        words = {w for w in re.findall(r"[a-z]+", query.lower()) if len(w) > 3}
         for h in hits:
+            tags = h.get("tags", "").lower()
+            if any(b in tags for b in BAD_TAGS) or (words and not any(w in tags for w in words)):
+                continue
             v = h["videos"].get("large") or {}
             if not v.get("url") or (v.get("width") or 0) < 1280:
                 v = h["videos"].get("medium") or {}
@@ -274,6 +278,21 @@ def shot3d(i: int, query: str, dest: Path) -> Path | None:
     return None
 
 
+BAD_TAGS = ("green screen", "greenscreen", "chroma", "music", "musical", "cartoon", "animation", "loop background")
+
+
+def ok_clip(p: Path) -> bool:
+    """Reject green-screen / blank stock clips: sample frames and check for a dominant chroma green."""
+    try:
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(p), "-vf", "fps=1,scale=64:36", "-frames:v", "4",
+                              "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, timeout=120).stdout
+        a = np.frombuffer(raw, np.uint8).reshape(-1, 3).astype(int)
+        green = ((a[:, 1] > 120) & (a[:, 1] > a[:, 0] + 50) & (a[:, 1] > a[:, 2] + 50)).mean()
+        return len(a) > 0 and green < 0.25 and a.std() > 8
+    except Exception:
+        return False
+
+
 def get_footage(i: int, query: str, work: Path, photo: str | None = None) -> str | None:
     dest = work / f"{i:03}_clip.mp4"
     if photo and not dest.exists():
@@ -281,14 +300,22 @@ def get_footage(i: int, query: str, work: Path, photo: str | None = None) -> str
         if got:
             return str(got)
     if dest.exists() and dest.stat().st_size > 50_000:
-        return str(dest)
+        if ok_clip(dest):
+            return str(dest)
+        print("  rejected cached clip:", i, query); dest.unlink()
     if query.startswith("archive:"):
-        q = query[8:]
-        got = archive(q, dest) or commons_video(q, dest) or pixabay(re.sub(r"\b1\d{3}s?\b", "", q), dest) \
-            or pexels(re.sub(r"\b1\d{3}s?\b", "", q), dest)
+        q = query[8:]; mq = re.sub(r"\b1\d{3}s?\b", "", q)
+        tries = [lambda: archive(q, dest), lambda: commons_video(q, dest), lambda: pixabay(mq, dest), lambda: pexels(mq, dest)]
     else:
-        got = pexels(query, dest) or pixabay(query, dest) or commons_video(query, dest)
-    got = got or shot3d(i, query, dest)
+        tries = [lambda: pexels(query, dest), lambda: pixabay(query, dest), lambda: commons_video(query, dest)]
+    got = None
+    for t in tries + [lambda: shot3d(i, query, dest)]:
+        got = t()
+        if got and ok_clip(dest):
+            break
+        if got:
+            print("  rejected clip (green screen / blank):", i, query)
+            dest.unlink(missing_ok=True); got = None
     return str(got) if got else None
 
 
@@ -553,6 +580,10 @@ def render_scene(job):
     import hashlib, json as _j
     sig = hashlib.sha1(_j.dumps({k: v for k, v in job.items() if k not in ("out", "clip", "mp3")}, sort_keys=True, default=str).encode()).hexdigest()
     keyf = Path(out).with_suffix(".key")
+    if os.environ.get("JOIN") and Path(out).exists():
+        return out  # join stage only stitches what the scene jobs rendered
+    c = job.get("clip")
+    sig = hashlib.sha1((sig + str(Path(c).stat().st_size if c and Path(c).exists() else 0)).encode()).hexdigest()
     if Path(out).exists() and keyf.exists() and keyf.read_text() == sig:
         return out  # already rendered by an earlier (interrupted) run
     rng = np.random.default_rng(i)

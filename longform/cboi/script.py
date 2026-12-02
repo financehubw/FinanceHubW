@@ -404,7 +404,7 @@ assert len(ART) == len(SCENES), (len(ART), len(SCENES))
 # ------------------------------------------------------------------ the edit (real footage + motion graphics)
 # B-roll per scene: a Pexels search (modern footage) or "archive:<search>" for public-domain archive film.
 BROLL = [
-    "rupee notes counting", "office files archive", "bank closed shutter night", "mumbai skyline",
+    "indian currency money counting", "office files archive", "bank closed shutter night", "mumbai skyline",
     "documents desk reading", "mumbai street night", "archive:bombay india 1930s", "archive:british india 1920s",
     "archive:india street 1920s", "old books library", "archive:british india colonial", "spinning wheel cotton",
     "archive:bombay 1930s", "old coins", "archive:india 1930s market", "old ship sea", "candle dark",
