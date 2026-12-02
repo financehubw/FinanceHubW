@@ -137,7 +137,11 @@ def pexels(query: str, dest: Path) -> Path | None:
             {"query": query, "orientation": "landscape", "size": "medium", "per_page": 8}), headers={"Authorization": key})
         vids = json.loads(urllib.request.urlopen(req, timeout=60).read())["videos"]
         random.Random(query).shuffle(vids)
+        words = {w for w in re.findall(r"[a-z]+", query.lower()) if len(w) > 3}
         for v in vids:
+            slug = (v.get("url") or "").lower().replace("-", " ")
+            if any(b in slug for b in BAD_TAGS + ("note", "notes", "piano", "sheet")) or (words and not any(w in slug for w in words)):
+                continue
             files = [f for f in v["video_files"] if (f.get("width") or 0) >= 1280 and f.get("file_type") == "video/mp4"]
             if not files or v.get("duration", 0) < 5:
                 continue
@@ -278,17 +282,20 @@ def shot3d(i: int, query: str, dest: Path) -> Path | None:
     return None
 
 
-BAD_TAGS = ("green screen", "greenscreen", "chroma", "music", "musical", "cartoon", "animation", "loop background")
+BAD_TAGS = ("green screen", "greenscreen", "chroma", "music", "musical", "cartoon", "animation", "loop background",
+            "green background", "keying", "piano", "melody")
 
 
 def ok_clip(p: Path) -> bool:
     """Reject green-screen / blank stock clips: sample frames and check for a dominant chroma green."""
     try:
-        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(p), "-vf", "fps=1,scale=64:36", "-frames:v", "4",
+        n = max(probe_len(str(p)), 1.0)
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(p), "-vf", f"fps={8 / n:.4f},scale=64:36", "-frames:v", "8",
                               "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, timeout=120).stdout
         a = np.frombuffer(raw, np.uint8).reshape(-1, 3).astype(int)
-        green = ((a[:, 1] > 120) & (a[:, 1] > a[:, 0] + 50) & (a[:, 1] > a[:, 2] + 50)).mean()
-        return len(a) > 0 and green < 0.25 and a.std() > 8
+        fr = a.reshape(-1, 64 * 36, 3)
+        g = ((fr[..., 1] > 110) & (fr[..., 1] > fr[..., 0] + 40) & (fr[..., 1] > fr[..., 2] + 40)).mean(axis=1)
+        return len(a) > 0 and g.max() < 0.15 and a.std() > 8
     except Exception:
         return False
 
