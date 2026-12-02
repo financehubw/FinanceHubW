@@ -2,6 +2,16 @@
  "items": [
   {
    "type": "daily",
+   "date": "2026-12-02",
+   "label": "Wed 2 Dec 2026",
+   "title": "Warren Buffett dies",
+   "summary": "The investor built Berkshire Hathaway into a $1.1-trillion conglomerate.",
+   "base": "media/daily/2026-12-02/",
+   "first": 1,
+   "slides": 7
+  },
+  {
+   "type": "daily",
    "date": "2026-12-01",
    "label": "Tue 1 Dec 2026",
    "title": "Bitcoin's big drop",
