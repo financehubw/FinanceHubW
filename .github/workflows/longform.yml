@@ -121,4 +121,10 @@ jobs:
         run: |
           gh release view longform >/dev/null 2>&1 || gh release create longform --title "Long-form videos" --notes "Rendered documentaries, for review before upload." --latest=false
           n="${{ inputs.name }}"
+          # Release assets must be under 2 GB: re-encode at a YouTube-friendly ~6 Mbps (YouTube re-compresses anyway)
+          if [ $(stat -c%s longform/out/$n.mp4) -gt 1900000000 ]; then
+            ffmpeg -y -v error -i longform/out/$n.mp4 -c:v libx264 -preset medium -b:v 6M -maxrate 8M -bufsize 12M -pix_fmt yuv420p -c:a copy -movflags +faststart longform/out/${n}_small.mp4
+            mv longform/out/${n}_small.mp4 longform/out/$n.mp4
+          fi
+          ls -la longform/out/
           gh release upload longform longform/out/$n.mp4 longform/out/$n.srt longform/out/${n}_thumb.jpg longform/out/${n}_description.txt --clobber
