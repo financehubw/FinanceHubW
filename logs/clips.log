@@ -1,8 +1,6 @@
-  pick 206-234s: President Roosevelt pledges *speedy adoption* of emergency measures
-  pick 235-272s: President Roosevelt asks for *broad executive power* to combat crisis
-clip: clip_fdr_inaugural_1933_1
-  -> clip_fdr_inaugural_1933_1.mp4 | President Roosevelt: Stricken nation requires rapid recovery measures
-clip: clip_fdr_inaugural_1933_2
-  -> clip_fdr_inaugural_1933_2.mp4 | President Roosevelt: Crisis requires wartime executive power
-clips made: 2
+  pick skipped (no usable times): {'start': '00:00', 'end': '00:25', 'headline': '1933 Newsreel Narrator: Congress passes *Emergency Banking Act*', 'quote': "Congress passes President Roosevelt's emergency banking bill in record time.
+  pick skipped (no usable times): {'start': '00:26', 'end': '00:55', 'headline': '1933 Newsreel Narrator: Government gains *broad control* over banks', 'quote': 'The new law gives the President broad powers over banking.', 'thumb': 'B
+  pick skipped (no usable times): {'start': 5.0, 'end': 32.0, 'headline': 'Newsreel Narrator details *emergency* currency production', 'quote': 'Plates are rushed to print billions in new currency.', 'thumb': 'Printing *emergency* cas
+  pick skipped (no usable times): {'start': 35.0, 'end': 68.0, 'headline': 'Newsreel Narrator describes *cash* shipments to reserve banks', 'quote': 'Millions in crisp new bills leave for reserve banks.', 'thumb': 'Shipping *billions*
+clips made: 0
 campaign sources to clip: none (add campaigns to social/campaigns.json)
