@@ -1,18 +1,18 @@
 {
  "channel": {
-  "viewCount": "56288",
+  "viewCount": "58418",
   "subscriberCount": "28",
   "hiddenSubscriberCount": false,
-  "videoCount": "151"
+  "videoCount": "156"
  },
  "analytics": "ok",
  "traffic_sources": {
-  "SHORTS": 52671,
-  "YT_SEARCH": 1703,
-  "YT_OTHER_PAGE": 987,
+  "SHORTS": 53564,
+  "YT_SEARCH": 1795,
+  "YT_OTHER_PAGE": 1020,
   "YT_CHANNEL": 178,
   "SUBSCRIBER": 29,
-  "EXT_URL": 13,
+  "EXT_URL": 14,
   "SOUND_PAGE": 4,
   "RELATED_VIDEO": 2,
   "HASHTAGS": 2,
@@ -20,11 +20,11 @@
   "PLAYLIST": 1
  },
  "countries": {
-  "US": 38237,
-  "CA": 2547,
-  "GB": 2054,
+  "US": 38738,
+  "CA": 2590,
+  "GB": 2124,
   "AU": 1110,
-  "DE": 782,
+  "DE": 807,
   "IN": 762,
   "NL": 422,
   "IE": 305,
@@ -270,8 +270,8 @@
    "views": 28,
    "likes": 1,
    "comments": 1,
-   "avg_view_pct": 111.4,
-   "avg_view_sec": 18,
+   "avg_view_pct": 100.0,
+   "avg_view_sec": 16,
    "subs_gained": 0,
    "shares": 0
   },
@@ -603,7 +603,7 @@
    "posted": "2026-11-07T15:14:51Z",
    "title": "Gold was $33 an ounce in 1933 (real newsreel) #Shorts",
    "duration": "PT15S",
-   "views": 2308,
+   "views": 2309,
    "likes": 27,
    "comments": 3,
    "avg_view_pct": 82.0,
@@ -659,7 +659,7 @@
    "posted": "2026-11-08T14:03:04Z",
    "title": "Reagan warned about a $1 trillion US debt in 1982 #Shorts",
    "duration": "PT17S",
-   "views": 9720,
+   "views": 9724,
    "likes": 63,
    "comments": 20,
    "avg_view_pct": 110.4,
@@ -869,7 +869,7 @@
    "posted": "2026-11-12T09:32:14Z",
    "title": "Reagan, 1982: \"Markets will go up and they will come down\" #Shorts",
    "duration": "PT11S",
-   "views": 548,
+   "views": 550,
    "likes": 3,
    "comments": 1,
    "avg_view_pct": 97.4,
@@ -1264,7 +1264,7 @@
    "views": 1067,
    "likes": 12,
    "comments": 2,
-   "avg_view_pct": 79.9,
+   "avg_view_pct": 79.8,
    "avg_view_sec": 19,
    "subs_gained": 0,
    "shares": 0
@@ -1359,7 +1359,7 @@
    "posted": "2026-11-19T22:33:44Z",
    "title": "Obama, 2009: Why must we restart lending during the crisis? #Shorts",
    "duration": "PT23S",
-   "views": 1393,
+   "views": 1394,
    "likes": 17,
    "comments": 5,
    "avg_view_pct": 76.5,
@@ -1684,7 +1684,7 @@
    "views": 226,
    "likes": 2,
    "comments": 4,
-   "avg_view_pct": 82.5,
+   "avg_view_pct": 81.7,
    "avg_view_sec": 28,
    "subs_gained": 0,
    "shares": 0
@@ -1796,7 +1796,7 @@
    "views": 35,
    "likes": 0,
    "comments": 1,
-   "avg_view_pct": 59.2,
+   "avg_view_pct": 58.1,
    "avg_view_sec": 13,
    "subs_gained": 0,
    "shares": 0
@@ -1866,7 +1866,7 @@
    "views": 152,
    "likes": 1,
    "comments": 1,
-   "avg_view_pct": 51,
+   "avg_view_pct": 50.0,
    "avg_view_sec": 10,
    "subs_gained": 1,
    "shares": 0
@@ -1894,7 +1894,7 @@
    "views": 504,
    "likes": 3,
    "comments": 1,
-   "avg_view_pct": 117.3,
+   "avg_view_pct": 121.5,
    "avg_view_sec": 10,
    "subs_gained": 0,
    "shares": 0
@@ -1908,8 +1908,8 @@
    "views": 201,
    "likes": 4,
    "comments": 1,
-   "avg_view_pct": 73.5,
-   "avg_view_sec": 19,
+   "avg_view_pct": 79.7,
+   "avg_view_sec": 21,
    "subs_gained": 0,
    "shares": 0
   },
@@ -1919,11 +1919,11 @@
    "posted": "2026-11-29T20:59:17Z",
    "title": "$1,000 in Adobe in 2000 is now worth this #Shorts",
    "duration": "PT11S",
-   "views": 73,
+   "views": 78,
    "likes": 1,
    "comments": 1,
-   "avg_view_pct": 143.2,
-   "avg_view_sec": 15,
+   "avg_view_pct": 105.5,
+   "avg_view_sec": 11,
    "subs_gained": 0,
    "shares": 0
   },
@@ -1936,8 +1936,8 @@
    "views": 398,
    "likes": 3,
    "comments": 1,
-   "avg_view_pct": 68.9,
-   "avg_view_sec": 14,
+   "avg_view_pct": 65.6,
+   "avg_view_sec": 13,
    "subs_gained": 0,
    "shares": 0
   },
@@ -1949,7 +1949,11 @@
    "duration": "PT34S",
    "views": 119,
    "likes": 3,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 62.8,
+   "avg_view_sec": 21,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "SFPE-_LT7b0",
@@ -1959,7 +1963,11 @@
    "duration": "PT17S",
    "views": 21,
    "likes": 1,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 21.7,
+   "avg_view_sec": 3,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "N8M_BxK3kWo",
@@ -1969,7 +1977,11 @@
    "duration": "PT29S",
    "views": 8,
    "likes": 0,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 0,
+   "avg_view_sec": 0,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "UnTZdY4d42o",
@@ -1977,9 +1989,13 @@
    "posted": "2026-12-01T05:32:00Z",
    "title": "Global markets rally as tech stocks rebound (today's money news) #Shorts",
    "duration": "PT17S",
-   "views": 25,
+   "views": 26,
    "likes": 0,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 78.5,
+   "avg_view_sec": 13,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "42_r3Qf6y9U",
@@ -1989,7 +2005,11 @@
    "duration": "PT27S",
    "views": 43,
    "likes": 0,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 20.6,
+   "avg_view_sec": 5,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "rLjA-oOoCPg",
@@ -1997,9 +2017,13 @@
    "posted": "2026-12-01T18:32:08Z",
    "title": "Bernanke: Why too big to fail creates massive risk #Shorts",
    "duration": "PT35S",
-   "views": 325,
+   "views": 378,
    "likes": 5,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 45.4,
+   "avg_view_sec": 15,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "M09ssD5HO0I",
@@ -2007,9 +2031,13 @@
    "posted": "2026-12-01T22:32:18Z",
    "title": "Nvidia vs AMD: $1,000 in 2016, who wins? #Shorts",
    "duration": "PT21S",
-   "views": 11,
+   "views": 13,
    "likes": 0,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 21.9,
+   "avg_view_sec": 4,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "Xztfrqv_7PU",
@@ -2017,9 +2045,13 @@
    "posted": "2026-12-02T05:32:16Z",
    "title": "President Reagan: Deficit spending and borrowing drive inflation #Shorts",
    "duration": "PT30S",
-   "views": 338,
-   "likes": 4,
-   "comments": 1
+   "views": 457,
+   "likes": 9,
+   "comments": 1,
+   "avg_view_pct": 77.1,
+   "avg_view_sec": 23,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "-AG8MKFQBQI",
@@ -2027,7 +2059,67 @@
    "posted": "2026-12-02T16:17:05Z",
    "title": "President Reagan: Proposal for 10% income tax cuts over 3 years #Shorts",
    "duration": "PT21S",
-   "views": 31,
+   "views": 67,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "_DXGRf7_2K0",
+   "file": "whatif_ko_1990.mp4",
+   "posted": "2026-12-02T18:34:38Z",
+   "title": "$1,000 in Coca-Cola in 1990 is now worth this #Shorts",
+   "duration": "PT11S",
+   "views": 24,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "mxU3RNNFyEo",
+   "file": "clip_reagan_1982_economy_1.mp4",
+   "posted": "2026-12-02T22:31:54Z",
+   "title": "President Reagan: Inflation falls while 11 million remain unemployed #Shorts",
+   "duration": "PT23S",
+   "views": 654,
+   "likes": 6,
+   "comments": 1
+  },
+  {
+   "id": "eCRWwOJ5ay8",
+   "file": "clip_reagan_1982_economy_2.mp4",
+   "posted": "2026-12-03T05:32:27Z",
+   "title": "President Reagan: Fed cuts key interest rate below double digits #Shorts",
+   "duration": "PT27S",
+   "views": 589,
+   "likes": 5,
+   "comments": 1
+  },
+  {
+   "id": "4_yNIN3skSk",
+   "file": "monthly_dis_1990.mp4",
+   "posted": "2026-12-03T16:17:58Z",
+   "title": "$100 a month into Disney since 1990 is now worth this #Shorts",
+   "duration": "PT16S",
+   "views": 20,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "UIYOkRSNRkg",
+   "file": "clip_fdr_inaugural_1933_1.mp4",
+   "posted": "2026-12-03T18:49:40Z",
+   "title": "President Roosevelt: Stricken nation requires rapid recovery measures #Shorts",
+   "duration": "PT29S",
+   "views": 48,
+   "likes": 3,
+   "comments": 1
+  },
+  {
+   "id": "z8QILxx17S0",
+   "file": "clip_fdr_inaugural_1933_2.mp4",
+   "posted": "2026-12-03T22:02:35Z",
+   "title": "President Roosevelt: Crisis requires wartime executive power #Shorts",
+   "duration": "PT38S",
+   "views": 0,
    "likes": 0,
    "comments": 1
   }
