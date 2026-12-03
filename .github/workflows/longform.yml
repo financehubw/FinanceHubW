@@ -32,13 +32,13 @@ jobs:
         with:
           python-version: "3.11"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng fonts-dejavu-core >/dev/null
-      - run: pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu && pip install -q chatterbox-tts pillow matplotlib "edge-tts>=6.1" soundfile opencv-python-headless
+      - run: pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu && sudo apt-get install -y -qq espeak-ng >/dev/null && pip install -q chatterbox-tts "kokoro>=0.9.4" pillow matplotlib "edge-tts>=6.1" soundfile opencv-python-headless
       - uses: actions/cache@v4
         with:
           path: |
             ${{ env.WORK }}/*.mp3
             ${{ env.WORK }}/*.json
-          key: longform-voicecb-${{ inputs.name }}-${{ matrix.part }}-${{ hashFiles(format('longform/{0}/script.py', inputs.name)) }}
+          key: longform-voicedeep-${{ inputs.name }}-${{ matrix.part }}-${{ hashFiles(format('longform/{0}/script.py', inputs.name)) }}
       - run: python longform/edit.py "${{ inputs.name }}"
         env:
           STAGE: voice
@@ -79,8 +79,8 @@ jobs:
             ${{ env.WORK }}/*_clip.mp4
             ${{ env.WORK }}/[0-9][0-9][0-9].mp4
             ${{ env.WORK }}/[0-9][0-9][0-9].key
-          key: longform-scenes3-${{ inputs.name }}-${{ matrix.part }}-${{ github.run_id }}
-          restore-keys: longform-scenes3-${{ inputs.name }}-${{ matrix.part }}-
+          key: longform-scenes4-${{ inputs.name }}-${{ matrix.part }}-${{ github.run_id }}
+          restore-keys: longform-scenes4-${{ inputs.name }}-${{ matrix.part }}-
       - run: nice -n 10 python longform/edit.py "${{ inputs.name }}"
         env:
           PART: ${{ matrix.part }}/4

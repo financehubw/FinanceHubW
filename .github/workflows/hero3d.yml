@@ -7,7 +7,7 @@ on:
     inputs:
       shots:
         description: "Shots to build (JSON list)"
-        default: '["letter_desk","notes_stack","ledger_red","bank_facade","counter_grille","loan_files","passport","stamp","courtroom","globe","chart_crash","vault_door","boardroom","shutter"]'
+        default: '["letter_desk","notes_stack","ledger_red","bank_facade","counter_grille","loan_files","passport","stamp","courtroom","globe","chart_crash","vault_door","boardroom","shutter","timeline_rail","divergence","newspapers","pca_cage","evidence_board"]'
 
 permissions:
   contents: write

@@ -714,6 +714,8 @@ def render_scene(job):
             L = Image.new("RGBA", (W, H), (0, 0, 0, 0)); L.alpha_composite(r, (ox, oy)); return arr(L)
         hl_cache = {}
     stat_cache, chart_cache = {}, {}
+    # a big number and a press clipping never share the screen: the number plays first, then the clipping drops in
+    split = dur * 0.45 if kind in ("stat", "chart") and doc is not None else 0.0
     if kind == "stat":
         mb = NUM.match(args[0])
         if mb and re.search(r"\d", mb.group(3)):
@@ -762,13 +764,13 @@ def render_scene(job):
                 else:
                     frame = comp(frame, L, e, dx=-(1 - e) * 60)
         if doc is not None:
-            e = ease_back((t - 0.15) / 0.7)
-            hp = round(ease((t - 1.2) / 1.0) * 16) / 16
+            e = ease_back((t - 0.15 - split) / 0.7) if t > split else 0.0
+            hp = round(ease((t - 1.2 - split) / 1.0) * 16) / 16
             if hp not in hl_cache:
                 hl_cache[hp] = doc_with_hl(hp) if hl else D
             frame = comp(frame, hl_cache[hp], min(1, e * 1.5), dy=(1 - e) * 500)
             if S is not None:
-                ts = t - max(1.6, min(2.6, dur * 0.45))
+                ts = t - split - max(1.6, min(2.6, dur * 0.45))
                 if ts > 0:
                     s = 1 + 1.2 * (1 - ease(ts / 0.18))
                     if s > 1.01:
@@ -792,7 +794,9 @@ def render_scene(job):
             key = shown
             if key not in stat_cache:
                 stat_cache[key] = stat_img(shown, args[1] if len(args) > 1 else "", args[2] if len(args) > 2 else "", args[0])
-            frame = comp(frame, stat_cache[key], ease(t / 0.3), dy=(1 - ease(t / 0.5)) * 30)
+            so = 1 - ease((t - split + 0.35) / 0.35) if split else 1.0
+            if so > 0:
+                frame = comp(frame, stat_cache[key], ease(t / 0.3) * so, dy=(1 - ease(t / 0.5)) * 30)
         if kind == "chart":
             q = round(ease(t / 2.6) * 30) / 30
             if q not in chart_cache:
