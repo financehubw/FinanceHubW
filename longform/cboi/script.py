@@ -486,3 +486,27 @@ for _i, _q in enumerate(BROLL):
 # Story 3D shots built for this film (figures and headlines drawn from the scenes they sit under).
 HERO3D.update({2: "timeline_rail_0", 37: "timeline_rail_1", 35: "divergence_0", 36: "divergence_1", 38: "pca_cage_0",
                42: "pca_cage_1", 48: "evidence_board_1", 58: "evidence_board_0", 4: "newspapers_1", 77: "newspapers_0"})
+
+
+# ------------------------------------------------------------------ interviews (published press interviews, quoted briefly)
+def _insert_after(marker, scene):
+    """Insert a scene after the one whose card text starts with `marker`, shifting every scene-indexed dict."""
+    at = next(k for k, s in enumerate(SCENES) if s[0].startswith(marker)) + 1
+    SCENES.insert(at, scene)
+    for d in [v for v in globals().values() if isinstance(v, dict) and v and all(isinstance(k, int) for k in v)]:
+        moved = {(k + 1 if k >= at else k): v for k, v in d.items()}
+        d.clear(); d.update(moved)
+
+
+_insert_after("card|The taxpayer steps in", (
+    "quote|'The return on assets is also positive (0.19 per cent)'|Pallav Mohapatra, CEO, to Business Standard, February 2021",
+    "In February 2021, the bank's outgoing chief executive, Pallav Mohapatra, told Business Standard the bank was out of the mess. "
+    "His proof was a return on assets of just zero point one nine percent. Positive, yes. But barely."))
+_insert_after("card|20 September 2022", (
+    "quote|'The PCA framework helped the bank grow in a more orderly and controlled way'|M.V. Rao, MD & CEO, to Business Standard, September 2022",
+    "Three days after the restrictions were lifted, the bank's managing director, M. V. Rao, told Business Standard that the five years under PCA "
+    "had helped the bank grow in a more orderly and controlled way. Five years of emergency brakes, described as discipline."))
+SOURCES += [
+    "Business Standard interview, Pallav Mohapatra (28 Feb 2021): https://www.business-standard.com/amp/article/finance/central-bank-of-india-is-out-of-mess-stage-set-for-pca-exit-ceo-121022800310_1.html",
+    "Business Standard interview, M.V. Rao (23 Sep 2022): https://www.business-standard.com/amp/article/finance/we-re-looking-to-hire-1-700-bankers-this-year-central-bank-of-india-md-122092300166_1.html",
+]
