@@ -28,8 +28,8 @@ FONTS = os.path.join(HERE, "..", "fonts")
 
 # ------------------------------------------------------------------ helpers
 def fnt(size, mono=False):
-    for name in (["DejaVuSansMono.ttf"] if mono else []) + ["Oswald-Bold.ttf", "DejaVuSerif.ttf", "DejaVuSans.ttf"]:
-        for d in (FONTS, "/usr/share/fonts/truetype/dejavu"):
+    for name in (["DejaVuSansMono.ttf", "consola.ttf"] if mono else []) + ["Oswald-Bold.ttf", "DejaVuSerif.ttf", "georgia.ttf", "DejaVuSans.ttf"]:
+        for d in (FONTS, "/usr/share/fonts/truetype/dejavu", "C:/Windows/Fonts"):
             p = os.path.join(d, name)
             if os.path.exists(p):
                 return ImageFont.truetype(p, size)
@@ -788,6 +788,12 @@ def main(argv):
         bpy.ops.render.render(write_still=True); return
     sc.frame_step = int(os.environ.get("FRAME_STEP", "2"))
     sc.render.filepath = f"{out}/{shot}_{VAR}_"
+    if os.environ.get("DIRECT_MP4"):                 # no ffmpeg needed: Blender writes the finished 1080p25 H.264 clip
+        sc.frame_step = 1; sc.render.fps = 25
+        sc.render.image_settings.file_format = "FFMPEG"
+        sc.render.ffmpeg.format = "MPEG4"; sc.render.ffmpeg.codec = "H264"
+        sc.render.ffmpeg.constant_rate_factor = "PERC_LOSSLESS"; sc.render.ffmpeg.ffmpeg_preset = "BEST"
+        sc.render.filepath = f"{out}/hero_{shot}_{VAR}.mp4"
     bpy.ops.render.render(animation=True)
 
 
