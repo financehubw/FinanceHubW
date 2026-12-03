@@ -264,6 +264,51 @@ def speak_kokoro(say: str, mp3: Path) -> list[dict]:
     return _kokoro_join(_KP[0](say, voice=KOKORO_VOICE, speed=1.0), mp3, np, sf)
 
 
+_CB = [None]
+
+
+def speak_chatterbox(say: str, mp3: Path) -> list[dict]:
+    """Human-sounding narration with Chatterbox (Resemble AI, MIT licence, open weights, runs on CPU).
+    Sentence by sentence with natural, varied pauses; word times are spread over each sentence by length
+    (close enough for subtitles); then a light broadcast master (high-pass, gentle compression, loudness)."""
+    import random as _r
+    import re as _re
+    import numpy as np
+    import soundfile as sf
+    import torch
+    if _CB[0] is None:
+        from chatterbox.tts import ChatterboxTTS
+        torch.manual_seed(11)
+        _CB[0] = ChatterboxTTS.from_pretrained(device="cpu")
+    m = _CB[0]
+    sents = [x.strip() for x in _re.split(r"(?<=[.!?])\s+", say.strip()) if x.strip()]
+    rnd = _r.Random(len(say))
+    audio, words, off = [], [], 0.0
+    for k, s_ in enumerate(sents):
+        torch.manual_seed(11 + k)
+        a = m.generate(s_, exaggeration=0.45, cfg_weight=0.4).squeeze().numpy()
+        nz = np.where(np.abs(a) > 0.01)[0]                       # trim the model's leading/trailing silence
+        if len(nz):
+            a = a[max(0, nz[0] - 800): nz[-1] + 1600]
+        dur = len(a) / m.sr
+        toks = s_.split(); tot = sum(len(t) + 1 for t in toks) or 1; t = 0.05
+        for tk in toks:
+            d = dur * 0.94 * (len(tk) + 1) / tot
+            w = tk.strip(".,!?;:\"'")
+            if w:
+                words.append({"t": off + t, "d": max(0.05, d * 0.9), "w": w})
+            t += d
+        gap = rnd.uniform(0.28, 0.5) if k < len(sents) - 1 else 0.15
+        audio += [a, np.zeros(int(gap * m.sr), dtype=a.dtype)]
+        off += dur + gap
+    wav = mp3.with_suffix(".cb.wav"); sf.write(str(wav), np.concatenate(audio), m.sr)
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(wav), "-af",
+                    "highpass=f=70,acompressor=threshold=-20dB:ratio=2.5:attack=15:release=200,loudnorm=I=-16:TP=-1.5:LRA=9",
+                    "-ar", "44100", "-b:a", "192k", str(mp3)], check=True)
+    wav.unlink(missing_ok=True)
+    return words
+
+
 def fetch_art(prompt: str, seed: int, path: Path) -> Image.Image | None:
     """Free AI picture from Pollinations (FLUX, no key). None if it fails: the scene falls back to the plain backdrop."""
     import time

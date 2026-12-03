@@ -1,0 +1,42 @@
+name: Narration sample
+
+# Renders the first scenes of a long-form script with the human-sounding narrator, to listen to before a full render.
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: "Script folder under longform/"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu && pip install -q chatterbox-tts soundfile pillow
+      - name: Speak the cold open
+        run: |
+          python - <<'PY'
+          import importlib.util, sys, subprocess
+          from pathlib import Path
+          sys.path.insert(0, "longform")
+          import render as R
+          spec = importlib.util.spec_from_file_location("s", "longform/${{ inputs.name }}/script.py"); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+          out = Path("sample"); out.mkdir()
+          parts = []
+          for i in range(4):
+              p = out / f"{i}.mp3"; R.speak_chatterbox(m.SCENES[i][1], p); parts.append(p)
+          (out / "l.txt").write_text("".join(f"file '{p.name}'\n" for p in parts))
+          subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", "l.txt", "-c", "copy", "../narration_sample.mp3"], cwd=out, check=True)
+          PY
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload longform narration_sample.mp3 --clobber

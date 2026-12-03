@@ -19,26 +19,34 @@ env:
 jobs:
   voice:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3]
     steps:
+      - name: Free disk space
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
-          python-version: "3.12"
+          python-version: "3.11"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng fonts-dejavu-core >/dev/null
-      - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q pillow matplotlib "edge-tts>=6.1" kokoro soundfile transformers opencv-python-headless
+      - run: pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu && pip install -q chatterbox-tts pillow matplotlib "edge-tts>=6.1" soundfile opencv-python-headless
       - uses: actions/cache@v4
         with:
           path: |
             ${{ env.WORK }}/*.mp3
             ${{ env.WORK }}/*.json
-          key: longform-voice-${{ inputs.name }}-${{ hashFiles(format('longform/{0}/script.py', inputs.name)) }}
+          key: longform-voicecb-${{ inputs.name }}-${{ matrix.part }}-${{ hashFiles(format('longform/{0}/script.py', inputs.name)) }}
       - run: python longform/edit.py "${{ inputs.name }}"
         env:
           STAGE: voice
+          PART: ${{ matrix.part }}/4
+          VOICE_ENGINE: chatterbox
       - uses: actions/upload-artifact@v4
         with:
-          name: voice
+          name: voice-${{ matrix.part }}
           path: |
             ${{ env.WORK }}/*.mp3
             ${{ env.WORK }}/*.json
@@ -62,7 +70,8 @@ jobs:
       - run: pip install -q pillow matplotlib opencv-python-headless numpy
       - uses: actions/download-artifact@v4
         with:
-          name: voice
+          pattern: voice-*
+          merge-multiple: true
           path: ${{ env.WORK }}
       - uses: actions/cache@v4
         with:
@@ -100,7 +109,8 @@ jobs:
       - run: pip install -q pillow matplotlib opencv-python-headless numpy "edge-tts>=6.1"
       - uses: actions/download-artifact@v4
         with:
-          name: voice
+          pattern: voice-*
+          merge-multiple: true
           path: ${{ env.WORK }}
       - uses: actions/download-artifact@v4
         with:

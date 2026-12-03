@@ -853,10 +853,14 @@ def main(name):
         elif kind == "title" and not chapters:
             chapters.append((0.0, "Intro"))
         mp3, js = work / f"{i:03}.mp3", work / f"{i:03}.json"
+        if stage == "voice" and part and not mine(i):
+            continue
         if not (mp3.exists() and js.exists()):
             try:
-                words = R.speak_kokoro(say, mp3)
+                words = (R.speak_chatterbox if os.environ.get("VOICE_ENGINE") == "chatterbox" else R.speak_kokoro)(say, mp3)
             except Exception as e:
+                if os.environ.get("VOICE_ENGINE") == "chatterbox":
+                    raise                      # never mix two narrator voices in one film
                 print("kokoro failed, edge-tts:", e)
                 words = asyncio.run(R.speak(say, mp3))
             js.write_text(json.dumps(words))
