@@ -321,8 +321,29 @@ def hero_shot(name: str, dest: Path) -> Path | None:
     return None
 
 
+FILM = {"name": ""}
+
+
+def photo3d(i: int, dest: Path) -> Path | None:
+    """The scene's archive photo already placed in a 3D set (longform/tools/photo3d.py, `broll3d` release)."""
+    repo = os.environ.get("GITHUB_REPOSITORY", "financehubw/FinanceHubW")
+    base = f"https://github.com/{repo}/releases/download/broll3d/photo_{FILM['name']}_{i:03}"
+    try:
+        data = urllib.request.urlopen(base + ".mp4", timeout=120).read()
+        if len(data) > 50_000:
+            dest.write_bytes(data)
+            cr = json.loads(urllib.request.urlopen(base + ".json", timeout=60).read())["credit"]
+            CREDITS.append(cr); print("  3d photo:", i); return dest
+    except Exception as e:
+        print("  3d photo missing:", i, e)
+    return None
+
+
 def get_footage(i: int, query: str, work: Path, photo: str | None = None, hero: str | None = None) -> str | None:
     dest = work / f"{i:03}_clip.mp4"
+    if photo and not dest.exists():
+        if photo3d(i, dest):
+            return str(dest)
     if hero and not photo:
         if dest.exists() and dest.stat().st_size > 50_000:
             return str(dest)
@@ -836,6 +857,7 @@ def render_scene(job):
 
 # ------------------------------------------------------------------ whole film
 def main(name):
+    FILM["name"] = name
     spec = importlib.util.spec_from_file_location("script", HERE / name / "script.py")
     mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
     out = HERE / "out"; work = out / f"{name}_work"; work.mkdir(parents=True, exist_ok=True)
