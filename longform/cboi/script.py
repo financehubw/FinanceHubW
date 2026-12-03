@@ -423,6 +423,7 @@ BROLL = [
 ]
 assert len(BROLL) == len(SCENES), len(BROLL)
 
+
 # Scenes shown as real-looking paper documents (with an optional stamp slammed on), and as animated maps.
 DOCS = {28: "ACQUITTED", 35: "", 36: "", 38: "RESTRICTED", 42: "LIFTED", 47: "FRAUD", 49: "", 50: "CONVICTED",
         51: "", 53: "", 54: "DISCHARGED", 55: "", 56: "", 57: "NO EVIDENCE", 60: "PENALTY", 61: "PENALTY",
@@ -438,3 +439,28 @@ PHOTOS = {8: "Sorabji Pochkhanawala", 9: "Sorabji Pochkhanawala", 12: "Pherozesh
           6: "Bombay 1900 photograph", 11: "Swadeshi movement 1905", 18: "Rangoon 1960s", 47: "Reliance Communications",
           58: "Reserve Bank of India building", 59: "Reserve Bank of India headquarters Mumbai",
           53: "Supreme Court of India building", 67: "Nirmala Sitharaman budget"}
+
+# Custom 3D shots (longform/blender/hero.py) replace stock footage wherever the scene has no real archive photo or film.
+# Each shot exists in two camera variants; the same shot never plays twice in a row.
+_HERO_KEYS = [("letter", "letter_desk"), ("signing", "letter_desk"), ("documents", "letter_desk"),
+              ("file", "loan_files"), ("papers", "loan_files"), ("currency", "notes_stack"), ("money", "notes_stack"),
+              ("coins", "notes_stack"), ("vault", "vault_door"), ("calculator", "ledger_red"), ("accounting", "ledger_red"),
+              ("graph", "chart_crash"), ("stock", "chart_crash"), ("court", "courtroom"), ("judge", "courtroom"),
+              ("justice", "courtroom"), ("prison", "stamp"), ("police", "stamp"), ("alarm", "stamp"),
+              ("diamond", "passport"), ("london", "passport"), ("ship", "passport"), ("padlock", "shutter"),
+              ("shutter", "shutter"), ("boardroom", "boardroom"), ("office", "boardroom"), ("signing", "boardroom"),
+              ("bank", "bank_facade"), ("building", "bank_facade"), ("corporate", "bank_facade"), ("factory", "loan_files"),
+              ("street", "globe"), ("yangon", "globe"), ("village", "globe"), ("telecom", "chart_crash")]
+_HERO_ALL = ["bank_facade", "ledger_red", "notes_stack", "letter_desk", "chart_crash", "vault_door", "loan_files",
+             "boardroom", "stamp", "courtroom", "passport", "shutter", "counter_grille", "globe"]
+HERO3D, _last, _uses = {}, None, {}
+for _i, _q in enumerate(BROLL):
+    if _q.startswith("archive:") or _i in PHOTOS or _i in MAPS:
+        _last = None
+        continue
+    _s = next((v for k, v in _HERO_KEYS if k in _q.lower()), _HERO_ALL[_i % len(_HERO_ALL)])
+    if _s == _last:
+        _s = _HERO_ALL[(_HERO_ALL.index(_s) + 3) % len(_HERO_ALL)]
+    _uses[_s] = _uses.get(_s, 0) + 1
+    HERO3D[_i] = f"{_s}_{(_uses[_s] - 1) % 2}"
+    _last = _s

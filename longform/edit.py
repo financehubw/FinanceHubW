@@ -300,8 +300,26 @@ def ok_clip(p: Path) -> bool:
         return False
 
 
-def get_footage(i: int, query: str, work: Path, photo: str | None = None) -> str | None:
+def hero_shot(name: str, dest: Path) -> Path | None:
+    """A story-specific 3D shot from longform/blender/hero.py (rendered by the 3D B-roll workflow)."""
+    repo = os.environ.get("GITHUB_REPOSITORY", "financehubw/FinanceHubW")
+    try:
+        data = urllib.request.urlopen(f"https://github.com/{repo}/releases/download/broll3d/hero_{name}.mp4", timeout=120).read()
+        if len(data) > 50_000:
+            dest.write_bytes(data); print("  3d hero:", name); return dest
+    except Exception as e:
+        print("  3d hero missing:", name, e)
+    return None
+
+
+def get_footage(i: int, query: str, work: Path, photo: str | None = None, hero: str | None = None) -> str | None:
     dest = work / f"{i:03}_clip.mp4"
+    if hero and not photo:
+        if dest.exists() and dest.stat().st_size > 50_000:
+            return str(dest)
+        got = hero_shot(hero, dest)
+        if got:
+            return str(got)
     if photo and not dest.exists():
         got = commons_photo(photo, dest)
         if got:
@@ -766,7 +784,8 @@ def main(name):
     stage, part, join = os.environ.get("STAGE"), os.environ.get("PART"), os.environ.get("JOIN")
     pk, pn = (int(x) for x in part.split("/")) if part else (0, 1)
     mine = lambda i: i % pn == pk
-    futs = [pool.submit(get_footage, i, mod.BROLL[i], work, photos.get(i)) if (mine(i) and not stage and not join) else None
+    heroes = getattr(mod, "HERO3D", {})
+    futs = [pool.submit(get_footage, i, mod.BROLL[i], work, photos.get(i), heroes.get(i)) if (mine(i) and not stage and not join) else None
             for i in range(len(mod.SCENES))]
     jobs, chapter, chapters, t0, cues = [], "", [], 0.0, []
     for i, (vis, say) in enumerate(mod.SCENES):

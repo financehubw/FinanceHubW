@@ -70,8 +70,8 @@ jobs:
             ${{ env.WORK }}/*_clip.mp4
             ${{ env.WORK }}/[0-9][0-9][0-9].mp4
             ${{ env.WORK }}/[0-9][0-9][0-9].key
-          key: longform-scenes2-${{ inputs.name }}-${{ matrix.part }}-${{ github.run_id }}
-          restore-keys: longform-scenes2-${{ inputs.name }}-${{ matrix.part }}-
+          key: longform-scenes3-${{ inputs.name }}-${{ matrix.part }}-${{ github.run_id }}
+          restore-keys: longform-scenes3-${{ inputs.name }}-${{ matrix.part }}-
       - run: nice -n 10 python longform/edit.py "${{ inputs.name }}"
         env:
           PART: ${{ matrix.part }}/4
