@@ -762,6 +762,15 @@ def main(argv):
     sc = reset(n)
     sc.cycles.samples = samples; sc.cycles.use_denoising = True
     sc.cycles.volume_step_rate = 4; sc.cycles.max_bounces = 6
+    if os.environ.get("CYCLES_GPU"):                 # Kaggle / local NVIDIA card
+        prefs = bpy.context.preferences.addons["cycles"].preferences
+        for kind in ("OPTIX", "CUDA"):
+            try:
+                prefs.compute_device_type = kind; prefs.get_devices()
+                for d in prefs.devices: d.use = d.type != "CPU"
+                sc.cycles.device = "GPU"; print("GPU:", kind, [d.name for d in prefs.devices if d.use]); break
+            except Exception as e:
+                print("no", kind, e)
     sc.cycles.use_adaptive_sampling = True; sc.cycles.adaptive_threshold = 0.02
     sc.render.use_motion_blur = True; sc.render.motion_blur_shutter = 0.5       # 180-degree shutter, like a film camera
     try:
