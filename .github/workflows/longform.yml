@@ -39,6 +39,14 @@ jobs:
             ${{ env.WORK }}/*.mp3
             ${{ env.WORK }}/*.json
           key: longform-voicedeep-${{ inputs.name }}-${{ matrix.part }}-${{ hashFiles(format('longform/{0}/script.py', inputs.name)) }}
+      - name: Use the creator's own narration if it has been recorded
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$WORK"
+          if gh release download "narration-${{ inputs.name }}" -p narration_voice.zip -D /tmp/nv 2>/dev/null; then
+            unzip -o -q /tmp/nv/narration_voice.zip -d "$WORK" && echo "HUMAN NARRATION in use" && ls "$WORK" | head
+          fi
       - run: python longform/edit.py "${{ inputs.name }}"
         env:
           STAGE: voice

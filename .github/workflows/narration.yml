@@ -1,0 +1,33 @@
+name: Narration (own voice)
+
+# Takes the creator's recordings (uploaded in order to the release `narration-<name>`: 01.m4a, 02.m4a ...),
+# cleans them up, cuts retakes and aligns every sentence to its scene, then saves narration_voice.zip to the same
+# release. The long-form render uses it instead of the AI voice whenever it exists.
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        default: cboi
+
+permissions:
+  contents: write
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && pip install -q faster-whisper
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir rec && gh release download "narration-${{ inputs.name }}" -D rec -p "*.m4a" -p "*.mp3" -p "*.wav" -p "*.aac" -p "*.ogg" -p "*.opus"
+          ls rec
+          python longform/tools/ingest_voice.py ${{ inputs.name }} nv $(ls rec/* | sort -V)
+          cd nv && zip -q ../narration_voice.zip *.mp3 *.json && cd ..
+          gh release upload "narration-${{ inputs.name }}" narration_voice.zip nv/report.txt --clobber
+          cat nv/report.txt
