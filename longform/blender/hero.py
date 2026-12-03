@@ -762,6 +762,12 @@ def main(argv):
     sc = reset(n)
     sc.cycles.samples = samples; sc.cycles.use_denoising = True
     sc.cycles.volume_step_rate = 4; sc.cycles.max_bounces = 6
+    sc.cycles.use_adaptive_sampling = True; sc.cycles.adaptive_threshold = 0.02
+    sc.render.use_motion_blur = True; sc.render.motion_blur_shutter = 0.5       # 180-degree shutter, like a film camera
+    try:
+        sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"
+    except Exception:
+        pass
     SHOTS[shot](n)
     for o in bpy.data.objects:            # keep the red rim a thin accent, never a red wash
         if o.type == "LIGHT" and o.data.color[0] > 0.9 and o.data.color[1] < 0.2:

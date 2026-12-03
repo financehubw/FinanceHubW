@@ -323,6 +323,14 @@ def hero_shot(name: str, dest: Path) -> Path | None:
 
 FILM = {"name": ""}
 
+# One cinematic grade over every shot so 3D, photos, archive film and graphics read as one film:
+# lifted blacks and gentle S-curve, warm highlights / cool shadows, soft halation, fine 35mm-style grain, light vignette.
+GRADE = ("format=gbrp,curves=r='0/0.012 0.25/0.235 0.5/0.51 0.75/0.775 1/0.985':g='0/0.012 0.25/0.235 0.5/0.5 0.75/0.765 1/0.975':"
+         "b='0/0.02 0.25/0.245 0.5/0.495 0.75/0.75 1/0.95',"
+         "split[g0][g1];[g1]gblur=sigma=14,curves=all='0/0 0.7/0 1/0.35'[h];[g0][h]blend=all_mode=screen:all_opacity=0.3,"
+         "vignette=angle=PI/6:mode=forward,"
+         "noise=c0s=6:c0f=t+u:c1s=6:c1f=t+u:c2s=6:c2f=t+u,unsharp=5:5:0.3,format=yuv420p")
+
 
 def photo3d(i: int, dest: Path) -> Path | None:
     """The scene's archive photo already placed in a 3D set (longform/tools/photo3d.py, `broll3d` release)."""
@@ -757,8 +765,9 @@ def render_scene(job):
         dim = (0.22 * vign).astype(np.float32)
     proc = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                              "-r", str(FPS), "-i", "-", "-i", job["mp3"], "-filter_complex",
-                             f"[1:a]apad=pad_dur=3,atrim=0:{dur:.3f},aresample=48000[a]", "-map", "0:v", "-map", "[a]",
-                             "-threads", "2", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",
+                             f"[0:v]{GRADE}[v];[1:a]apad=pad_dur=3,atrim=0:{dur:.3f},aresample=48000[a]", "-map", "[v]", "-map", "[a]",
+                             "-threads", "2", "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-profile:v", "high",
+                             "-tune", "film", "-g", "50", "-bf", "3", "-pix_fmt", "yuv420p",
                              "-c:a", "aac", "-b:a", "160k", out], stdin=subprocess.PIPE)
     for fno in range(frames):
         t = fno / FPS
