@@ -1,0 +1,20 @@
+name: PBR assets
+
+# Fetches CC0 photoscanned materials + an HDRI from Poly Haven into the `pbr` release (pbr.zip) for the 3D sets.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: python longform/tools/fetch_pbr.py && zip -qr pbr.zip pbr && ls -la pbr pbr.zip
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view pbr >/dev/null 2>&1 || gh release create pbr --title "PBR assets" --notes "CC0 materials and HDRI from Poly Haven (Powered by Poly Haven)."
+          gh release upload pbr pbr.zip --clobber

@@ -1,0 +1,50 @@
+"""Download CC0 photoscanned materials and an HDRI from Poly Haven (Powered by Poly Haven) for the 3D sets.
+Output: pbr/<slot>/{diff,nor,rough}.jpg, pbr/studio.hdr, pbr/credits.json."""
+import json
+import urllib.request
+from pathlib import Path
+
+API = "https://api.polyhaven.com"
+UA = {"User-Agent": "FinanceHubW-documentary/1.0 (financehubw@gmail.com)"}
+OUT = Path("pbr"); OUT.mkdir(exist_ok=True)
+SLOTS = {"wood": ("textures", ["dark_wood", "wood_table", "wood_floor", "wood"]),
+         "marble": ("textures", ["marble"]),
+         "metal": ("textures", ["metal_plate", "rusty_metal", "metal"]),
+         "concrete": ("textures", ["concrete_floor", "concrete"]),
+         "plaster": ("textures", ["painted_plaster", "plaster", "wall"])}
+MAPS = {"diff": ["Diffuse", "diff"], "nor": ["nor_gl", "Normal"], "rough": ["Rough", "rough"]}
+
+
+def get(path):
+    return json.loads(urllib.request.urlopen(urllib.request.Request(API + path, headers=UA), timeout=60).read())
+
+
+def dl(url, dest):
+    dest.write_bytes(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=180).read())
+
+
+def main():
+    credits = {}
+    textures = get("/assets?t=textures")
+    for slot, (_, keys) in SLOTS.items():
+        aid = next((a for k in keys for a in sorted(textures) if a.startswith(k)), None)
+        if not aid:
+            print("no asset for", slot); continue
+        files = get(f"/files/{aid}"); d = OUT / slot; d.mkdir(exist_ok=True)
+        for mp, names in MAPS.items():
+            for nm in names:
+                try:
+                    dl(files[nm]["2k"]["jpg"]["url"], d / f"{mp}.jpg"); break
+                except KeyError:
+                    continue
+        credits[slot] = f"{textures[aid].get('name', aid)} (Poly Haven, CC0)"
+        print("ok", slot, aid, flush=True)
+    hdris = get("/assets?t=hdris&c=indoor")
+    hid = next((h for h in sorted(hdris) if "studio" in h), sorted(hdris)[0])
+    dl(get(f"/files/{hid}")["hdri"]["2k"]["hdr"]["url"], OUT / "studio.hdr")
+    credits["hdri"] = f"{hdris[hid].get('name', hid)} (Poly Haven, CC0)"; print("ok hdri", hid)
+    (OUT / "credits.json").write_text(json.dumps(credits, indent=1))
+
+
+if __name__ == "__main__":
+    main()
