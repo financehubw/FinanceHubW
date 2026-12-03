@@ -442,7 +442,11 @@ PHOTOS = {3: "Central Bank of India building Mumbai", 6: "Bombay 1900 photograph
           53: "Supreme Court of India building", 59: "Reserve Bank of India headquarters Mumbai",
           60: "Reserve Bank of India building#1", 67: "Nirmala Sitharaman", 68: "Bombay Stock Exchange building",
           70: "bank employees strike India", 72: "Nariman Point Mumbai", 74: "Central Bank of India branch#1",
-          77: "Central Bank of India ATM"}
+          10: "Bombay 1900s bank building", 15: "Bombay 1920s Fort district", 24: "City of London 1980s",
+          26: "London Bridge 1980s", 28: "Delhi High Court building", 30: "thermal power plant India",
+          31: "North Block New Delhi", 50: "Madras High Court", 52: "steel plant India",
+          55: "textile mill India", 56: "Mumbai high rise construction", 61: "ATM India",
+          63: "Reserve Bank of India#2", 69: "bank branch India village", 73: "Mumbai skyline night"}
 
 # Real press reports, shown as press clippings with the headline exactly as published (outlet and date credited).
 NEWS = {34: ("Central Bank of India Q4 loss widens to Rs 2,477 cr on high provisioning", "Business Standard / PTI", "15 May 2019"),

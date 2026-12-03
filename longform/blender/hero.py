@@ -709,9 +709,47 @@ def evidence_board(n):
     cam([(1, (0.4, -6.5, 2.1)), (n, (0.0, -4.2, 2.05))], (0, 0.45, 2.05), 40, 5)
 
 
+def photo_shot(n):
+    """A real archive photo (Wikimedia Commons, free licence) placed in the 3D world as a physical print.
+    PHOTO = image path; STYLE = frame (portrait on a wall), desk (print under a lamp) or board (pinned evidence)."""
+    path, style = os.environ["PHOTO"], os.environ.get("STYLE", "desk")
+    im = Image.open(path).convert("RGB"); w, h = im.size; k = 1.6 / max(w, h); pw, ph = w * k, h * k
+    m = tex_mat("photo", path, 0.45)
+    if style == "frame":
+        haze(0.02, (0.85, 0.85, 0.9)); floor((0.02, 0.02, 0.022, 1), 0.5)
+        add("cube", (0, 0.3, 2.2), (4, 0.1, 2.2), m=noise_mat("wall", (0.07, 0.065, 0.06, 1), 30, 0.9))
+        fr = add("cube", (0, 0.17, 1.9), (pw / 2 + 0.12, 0.04, ph / 2 + 0.12), m=wood(base=(0.05, 0.025, 0.012, 1))); bevel(fr, 0.02)
+        add("cube", (0, 0.13, 1.9), (pw / 2 + 0.04, 0.01, ph / 2 + 0.04), m=mat("mat", (0.8, 0.78, 0.72, 1)))
+        plane_card(m, (0, 0.11, 1.9), (pw, ph))
+        spot((0, -1.8, 4.2), (0, 0.1, 1.9), 700, (1, 0.86, 0.66), 32, 0.5, 0.1)
+        rim = light("AREA", (-3, -1, 2), 150, (1, 0.1, 0.07), 3); aim(rim, (0, 0, 1.9))
+        cam([(1, (0.6, -5.6, 1.85)), (n, (0.1, -4.1, 1.9))], (0, 0.1, 1.9), 45, 4)
+    elif style == "board":
+        haze(0.02, (0.85, 0.85, 0.9)); floor((0.02, 0.02, 0.022, 1), 0.5)
+        add("cube", (0, 0.5, 2), (2.6, 0.04, 1.5), m=noise_mat("cork", (0.42, 0.28, 0.15, 1), 160))
+        pl = plane_card(m, (0, 0.455, 2.0), (pw, ph), (math.pi / 2, 0.03, 0))
+        tape = mat("tape", (0.85, 0.82, 0.7, 1), rough=0.8)
+        for sx in (-1, 1):
+            add("cube", (sx * pw / 2, 0.45, 2.0 + ph / 2), (0.16, 0.003, 0.05), (0, sx * 0.6, 0), m=tape)
+        add("uv_sphere", (0.9, 0.43, 2.9), (0.04, 0.04, 0.04), m=mat("pin", (0.7, 0.03, 0.03, 1)))
+        spot((0.5, -3.5, 4.5), (0, 0.5, 2), 1000, (1, 0.85, 0.6), 40, 0.6, 0.2)
+        cam([(1, (-0.8, -5.0, 2.3)), (n, (-0.1, -3.6, 2.05))], (0, 0.45, 2.0), 40, 4)
+    else:
+        haze(0.02, (0.85, 0.85, 0.9)); floor((0.02, 0.02, 0.022, 1), 0.5)
+        add("cube", (0, 0, 0.7), (2.6, 1.6, 0.05), m=wood())
+        for k_ in range(3):
+            add("plane", (-1.0 + k_ * 1.1, 0.5 - k_ * 0.3, 0.751), (0.5, 0.65, 1), (0, 0, 0.3 * k_ - 0.3), m=tex_mat(
+                f"bg{k_}", letter_tex(), 0.8))
+        pr = add("plane", (0.1, -0.05, 0.756), (pw / 2, ph / 2, 1), (0, 0, -0.06), m=m)
+        add("cube", (0.1, -0.05, 0.754), (pw / 2 + 0.05, ph / 2 + 0.05, 0.001), (0, 0, -0.06), m=mat("border", (0.9, 0.88, 0.83, 1)))
+        add("cylinder", (1.6, 0.9, 0.82), (0.25, 0.25, 0.05), m=mat("glassw", (0.8, 0.85, 0.9, 1), rough=0.05))
+        spot((1.8, 1.0, 2.1), (0.1, 0, 0.75), 600, (1, 0.82, 0.55), 55, 0.6, 0.15)
+        cam([(1, (0.9, -2.2, 2.6)), (n, (0.2, -1.4, 2.4))], (0.1, -0.05, 0.75), 38, 3.5)
+
+
 SHOTS = {f.__name__: f for f in (letter_desk, notes_stack, ledger_red, bank_facade, counter_grille, loan_files,
                                  passport, stamp, courtroom, globe, chart_crash, vault_door, boardroom, shutter,
-                                 timeline_rail, divergence, newspapers, pca_cage, evidence_board)}
+                                 timeline_rail, divergence, newspapers, pca_cage, evidence_board, photo_shot)}
 
 
 def main(argv):

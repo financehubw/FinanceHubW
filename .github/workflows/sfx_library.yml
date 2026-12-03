@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install -q numpy && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: pip install -q numpy && sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
       - run: python longform/tools/fetch_sfx.py
       - name: Upload to the sfx release
         env:
