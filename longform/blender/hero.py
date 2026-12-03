@@ -92,7 +92,7 @@ def wood(name="wood", base=(0.16, 0.07, 0.03, 1)):
 
 
 def marble(name="marble", base=(0.72, 0.7, 0.66, 1)):
-    pm = pbr("marble", name, 1.0)
+    pm = pbr("marble", name, 0.4)
     if pm: return pm
     m = mat(name, base, rough=0.3); nt = m.node_tree
     n = nt.nodes.new("ShaderNodeTexNoise"); n.inputs["Scale"].default_value = 3; n.inputs["Detail"].default_value = 12
