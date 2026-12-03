@@ -1,0 +1,53 @@
+name: Translate subtitles
+
+# Machine-translates a long-form script into subtitle files (one language per job) and commits them,
+# so the next long-form render writes an .srt for every language.
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: "Script folder under longform/"
+        required: true
+      langs:
+        description: "Languages (JSON list)"
+        default: '["bn","gu","kn","ml","mr","pa","ta","te","ur","or","es","ar","fr","pt","id","de","ru","ja"]'
+
+permissions:
+  contents: write
+
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        lang: ${{ fromJSON(inputs.langs) }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q "transformers<4.50" sentencepiece sacremoses IndicTransToolkit
+      - run: python longform/tools/translate_subs.py "${{ inputs.name }}" "${{ matrix.lang }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: subs-${{ matrix.lang }}
+          path: longform/${{ inputs.name }}/subs_${{ matrix.lang }}.json
+
+  commit:
+    needs: translate
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: subs-*
+          merge-multiple: true
+          path: longform/${{ inputs.name }}
+      - run: |
+          git config user.name FinanceHubW; git config user.email financehubw@gmail.com
+          git add longform/${{ inputs.name }}/subs_*.json
+          git commit -m "Subtitles: machine translations for ${{ inputs.name }}" || exit 0
+          for k in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
