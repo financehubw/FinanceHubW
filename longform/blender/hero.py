@@ -48,7 +48,39 @@ def tex_mat(name, img_path, rough=0.6, metal=0.0, bump=0.0):
     return m
 
 
+PBR = os.environ.get("PBR_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "pbr"))
+
+
+def pbr(slot, name, scale=2.0, tint=None):
+    """A photoscanned CC0 material (Poly Haven) if fetched, else None so the procedural version is used."""
+    d = os.path.join(PBR, slot)
+    if not os.path.exists(os.path.join(d, "diff.jpg")):
+        return None
+    m = bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree; b = nt.nodes["Principled BSDF"]
+    # world-space box projection: no stretching however an object was scaled
+    tc = nt.nodes.new("ShaderNodeNewGeometry"); mp = nt.nodes.new("ShaderNodeMapping"); mp.inputs["Scale"].default_value = (scale,) * 3
+    nt.links.new(tc.outputs["Position"], mp.inputs["Vector"])
+    def tex(f, non_color=False):
+        t = nt.nodes.new("ShaderNodeTexImage"); t.image = bpy.data.images.load(os.path.join(d, f))
+        t.projection = "BOX"; t.projection_blend = 0.25
+        if non_color: t.image.colorspace_settings.name = "Non-Color"
+        nt.links.new(mp.outputs["Vector"], t.inputs["Vector"]); return t
+    col = tex("diff.jpg").outputs["Color"]
+    if tint:
+        mix = nt.nodes.new("ShaderNodeMix"); mix.data_type = "RGBA"; mix.blend_type = "MULTIPLY"; mix.inputs["Factor"].default_value = 0.6
+        nt.links.new(col, mix.inputs[6]); mix.inputs[7].default_value = tint; col = mix.outputs[2]
+    nt.links.new(col, b.inputs["Base Color"])
+    if os.path.exists(os.path.join(d, "rough.jpg")):
+        nt.links.new(tex("rough.jpg", True).outputs["Color"], b.inputs["Roughness"])
+    if os.path.exists(os.path.join(d, "nor.jpg")):
+        nm = nt.nodes.new("ShaderNodeNormalMap"); nt.links.new(tex("nor.jpg", True).outputs["Color"], nm.inputs["Color"])
+        nt.links.new(nm.outputs["Normal"], b.inputs["Normal"])
+    return m
+
+
 def wood(name="wood", base=(0.16, 0.07, 0.03, 1)):
+    pm = pbr("wood", name, 1.5, tint=None if base == (0.16, 0.07, 0.03, 1) else base)
+    if pm: return pm
     m = mat(name, base, rough=0.45); nt = m.node_tree
     w = nt.nodes.new("ShaderNodeTexWave"); w.inputs["Scale"].default_value = 3; w.inputs["Distortion"].default_value = 6
     w.inputs["Detail"].default_value = 4
@@ -60,6 +92,8 @@ def wood(name="wood", base=(0.16, 0.07, 0.03, 1)):
 
 
 def marble(name="marble", base=(0.72, 0.7, 0.66, 1)):
+    pm = pbr("marble", name, 1.0)
+    if pm: return pm
     m = mat(name, base, rough=0.3); nt = m.node_tree
     n = nt.nodes.new("ShaderNodeTexNoise"); n.inputs["Scale"].default_value = 3; n.inputs["Detail"].default_value = 12
     n.inputs["Distortion"].default_value = 4
@@ -73,6 +107,11 @@ def marble(name="marble", base=(0.72, 0.7, 0.66, 1)):
 def haze(density=0.015, color=(0.8, 0.82, 0.9)):
     """Fill the scene with thin atmosphere so lights cut visible shafts."""
     w = bpy.context.scene.world; nt = w.node_tree
+    hdr = os.path.join(PBR, "studio.hdr")
+    if os.path.exists(hdr) and "Environment Texture" not in nt.nodes:   # real-world reflections, kept very dim
+        env = nt.nodes.new("ShaderNodeTexEnvironment"); env.image = bpy.data.images.load(hdr)
+        nt.links.new(env.outputs["Color"], nt.nodes["Background"].inputs["Color"])
+        nt.nodes["Background"].inputs["Strength"].default_value = 0.06
     v = nt.nodes.new("ShaderNodeVolumeScatter"); v.inputs["Density"].default_value = density
     v.inputs["Color"].default_value = (*color, 1); v.inputs["Anisotropy"].default_value = 0.35
     nt.links.new(v.outputs[0], nt.nodes["World Output"].inputs["Volume"])
@@ -123,7 +162,8 @@ def cam(path, target, lens=50, fstop=2.0, focus_obj=None):
 
 
 def floor(color=(0.025, 0.025, 0.028, 1), rough=0.4):
-    return add("plane", (0, 0, 0), (60, 60, 1), m=mat("floor", color, rough=rough))
+    pm = pbr("concrete", "floor", 0.35, tint=(color[0] * 8, color[1] * 8, color[2] * 8, 1))
+    return add("plane", (0, 0, 0), (60, 60, 1), m=pm or mat("floor", color, rough=rough))
 
 
 def img(name, w, h, draw):
