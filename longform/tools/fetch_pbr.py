@@ -39,6 +39,20 @@ def main():
                     continue
         credits[slot] = f"{textures[aid].get('name', aid)} (Poly Haven, CC0)"
         print("ok", slot, aid, flush=True)
+    models = get("/assets?t=models")
+    for slot, keys in {"lamp": ["desk_lamp"], "books": ["book_encyclopedia", "book"], "chair": ["office_chair", "chair"],
+                       "phone": ["rotary_telephone", "telephone"], "pen": ["fountain_pen", "pen"]}.items():
+        aid = next((a for k in keys for a in sorted(models) if a.startswith(k)), None)
+        if not aid:
+            print("no model for", slot); continue
+        try:
+            g = get(f"/files/{aid}")["gltf"]["1k"]["gltf"]; d = OUT / "models" / slot; d.mkdir(parents=True, exist_ok=True)
+            dl(g["url"], d / "model.gltf")
+            for rel, inc in g.get("include", {}).items():
+                (d / rel).parent.mkdir(parents=True, exist_ok=True); dl(inc["url"], d / rel)
+            credits[slot] = f"{models[aid].get('name', aid)} (Poly Haven, CC0)"; print("ok model", slot, aid, flush=True)
+        except Exception as e:
+            print("model failed", slot, aid, e)
     hdris = get("/assets?t=hdris&c=indoor")
     hid = next((h for h in sorted(hdris) if "studio" in h), sorted(hdris)[0])
     dl(get(f"/files/{hid}")["hdri"]["2k"]["hdr"]["url"], OUT / "studio.hdr")
