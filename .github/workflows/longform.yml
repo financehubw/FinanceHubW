@@ -137,4 +137,4 @@ jobs:
             mv longform/out/${n}_small.mp4 longform/out/$n.mp4
           fi
           ls -la longform/out/
-          gh release upload longform longform/out/$n.mp4 longform/out/$n.srt longform/out/${n}_thumb.jpg longform/out/${n}_description.txt --clobber
+          gh release upload longform longform/out/$n.mp4 longform/out/$n.srt longform/out/$n.*.srt longform/out/${n}_thumb.jpg longform/out/${n}_description.txt --clobber
