@@ -932,7 +932,7 @@ def main(name):
                    check=True, cwd=work)
     music = soundtrack(work, chapters, t0)
     import sfx
-    fx = sfx.build(sfx.place(jobs), t0, work / "sfx.wav")
+    fx = sfx.build(sfx.place(jobs), t0, work / "sfx.wav", str(work / "sfxlib"))
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(joined), "-i", str(music), "-i", str(fx), "-filter_complex",
                     "[0:a]asplit=2[v][sc];[1:a]aformat=channel_layouts=stereo,lowpass=f=3000,volume=0.24[m];"
                     "[m][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[md];"

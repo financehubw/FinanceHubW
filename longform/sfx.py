@@ -163,11 +163,39 @@ def place(jobs):
     return [(max(0.0, a), b) for a, b in hits]
 
 
-def build(hits, total, path):
+# Real recordings (BigSoundBank, royalty-free CC0-like licence, not in Content ID) beat synthesis for foley and hits;
+# risers, reverse cymbals and braams stay synthesised (the library has none).
+LIBRARY = ["whoosh", "whip", "sub", "impact", "heartbeat", "clock", "paper", "scribble", "shutter", "typing", "glitch",
+           "cash", "thunder", "glass", "tapestop"]
+
+
+def _library(name, libdir):
+    import os
+    import urllib.request
+    import wave
+    if not libdir or name not in LIBRARY:
+        return None
+    f = os.path.join(libdir, name + ".wav")
+    if not os.path.exists(f):
+        try:
+            os.makedirs(libdir, exist_ok=True)
+            repo = os.environ.get("GITHUB_REPOSITORY", "financehubw/FinanceHubW")
+            urllib.request.urlretrieve(f"https://github.com/{repo}/releases/download/sfx/{name}.wav", f)
+        except Exception as e:
+            print("  sfx library missing:", name, e); return None
+    with wave.open(f) as w:
+        a = np.frombuffer(w.readframes(w.getnframes()), "<i2").astype(np.float32) / 32768
+        if w.getnchannels() == 2: a = a[::2]
+    return a * 0.8
+
+
+def build(hits, total, path, libdir=None):
     import wave
     out = np.zeros(int((total + 4) * SR)); cache = {}
     for at, name in hits:
-        if name not in cache: cache[name] = FX[name]() * GAIN[name]
+        if name not in cache:
+            lib = _library(name, libdir)
+            cache[name] = (lib if lib is not None else FX[name]()) * GAIN[name]
         s = cache[name]; i = int(at * SR); m = min(len(s), len(out) - i)
         if m > 0: out[i:i + m] += s[:m]
     out = np.tanh(out * 0.9)[:int(total * SR)]
