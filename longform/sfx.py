@@ -203,3 +203,32 @@ def build(hits, total, path, libdir=None):
     with wave.open(str(path), "wb") as w:
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())
     return path
+
+
+AMBIENCE = [(r"Chapter 1\b|Bank for Indians|Government Takes", "amb_city"), (r"London", "amb_rain"),
+            (r"Bad Loan|Leash|Regulator|For Sale", "amb_office"), (r"The Cases|Who Didn't Pay", "amb_court")]
+
+
+def ambience(chapters, total, path, libdir):
+    """Quiet room/location beds under each chapter (city, rain, office, court), crossfaded, around -38 dB under the voice."""
+    import wave
+    out = np.zeros(int((total + 1) * SR))
+    marks = [(t, next((a for pat, a in AMBIENCE if re.search(pat, name)), "amb_room")) for t, name in chapters] or [(0.0, "amb_room")]
+    for k, (a, name) in enumerate(marks):
+        b = marks[k + 1][0] if k + 1 < len(marks) else total
+        lib = _library_any(name, libdir)
+        if lib is None or len(lib) < SR:
+            continue
+        n = int((b - a + 2) * SR); bed = np.tile(lib, n // len(lib) + 1)[:n]
+        fade = int(2 * SR); env = np.ones(n); env[:fade] = np.linspace(0, 1, fade); env[-fade:] = np.linspace(1, 0, fade)
+        i = max(0, int((a - 1) * SR)); m = min(n, len(out) - i)
+        out[i:i + m] += (bed * env)[:m] * 0.22
+    pcm = (np.stack([out, out], 1)[:int(total * SR)] * 32000).astype("<i2")
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())
+    return path
+
+
+def _library_any(name, libdir):
+    LIBRARY.append(name) if name not in LIBRARY else None
+    return _library(name, libdir)

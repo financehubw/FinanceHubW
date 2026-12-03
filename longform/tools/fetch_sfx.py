@@ -18,10 +18,14 @@ TERMS = {"whoosh": ["whoosh", "swoosh"], "whip": ["whip whoosh", "fast whoosh"],
          "paper": ["paper rustle", "paper"], "scribble": ["pen writing", "marker writing", "pencil writing"],
          "shutter": ["camera shutter", "camera"], "typing": ["typing keyboard", "keyboard"],
          "glitch": ["glitch", "static noise", "tv static"], "cash": ["cash register", "cash"],
-         "thunder": ["thunder"], "glass": ["glass break", "glass"], "tapestop": ["tape stop", "vinyl stop"]}
+         "thunder": ["thunder"], "glass": ["glass break", "glass"], "tapestop": ["tape stop", "vinyl stop"],
+         # ambience beds (looped very quietly under each chapter)
+         "amb_city": ["city ambience", "street ambience", "traffic"], "amb_rain": ["rain", "rain window"],
+         "amb_office": ["office ambience", "office"], "amb_court": ["crowd murmur", "hall ambience", "murmur"],
+         "amb_room": ["room tone", "air conditioning", "ventilation"]}
 UA = {"User-Agent": "Mozilla/5.0 (FinanceHubW documentary sound design)"}
 OUT = Path("sfx"); OUT.mkdir(exist_ok=True)
-MAXLEN = {"heartbeat": 4, "clock": 4, "typing": 2, "thunder": 3.5, "riser": 3, "braam": 3.5}
+MAXLEN = {"amb_city": 30, "amb_rain": 30, "amb_office": 30, "amb_court": 30, "amb_room": 30, "heartbeat": 4, "clock": 4, "typing": 2, "thunder": 3.5, "riser": 3, "braam": 3.5}
 
 
 def get(url):
@@ -58,14 +62,16 @@ def main():
                 print(" ", name, t, "error", e)
             if url:
                 break
-        s = synth_dir / f"{name}.wav"; sfx.build([(0.1, name)], 4.5 if name in MAXLEN else 2.2, s); reel.append(s)
+        if name in sfx.FX:
+            s = synth_dir / f"{name}.wav"; sfx.build([(0.1, name)], 4.5 if name in MAXLEN else 2.2, s); reel.append(s)
         if not url:
             print("MISS", name); continue
         raw = OUT / f"{name}.mp3"; raw.write_bytes(get(url))
         d = MAXLEN.get(name, 2.0)
         wav = OUT / f"{name}.wav"
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(raw), "-t", str(d), "-af",
-                        f"silenceremove=start_periods=1:start_threshold=-45dB,afade=t=out:st={d - 0.3}:d=0.3,loudnorm=I=-18:TP=-2,aresample=48000",
+                        (f"silenceremove=start_periods=1:start_threshold=-45dB,afade=t=out:st={d - 0.3}:d=0.3,loudnorm=I=-18:TP=-2,aresample=48000"
+                         if not name.startswith("amb_") else "loudnorm=I=-24:TP=-6,aresample=48000"),
                         "-ac", "2", str(wav)], check=True)
         raw.unlink()
         print("OK  ", name, url)

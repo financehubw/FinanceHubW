@@ -949,6 +949,7 @@ def main(name):
     music = soundtrack(work, chapters, t0)
     import sfx
     fx = sfx.build(sfx.place(jobs), t0, work / "sfx.wav", str(work / "sfxlib"))
+    amb = sfx.ambience(chapters, t0, work / "amb.wav", str(work / "sfxlib"))
     # Film-scoring trick: the music drops out for a breath right before every big reveal, so the hit lands in silence,
     # then swells back in underneath it.
     starts, t = [], 0.0
@@ -959,11 +960,11 @@ def main(name):
     dips = "+".join(f"between(t,{a - 1.1:.2f},{a + 0.15:.2f})*min(1,(t-{a - 1.1:.2f})/0.5)" for a in starts if a > 2) or "0"
     swells = "+".join(f"between(t,{a + 0.15:.2f},{a + 2.2:.2f})*(1-(t-{a + 0.15:.2f})/2.05)" for a in starts if a > 2) or "0"
     shape = f"volume='max(0.08,1-0.92*min(1,{dips}))*(1+0.35*min(1,{swells}))':eval=frame"
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(joined), "-i", str(music), "-i", str(fx), "-filter_complex",
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(joined), "-i", str(music), "-i", str(fx), "-i", str(amb), "-filter_complex",
                     f"[0:a]asplit=2[v][sc];[1:a]aformat=channel_layouts=stereo,lowpass=f=3000,{shape},volume=0.24[m];"
                     "[m][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[md];"
-                    "[2:a]aformat=channel_layouts=stereo,volume=0.9[fx];"
-                    "[v][md][fx]amix=inputs=3:duration=first:normalize=0[a]",
+                    "[2:a]aformat=channel_layouts=stereo,volume=0.9[fx];[3:a]aformat=channel_layouts=stereo,volume=0.6[amb];"
+                    "[v][md][fx][amb]amix=inputs=4:duration=first:normalize=0[a]",
                     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
                     "-movflags", "+faststart", str(final)], check=True)
     # Translated subtitles: longform/<name>/subs_<lang>.json holds one translated narration per scene; each is cut
