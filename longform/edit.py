@@ -846,8 +846,9 @@ def main(name):
 
 
 # Cinematic tracks by Kevin MacLeod (incompetech.com), CC BY 4.0: free to use with the credit line in the description.
-TRACKS = ["Lightless Dawn", "Investigations", "Hidden Agenda", "Long Note Four", "Dark Times", "Darkest Child",
-          "Disquiet", "Echoes of Time v2", "Ossuary 6 - Air", "Mesmerize"]
+# Serious, investigative-documentary moods only (no horror drones or eerie pads).
+TRACKS = ["Investigations", "Impact Lento", "Hidden Agenda", "Unanswered Questions", "Crypto", "Impact Prelude",
+          "Lightless Dawn", "Ever Mindful", "Decisions", "Dark Times"]
 MUSIC_CREDITS: list = []
 
 

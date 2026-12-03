@@ -14,25 +14,25 @@ TITLE = "Central Bank of India: The Rise, The Fall, and The Scandals"
 
 SCENES = [
     # ------------------------------------------------------------------ cold open
-    ("stat|₹6,430 crore|Central Bank of India's loss in a single year|FY 2018-19, after RBI's own review",
-     "Six thousand, four hundred and thirty crore rupees. That is how much money one Indian bank lost in a single year. "
-     "Not a startup. Not a shady finance company operating out of a back room. A bank founded during the freedom movement, "
-     "owned mostly by the Government of India, holding the savings of millions of ordinary families."),
-    ("stat|19.29%|of all its loans had gone bad|Gross NPA ratio, March 2019",
-     "By March 2019, almost one in every five rupees this bank had lent out had turned into a bad loan. "
-     "Its own reported loss was already enormous, and then the Reserve Bank of India checked the books and said the real picture was even worse."),
-    ("stat|5 years|under the RBI's emergency restrictions|June 2017 to September 2022",
-     "For more than five years, the regulator kept it on a short leash, under a framework called Prompt Corrective Action. "
-     "It was the very last public sector bank to be let out."),
-    ("card|Central Bank of India|Founded 1911 as India's first fully Indian-owned bank|Nationalised in 1969|Today: about 4,600 branches and 34,000 employees",
-     "This is the story of the Central Bank of India. It is a story that starts with a young clerk who wanted Indians to run their own money, "
-     "and ends with frauds, fugitive diamond traders, court cases, angry unions, and a bank the government once wanted to sell."),
-    ("card|What this video is|Documented facts: RBI orders, court rulings, annual results|Allegations are called allegations|Every source is listed at the end",
-     "Before we start, one promise. Everything in this video comes from public records: Reserve Bank of India press releases, court rulings, "
-     "the bank's own results, and reporting by established newspapers. Where something is only an allegation, we will say so clearly. "
-     "Where a court cleared someone, we will tell you that too. You can judge for yourself how shady it really was."),
+    # Opens on a dated moment (like the reference documentaries), then the stakes, then the question.
+    ("card|June 2017|The Reserve Bank of India steps in|No big new loans|No dividends|No expansion",
+     "In June 2017, the Reserve Bank of India sent a message to one of the oldest banks in the country. "
+     "Stop making big loans. Stop paying dividends. Stop opening new branches. "
+     "From now on, the regulator would be watching every move it made."),
+    ("stat|₹6,430 crore|lost in a single year|FY 2018-19, after RBI's own review",
+     "It did not get better. Two years later, the bank reported a loss of six thousand, four hundred and thirty crore rupees in a single year. "
+     "Almost one in every five rupees it had lent out had gone bad."),
+    ("stat|5 years|under emergency restrictions|June 2017 to September 2022",
+     "It would stay under those restrictions for more than five years. Of every government bank caught in the same net, "
+     "it was the very last to be let out."),
+    ("card|Central Bank of India|Founded 1911 as India's first fully Indian-owned bank|Born out of the freedom movement|Today: about 4,600 branches",
+     "And this was not some shady lender in a back room. This was the Central Bank of India, founded in 1911 by a young clerk "
+     "who believed Indians should run their own money. So how did a bank born out of the freedom movement end up here? "
+     "Frauds, fugitive diamond traders, court cases, a bank the government once wanted to sell. And how much of it was really shady?"),
+    ("card|Sources on screen|RBI orders, court rulings, annual results|Allegations are labelled as allegations",
+     "Everything here comes from public records. Where something is only an allegation, we will say so. Where a court cleared someone, we will tell you that too."),
     ("title|Central Bank of India|The Rise, The Fall, and The Scandals",
-     "Let's begin."),
+     "This is how it happened."),
 
     # ------------------------------------------------------------------ chapter 1: the founding
     ("title|Chapter 1|A Bank for Indians",
@@ -404,7 +404,7 @@ assert len(ART) == len(SCENES), (len(ART), len(SCENES))
 # ------------------------------------------------------------------ the edit (real footage + motion graphics)
 # B-roll per scene: a Pexels search (modern footage) or "archive:<search>" for public-domain archive film.
 BROLL = [
-    "indian currency money counting", "office files archive", "bank closed shutter night", "mumbai skyline",
+    "official letter documents desk", "indian currency money counting", "padlock chain door", "mumbai skyline",
     "documents desk reading", "mumbai street night", "archive:bombay india 1930s", "archive:british india 1920s",
     "archive:india street 1920s", "old books library", "archive:british india colonial", "spinning wheel cotton",
     "archive:bombay 1930s", "old coins", "archive:india 1930s market", "old ship sea", "candle dark",
