@@ -873,6 +873,7 @@ def render_scene(job):
 # ------------------------------------------------------------------ whole film
 def main(name):
     FILM["name"] = name
+    CREDITS.append("3D materials and lighting: Poly Haven (CC0), Powered by Poly Haven - https://polyhaven.com")
     spec = importlib.util.spec_from_file_location("script", HERE / name / "script.py")
     mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
     out = HERE / "out"; work = out / f"{name}_work"; work.mkdir(parents=True, exist_ok=True)
