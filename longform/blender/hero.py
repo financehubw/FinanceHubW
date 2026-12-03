@@ -78,6 +78,27 @@ def pbr(slot, name, scale=2.0, tint=None):
     return m
 
 
+def prop(slot, loc, height, rot_z=0.0):
+    """A CC0 photoscanned prop (Poly Haven glTF) scaled to `height` metres and set at `loc`; None if not fetched."""
+    f = os.path.join(PBR, "models", slot, "model.gltf")
+    if not os.path.exists(f):
+        return None
+    before = set(bpy.data.objects)
+    bpy.ops.import_scene.gltf(filepath=f)
+    new = [o for o in bpy.data.objects if o not in before]
+    bpy.ops.object.empty_add(location=(0, 0, 0)); root = bpy.context.active_object
+    for o in new:
+        if o.parent is None: o.parent = root
+    bpy.context.view_layer.update()
+    pts = [o.matrix_world @ Vector(c) for o in new if o.type == "MESH" for c in o.bound_box]
+    if pts:
+        h = max(p.z for p in pts) - min(p.z for p in pts) or 1
+        k = height / h; root.scale = (k, k, k)
+        root.location = (loc[0], loc[1], loc[2] - min(p.z for p in pts) * k)
+    root.rotation_euler.z = rot_z
+    return root
+
+
 def wood(name="wood", base=(0.16, 0.07, 0.03, 1)):
     pm = pbr("wood", name, 1.5, tint=None if base == (0.16, 0.07, 0.03, 1) else base)
     if pm: return pm
@@ -703,7 +724,9 @@ def newspapers(n):
         pg.keyframe_insert("location", frame=st); pg.keyframe_insert("rotation_euler", frame=st)
         pg.location = (ox, oy, 0.752 + k * 0.002); pg.rotation_euler = (0, 0, rz)
         pg.keyframe_insert("location", frame=st + 14); pg.keyframe_insert("rotation_euler", frame=st + 14)
-    add("uv_sphere", (1.9, 1.0, 2.0), (0.12, 0.12, 0.08), m=mat("bulb", (1, 1, 1, 1), emit=(1, 0.8, 0.5, 1), strength=30))
+    if not prop("lamp", (1.75, 0.95, 0.75), 0.75, math.radians(200)):
+        add("uv_sphere", (1.9, 1.0, 2.0), (0.12, 0.12, 0.08), m=mat("bulb", (1, 1, 1, 1), emit=(1, 0.8, 0.5, 1), strength=30))
+    prop("books", (-1.9, 1.0, 0.75), 0.32, math.radians(15)); prop("glass", (1.2, -0.7, 0.75), 0.05, math.radians(40))
     spot((1.9, 1.0, 2.0), (0, 0, 0.75), 450, (1, 0.82, 0.55), 55, 0.6, 0.15)
     rim = light("AREA", (-3, 2, 2), 300, (1, 0.1, 0.07), 3); aim(rim, (0, 0, 0.8))
     cam([(1, (0.2, -2.6, 3.2)), (n, (0.0, -1.7, 2.6))], (0, 0.05, 0.75), 35, 3.5)
@@ -800,7 +823,9 @@ def photo_shot(n):
                 f"bg{k_}", letter_tex(), 0.8))
         pr = add("plane", (0.1, -0.05, 0.756), (pw / 2, ph / 2, 1), (0, 0, -0.06), m=m)
         add("cube", (0.1, -0.05, 0.754), (pw / 2 + 0.05, ph / 2 + 0.05, 0.001), (0, 0, -0.06), m=mat("border", (0.9, 0.88, 0.83, 1)))
-        add("cylinder", (1.6, 0.9, 0.82), (0.25, 0.25, 0.05), m=mat("glassw", (0.8, 0.85, 0.9, 1), rough=0.05))
+        if not prop("glass", (1.3, -0.6, 0.75), 0.05, math.radians(-30)):
+            add("cylinder", (1.6, 0.9, 0.82), (0.25, 0.25, 0.05), m=mat("glassw", (0.8, 0.85, 0.9, 1), rough=0.05))
+        prop("lamp", (1.9, 1.1, 0.75), 0.75, math.radians(210)); prop("books", (-2.0, 1.1, 0.75), 0.3, math.radians(-10))
         spot((1.8, 1.0, 2.1), (0.1, 0, 0.75), 600, (1, 0.82, 0.55), 55, 0.6, 0.15)
         cam([(1, (0.9, -2.2, 2.6)), (n, (0.2, -1.4, 2.4))], (0.1, -0.05, 0.75), 38, 3.5)
 
