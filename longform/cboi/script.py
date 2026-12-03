@@ -434,11 +434,25 @@ MAPS = {15: ("Bombay", ["London", "Rangoon"]), 18: ("Bombay", ["Rangoon"]), 24: 
         25: ("London", ["Bombay"]), 52: ("Bombay", ["Dar es Salaam"])}
 
 # Real photographs (Wikimedia Commons, public domain or CC, credited in the description) used as the scene's footage.
-PHOTOS = {8: "Sorabji Pochkhanawala", 9: "Sorabji Pochkhanawala", 12: "Pherozeshah Mehta", 16: "Sorabji Pochkhanawala",
-          3: "Central Bank of India building Mumbai", 19: "Indira Gandhi 1969", 7: "Bombay 1890s street",
-          6: "Bombay 1900 photograph", 11: "Swadeshi movement 1905", 18: "Rangoon 1960s", 47: "Reliance Communications",
-          58: "Reserve Bank of India building", 59: "Reserve Bank of India headquarters Mumbai",
-          53: "Supreme Court of India building", 67: "Nirmala Sitharaman budget"}
+PHOTOS = {3: "Central Bank of India building Mumbai", 6: "Bombay 1900 photograph", 7: "Bombay 1890s street",
+          8: "Sorabji Pochkhanawala", 9: "Chartered Bank of India Australia and China", 11: "Swadeshi movement 1905",
+          12: "Pherozeshah Mehta", 16: "Bombay 1930s Flora Fountain", 18: "Rangoon 1960s", 19: "Indira Gandhi 1969",
+          20: "Indian farmers 1970s", 27: "Central Bureau of Investigation headquarters New Delhi",
+          44: "Central Bank of India branch", 46: "Nirav Modi", 49: "Nungambakkam Chennai",
+          53: "Supreme Court of India building", 59: "Reserve Bank of India headquarters Mumbai",
+          60: "Reserve Bank of India building#1", 67: "Nirmala Sitharaman", 68: "Bombay Stock Exchange building",
+          70: "bank employees strike India", 72: "Nariman Point Mumbai", 74: "Central Bank of India branch#1",
+          77: "Central Bank of India ATM"}
+
+# Real press reports, shown as press clippings with the headline exactly as published (outlet and date credited).
+NEWS = {34: ("Central Bank of India Q4 loss widens to Rs 2,477 cr on high provisioning", "Business Standard / PTI", "15 May 2019"),
+        36: ("Central Bank of India reports higher Rs 6,430-cr loss for FY19 due to NPA divergence", "Business Standard / PTI", "19 Nov 2019"),
+        40: ("PSB recapitalisation: Govt to inject Rs 2,350 crore into Central Bank of India", "Business Standard", "20 Sep 2018"),
+        42: ("RBI takes Central Bank of India out of PCA framework", "Business Standard", "20 Sep 2022"),
+        47: ("Central Bank of India declares RCom subsidiary Reliance Telecom loan accounts as fraud", "Angel One News", "Dec 2025"),
+        54: ("SC rejects CBI plea challenging discharge of Central Bank of India's ex-CMD in loan fraud case", "ETV Bharat", "16 Oct 2024"),
+        55: ("CBI books textile major S Kumars in Rs 1,245 crore loan fraud case", "Business Standard / PTI", "13 Apr 2022"),
+        57: ("CBI finds no bank officials' role in Rs 5,758 crore HDIL loan fraud case", "Free Press Journal", "2026")}
 
 # Custom 3D shots (longform/blender/hero.py) replace stock footage wherever the scene has no real archive photo or film.
 # Each shot exists in two camera variants; the same shot never plays twice in a row.
