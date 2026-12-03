@@ -906,7 +906,7 @@ def main(name):
                    check=True, cwd=work)
     music = soundtrack(work, chapters, t0)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(joined), "-i", str(music), "-filter_complex",
-                    "[0:a]asplit=2[v][sc];[1:a]aformat=channel_layouts=stereo,volume=0.32[m];"
+                    "[0:a]asplit=2[v][sc];[1:a]aformat=channel_layouts=stereo,lowpass=f=3000,volume=0.24[m];"
                     "[m][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[md];"
                     "[v][md]amix=inputs=2:duration=first:normalize=0[a]",
                     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
@@ -946,9 +946,9 @@ def main(name):
 
 
 # Cinematic tracks by Kevin MacLeod (incompetech.com), CC BY 4.0: free to use with the credit line in the description.
-# Serious, investigative-documentary moods only (no horror drones or eerie pads).
-TRACKS = ["Investigations", "Impact Lento", "Hidden Agenda", "Unanswered Questions", "Crypto", "Impact Prelude",
-          "Lightless Dawn", "Ever Mindful", "Decisions", "Dark Times"]
+# Dark ambient drones only: low, slow tension pads with no melody or beat, so they sit under the narration.
+TRACKS = ["Long Note Two", "Lightless Dawn", "Long Note Four", "Ossuary 6 - Air", "Long Note Three", "Dark Fog",
+          "Long Note One", "Ossuary 5 - Rest"]
 MUSIC_CREDITS: list = []
 
 
