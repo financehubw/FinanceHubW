@@ -522,3 +522,8 @@ _insert_after("title|Chapter 6", (
 PHOTOS[next(k for k, s in enumerate(SCENES) if s[0].startswith("card|In the bank's own words"))] = "file:docs/ar2020_frauds.jpg"
 SOURCES += ["Central Bank of India, Annual Report 2019-20, Schedule 18 notes 17 (frauds) and 22 (divergence): "
             "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ab20157a-db38-43c8-9711-ab4c91125085.pdf"]
+
+# RBI's own press release lifting PCA (rbi.org.in, 20 Sep 2022) replaces the newspaper clipping on that scene
+_pca = next(k for k, s in enumerate(SCENES) if s[0].startswith("card|20 September 2022"))
+PHOTOS[_pca] = "file:docs/rbi_pca_lifted_2022.jpg"; NEWS.pop(_pca, None)
+SOURCES += ["RBI press release 2022-2023/897, PCA Framework – Central Bank of India (20 Sep 2022): https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=54395"]
