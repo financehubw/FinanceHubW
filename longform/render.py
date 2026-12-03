@@ -12,6 +12,7 @@ import importlib.util
 import io
 import json
 import subprocess
+import tempfile
 import sys
 from pathlib import Path
 
@@ -267,6 +268,23 @@ def speak_kokoro(say: str, mp3: Path) -> list[dict]:
 _CB = [None]
 
 
+def _deep_reference() -> str:
+    """A deep, steady male reference voice for Chatterbox to speak in: ~15 s from Kokoro's 'bm_george' voice
+    (Apache-2.0, open weights). Same text and voice every time, so every part of the film gets the same narrator."""
+    import numpy as np
+    import soundfile as sf
+    from kokoro import KPipeline
+    ref = Path(tempfile.gettempdir()) / "narrator_ref.wav"
+    if not ref.exists():
+        line = ("This is a story about money, power, and the people who were trusted with both. "
+                "It begins in Bombay, more than a hundred years ago, with a young clerk and a simple idea. "
+                "What happened next would take a century to unfold.")
+        pipe = KPipeline(lang_code="b")
+        chunks = [np.asarray(a) for _, _, a in pipe(line, voice="bm_george", speed=0.9)]
+        sf.write(str(ref), np.concatenate(chunks), 24000)
+    return str(ref)
+
+
 def speak_chatterbox(say: str, mp3: Path) -> list[dict]:
     """Human-sounding narration with Chatterbox (Resemble AI, MIT licence, open weights, runs on CPU).
     Sentence by sentence with natural, varied pauses; word times are spread over each sentence by length
@@ -280,13 +298,14 @@ def speak_chatterbox(say: str, mp3: Path) -> list[dict]:
         from chatterbox.tts import ChatterboxTTS
         torch.manual_seed(11)
         _CB[0] = ChatterboxTTS.from_pretrained(device="cpu")
+        _CB.append(_deep_reference())
     m = _CB[0]
     sents = [x.strip() for x in _re.split(r"(?<=[.!?])\s+", say.strip()) if x.strip()]
     rnd = _r.Random(len(say))
     audio, words, off = [], [], 0.0
     for k, s_ in enumerate(sents):
         torch.manual_seed(11 + k)
-        a = m.generate(s_, exaggeration=0.45, cfg_weight=0.4).squeeze().numpy()
+        a = m.generate(s_, audio_prompt_path=_CB[1], exaggeration=0.35, cfg_weight=0.3).squeeze().numpy()
         nz = np.where(np.abs(a) > 0.01)[0]                       # trim the model's leading/trailing silence
         if len(nz):
             a = a[max(0, nz[0] - 800): nz[-1] + 1600]
@@ -303,7 +322,7 @@ def speak_chatterbox(say: str, mp3: Path) -> list[dict]:
         off += dur + gap
     wav = mp3.with_suffix(".cb.wav"); sf.write(str(wav), np.concatenate(audio), m.sr)
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(wav), "-af",
-                    "highpass=f=70,acompressor=threshold=-20dB:ratio=2.5:attack=15:release=200,loudnorm=I=-16:TP=-1.5:LRA=9",
+                    "highpass=f=60,equalizer=f=140:t=q:w=1.1:g=3,equalizer=f=3500:t=q:w=1.5:g=-1.5,acompressor=threshold=-20dB:ratio=2.5:attack=15:release=200,loudnorm=I=-16:TP=-1.5:LRA=9",
                     "-ar", "44100", "-b:a", "192k", str(mp3)], check=True)
     wav.unlink(missing_ok=True)
     return words

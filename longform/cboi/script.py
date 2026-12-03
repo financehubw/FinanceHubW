@@ -478,3 +478,7 @@ for _i, _q in enumerate(BROLL):
     _uses[_s] = _uses.get(_s, 0) + 1
     HERO3D[_i] = f"{_s}_{(_uses[_s] - 1) % 2}"
     _last = _s
+
+# Story 3D shots built for this film (figures and headlines drawn from the scenes they sit under).
+HERO3D.update({2: "timeline_rail_0", 37: "timeline_rail_1", 35: "divergence_0", 36: "divergence_1", 38: "pca_cage_0",
+               42: "pca_cage_1", 48: "evidence_board_1", 58: "evidence_board_0", 4: "newspapers_1", 77: "newspapers_0"})

@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: "3.11"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
-      - run: pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu && pip install -q chatterbox-tts soundfile pillow
+      - run: pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu && sudo apt-get install -y -qq espeak-ng >/dev/null && pip install -q chatterbox-tts "kokoro>=0.9.4" soundfile pillow
       - name: Speak the cold open
         run: |
           python - <<'PY'

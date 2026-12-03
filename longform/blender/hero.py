@@ -532,8 +532,186 @@ def shutter(n):
     cam([(1, (1.5, -6, 1.2)), (n, (0.8, -4.5, 1.5))], (0, 1, 1.6), 35, 3)
 
 
+# ------------------------------------------------------------------ story shots (text and figures from the script)
+def card(name, lines, w=900, h=420, tone=(232, 225, 208), ink=(25, 22, 20), accent=None, sizes=None, glow=0.0):
+    """A flat printed card (plaque, label, index card) carrying real text from the script."""
+    sizes = sizes or [int(h * 0.3)] + [int(h * 0.14)] * (len(lines) - 1)
+    def draw(im, d):
+        paper_bg(im, d, tone)
+        y = int(h * 0.12)
+        for k, (t, sz) in enumerate(zip(lines, sizes)):
+            f = fnt(sz, mono=k > 0)
+            d.text((int(w * 0.07), y), t, font=f, fill=accent if (accent and k == 0) else ink)
+            y += int(sz * 1.25)
+    m = tex_mat(name, img(name, w, h, draw), 0.7)
+    if glow:
+        nt = m.node_tree; b = nt.nodes["Principled BSDF"]
+        nt.links.new(nt.nodes["Image Texture"].outputs["Color"], b.inputs["Emission Color"])
+        b.inputs["Emission Strength"].default_value = glow
+    return m
+
+
+def plane_card(m, loc, size, rot=(math.pi / 2, 0, 0)):
+    o = add("plane", loc, (size[0] / 2, size[1] / 2, 1), rot, m=m); return o
+
+
+def timeline_rail(n):
+    """1911 to 2022 as a rail of lit plaques the camera tracks along."""
+    haze(0.02, (0.8, 0.82, 0.9))
+    floor((0.015, 0.015, 0.018, 1), 0.15)
+    brass = mat("brass", (0.6, 0.45, 0.2, 1), metal=1, rough=0.3)
+    add("cube", (4.5, 0, 0.05), (6.5, 0.04, 0.04), m=brass)
+    beats = [("1911", "Founded in Bombay"), ("1969", "Nationalised"), ("2017", "RBI restrictions (PCA)"),
+             ("2019", "Rs 6,430 cr loss"), ("2022", "PCA lifted")]
+    for k, (yr, cap) in enumerate(beats):
+        x = k * 2.2
+        add("cylinder", (x, 0, 0.45), (0.03, 0.03, 0.45), m=brass)
+        red = k in (2, 3)
+        cm = card(f"tl{k}", [yr, cap], 900, 420, accent=(150, 20, 18) if red else None)
+        pl = plane_card(cm, (x, -0.02, 1.25), (1.6, 0.75)); bevel(pl, 0.0)
+        st = 1 + int(k * n * 0.17)
+        pl.scale = (0.8, 0.001, 0.375); pl.keyframe_insert("scale", frame=st)
+        pl.scale = (0.8, 0.375, 0.375); pl.keyframe_insert("scale", frame=st + 18)
+        l = spot((x, -2.5, 3.5), (x, 0, 1.2), 0, (1, 0.88, 0.7), 28, 0.5, 0.2)
+        l.data.energy = 0; l.data.keyframe_insert("energy", frame=st)
+        l.data.energy = 450; l.data.keyframe_insert("energy", frame=st + 12)
+    rim = light("AREA", (10, 3, 2), 300, (1, 0.1, 0.07), 4); aim(rim, (4, 0, 1))
+    cam([(1, (-1.5, -4.2, 1.5)), (n, (9.3, -4.2, 1.6))], (4.4, 0, 1.2), 32, 4)
+    bpy.context.scene.camera.constraints[0].target.location.x = 0
+    t = bpy.context.scene.camera.constraints[0].target
+    for f, x in [(1, 0.0), (n, 8.8)]:
+        t.location = (x, 0, 1.2); t.keyframe_insert("location", frame=f)
+
+
+def divergence(n):
+    """The RBI review: the reported loss bar grows, then the corrected bar rises past it."""
+    haze(0.015, (0.8, 0.8, 0.9))
+    floor((0.012, 0.012, 0.014, 1), 0.2)
+    grey = mat("bar", (0.55, 0.55, 0.57, 1), rough=0.35)
+    red = mat("red", (0.6, 0.03, 0.03, 1), rough=0.3, emit=(1, 0.05, 0.03, 1), strength=0.5)
+    for k, (v, m_, lab, st) in enumerate([(5.641, grey, ["Rs 5,641 cr", "FY19 loss as reported"], 1),
+                                          (6.430, red, ["Rs 6,430 cr", "after RBI's review"], int(n * 0.3))]):
+        x = -1.1 + k * 2.2; h = v * 0.55
+        b = add("cube", (x, 0, 0), (0.55, 0.55, 1), m=m_); bevel(b, 0.02)
+        en = st + int(n * 0.22)
+        b.scale.z = 0.001; b.location.z = 0; b.keyframe_insert("scale", frame=st); b.keyframe_insert("location", frame=st)
+        b.scale.z = h / 2; b.location.z = h / 2; b.keyframe_insert("scale", frame=en); b.keyframe_insert("location", frame=en)
+        pl = plane_card(card(f"dv{k}", lab, 900, 300, accent=(150, 20, 18) if k else None), (x, -0.6, h + 0.55), (1.5, 0.5))
+        pl.scale = (0.75, 0.001, 0.25); pl.keyframe_insert("scale", frame=en)
+        pl.scale = (0.75, 0.25, 0.25); pl.keyframe_insert("scale", frame=en + 12)
+    spot((-3, -4, 6), (0, 0, 1.5), 1300, (1, 0.92, 0.82), 40, 0.5, 0.3)
+    rim = light("AREA", (4, 3, 2), 500, (1, 0.1, 0.07), 4); aim(rim, (0, 0, 1.5))
+    cam([(1, (-3.6, -10.5, 2.6)), (n, (-1.0, -9.2, 3.0))], (0, 0, 2.0), 38, 5)
+
+
+HEADLINES = [("BUSINESS STANDARD", "Central Bank of India reports higher Rs 6,430-cr loss for FY19"),
+             ("BUSINESS STANDARD", "RBI takes Central Bank of India out of PCA framework"),
+             ("BUSINESS STANDARD", "CBI books textile major S Kumars in Rs 1,245 crore loan fraud case"),
+             ("FREE PRESS JOURNAL", "CBI finds no bank officials' role in Rs 5,758 crore HDIL loan fraud case"),
+             ("ETV BHARAT", "SC rejects CBI plea challenging discharge of ex-CMD in loan fraud case")]
+
+
+def newspaper_tex(k, outlet, head):
+    def draw(im, d):
+        paper_bg(im, d, (222, 216, 200))
+        d.text((40, 24), outlet, font=fnt(54), fill=(20, 20, 20))
+        d.line((40, 96, im.size[0] - 40, 96), fill=(30, 30, 30), width=3)
+        words, line, y = head.split(), "", 120
+        for w in words:
+            if len(line + " " + w) > 26:
+                d.text((40, y), line.strip(), font=fnt(62), fill=(15, 15, 15)); y += 76; line = ""
+            line += " " + w
+        d.text((40, y), line.strip(), font=fnt(62), fill=(15, 15, 15)); y += 110
+        rnd = random.Random(k)
+        for c in range(2):
+            for r in range(14):
+                x0 = 40 + c * (im.size[0] - 80) // 2
+                d.line((x0, y + r * 26, x0 + (im.size[0] - 120) // 2 - rnd.randint(0, 80), y + r * 26), fill=(120, 118, 112), width=7)
+    return img(f"np{k}", 1000, 1300, draw)
+
+
+def newspapers(n):
+    """Real headlines about the bank drop one by one onto a desk under a single lamp."""
+    haze(0.02, (0.85, 0.85, 0.9))
+    floor((0.02, 0.02, 0.022, 1), 0.5)
+    add("cube", (0, 0, 0.7), (2.6, 1.6, 0.05), m=wood())
+    order = HEADLINES if VAR == 0 else HEADLINES[::-1]
+    for k, (outlet, head) in enumerate(order):
+        m = tex_mat(f"np{k}", newspaper_tex(k + 10 * VAR, outlet, head), 0.75)
+        pg = add("plane", (0, 0, 0), (0.5, 0.65, 1), m=m)
+        rz = math.radians(random.Random(k).uniform(-14, 14)); ox = (k - 2) * 0.28; oy = random.Random(k + 9).uniform(-0.2, 0.2)
+        st = 1 + int(k * n * 0.16)
+        pg.location = (ox, oy, 2.6); pg.rotation_euler = (0.5, 0.3, rz + 0.6)
+        pg.keyframe_insert("location", frame=st); pg.keyframe_insert("rotation_euler", frame=st)
+        pg.location = (ox, oy, 0.752 + k * 0.002); pg.rotation_euler = (0, 0, rz)
+        pg.keyframe_insert("location", frame=st + 14); pg.keyframe_insert("rotation_euler", frame=st + 14)
+    add("uv_sphere", (1.9, 1.0, 2.0), (0.12, 0.12, 0.08), m=mat("bulb", (1, 1, 1, 1), emit=(1, 0.8, 0.5, 1), strength=30))
+    spot((1.9, 1.0, 2.0), (0, 0, 0.75), 450, (1, 0.82, 0.55), 55, 0.6, 0.15)
+    rim = light("AREA", (-3, 2, 2), 300, (1, 0.1, 0.07), 3); aim(rim, (0, 0, 0.8))
+    cam([(1, (0.2, -2.6, 3.2)), (n, (0.0, -1.7, 2.6))], (0, 0.05, 0.75), 35, 3.5)
+
+
+def pca_cage(n):
+    """The bank, in miniature, as RBI's restrictions close around it."""
+    haze(0.025, (0.8, 0.85, 1))
+    floor((0.03, 0.03, 0.032, 1), 0.3)
+    mb = marble()
+    add("cube", (0, 0, 0.12), (1.3, 0.9, 0.12), m=mb)
+    add("cube", (0, 0.1, 0.9), (1.05, 0.65, 0.66), m=mb)
+    add("cube", (0, -0.45, 1.66), (1.15, 0.12, 0.1), m=mb)
+    for x in [-0.8 + k * 0.4 for k in range(5)]:
+        c = add("cylinder", (x, -0.62, 0.9), (0.07, 0.07, 0.66), m=mb); bpy.ops.object.shade_smooth()
+    plane_card(card("cbname", ["CENTRAL BANK OF INDIA"], 1200, 140, (205, 198, 182), sizes=[64]), (0, -0.585, 1.66), (1.9, 0.22))
+    steel = mat("bars", (0.3, 0.31, 0.33, 1), metal=1, rough=0.35)
+    bpy.ops.object.empty_add(location=(0, 0, 0)); rig = bpy.context.active_object
+    for k in range(28):
+        a = k * 2 * math.pi / 28
+        b = add("cylinder", (math.cos(a) * 1.9, math.sin(a) * 1.5, 1.3), (0.025, 0.025, 1.3), m=steel)
+        b.parent = rig
+    for z in (0.05, 2.55):
+        r = add("torus", (0, 0, z), (1.9, 1.5, 1), m=steel, major_radius=1, minor_radius=0.03); r.parent = rig
+    for f, z in [(1, 3.4), (int(n * 0.55), 0.0), (n, 0.0)]:
+        rig.location.z = z; rig.keyframe_insert("location", frame=f)
+    pl = plane_card(card("pca", ["PCA", "June 2017 - Sept 2022"], 900, 320, accent=(150, 20, 18), glow=0.15), (0, -2.1, 0.5), (1.4, 0.5),
+                    (math.radians(70), 0, 0))
+    spot((-2, -4, 5), (0, 0, 1), 900, (0.9, 0.92, 1), 35, 0.5, 0.2)
+    rim = light("AREA", (3, 3, 3), 400, (1, 0.1, 0.07), 3); aim(rim, (0, 0, 1))
+    cam([(1, (-3.0, -8.5, 3.6)), (n, (-1.4, -7.0, 2.6))], (0, 0, 1.1), 38, 5)
+
+
+def evidence_board(n):
+    """Cork board of the cases, joined by red string, the camera pushing in."""
+    haze(0.02, (0.85, 0.85, 0.9))
+    floor((0.02, 0.02, 0.022, 1), 0.5)
+    cork = noise_mat("cork", (0.42, 0.28, 0.15, 1), 160)
+    add("cube", (0, 0.5, 2), (2.6, 0.04, 1.5), m=cork)
+    cases = [((-1.7, 2.9), ["CHENNAI 1996", "2 managers jailed"]), ((0.0, 3.0), ["ELECTROTHERM", "ex-chairman discharged"]),
+             ((1.7, 2.8), ["S KUMARS", "Rs 1,245 cr (alleged)"]), ((-1.6, 1.2), ["HDIL", "no officials' role: CBI"]),
+             ((0.1, 1.1), ["GITANJALI GEMS", "Rs 2,815 cr"]), ((1.7, 1.3), ["RELIANCE TELECOM", "classed fraud, 2025"])]
+    red = mat("string", (0.7, 0.03, 0.03, 1), rough=0.6, emit=(0.8, 0.02, 0.02, 1), strength=0.3)
+    pins = []
+    for k, ((x, z), lab) in enumerate(cases):
+        pl = plane_card(card(f"ev{k}", lab, 800, 380, (238, 234, 222), accent=(150, 20, 18), sizes=[70, 44]), (x, 0.455, z), (1.15, 0.55),
+                        (math.pi / 2, random.Random(k).uniform(-0.06, 0.06), 0))
+        pin = (x, 0.43, z + 0.22); pins.append(pin)
+        add("uv_sphere", pin, (0.04, 0.04, 0.04), m=red)
+    centre = (0.0, 0.43, 2.05)
+    plane_card(card("cbi", ["CENTRAL BANK", "OF INDIA"], 700, 300, (20, 20, 22), (230, 225, 210), sizes=[80, 80]), (0, 0.45, 2.05), (0.9, 0.38))
+    for k, p in enumerate(pins):
+        v = Vector(p) - Vector(centre); mid = (Vector(p) + Vector(centre)) / 2
+        s = add("cylinder", tuple(mid), (0.006, 0.006, v.length / 2), m=red)
+        s.rotation_mode = "QUATERNION"; s.rotation_quaternion = Vector((0, 0, 1)).rotation_difference(v.normalized())
+        st = 10 + k * int(n * 0.1)
+        s.scale = (0.006, 0.006, 0.001); s.keyframe_insert("scale", frame=st)
+        s.scale = (0.006, 0.006, v.length / 2); s.keyframe_insert("scale", frame=st + 15)
+    spot((0, -3.5, 4.5), (0, 0.5, 2), 1100, (1, 0.85, 0.6), 45, 0.6, 0.2)
+    rim = light("AREA", (-3, -1, 2), 300, (1, 0.1, 0.07), 3); aim(rim, (0, 0.5, 2))
+    cam([(1, (0.4, -6.5, 2.1)), (n, (0.0, -4.2, 2.05))], (0, 0.45, 2.05), 40, 5)
+
+
 SHOTS = {f.__name__: f for f in (letter_desk, notes_stack, ledger_red, bank_facade, counter_grille, loan_files,
-                                 passport, stamp, courtroom, globe, chart_crash, vault_door, boardroom, shutter)}
+                                 passport, stamp, courtroom, globe, chart_crash, vault_door, boardroom, shutter,
+                                 timeline_rail, divergence, newspapers, pca_cage, evidence_board)}
 
 
 def main(argv):
