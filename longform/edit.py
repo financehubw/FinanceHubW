@@ -909,10 +909,13 @@ def main(name):
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(joined)],
                    check=True, cwd=work)
     music = soundtrack(work, chapters, t0)
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(joined), "-i", str(music), "-filter_complex",
+    import sfx
+    fx = sfx.build(sfx.place(jobs), t0, work / "sfx.wav")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(joined), "-i", str(music), "-i", str(fx), "-filter_complex",
                     "[0:a]asplit=2[v][sc];[1:a]aformat=channel_layouts=stereo,lowpass=f=3000,volume=0.24[m];"
                     "[m][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[md];"
-                    "[v][md]amix=inputs=2:duration=first:normalize=0[a]",
+                    "[2:a]aformat=channel_layouts=stereo,volume=0.9[fx];"
+                    "[v][md][fx]amix=inputs=3:duration=first:normalize=0[a]",
                     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
                     "-movflags", "+faststart", str(final)], check=True)
     # Translated subtitles: longform/<name>/subs_<lang>.json holds one translated narration per scene; each is cut
