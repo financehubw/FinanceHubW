@@ -20,6 +20,9 @@ PEOPLE = re.compile(r"Pochkhanawala|Mehta|Gandhi|Modi|Sitharaman|Choksi|portrait
 
 
 def fetch(query, dest):
+    if query.startswith("file:"):
+        dest.write_bytes((ROOT / FILM / query[5:]).read_bytes())
+        return "Central Bank of India, Annual Report 2019-20 (public filing to BSE/NSE)"
     skip = 0
     if "#" in query:
         query, k = query.rsplit("#", 1); skip = int(k)
@@ -39,7 +42,12 @@ def fetch(query, dest):
     return None
 
 
+FILM = ""
+
+
 def main(film, part, parts):
+    global FILM
+    FILM = film
     spec = importlib.util.spec_from_file_location("script", ROOT / film / "script.py")
     mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
     out = Path("photo3d"); out.mkdir(exist_ok=True)
@@ -52,7 +60,7 @@ def main(film, part, parts):
             print("fetch failed", i, q, e); continue
         if not credit:
             print("no photo", i, q); continue
-        style = "frame" if PEOPLE.search(q) else ("desk" if (i + k) % 2 == 0 else "board")
+        style = "desk" if q.startswith("file:") else "frame" if PEOPLE.search(q) else ("desk" if (i + k) % 2 == 0 else "board")
         fr = out / f"f{i:03}"; fr.mkdir(exist_ok=True)
         env = dict(os.environ, PHOTO=str(jpg), STYLE=style)
         subprocess.run([sys.executable, str(ROOT / "blender" / "hero.py"), "photo_shot", str(fr), "200", "16", str(i % 2)],
