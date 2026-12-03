@@ -232,3 +232,27 @@ def ambience(chapters, total, path, libdir):
 def _library_any(name, libdir):
     LIBRARY.append(name) if name not in LIBRARY else None
     return _library(name, libdir)
+
+
+def eerie_bed(total, chapters, path):
+    """A faint unsettling layer under the score: a low beating tritone drone, cold wind, and a slow glassy shimmer
+    that rises in the darker chapters. Felt more than heard, the 'chills' layer."""
+    import wave
+    n = int(total * SR); t = np.arange(n) / SR
+    drone = (np.sin(2 * np.pi * 41.2 * t) + 0.7 * np.sin(2 * np.pi * 58.3 * t) + 0.35 * np.sin(2 * np.pi * 82.9 * t)) * 0.33
+    wind = np.convolve(_R.standard_normal(n), np.ones(400) / 400, "same") * 6
+    wind *= 0.5 + 0.5 * np.sin(2 * np.pi * t / 23.0) ** 2
+    lfo = 0.5 + 0.5 * np.sin(2 * np.pi * t / 17.0)
+    shimmer = (np.sin(2 * np.pi * 1244.5 * t) + 0.6 * np.sin(2 * np.pi * 1760 * t + 0.4) + 0.3 * np.sin(2 * np.pi * 2489 * t)) * 0.05 * lfo ** 3
+    bed = drone * 0.5 + wind * 0.35 + shimmer
+    level = np.full(n, 0.5)
+    for k, (a, name) in enumerate(chapters):
+        b = chapters[k + 1][0] if k + 1 < len(chapters) else total
+        if re.search(r"Bad Loan|Didn't Pay|Cases|Regulator|London|Intro", name):
+            level[int(a * SR):int(b * SR)] = 1.0
+    level = np.convolve(level, np.ones(SR * 3) / (SR * 3), "same")        # 3 s glides between chapter moods
+    bed = np.tanh(bed * level * 0.9) * 0.06
+    pcm = (np.stack([bed, bed * 0.97], 1) * 32000).astype("<i2")
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())
+    return path
