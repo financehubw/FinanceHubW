@@ -768,7 +768,9 @@ def main(argv):
             try:
                 prefs.compute_device_type = kind; prefs.get_devices()
                 for d in prefs.devices: d.use = d.type != "CPU"
-                sc.cycles.device = "GPU"; print("GPU:", kind, [d.name for d in prefs.devices if d.use]); break
+                sc.cycles.device = "GPU"
+                if kind == "OPTIX": sc.cycles.denoiser = "OPTIX"
+                print("GPU:", kind, [d.name for d in prefs.devices if d.use]); break
             except Exception as e:
                 print("no", kind, e)
     sc.cycles.use_adaptive_sampling = True; sc.cycles.adaptive_threshold = float(os.environ.get("NOISE", "0.02"))
