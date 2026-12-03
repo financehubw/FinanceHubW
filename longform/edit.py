@@ -959,6 +959,8 @@ def main(name):
     # into short lines and spread over that scene's speech by length, so it stays in step with the voice.
     for tf in sorted((HERE / name).glob("subs_*.json")):
         lang = tf.stem.split("_", 1)[1]; tr = json.loads(tf.read_text(encoding="utf-8")); lc = []
+        if len(tr) != len(spans):                    # stale translation (scenes added since): never ship misaligned subtitles
+            print("subtitles skipped, out of date:", lang, len(tr), "vs", len(spans)); continue
         for (a, b), text in zip(spans, tr):
             ws = text.split(); chunks = [" ".join(ws[k:k + 7]) for k in range(0, len(ws), 7)]
             tot = sum(len(c) for c in chunks) or 1; t = a
