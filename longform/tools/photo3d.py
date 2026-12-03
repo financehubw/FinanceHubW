@@ -65,11 +65,12 @@ def main(film, part, parts):
         env = dict(os.environ, PHOTO=str(jpg), STYLE=style)
         subprocess.run([sys.executable, str(ROOT / "blender" / "hero.py"), "photo_shot", str(fr), "200", "16", str(i % 2)],
                        check=True, env=env)
-        mp4 = out / f"photo_{film}_{i:03}.mp4"
+        slug = re.sub(r"[^a-z0-9]+", "_", q.lower()).strip("_")[:60]
+        mp4 = out / f"photo_{film}_{slug}.mp4"
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-framerate", "12.5", "-pattern_type", "glob", "-i", f"{fr}/photo_shot_{i % 2}_*.png",
                         "-vf", "minterpolate=fps=25:mi_mode=mci:mc_mode=aobmc:vsbmc=1,scale=1920:1080:flags=lanczos,format=yuv420p",
                         "-c:v", "libx264", "-preset", "slow", "-crf", "18", str(mp4)], check=True)
-        (out / f"photo_{film}_{i:03}.json").write_text(json.dumps({"credit": credit, "query": q, "style": style}))
+        (out / f"photo_{film}_{slug}.json").write_text(json.dumps({"credit": credit, "query": q, "style": style}))
         print("done", i, style, credit, flush=True)
 
 

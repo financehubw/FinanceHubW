@@ -338,10 +338,15 @@ GRADE = ("format=gbrp,curves=r='0/0.012 0.25/0.235 0.5/0.51 0.75/0.775 1/0.985':
          "noise=c0s=6:c0f=t+u:c1s=6:c1f=t+u:c2s=6:c2f=t+u,unsharp=5:5:0.3,format=yuv420p")
 
 
-def photo3d(i: int, dest: Path) -> Path | None:
-    """The scene's archive photo already placed in a 3D set (longform/tools/photo3d.py, `broll3d` release)."""
+def photo_slug(query: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "_", query.lower()).strip("_")[:60]
+
+
+def photo3d(i: int, dest: Path, query: str = "") -> Path | None:
+    """The scene's archive photo already placed in a 3D set (longform/tools/photo3d.py, `broll3d` release),
+    looked up by what the photo is, so adding or moving scenes never puts a photo on the wrong scene."""
     repo = os.environ.get("GITHUB_REPOSITORY", "financehubw/FinanceHubW")
-    base = f"https://github.com/{repo}/releases/download/broll3d/photo_{FILM['name']}_{i:03}"
+    base = f"https://github.com/{repo}/releases/download/broll3d/photo_{FILM['name']}_{photo_slug(query)}"
     try:
         data = urllib.request.urlopen(base + ".mp4", timeout=120).read()
         if len(data) > 50_000:
@@ -356,7 +361,7 @@ def photo3d(i: int, dest: Path) -> Path | None:
 def get_footage(i: int, query: str, work: Path, photo: str | None = None, hero: str | None = None) -> str | None:
     dest = work / f"{i:03}_clip.mp4"
     if photo and not dest.exists():
-        if photo3d(i, dest):
+        if photo3d(i, dest, photo):
             return str(dest)
     if hero and not photo:
         if dest.exists() and dest.stat().st_size > 50_000:
