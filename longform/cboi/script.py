@@ -21,7 +21,7 @@ SCENES = [
      "From now on, the regulator would be watching every move it made."),
     ("stat|₹6,430 crore|lost in a single year|FY 2018-19, after RBI's own review",
      "It did not get better. Two years later, the bank reported a loss of six thousand, four hundred and thirty crore rupees in a single year. "
-     "Almost one in every five rupees it had lent out had gone bad."),
+     "Almost one in every five rupees it had lent out had gone bad. And when it needed rescuing, the money came from the government. Which means it came from you."),
     ("stat|5 years|under emergency restrictions|June 2017 to September 2022",
      "It would stay under those restrictions for more than five years. Of every government bank caught in the same net, "
      "it was the very last to be let out."),
