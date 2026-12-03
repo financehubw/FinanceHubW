@@ -1,0 +1,26 @@
+name: Sound effects library
+
+# Downloads real recorded effects from BigSoundBank (royalty-free, CC0-like) into the `sfx` release
+# and builds an A/B comparison reel against the synthesised versions.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q numpy && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: python longform/tools/fetch_sfx.py
+      - name: Upload to the sfx release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view sfx >/dev/null 2>&1 || gh release create sfx --title "Sound effects" --notes "Royalty-free sound effects (BigSoundBank, CC0-like licence) for the documentaries."
+          gh release upload sfx sfx/*.wav sfx_compare.mp3 --clobber
