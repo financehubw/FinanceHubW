@@ -1,3 +1,9 @@
+=== run 2026-12-03T21:45:33Z
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 12
+95/171 sources returned news, 850 recent items
+201 new trusted stories, posting up to 0 this run
+done: 0 post(s) this run
 === run 2026-12-02T21:58:12Z
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
 daily cap: 12, room left in the last 24h: 12
@@ -1492,9 +1498,3 @@ daily cap: 12, room left in the last 24h: 6
 88/171 sources returned news, 809 recent items
 203 new trusted stories, posting up to 0 this run
 done: 0 post(s) this run
-=== run 2026-11-19T13:53:23Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 7
-105/171 sources returned news, 1054 recent items
-245 new trusted stories, posting up to 3 this run
----
