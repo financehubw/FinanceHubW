@@ -234,6 +234,12 @@ CREDITS: list = []
 
 
 def commons_photo(query: str, dest: Path) -> Path | None:
+    if query.startswith("file:"):                    # a public document page kept in the repo (annual report, filing)
+        img = HERE / FILM["name"] / query[5:]
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", str(img), "-t", "12", "-vf",
+                        f"scale={W - 160}:{H - 120}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2:color=0x101012,"
+                        "format=yuv420p", "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", str(dest)], check=True)
+        return dest
     """A free-licence photo from Wikimedia Commons, turned into a 12 s slow-zoom clip; credit is recorded.
     "query#k" takes the k-th usable result, so two scenes on the same subject get different pictures."""
     skip = 0

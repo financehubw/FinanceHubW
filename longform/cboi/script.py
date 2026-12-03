@@ -510,3 +510,15 @@ SOURCES += [
     "Business Standard interview, Pallav Mohapatra (28 Feb 2021): https://www.business-standard.com/amp/article/finance/central-bank-of-india-is-out-of-mess-stage-set-for-pca-exit-ceo-121022800310_1.html",
     "Business Standard interview, M.V. Rao (23 Sep 2022): https://www.business-standard.com/amp/article/finance/we-re-looking-to-hire-1-700-bankers-this-year-central-bank-of-india-md-122092300166_1.html",
 ]
+
+# ------------------------------------------------------------------ the bank's own annual report (FY2019-20, filed with BSE/NSE)
+PHOTOS[next(k for k, s in enumerate(SCENES) if s[0].startswith("card|The RBI's 'divergence' finding"))] = "file:docs/ar2020_divergence.jpg"
+_insert_after("title|Chapter 6", (
+    "card|In the bank's own words|FY 2019-20: frauds of ₹3,994 crore, in 900 cases|The year before: ₹2,895 crore, in 650 cases|₹3,984 crore of it: just 101 loan accounts",
+    "Before we name names, look at what the bank itself admitted. Its annual report for 2019-20 says frauds worth three thousand nine hundred and ninety four crore rupees "
+    "were reported that year, across nine hundred cases. The year before, it was two thousand eight hundred and ninety five crore. "
+    "And almost all of that money, three thousand nine hundred and eighty four crore, sat in just one hundred and one loan accounts. "
+    "Not stolen cash from branches. Big loans, declared as fraud."))
+PHOTOS[next(k for k, s in enumerate(SCENES) if s[0].startswith("card|In the bank's own words"))] = "file:docs/ar2020_frauds.jpg"
+SOURCES += ["Central Bank of India, Annual Report 2019-20, Schedule 18 notes 17 (frauds) and 22 (divergence): "
+            "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ab20157a-db38-43c8-9711-ab4c91125085.pdf"]
