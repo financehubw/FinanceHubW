@@ -20,7 +20,11 @@ def get(path):
 
 
 def dl(url, dest):
-    dest.write_bytes(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=180).read())
+    for k in range(4):
+        try:
+            dest.write_bytes(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=180).read()); return
+        except Exception:
+            if k == 3: raise
 
 
 def main():
@@ -40,9 +44,10 @@ def main():
         credits[slot] = f"{textures[aid].get('name', aid)} (Poly Haven, CC0)"
         print("ok", slot, aid, flush=True)
     models = get("/assets?t=models")
-    for slot, keys in {"lamp": ["desk_lamp"], "books": ["book_encyclopedia", "book"], "chair": ["office_chair", "chair"],
-                       "phone": ["rotary_telephone", "telephone"], "pen": ["fountain_pen", "pen"]}.items():
-        aid = next((a for k in keys for a in sorted(models) if a.startswith(k)), None)
+    for slot, keys in {"lamp": ["desk_lamp"], "books": ["book_encyclopedia", "book"], "chair": ["armchair", "chair", "school_chair"],
+                       "phone": ["rotary", "telephone", "phone"], "pen": ["fountain_pen", "pen", "pencil"],
+                       "ashtray": ["ashtray"], "glass": ["whiskey", "glass"]}.items():
+        aid = next((a for k in keys for a in sorted(models) if k in a.lower()), None)
         if not aid:
             print("no model for", slot); continue
         try:
