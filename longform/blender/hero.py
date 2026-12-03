@@ -94,10 +94,28 @@ def cam(path, target, lens=50, fstop=2.0, focus_obj=None):
     bpy.ops.object.empty_add(location=target); tgt = bpy.context.active_object
     c.data.dof.focus_object = focus_obj or tgt
     tc = c.constraints.new("TRACK_TO"); tc.target = tgt; tc.track_axis = "TRACK_NEGATIVE_Z"; tc.up_axis = "UP_Y"
-    for f, loc in p:
-        c.location = loc; c.keyframe_insert("location", frame=f)
-    rnd = random.Random(7 + VAR)
     n = bpy.context.scene.frame_end
+    # Motivated cuts: every shot opens with a short settle out of a slight push, and ends accelerating in toward its
+    # subject, so cut to cut the film keeps moving forward instead of stopping and starting.
+    t = Vector(target)
+    first, last = Vector(p[0][1]), Vector(p[-1][1])
+    c.location = t + (first - t) * 1.07; c.keyframe_insert("location", frame=1)
+    for f, loc in p:
+        c.location = loc; c.keyframe_insert("location", frame=max(10, min(n - 14, f)))
+    c.location = t + (last - t) * 0.93; c.keyframe_insert("location", frame=n)
+    # Handheld: a faint, slow operator drift on top of the move (never shaky).
+    for i in range(3):
+        fc = c.animation_data.action.fcurves.find("location", index=i)
+        if fc:
+            md = fc.modifiers.new("NOISE"); md.scale = 45; md.strength = 0.012; md.phase = 11 * i + VAR * 5
+    if focus_obj is None:
+        # Rack focus: the lens finds the subject in the first second, like a focus puller would.
+        bpy.ops.object.empty_add(location=target); fo = bpy.context.active_object
+        back = (first - t).normalized() * 1.6
+        fo.location = t + back; fo.keyframe_insert("location", frame=1)
+        fo.location = t; fo.keyframe_insert("location", frame=20)
+        c.data.dof.focus_object = fo
+    rnd = random.Random(7 + VAR)
     for f in range(1, n + 1, 25):
         tgt.location = Vector(target) + Vector((rnd.uniform(-.02, .02), rnd.uniform(-.02, .02), rnd.uniform(-.015, .015)))
         tgt.keyframe_insert("location", frame=f)
