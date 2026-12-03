@@ -47,6 +47,8 @@ def font(kind: str, size: int):
         elif kind in ("body", "body_b"):
             f = ImageFont.truetype(str(FD / "Inter[opsz,wght].ttf"), size)
             f.set_variation_by_name("SemiBold" if kind == "body_b" else "Regular")
+        elif kind in ("serif", "serif_b"):
+            f = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/" + ("DejaVuSerif-Bold.ttf" if kind == "serif_b" else "DejaVuSerif.ttf"), size)
         elif kind == "type":
             f = ImageFont.truetype(str(FD / "CourierPrime-Regular.ttf"), size)
         elif kind == "type_b":
@@ -185,7 +187,7 @@ def commons_video(query: str, dest: Path) -> Path | None:
         hdr = {"User-Agent": "FinanceHubW/1.0 (financehubw@gmail.com)"}
         r = json.loads(urllib.request.urlopen(urllib.request.Request("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(
             {"action": "query", "generator": "search", "gsrsearch": f"{query} filetype:video", "gsrnamespace": 6,
-             "gsrlimit": 8, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "format": "json"}), headers=hdr),
+             "gsrlimit": 15, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "format": "json"}), headers=hdr),
             timeout=60).read())
         for pg in sorted(r.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99)):
             ii = pg["imageinfo"][0]; em = ii.get("extmetadata", {})
@@ -231,13 +233,17 @@ CREDITS: list = []
 
 
 def commons_photo(query: str, dest: Path) -> Path | None:
-    """A free-licence photo from Wikimedia Commons, turned into a 12 s slow-zoom clip; credit is recorded."""
+    """A free-licence photo from Wikimedia Commons, turned into a 12 s slow-zoom clip; credit is recorded.
+    "query#k" takes the k-th usable result, so two scenes on the same subject get different pictures."""
+    skip = 0
+    if "#" in query:
+        query, k = query.rsplit("#", 1); skip = int(k)
     try:
         api = "https://commons.wikimedia.org/w/api.php?"
         hdr = {"User-Agent": "FinanceHubW/1.0 (financehubw@gmail.com)"}
         r = json.loads(urllib.request.urlopen(urllib.request.Request(api + urllib.parse.urlencode(
             {"action": "query", "generator": "search", "gsrsearch": f"{query} filetype:bitmap", "gsrnamespace": 6,
-             "gsrlimit": 8, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 2400,
+             "gsrlimit": 15, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 2400,
              "format": "json"}), headers=hdr), timeout=60).read())
         pages = sorted(r.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
         for pg in pages:
@@ -245,6 +251,8 @@ def commons_photo(query: str, dest: Path) -> Path | None:
             lic = re.sub("<[^>]+>", "", em.get("LicenseShortName", {}).get("value", ""))
             if not re.search(r"public domain|PD|CC0|CC BY", lic, re.I) or ii.get("width", 0) < 700:
                 continue
+            if skip:
+                skip -= 1; continue
             img = dest.with_suffix(".jpg")
             img.write_bytes(urllib.request.urlopen(urllib.request.Request(ii.get("thumburl") or ii["url"], headers=hdr),
                                                    timeout=120).read())
@@ -430,8 +438,50 @@ def headline_layers(head, lines):
     return layers
 
 
-def paper_doc(head, lines, stamp, seed):
+def news_clip(headline, outlet, date, lines, seed):
+    """A cut-out press clipping: the real published headline, typeset (no masthead or logo), with outlet and date."""
+    rng = random.Random(seed)
+    dw = 1180
+    tmp = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+    hf = font("serif_b", 66 if len(headline) < 70 else 56); bf = font("serif", 30)
+    hl = wrap(tmp, headline, hf, dw - 140)[:4]
+    body = [l for line in lines for l in wrap(tmp, line, bf, (dw - 170) // 2)][:10]
+    dh = 200 + len(hl) * 78 + 40 + ((len(body) + 1) // 2) * 42 + 80
+    tone = (236, 230, 214)
+    im = Image.new("RGBA", (dw, dh), tone + (255,))
+    noise = (np.random.default_rng(seed).normal(0, 7, (dh, dw, 1))).clip(-20, 20)
+    a = np.asarray(im).astype(np.float32); a[..., :3] += noise
+    a[..., :3] *= (1 - 0.06 * np.linspace(0, 1, dh)[:, None, None])          # slight yellowing towards the bottom
+    im = Image.fromarray(a.clip(0, 255).astype(np.uint8)); d = ImageDraw.Draw(im)
+    put(d, (70, 52), outlet.upper(), font("body_b", 26), (60, 58, 54))
+    put(d, (dw - 70 - tw(d, date, font("body", 26)), 52), date, font("body", 26), (90, 86, 78))
+    d.line((70, 98, dw - 70, 98), fill=(40, 40, 40), width=3); d.line((70, 106, dw - 70, 106), fill=(40, 40, 40), width=1)
+    y = 140; boxes = []
+    for l in hl:
+        put(d, (70, y), l, hf, (16, 16, 18)); boxes.append((70, y, 70 + tw(d, l, hf), y + 70, 0)); y += 78
+    y += 30; col = (dw - 170) // 2
+    for k, l in enumerate(body):
+        x = 70 if k < (len(body) + 1) // 2 else 100 + col
+        yy = y + (k if k < (len(body) + 1) // 2 else k - (len(body) + 1) // 2) * 42
+        put(d, (x, yy), l, bf, (55, 53, 50))
+    d.line((85 + col, y, 85 + col, dh - 60), fill=(150, 146, 136), width=1)
+    put(d, (70, dh - 50), f"Headline as published by {outlet}, {date}", font("body", 20), (120, 116, 106))
+    # torn, slightly uneven edges
+    mask = Image.new("L", (dw, dh), 0); md = ImageDraw.Draw(mask)
+    edge = [(rng.uniform(0, 8), 0)] + [(rng.uniform(0, 10), yy) for yy in range(0, dh, 18)]
+    right = [(dw - rng.uniform(0, 10), yy) for yy in range(dh, 0, -18)]
+    md.polygon(edge + [(rng.uniform(0, 8), dh)] + right, fill=255)
+    im.putalpha(mask)
+    shadow = Image.new("RGBA", (dw + 80, dh + 80), (0, 0, 0, 0))
+    ImageDraw.Draw(shadow).rectangle((40, 50, dw + 40, dh + 50), fill=(0, 0, 0, 150))
+    shadow = shadow.filter(ImageFilter.GaussianBlur(22)); shadow.alpha_composite(im, (40, 40))
+    return shadow, [(x0 + 40, y0 + 40, x1 + 40, y1 + 40, k) for x0, y0, x1, y1, k in boxes], None
+
+
+def paper_doc(head, lines, stamp, seed, news=None):
     """A paper document (A4-ish card) with typewriter text; returns (doc RGBA, highlight boxes, stamp RGBA)."""
+    if news:
+        return news_clip(news[0], news[1], news[2], lines, seed)
     rng = random.Random(seed)
     dw, dh = 1100, 860
     im = Image.new("RGBA", (dw, dh), PAPER + (255,))
@@ -618,6 +668,8 @@ def render_scene(job):
     ch = chrome(job["chapter"])
     is_map = job.get("map")
     doc = job.get("doc")
+    if job.get("news") and doc is None:
+        doc = ""
     if kind == "card" and doc is None:
         mode = "lower"
         dim = np.clip(0.55 + 0.45 * (1 - np.clip((y + 0.2) / 1.0, 0, 1)), 0, 1)[..., None] * vign
@@ -628,7 +680,12 @@ def render_scene(job):
         dim = (0.42 * vign).astype(np.float32)
         layers = []
     if doc is not None:
-        dimg, boxes, stamp = paper_doc(args[0], list(args[1:]) if kind == "card" else [args[0]] + list(args[1:]), doc, i)
+        dimg, boxes, stamp = paper_doc(args[0], list(args[1:]) if kind == "card" else [args[0]] + list(args[1:]), doc, i,
+                                       job.get("news"))
+        if job.get("news") and dimg.height > H - 60:
+            k = (H - 60) / dimg.height
+            dimg = dimg.resize((int(dimg.width * k), int(dimg.height * k)), Image.LANCZOS)
+            boxes = [(int(a * k), int(b * k), int(c * k), int(e * k), g) for a, b, c, e, g in boxes]
         dlayer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         ang = random.Random(i).uniform(-3, 3)
         dimg_r = dimg.rotate(ang, expand=True, resample=Image.BICUBIC)
@@ -806,7 +863,7 @@ def main(name):
         # pacing: 1.6 s on chapter cards (music swells), ~1 s after big reveals, 0.4 s between ordinary beats
         dur = R.dur(mp3) + (1.6 if kind == "title" else 1.0 if kind in ("stat", "chart") or i in mod.DOCS else 0.4)
         jobs.append({"i": i, "kind": kind, "args": args, "chapter": "" if kind == "title" else chapter, "dur": dur,
-                     "mp3": str(mp3), "out": str(work / f"{i:03}.mp4"), "doc": mod.DOCS.get(i),
+                     "mp3": str(mp3), "out": str(work / f"{i:03}.mp4"), "doc": mod.DOCS.get(i), "news": getattr(mod, "NEWS", {}).get(i),
                      "map": mod.MAPS.get(i), "places": mod.PLACES,
                      "archive": mod.BROLL[i].startswith("archive:") or i in getattr(mod, "PHOTOS", {})})
         group = []
