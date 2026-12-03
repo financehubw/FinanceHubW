@@ -10,7 +10,7 @@ Each scene is (visual, narration). Visual kinds:
   image(commons_title, caption, credit)      public-domain picture from Wikimedia Commons
 """
 
-TITLE = "Central Bank of India: The Rise, The Fall, and The Scandals"
+TITLE = "The Government Bank That Lost ₹6,430 Crore in One Year"
 
 SCENES = [
     # ------------------------------------------------------------------ cold open

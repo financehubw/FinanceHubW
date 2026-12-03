@@ -12,6 +12,7 @@ from __future__ import annotations
 import asyncio
 import importlib.util
 import json
+import shutil
 import math
 import os
 import random
@@ -917,7 +918,10 @@ def main(name):
             + "This video is for education and information only, not financial advice. If anything here is wrong, "
               "tell us in the comments and we will correct it.\n\n#CentralBankOfIndia #Banking #IndianEconomy #RBI")
     (out / f"{name}_description.txt").write_text(desc, encoding="utf-8")
-    thumb(work, out / f"{name}_thumb.jpg")
+    if (HERE / name / "thumb.jpg").exists():          # a hand-picked thumbnail beats the generated one
+        shutil.copy(HERE / name / "thumb.jpg", out / f"{name}_thumb.jpg")
+    else:
+        thumb(work, out / f"{name}_thumb.jpg")
     print("done", final, f"{t0 / 60:.1f} min")
 
 
