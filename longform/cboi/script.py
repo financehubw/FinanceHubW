@@ -28,7 +28,7 @@ SCENES = [
     ("card|Central Bank of India|Founded 1911 as India's first fully Indian-owned bank|Born out of the freedom movement|Today: about 4,600 branches",
      "And this was not some shady lender in a back room. This was the Central Bank of India, founded in 1911 by a young clerk "
      "who believed Indians should run their own money. So how did a bank born out of the freedom movement end up here? "
-     "Frauds, fugitive diamond traders, court cases, a bank the government once wanted to sell. And how much of it was really shady?"),
+     "Frauds, fugitive diamond traders, court cases, a bank the government once wanted to sell. And how much of it was really shady? Hold on to one detail along the way: why its founder wanted a bank Indians could trust in the first place. Because at the very end, that reason comes back."),
     ("card|Sources on screen|RBI orders, court rulings, annual results|Allegations are labelled as allegations",
      "Everything here comes from public records. Where something is only an allegation, we will say so. Where a court cleared someone, we will tell you that too."),
     ("title|Central Bank of India|The Rise, The Fall, and The Scandals",
@@ -179,7 +179,7 @@ SCENES = [
      "These are businesses whose promoters left India while banks were left holding the losses."),
     ("card|December 2025: Reliance Telecom|Central Bank classifies the loan accounts of Reliance Telecom (an RCom subsidiary) as fraud|RCom says it relates to the period before insolvency",
      "In December 2025, Reliance Communications told the stock exchanges that the Central Bank of India had classified the loan accounts of its subsidiary, Reliance Telecom, as fraud. "
-     "RCom said the transactions related to the period before the company entered insolvency, and that the resolution plan would decide how they are handled. Defaults are one thing. But some of these loans ended up in front of judges."),
+     "RCom said the transactions related to the period before the company entered insolvency, and that the resolution plan would decide how they are handled. Defaults are one thing. But some of these loans ended up in front of judges. And one of them would put the bank's own former chairman in a CBI charge-sheet."),
 
     # ------------------------------------------------------------------ chapter 7: the cases
     ("title|Chapter 7|The Cases",
@@ -260,7 +260,7 @@ SCENES = [
      "Staff went on strike in May 2022 and again for two days in September 2022."),
     ("card|972 appeals|About 250 from women employees|Unions say a May 2022 agreement to re-transfer them was not honoured",
      "Nine hundred and seventy two employees appealed, around two hundred and fifty of them women. The unions said management agreed in May 2022 to fix the transfers, "
-     "and then did not. Management's side of that dispute was not reported in detail. But a bank fighting its own staff while trying to escape regulatory restrictions is not a sign of a healthy institution."),
+     "and then did not. Management's side of that dispute was not reported in detail. But a bank fighting its own staff while trying to escape regulatory restrictions is not a sign of a healthy institution. So after all of this, did the bank actually recover? The numbers say yes. Look closer, and the answer gets complicated."),
 
     # ------------------------------------------------------------------ chapter 10: today
     ("title|Chapter 10|The Comeback?",
@@ -281,7 +281,7 @@ SCENES = [
     ("card|The real story|Weak lending decisions|Slow, toothless prosecutions|Political ownership|Taxpayers paying for it",
      "Maybe the honest answer is that the biggest problem isn't one villain. It's a system. Loans that should never have been given. "
      "Criminal cases that take thirty years. A bank owned by the government, run by government appointees, and rescued with public money whenever it fails. "
-     "Sorabji Pochkhanawala founded this bank because his family lost their savings when a bank failed. A century later, the people paying for this bank's failures were, once again, ordinary Indians."),
+     "Sorabji Pochkhanawala founded this bank because his family lost their savings when a bank failed. A century later, the people paying for this bank's failures were, once again, ordinary Indians. He built it so that a failing bank would never again wipe out a family like his. A hundred years on, the question is simple. Who is this bank really protecting?"),
     ("card|Sources|RBI press releases (2020-2026)|Supreme Court and CBI court reports|Business Standard, Reuters, The Pioneer, PTI|Company results and Wikipedia|Full list in the description",
      "All the sources for this video are listed in the description. If we got something wrong, tell us in the comments and we will correct it. "
      "And if you want more stories about how money really works in India, subscribe to FinanceHubW."),
