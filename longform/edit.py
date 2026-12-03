@@ -845,7 +845,7 @@ def main(name):
     heroes = getattr(mod, "HERO3D", {})
     futs = [pool.submit(get_footage, i, mod.BROLL[i], work, photos.get(i), heroes.get(i)) if (mine(i) and not stage and not join) else None
             for i in range(len(mod.SCENES))]
-    jobs, chapter, chapters, t0, cues = [], "", [], 0.0, []
+    jobs, chapter, chapters, t0, cues, spans = [], "", [], 0.0, [], []
     for i, (vis, say) in enumerate(mod.SCENES):
         kind, *args = vis.split("|")
         if kind == "title" and args[0].lower().startswith("chapter"):
@@ -871,6 +871,10 @@ def main(name):
                      "mp3": str(mp3), "out": str(work / f"{i:03}.mp4"), "doc": mod.DOCS.get(i), "news": getattr(mod, "NEWS", {}).get(i),
                      "map": mod.MAPS.get(i), "places": mod.PLACES,
                      "archive": mod.BROLL[i].startswith("archive:") or i in getattr(mod, "PHOTOS", {})})
+        if words:
+            spans.append((t0 + words[0]["t"], t0 + words[-1]["t"] + words[-1]["d"]))
+        else:
+            spans.append((t0, t0 + dur))
         group = []
         for w in words:
             group.append(w)
@@ -907,6 +911,18 @@ def main(name):
                     "[v][md]amix=inputs=2:duration=first:normalize=0[a]",
                     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
                     "-movflags", "+faststart", str(final)], check=True)
+    # Translated subtitles: longform/<name>/subs_<lang>.json holds one translated narration per scene; each is cut
+    # into short lines and spread over that scene's speech by length, so it stays in step with the voice.
+    for tf in sorted((HERE / name).glob("subs_*.json")):
+        lang = tf.stem.split("_", 1)[1]; tr = json.loads(tf.read_text(encoding="utf-8")); lc = []
+        for (a, b), text in zip(spans, tr):
+            ws = text.split(); chunks = [" ".join(ws[k:k + 7]) for k in range(0, len(ws), 7)]
+            tot = sum(len(c) for c in chunks) or 1; t = a
+            for c in chunks:
+                d = (b - a) * len(c) / tot; lc.append((t, t + d, c)); t += d
+        (out / f"{name}.{lang}.srt").write_text("".join(f"{k + 1}\n{R.srt_time(a)} --> {R.srt_time(b)}\n{t}\n\n"
+                                                        for k, (a, b, t) in enumerate(lc)), encoding="utf-8")
+        print("subtitles:", lang, len(lc), "lines")
     (out / f"{name}.srt").write_text("".join(f"{k + 1}\n{R.srt_time(a)} --> {R.srt_time(b)}\n{t}\n\n"
                                              for k, (a, b, t) in enumerate(cues)), encoding="utf-8")
     stamp = lambda t: f"{int(t // 60)}:{int(t % 60):02}"
