@@ -1,6 +1,8 @@
-  pick skipped (no usable times): {'start': '00:00', 'end': '00:25', 'headline': '1933 Newsreel Narrator: Congress passes *Emergency Banking Act*', 'quote': "Congress passes President Roosevelt's emergency banking bill in record time.
-  pick skipped (no usable times): {'start': '00:26', 'end': '00:55', 'headline': '1933 Newsreel Narrator: Government gains *broad control* over banks', 'quote': 'The new law gives the President broad powers over banking.', 'thumb': 'B
-  pick skipped (no usable times): {'start': 5.0, 'end': 32.0, 'headline': 'Newsreel Narrator details *emergency* currency production', 'quote': 'Plates are rushed to print billions in new currency.', 'thumb': 'Printing *emergency* cas
-  pick skipped (no usable times): {'start': 35.0, 'end': 68.0, 'headline': 'Newsreel Narrator describes *cash* shipments to reserve banks', 'quote': 'Millions in crisp new bills leave for reserve banks.', 'thumb': 'Shipping *billions*
-clips made: 0
+  pick skipped (5s long): 1933 Narrator: Gold hits *$33 an ounce*
+  pick skipped (5s long): 1933 Narrator: Processing *$100 tons* daily
+  pick 40-70s: 1941 Narrator: *Best investment* in the world
+  pick skipped (8s long): 1941 Narrator: Moving on *speculators* and profiteers
+clip: clip_baby_bonds_1941_1
+  -> clip_baby_bonds_1941_1.mp4 | 1941 Narrator: The United States is the best investment in the world
+clips made: 1
 campaign sources to clip: none (add campaigns to social/campaigns.json)
