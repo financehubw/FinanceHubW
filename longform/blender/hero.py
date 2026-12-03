@@ -768,7 +768,7 @@ def main(argv):
             o.data.energy *= 0.18
     sc.render.image_settings.file_format = "PNG"
     if still:
-        sc.render.resolution_x, sc.render.resolution_y = 960, 540
+        sc.render.resolution_x, sc.render.resolution_y = (1920, 1080) if os.environ.get("BIG") else (960, 540)
         sc.frame_set(int(n * 0.6)); sc.render.filepath = f"{out}/{shot}_{VAR}.png"
         bpy.ops.render.render(write_still=True); return
     sc.frame_step = 2
