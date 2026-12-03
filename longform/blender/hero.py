@@ -771,7 +771,7 @@ def main(argv):
                 sc.cycles.device = "GPU"; print("GPU:", kind, [d.name for d in prefs.devices if d.use]); break
             except Exception as e:
                 print("no", kind, e)
-    sc.cycles.use_adaptive_sampling = True; sc.cycles.adaptive_threshold = 0.02
+    sc.cycles.use_adaptive_sampling = True; sc.cycles.adaptive_threshold = float(os.environ.get("NOISE", "0.02"))
     sc.render.use_motion_blur = True; sc.render.motion_blur_shutter = 0.5       # 180-degree shutter, like a film camera
     try:
         sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"
@@ -786,7 +786,7 @@ def main(argv):
         sc.render.resolution_x, sc.render.resolution_y = (1920, 1080) if os.environ.get("BIG") else (960, 540)
         sc.frame_set(int(n * 0.6)); sc.render.filepath = f"{out}/{shot}_{VAR}.png"
         bpy.ops.render.render(write_still=True); return
-    sc.frame_step = 2
+    sc.frame_step = int(os.environ.get("FRAME_STEP", "2"))
     sc.render.filepath = f"{out}/{shot}_{VAR}_"
     bpy.ops.render.render(animation=True)
 
