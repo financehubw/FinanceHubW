@@ -1,3 +1,124 @@
+=== run 2026-12-04T15:26:51Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 3
+97/171 sources returned news, 1122 recent items
+re-check of earlier post: 5 fail / 0 pass
+253 new trusted stories, posting up to 3 this run
+---
+🇺🇸 NASDAQ FINED $8 MILLION BY SEC OVER LISTING RULES
+
+📌 Nasdaq will pay $8 million to settle US SEC charges over small company listing reviews.
+📊 Fine: $8 million
+#Nasdaq
+
+📍 US · 📰 Press Releases · 🏛️ Official
+https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims (fine amount, SEC settlement, Nasdaq, US location) are directly supported by the SEC press release.
+  Groq GPT-OSS 20B: FAIL - The post’s description of “small company listing reviews” is not directly supported by the source, which specifies “microcap IPO applications.”
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN RUPEE FALLS AGAINST US DOLLAR
+
+📌 The Indian rupee fell against the US dollar after the RBI policy decision.
+💡 A weaker currency usually makes imported goods more expensive.
+#Rupee
+
+📍 India · 📰 Cnbc Tv18 · ✅ 4 sources
+https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeElkd0Mxak1zY2taeU5UcGotb1A3Zm9Qb3Z5dURmSEt4dHF6d241eWZ4V0VabHJBOGt5QWh2cV9XYmlXZGlkNVA1THZmOHJYblQwa2dVa0VPSzJvNUx0UHkwNk9XOUdCc0lzdk5Ra3REWkctQXRDaDdaaWpna0pkalNQelJ2NGJUUEFZYlkxNV91b014ekdYclQtQ3ZnRjVmSEhfX3dSSDB2b3pkd0lpejNtRTU5a20wckdYN2RHTnrSAcYBQVVfeXFMUFVxdWhSVnhOV3hxTER0QTNldEFuSk5SM0JaSjRBZmRXdzBiSlNyTFBPMnpiMGk5aWNBc3JfbHhlZXFfa2xTV1QwRnVMNldjMnVXaWJmVVlJRkxRRmNFNmlLLW8tdV91S2YxU1U1cndQZjJ4UW5WVnVZejI5VndWRmk1U0R4a0lFQ0NidHU0QU5fWjlFZWFGQnNXZDUwbTNmcVhkMlZZdVRkbWJTSnIwZWIybl9DSXR1Z2drY0ZuS05XMzBZcEd3?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about the rupee falling after the RBI decision are confirmed by the CNBC TV18 sources, and the general explanation is accurate.
+  Groq GPT-OSS 20B: FAIL - Number of sources claimed (4) does not match the actual sources listed (5).
+  -> blocked by fact-check
+---
+🇮🇳 RBI RAISES REPO RATE BY 50 BPS
+
+📌 India's central bank raised the repo rate (the rate banks borrow at) by 50 bps.
+📊 Repo Rate Hike: +50 bps
+💡 Higher rates usually make loans costlier for borrowers.
+#RBI
+
+📍 India · 📰 FCA · 🏛️ Official
+https://www.fca.org.uk/news/blogs/how-should-investors-evaluate-performance
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post cites the FCA source, which does not mention the RBI repo rate hike; the claim is unsupported by the listed source.
+  -> blocked by fact-check
+---
+🇮🇳 INDIA CENTRAL BANK RAISES INTEREST RATE BY 0.50%
+
+📌 India raised its repo rate (the rate banks borrow at) by 0.50%.
+📊 RBI Rate Hike: +0.50%
+💡 Higher interest rates usually make loans more expensive for borrowers.
+#RBI
+
+📍 India · 📰 Economic Times
+https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-shrug-off-outsized-rbi-rate-hike/articleshow/136454823.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about the 0.50% RBI rate hike are directly supported by the Economic Times article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source.
+  Groq Qwen: PASS - All factual claims regarding the 0.50% (50 basis point) rate hike by the RBI in India are directly supported by the source, and the general explanation is accurate.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-5066e1a19727
+---
+🇺🇸 US LOST 6,000 JOBS IN NOVEMBER
+
+📌 The US lost 6,000 jobs in November, missing expected gains of 86,000.
+📊 Jobs Added: -6,000
+💡 Fewer new jobs usually signal a slowing economy.
+#Fed
+
+📍 US · 📰 International: Top News And Analysis · ✅ 3 sources
+https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All job loss figures and expectations are directly confirmed by the cited source.
+  Groq GPT-OSS 20B: FAIL - Source name does not match the actual source (CNBC)
+  -> blocked by fact-check
+---
+🇮🇳 INDIA'S CENTRAL BANK HIKES INTEREST RATE
+
+📌 India hiked the repo rate (rate banks borrow at), leading to higher loan rates.
+💡 Higher rates usually make loans like home and car loans costlier.
+#RBI
+
+📍 India · 📰 BusinessLine · ✅ 2 sources
+https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaE5acFRsbVUyWmp5OG84c3BXeUk1dW1rclA4M0Fac0NqVjNDa3BoOFFhZnQyVWlDWVFMZ3p6ZU50UHZOTnRBZ2xCRGtseGd1LVJXdTRhRlk3UDJDT19FcEtwX0x5QzBFNmpORlRpLWhmc1IwdUhzREpnMDhRWlpXVkJaQ2hPeDh4Sk1LN3pfbXZvS1MtNzJfaFZsYURtVC16cTFTVnpNVkIzQW0tMmk3NlVkNU1xM2lDREtBZ2JBM2VvNlR5YldobVNfNGpXRVBVQVNldWxPQkF6LVlJUmZpbjRn0gHoAUFVX3lxTE5lSzhUNFpEVjBfNVZwSUk4Y0Z2bk8weEZfUC1HdWI2NmYzSnRYTVJOVXBVMzE1MlhHcnNlVDNsbkFIU0w4RlVILXZUWU9Sa3FCcGZyVXJfSjMwYjg3VWhrMUNNNERyZTM5S1pDNm84c3hjRG4tMzJSR3FwTDZZX2hQUThTZEFVeXAtMHpXV2FrWFJENzNPd2JSUTU1UWpDZkdta0NCazFEb1AwVElqdEpScUZKcmFWeHZaSHhmQWZXZHZwNjZjblIzNDd1Q3B6WHNpcTJXVVN5Q3l6RHlkRnN3VWZFaUowU1E?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly backed by the BusinessLine and Rediff sources
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: FAIL - The sources contradict each other on the magnitude of the rate hike (75 bps vs 50 bps), making the specific factual claim unsupported by a consistent source.
+  -> blocked by fact-check
+---
+🇺🇸 US ECONOMY UNEXPECTEDLY LOST 6,000 JOBS IN NOVEMBER
+
+📌 The US lost 6,000 jobs in November, but the unemployment rate dropped to 4%.
+📊 US Jobs Lost: 6,000
+
+📍 US · 📰 The Straits Times World News · ✅ 19 sources
+https://www.straitstimes.com/business/economy/us-economy-unexpectedly-shed-jobs-in-november-unemployment-rate-falls-to-4-0
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (6,000 jobs lost in November and unemployment rate at 4%) are directly supported by the cited sources
+  Groq GPT-OSS 20B: PASS - All numerical and factual claims are directly supported by the cited Straits Times article.
+  Groq Qwen: PASS - All factual claims regarding the job loss figure, unemployment rate, and source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-2ce31e241944
+---
+🇪🇺 ECB OFFICIAL WANTS MORE RATE HIKES
+
+📌 A top European central bank official called for more rate hikes because inflation is too high.
+💡 Higher interest rates usually make borrowing money costlier.
+#ECB
+
+📍 Europe · 📰 FXStreet · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWDhodDAtVHBzNXYySmxndWU3aHNZMm0zbEVjRWRVQXNEY2N3cV9mZkJrNVBTTm41cVllOVhZRW0zY2VjeGdjbFlvTGlqRnlRRUtQWk1hRVFWMHdkY3E1T2N4TEhjR0JRWEQ4d190N2ctcEhyMXJ0aVpjWU02dXRIdWpFdTlKS1JUQjhPcFp1eV9yb25UcFhwSzV0djRmbmtqNlFtMVRSNFlvWGs?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited FXStreet and tmgm.com articles
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - The post accurately reflects the sources regarding ECB official Nagel's call for rate hikes due to high inflation, and the general explanation of interest rates is correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-fc072f5fc4ff
+done: 3 post(s) this run
 === run 2026-12-04T13:26:28Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1377,124 +1498,3 @@ daily cap: 12, room left in the last 24h: 9
 
 📌 A drop in $NVDA dragged the S&P 500 and Dow into a correction (a 10% drop).
 💡 Stock market falls can reduce the value of investment and savings accounts.
-#Nasdaq
-
-📍 US · 📰 The Motley Fool · ✅ 2 sources
-https://news.google.com/rss/articles/CBMi4AJBVV95cUxOejN6QzBKa0w3SEFZdHV2aWNuSWNDcS00SWpwZ0c1OVhTZ3VGRTAyaWFaSzRWYnpVYVhCMmZjeURhY2R4VW1zNDNwU3VlWWxNVkVEZ05pNEdUNy1IWTBJU1M5MlNpTGRTMHBjZVZZSGdGdDktQUlkaC1NNUdLVE0xNWJUd2txNnJmWWg0Tl9kQ0ZmaW10T3g2QUlnX0tWZjBkUXlnZ2otQnZaZThnNDdmbjJDSXdzQlRMb2syTXIwS1l6OU4wbEhlSHc3TnVqdjRuVThSQ1d0Rm56V3lvQ0RWR1pBMU16eV9TVUV1Rm5QWEpFNEdrRVhTdjJ0bllfQmJ6bkRQbmh6TzRnNGdBakpYNzZiSDlGZERDX1hVdGNNWldmdGpXcjdRSWt4T0xURmJ3TVhxX295dTJldC1FenRxMVFjOGtPSkxDbGpDV0MxaXFhVFl0eVltcXExWGRJak5Z?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post asserts a 10% correction and that the indices have already fallen into it, which the cited sources do not explicitly confirm.
-  -> blocked by fact-check
----
-🌐 ONLY 5% OF CRYPTOCURRENCIES ARE RISING
-
-📌 Only 5% of cryptocurrencies are gaining value as interest rate hike fears grow.
-📊 Crypto gainers: 5%
-
-📍 Global · 📰 BeInCrypto · ✅ 2 sources
-https://news.google.com/rss/articles/CBMie0FVX3lxTE5FWVE2LTdiaGMwZHNITXp4aDNUZ21wQlJfM3RuM3dxNGxmNURNWWFDaV9STUJLaEJtS010ZHV1bFBDUXFoMERvMDA2R1NXYjVudzJqcE9jU3NqMWYtMEVjRjJCNldwTHpXR3BDZEdsZmROaTUxY3RRNFVxNA?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims (5% rise, Fed rate hike fears, global scope) are directly supported by the BeInCrypto article.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: FAIL - The post claims 2 sources support the claim, but only one source (BeInCrypto) actually reports on cryptocurrency performance; the other source (FXEmpire) is about gold prices.
-  -> blocked by fact-check
----
-🌐 METAL PRICES DROP TO MULTI-MONTH LOWS
-
-📌 Gold hit near a 14-month low as prices for major metals dropped.
-📊 Gold: Near 14-month low
-💡 Lower metal prices can reduce production costs for companies.
-#Gold
-
-📍 Global · 📰 Mint
-https://www.livemint.com/market/commodities/gold-silver-copper-aluminium-platinum-to-zinc-why-are-metal-prices-crashing-to-multi-month-lows-key-reasons-11795357679178.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about gold's 14‑month low and metal price drops are confirmed by the Mint article, and the general explanation is accurate.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
-  Groq Qwen: PASS - All factual claims regarding the 14-month low for gold and the general drop in metal prices are directly supported by the source, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-e9d2270654d9
-done: 1 post(s) this run
-=== run 2026-11-22T10:15:05Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 9
-21/171 sources returned news, 136 recent items
-91 new trusted stories, posting up to 1 this run
----
-🌐 GOLD PRICE FALLS FOR 5TH DAY IN BIGGEST DROP SINCE MARCH
-
-📌 Gold prices fell for 5 straight days in their largest weekly decline since March.
-💡 Higher interest rates can make holding gold less attractive to investors.
-#Gold
-
-📍 Global · 📰 Mint
-https://www.livemint.com/market/commodities/what-is-future-of-gold-rates-price-crash-continues-as-ai-selloff-fed-rate-hike-concerns-weigh-on-investors-sentiment-11795325490076.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about the five‑day decline and biggest weekly drop since March are confirmed by the Mint article.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
-  Groq Qwen: PASS - All factual claims regarding the 5-day decline, the magnitude of the drop since March, and the source attribution are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-3835bdbb9334
-done: 1 post(s) this run
-=== run 2026-11-22T02:37:57Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 8
-72/171 sources returned news, 478 recent items
-112 new trusted stories, posting up to 2 this run
----
-🇮🇳 INDIAN BANKS TO CLOSE ON FIVE DAYS NEXT WEEK
-
-📌 SBI, HDFC, ICICI, and other lenders will shut branches for five days across regions.
-📊 Closed days: 5 days
-
-📍 India · 📰 Mint · ✅ 3 sources
-https://www.livemint.com/money/bank-holidays-next-week-sbi-hdfc-icici-axis-branches-closed-these-five-days-23-30-november-check-city-dates-rbi-calendar-11795311812498.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about the banks, number of closure days, dates, and source attribution are directly supported by the cited Mint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Mint article and corroborated by other sources.
-  Groq Qwen: PASS - All factual claims regarding the banks, the number of closure days, the date range, and the source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-208f463f5e21
----
-🌐 BITCOIN REBOUNDS ABOVE $60,000 AFTER TWO-YEAR LOW
-
-📌 Bitcoin jumped over 8% to climb back above $60,000 after hitting a two-year low.
-📊 $BTC: Rebounded over 8% above $60,000
-
-📍 Global · 📰 Chosunbiz · ✅ 3 sources
-https://news.google.com/rss/articles/CBMigAFBVV95cUxNRmtObzlxU2RSZGNvMjB0aHAwelRrZHFVVlhFcWJQWk82aWJjTzZuSThjRHpxdlkzbEsxMUtWN1FRbm9HUGI0amtwS1NDQWVvbmNTNEVNR3Q1dk1uV29lb09PWG1ranlhUzVsSlVpS29acklla0VTLUduRHk3S1pqS9IBlAFBVV95cUxQd25sbjh4VTc2UG5tRUhZUFI2V1otOThGa0lUVTYzdDRLbmJoUEFTcld0ZmtpRFI3RER3X0Q1WkZTd1hTMHA4OWk5M2EtSGpYdFdpdC1JVTVwWnZ2NU0zclR1WmlqMUFkZzlycDNaZ3BPeG80cDY2QjRKckx1N0UwWEx3NjFsdFNHNjN5b3NYbVE5bmsx?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All numbers, percentages, and descriptions are directly supported by the cited sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
-  Groq Qwen: PASS - All factual claims regarding the price rebound, percentage increase, and two-year low are directly supported by the provided sources.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: PASS - All claims (over 8% rebound, above $60,000, two-year low, direction, Global, Chosunbiz, 3 distinct sources) are directly supported by the sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-0d5fd3390000
-done: 2 post(s) this run
-=== run 2026-11-21T20:39:37Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 8
-65/171 sources returned news, 487 recent items
-120 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-11-21T12:57:53Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 7
-78/171 sources returned news, 678 recent items
-157 new trusted stories, posting up to 1 this run
----
-🌐 GOLD PRICES FALL NEARLY 10% IN A WEEK
-
-📌 Gold prices fell nearly 10% in one week to a 14-month low.
-📊 Gold: -10% in a week
-📊 Level: 14-month low
-💡 Lower prices can make buying gold cheaper for shoppers.
-#Gold
-
-📍 Global · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/money/personal-finance/gold-prices-crash-nearly-10-in-a-week-mega-reasons-behind-massive-yellow-metal-rate-fall-list-11795249539231.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All numerical and descriptive claims are directly confirmed by the Mint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint source and the general explanation is accurate.
-  Groq Qwen: PASS - The post accurately reflects the Mint source regarding the 10% weekly drop and 14-month low, and the general explanation is valid.
-published to: website, Instagram Story
