@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Money Calculators · FinanceHubW</title>
+<meta name="description" content="Free Indian personal-finance calculators with the math shown: SIP with step-up, EMI comparison, inflation, emergency fund, salary planner and old vs new tax regime (FY 2026-27).">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#141311;--card:#1d1b19;--card2:#2b2a27;--line:#3b3936;--text:#e6e2de;--muted:#a9a39d;--accent:#fa5b3c;--accent-soft:#ffb4a5;--gold:#fabc4d;--good:#7fd39b}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.5}
+a{color:var(--accent-soft)}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 16px 64px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:28px}
+header a.brand{font-family:"Playfair Display",serif;font-size:22px;color:var(--text);text-decoration:none;font-weight:700}
+h1{font-family:"Playfair Display",serif;font-size:clamp(30px,5vw,46px);margin:0 0 8px;line-height:1.1}
+.lede{color:var(--muted);max-width:640px;margin:0 0 24px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.tabs button{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font:inherit;font-size:14px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--accent);border-color:var(--accent);color:#1a0703;font-weight:700}
+.panel{display:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.panel.on{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px}
+@media(max-width:780px){.panel.on{grid-template-columns:1fr}}
+h2{font-family:"Playfair Display",serif;font-size:24px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:14px;margin:0 0 16px}
+label{display:block;font-size:13px;color:var(--muted);margin:14px 0 6px}
+.row{display:flex;gap:10px;align-items:center}
+input[type=range]{flex:1;accent-color:var(--accent)}
+input[type=number],select{width:130px;background:var(--card2);border:1px solid var(--line);color:var(--text);border-radius:8px;padding:8px 10px;font:inherit}
+.out{background:var(--card2);border-radius:10px;padding:16px}
+.big{font-size:clamp(26px,4vw,36px);font-weight:700;color:var(--gold);margin:2px 0}
+.kv{display:grid;grid-template-columns:1fr auto;gap:6px 16px;font-size:14px;margin-top:12px}
+.kv span:nth-child(even){text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:14px;border-radius:7px;background:var(--line);overflow:hidden;display:flex;margin-top:14px}
+.bar i{display:block;height:100%}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--muted);margin-top:6px;flex-wrap:wrap}
+.legend b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.math{font-size:12.5px;color:var(--muted);margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
+.win{color:var(--good);font-weight:700}
+footer{margin-top:28px;font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="/">FinanceHubW</a><a href="/#calculators">More calculators →</a></header>
+<h1>Money calculators</h1>
+<p class="lede">Six everyday Indian money questions, answered with the math shown. Nothing you type leaves this page.</p>
+
+<div class="tabs" role="tablist">
+<button role="tab" aria-selected="true" data-t="sip">SIP growth</button>
+<button role="tab" aria-selected="false" data-t="emi">Loan EMI compare</button>
+<button role="tab" aria-selected="false" data-t="infl">Inflation impact</button>
+<button role="tab" aria-selected="false" data-t="ef">Emergency fund</button>
+<button role="tab" aria-selected="false" data-t="sal">Salary planner</button>
+<button role="tab" aria-selected="false" data-t="tax">Old vs new tax</button>
+</div>
+
+<!-- SIP -->
+<section class="panel on" id="p-sip">
+<div><h2>SIP growth</h2><p class="sub">Monthly investing, with an optional yearly step-up.</p>
+<label>Monthly SIP (₹)</label><div class="row"><input type="range" id="sip-a" min="500" max="200000" step="500" value="10000"><input type="number" data-for="sip-a"></div>
+<label>Expected return (% a year)</label><div class="row"><input type="range" id="sip-r" min="1" max="20" step="0.5" value="12"><input type="number" data-for="sip-r"></div>
+<label>Years</label><div class="row"><input type="range" id="sip-y" min="1" max="40" value="15"><input type="number" data-for="sip-y"></div>
+<label>Step-up each year (%)</label><div class="row"><input type="range" id="sip-s" min="0" max="25" value="10"><input type="number" data-for="sip-s"></div>
+</div>
+<div class="out"><div class="sub">Estimated value</div><div class="big" id="sip-v"></div>
+<div class="bar"><i id="sip-b1" style="background:var(--accent-soft)"></i><i id="sip-b2" style="background:var(--gold)"></i></div>
+<div class="legend"><span><b style="background:var(--accent-soft)"></b>You put in</span><span><b style="background:var(--gold)"></b>Growth</span></div>
+<div class="kv"><span>Total invested</span><span id="sip-i"></span><span>Growth</span><span id="sip-g"></span><span>Last year's monthly SIP</span><span id="sip-l"></span></div>
+<p class="math">Each month's SIP compounds at (1 + r/12) until the end; the SIP rises by the step-up % every 12 months. Returns are not guaranteed: equity funds have had negative years.</p></div>
+</section>
+
+<!-- EMI -->
+<section class="panel" id="p-emi">
+<div><h2>Loan EMI compare</h2><p class="sub">Two offers side by side, including the processing fee.</p>
+<label>Loan amount (₹)</label><div class="row"><input type="range" id="emi-p" min="50000" max="20000000" step="50000" value="3000000"><input type="number" data-for="emi-p"></div>
+<label>Offer A: rate % · years · fee %</label><div class="row"><input type="number" id="emi-ra" value="8.5" step="0.05"><input type="number" id="emi-ya" value="20"><input type="number" id="emi-fa" value="0.5" step="0.1"></div>
+<label>Offer B: rate % · years · fee %</label><div class="row"><input type="number" id="emi-rb" value="8.9" step="0.05"><input type="number" id="emi-yb" value="15"><input type="number" id="emi-fb" value="0" step="0.1"></div>
+</div>
+<div class="out"><div class="kv" style="margin-top:0"><span></span><span><b>A</b> &nbsp; · &nbsp; <b>B</b></span>
+<span>Monthly EMI</span><span id="emi-e"></span><span>Total interest</span><span id="emi-i"></span><span>Fee</span><span id="emi-f"></span><span>Total you pay</span><span id="emi-t"></span></div>
+<p id="emi-w" style="margin:14px 0 0"></p>
+<p class="math">EMI = P·i·(1+i)ⁿ / ((1+i)ⁿ − 1), with i = annual rate ÷ 12 and n = months. A lower EMI over a longer term usually costs more in total.</p></div>
+</section>
+
+<!-- Inflation -->
+<section class="panel" id="p-infl">
+<div><h2>Inflation impact</h2><p class="sub">What money is worth over time.</p>
+<label>Amount today (₹)</label><div class="row"><input type="range" id="in-a" min="1000" max="10000000" step="1000" value="100000"><input type="number" data-for="in-a"></div>
+<label>Inflation (% a year)</label><div class="row"><input type="range" id="in-r" min="1" max="12" step="0.1" value="6"><input type="number" data-for="in-r"></div>
+<label>Years</label><div class="row"><input type="range" id="in-y" min="1" max="40" value="20"><input type="number" data-for="in-y"></div>
+</div>
+<div class="out"><div class="sub">Will only buy what this buys today</div><div class="big" id="in-v"></div>
+<div class="kv"><span>To keep the same buying power you'll need</span><span id="in-n"></span><span>Value lost</span><span id="in-l"></span></div>
+<p class="math">Future cost = amount × (1 + inflation)ʸᵉᵃʳˢ; today's money in future terms = amount ÷ (1 + inflation)ʸᵉᵃʳˢ. India's CPI inflation has mostly run between about 4% and 7% a year in the last decade.</p></div>
+</section>
+
+<!-- Emergency fund -->
+<section class="panel" id="p-ef">
+<div><h2>Emergency fund</h2><p class="sub">How big your safety net should be, and how long it takes to build.</p>
+<label>Essential monthly expenses (₹)</label><div class="row"><input type="range" id="ef-e" min="5000" max="300000" step="1000" value="40000"><input type="number" data-for="ef-e"></div>
+<label>Monthly EMIs (₹)</label><div class="row"><input type="range" id="ef-m" min="0" max="200000" step="1000" value="10000"><input type="number" data-for="ef-m"></div>
+<label>Job stability</label><select id="ef-j"><option value="6">Stable salaried (6 months)</option><option value="9">Single income / dependants (9 months)</option><option value="12">Freelance / business (12 months)</option></select>
+<label>Already saved (₹) · can save per month (₹)</label><div class="row"><input type="number" id="ef-h" value="50000"><input type="number" id="ef-s" value="15000"></div>
+</div>
+<div class="out"><div class="sub">Target</div><div class="big" id="ef-v"></div>
+<div class="kv"><span>Still to save</span><span id="ef-r"></span><span>Time to get there</span><span id="ef-t"></span></div>
+<p class="math">Target = (expenses + EMIs) × months of cover. Keep it somewhere you can withdraw within a day or two (savings account, sweep FD or liquid fund), not in shares.</p></div>
+</section>
+
+<!-- Salary planner -->
+<section class="panel" id="p-sal">
+<div><h2>Salary planner</h2><p class="sub">Split your in-hand pay into needs, wants and savings.</p>
+<label>Monthly in-hand salary (₹)</label><div class="row"><input type="range" id="sa-s" min="10000" max="500000" step="1000" value="60000"><input type="number" data-for="sa-s"></div>
+<label>Savings % (rest split needs/wants 5:3)</label><div class="row"><input type="range" id="sa-p" min="5" max="60" value="20"><input type="number" data-for="sa-p"></div>
+<label>Return on savings (% a year) · years</label><div class="row"><input type="number" id="sa-r" value="10" step="0.5"><input type="number" id="sa-y" value="10"></div>
+</div>
+<div class="out"><div class="bar"><i id="sa-b1" style="background:var(--accent-soft)"></i><i id="sa-b2" style="background:var(--accent)"></i><i id="sa-b3" style="background:var(--gold)"></i></div>
+<div class="legend"><span><b style="background:var(--accent-soft)"></b>Needs</span><span><b style="background:var(--accent)"></b>Wants</span><span><b style="background:var(--gold)"></b>Savings</span></div>
+<div class="kv"><span>Needs (rent, food, bills, EMIs)</span><span id="sa-n"></span><span>Wants</span><span id="sa-w"></span><span>Savings / investing</span><span id="sa-v"></span><span>Savings could grow to</span><span id="sa-g" class="win"></span></div>
+<p class="math">Based on the 50/30/20 idea, adjusted to your savings %. Growth assumes the monthly saving is invested every month at the return you enter; it is an illustration, not a promise.</p></div>
+</section>
+
+<!-- Tax -->
+<section class="panel" id="p-tax">
+<div><h2>Old vs new tax regime</h2><p class="sub">Salaried individual under 60, FY 2026-27 (AY 2027-28).</p>
+<label>Gross annual salary (₹)</label><div class="row"><input type="range" id="tx-g" min="300000" max="5000000" step="10000" value="1500000"><input type="number" data-for="tx-g"></div>
+<label>Old-regime deductions besides standard deduction (₹)</label><div class="sub" style="margin:0 0 6px">80C (max 1.5 L), 80D, home-loan interest (24b, max 2 L), HRA exemption, NPS 80CCD(1B)…</div><div class="row"><input type="range" id="tx-d" min="0" max="800000" step="5000" value="200000"><input type="number" data-for="tx-d"></div>
+<label>Employer NPS 80CCD(2) (₹, allowed in both)</label><div class="row"><input type="number" id="tx-n" value="0"></div>
+</div>
+<div class="out"><div class="kv" style="margin-top:0"><span></span><span><b>Old</b> &nbsp; · &nbsp; <b>New</b></span>
+<span>Taxable income</span><span id="tx-ti"></span><span>Tax incl. 4% cess</span><span id="tx-t"></span><span>Monthly in-hand impact</span><span id="tx-m"></span></div>
+<p id="tx-w" style="margin:14px 0 0"></p>
+<p class="math">New regime: standard deduction ₹75,000; slabs 0–4 L nil, 4–8 L 5%, 8–12 L 10%, 12–16 L 15%, 16–20 L 20%, 20–24 L 25%, above 24 L 30%; rebate makes tax nil up to ₹12 L taxable (with marginal relief just above). Old regime: standard deduction ₹50,000; 0–2.5 L nil, 2.5–5 L 5%, 5–10 L 20%, above 10 L 30%; rebate up to ₹5 L. 4% health & education cess. Surcharge above ₹50 L is not included. Slabs unchanged for FY 2026-27 per <a href="https://www.businesstoday.in/personal-finance/tax/story/income-tax-slabs-fy-2026-27-will-rates-change-from-april-1-under-new-tax-rules-details-523303-2026-04-01">Business Today</a>. Check with a CA before filing.</p></div>
+</section>
+
+<footer>For education only, not financial or tax advice. Calculations run in your browser and are illustrations. <a href="/">FinanceHubW</a></footer>
+</div>
+<script>
+const $=id=>document.getElementById(id), v=id=>parseFloat($(id).value)||0;
+const inr=x=>"₹"+Math.round(x).toLocaleString("en-IN");
+const short=x=>x>=1e7?"₹"+(x/1e7).toFixed(2)+" Cr":x>=1e5?"₹"+(x/1e5).toFixed(2)+" L":inr(x);
+// tabs
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-selected",x===b));
+  document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("on",p.id==="p-"+b.dataset.t));
+  try{localStorage.setItem("fh-calc",b.dataset.t)}catch(e){}
+});
+try{const t=localStorage.getItem("fh-calc");if(t)document.querySelector(`.tabs button[data-t=${t}]`)?.click()}catch(e){}
+// slider <-> number pairs
+document.querySelectorAll("input[data-for]").forEach(n=>{const r=$(n.dataset.for);n.value=r.value;
+  n.oninput=()=>{r.value=n.value;calc()};r.addEventListener("input",()=>{n.value=r.value})});
+document.querySelectorAll("input,select").forEach(e=>e.addEventListener("input",calc));
+
+function emi(P,r,y){const i=r/1200,n=y*12;return i?P*i*Math.pow(1+i,n)/(Math.pow(1+i,n)-1):P/n}
+function slab(x,s){let t=0,prev=0;for(const[lim,rate]of s){if(x>prev)t+=(Math.min(x,lim)-prev)*rate;prev=lim}return t}
+function newTax(ti){let t=slab(ti,[[4e5,0],[8e5,.05],[12e5,.10],[16e5,.15],[20e5,.20],[24e5,.25],[1e15,.30]]);
+  if(ti<=12e5)t=0;else t=Math.min(t,ti-12e5);return t*1.04}          // 87A rebate + marginal relief
+function oldTax(ti){let t=slab(ti,[[25e4,0],[5e5,.05],[10e5,.20],[1e15,.30]]);if(ti<=5e5)t=0;return t*1.04}
+
+function calc(){
+  // SIP
+  {let a=v("sip-a"),r=v("sip-r")/1200,y=v("sip-y"),s=v("sip-s")/100,fv=0,inv=0,m=a;
+   for(let k=0;k<y*12;k++){if(k&&k%12===0)m*=1+s;fv=(fv+m)*(1+r);inv+=m}
+   $("sip-v").textContent=short(fv);$("sip-i").textContent=short(inv);$("sip-g").textContent=short(fv-inv);$("sip-l").textContent=inr(m);
+   $("sip-b1").style.width=(inv/fv*100)+"%";$("sip-b2").style.width=((fv-inv)/fv*100)+"%"}
+  // EMI
+  {const P=v("emi-p"),o=[["a"],["b"]].map(([k])=>{const e=emi(P,v("emi-r"+k),v("emi-y"+k)),n=v("emi-y"+k)*12,f=P*v("emi-f"+k)/100;
+     return{e,i:e*n-P,f,t:e*n+f}});
+   $("emi-e").textContent=inr(o[0].e)+" · "+inr(o[1].e);$("emi-i").textContent=short(o[0].i)+" · "+short(o[1].i);
+   $("emi-f").textContent=inr(o[0].f)+" · "+inr(o[1].f);$("emi-t").textContent=short(o[0].t)+" · "+short(o[1].t);
+   const c=o[0].t<o[1].t?0:1;$("emi-w").innerHTML=`<span class="win">Offer ${"AB"[c]} costs ${short(Math.abs(o[0].t-o[1].t))} less in total</span>, though its EMI is ${o[c].e<o[1-c].e?"also lower":"higher"} (${inr(o[c].e)} vs ${inr(o[1-c].e)}).`}
+  // inflation
+  {const a=v("in-a"),f=Math.pow(1+v("in-r")/100,v("in-y"));$("in-v").textContent=short(a/f);$("in-n").textContent=short(a*f);$("in-l").textContent=Math.round((1-1/f)*100)+"%"}
+  // emergency fund
+  {const tgt=(v("ef-e")+v("ef-m"))*parseFloat($("ef-j").value),rem=Math.max(0,tgt-v("ef-h")),s=v("ef-s");
+   $("ef-v").textContent=short(tgt);$("ef-r").textContent=short(rem);
+   $("ef-t").textContent=rem===0?"Done":s>0?(Math.ceil(rem/s)>=12?(Math.ceil(rem/s)/12).toFixed(1)+" years":Math.ceil(rem/s)+" months"):"set a monthly saving"}
+  // salary
+  {const s=v("sa-s"),p=v("sa-p")/100,sv=s*p,n=s*(1-p)*5/8,w=s*(1-p)*3/8,r=v("sa-r")/1200,y=v("sa-y");let fv=0;for(let k=0;k<y*12;k++)fv=(fv+sv)*(1+r);
+   $("sa-n").textContent=inr(n);$("sa-w").textContent=inr(w);$("sa-v").textContent=inr(sv);$("sa-g").textContent=short(fv)+" in "+y+" yrs";
+   $("sa-b1").style.width=(n/s*100)+"%";$("sa-b2").style.width=(w/s*100)+"%";$("sa-b3").style.width=(sv/s*100)+"%"}
+  // tax
+  {const g=v("tx-g"),np=v("tx-n"),tiO=Math.max(0,g-5e4-v("tx-d")-np),tiN=Math.max(0,g-75e3-np),o=oldTax(tiO),n=newTax(tiN);
+   $("tx-ti").textContent=short(tiO)+" · "+short(tiN);$("tx-t").textContent=inr(o)+" · "+inr(n);$("tx-m").textContent=inr(o/12)+" · "+inr(n/12);
+   $("tx-w").innerHTML=Math.abs(o-n)<1?"Both regimes cost the same.":`<span class="win">${o<n?"Old":"New"} regime saves ${inr(Math.abs(o-n))} a year</span> (${inr(Math.abs(o-n)/12)} a month) at these numbers.`}
+}
+calc();
+</script>
+</body>
+</html>
