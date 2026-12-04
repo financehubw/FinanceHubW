@@ -489,9 +489,11 @@ HERO3D.update({2: "timeline_rail_0", 37: "timeline_rail_1", 35: "divergence_0", 
 
 
 # ------------------------------------------------------------------ interviews (published press interviews, quoted briefly)
-def _insert_after(marker, scene):
+def _insert_after(marker, scene, broll="official documents desk"):
     """Insert a scene after the one whose card text starts with `marker`, shifting every scene-indexed dict."""
     at = next(k for k, s in enumerate(SCENES) if s[0].startswith(marker)) + 1
+    for lst in [v for v in globals().values() if isinstance(v, list) and v is not SCENES and len(v) == len(SCENES)]:
+        lst.insert(at, broll)                      # keep per-scene lists (BROLL) aligned
     SCENES.insert(at, scene)
     for d in [v for v in globals().values() if isinstance(v, dict) and v and all(isinstance(k, int) for k in v)]:
         moved = {(k + 1 if k >= at else k): v for k, v in d.items()}
