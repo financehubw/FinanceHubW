@@ -981,7 +981,16 @@ def main(name):
         if len(tr) != len(spans):                    # stale translation (scenes added since): never ship misaligned subtitles
             print("subtitles skipped, out of date:", lang, len(tr), "vs", len(spans)); continue
         for (a, b), text in zip(spans, tr):
-            ws = text.split(); chunks = [" ".join(ws[k:k + 7]) for k in range(0, len(ws), 7)]
+            ws = text.split()
+            if len(ws) * 4 < len(text):            # Japanese etc. have no spaces: split by ~22 characters at punctuation
+                parts = re.split(r"(?<=[。、！？])", text); chunks, cur = [], ""
+                for p_ in parts:
+                    while len(cur + p_) > 22 and cur: chunks.append(cur); cur = ""
+                    cur += p_
+                    while len(cur) > 22: chunks.append(cur[:22]); cur = cur[22:]
+                if cur: chunks.append(cur)
+            else:
+                chunks = [" ".join(ws[k:k + 7]) for k in range(0, len(ws), 7)]
             tot = sum(len(c) for c in chunks) or 1; t = a
             for c in chunks:
                 d = (b - a) * len(c) / tot; lc.append((t, t + d, c)); t += d
