@@ -700,8 +700,8 @@ def spec_from_pick(key: str, info: dict, p: dict, k: int) -> str:
     return sid
 
 
-CLIP_STOCK = 8      # unposted clips to keep ready (the posting mix now uses ~3 a day)
-MINE_PER_RUN = 2    # sources mined per daily run when below stock (2 clips each)
+CLIP_STOCK = 16     # unposted clips to keep ready: real footage gets ~10x the views of every other format
+MINE_PER_RUN = 4    # sources mined per run when below stock (2 clips each)
 
 
 # ------------------------------------------------------------------ finding new public-domain footage by itself

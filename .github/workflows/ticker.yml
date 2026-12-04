@@ -29,8 +29,14 @@ jobs:
         run: |
           for i in 1 2; do
             gh workflow run post.yml -R "$R" && echo "$(date -u) started post.yml"
+            [ $i = 1 ] && gh workflow run stats.yml -R "$R" || true
             sleep 7140
           done
+      - name: Top up the real-footage clip stock (best-performing format)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run clips.yml -R "${{ github.repository }}" || true
       - name: Hand over to a fresh ticker
         if: always()
         env:
