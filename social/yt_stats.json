@@ -7,10 +7,10 @@
  },
  "analytics": "ok",
  "traffic_sources": {
-  "SHORTS": 53564,
-  "YT_SEARCH": 1795,
-  "YT_OTHER_PAGE": 1020,
-  "YT_CHANNEL": 178,
+  "SHORTS": 55237,
+  "YT_SEARCH": 1850,
+  "YT_OTHER_PAGE": 1052,
+  "YT_CHANNEL": 185,
   "SUBSCRIBER": 29,
   "EXT_URL": 14,
   "SOUND_PAGE": 4,
@@ -20,12 +20,12 @@
   "PLAYLIST": 1
  },
  "countries": {
-  "US": 38738,
-  "CA": 2590,
-  "GB": 2124,
-  "AU": 1110,
-  "DE": 807,
-  "IN": 762,
+  "US": 40110,
+  "CA": 2662,
+  "GB": 2166,
+  "AU": 1146,
+  "DE": 837,
+  "IN": 802,
   "NL": 422,
   "IE": 305,
   "SE": 127,
@@ -1362,7 +1362,7 @@
    "views": 1393,
    "likes": 17,
    "comments": 5,
-   "avg_view_pct": 76.5,
+   "avg_view_pct": 76.4,
    "avg_view_sec": 17,
    "subs_gained": 1,
    "shares": 1
@@ -1922,7 +1922,7 @@
    "views": 78,
    "likes": 1,
    "comments": 1,
-   "avg_view_pct": 105.5,
+   "avg_view_pct": 102.0,
    "avg_view_sec": 11,
    "subs_gained": 0,
    "shares": 0
@@ -1950,8 +1950,8 @@
    "views": 119,
    "likes": 3,
    "comments": 1,
-   "avg_view_pct": 62.8,
-   "avg_view_sec": 21,
+   "avg_view_pct": 68.8,
+   "avg_view_sec": 23,
    "subs_gained": 0,
    "shares": 0
   },
@@ -1992,8 +1992,8 @@
    "views": 26,
    "likes": 0,
    "comments": 1,
-   "avg_view_pct": 78.5,
-   "avg_view_sec": 13,
+   "avg_view_pct": 68.5,
+   "avg_view_sec": 11,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2003,7 +2003,7 @@
    "posted": "2026-12-01T15:02:06Z",
    "title": "Bernanke: How money market funds suffered a classic bank run #Shorts",
    "duration": "PT27S",
-   "views": 43,
+   "views": 44,
    "likes": 0,
    "comments": 1,
    "avg_view_pct": 20.6,
@@ -2020,8 +2020,8 @@
    "views": 378,
    "likes": 5,
    "comments": 1,
-   "avg_view_pct": 45.4,
-   "avg_view_sec": 15,
+   "avg_view_pct": 47.5,
+   "avg_view_sec": 16,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2034,8 +2034,8 @@
    "views": 13,
    "likes": 0,
    "comments": 1,
-   "avg_view_pct": 21.9,
-   "avg_view_sec": 4,
+   "avg_view_pct": 57.5,
+   "avg_view_sec": 12,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2048,7 +2048,7 @@
    "views": 462,
    "likes": 9,
    "comments": 1,
-   "avg_view_pct": 77.1,
+   "avg_view_pct": 77.4,
    "avg_view_sec": 23,
    "subs_gained": 0,
    "shares": 0
@@ -2061,7 +2061,11 @@
    "duration": "PT21S",
    "views": 68,
    "likes": 0,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 63.0,
+   "avg_view_sec": 13,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "_DXGRf7_2K0",
@@ -2071,7 +2075,11 @@
    "duration": "PT11S",
    "views": 24,
    "likes": 0,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 73.2,
+   "avg_view_sec": 8,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "mxU3RNNFyEo",
@@ -2081,7 +2089,11 @@
    "duration": "PT23S",
    "views": 709,
    "likes": 6,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 66.0,
+   "avg_view_sec": 15,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "eCRWwOJ5ay8",
@@ -2089,9 +2101,13 @@
    "posted": "2026-12-03T05:32:27Z",
    "title": "President Reagan: Fed cuts key interest rate below double digits #Shorts",
    "duration": "PT27S",
-   "views": 590,
+   "views": 591,
    "likes": 5,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 58.2,
+   "avg_view_sec": 15,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "4_yNIN3skSk",
@@ -2119,7 +2135,7 @@
    "posted": "2026-12-03T22:02:35Z",
    "title": "President Roosevelt: Crisis requires wartime executive power #Shorts",
    "duration": "PT38S",
-   "views": 112,
+   "views": 113,
    "likes": 3,
    "comments": 1
   },
@@ -2129,7 +2145,7 @@
    "posted": "2026-12-04T06:07:54Z",
    "title": "Tesla vs Toyota: $1,000 in 2015, who wins? #Shorts",
    "duration": "PT20S",
-   "views": 35,
+   "views": 45,
    "likes": 1,
    "comments": 1
   },
@@ -2139,8 +2155,8 @@
    "posted": "2026-12-04T15:03:04Z",
    "title": "1941 Narrator: The United States is the best investment in the world #Shorts",
    "duration": "PT31S",
-   "views": 305,
-   "likes": 5,
+   "views": 542,
+   "likes": 6,
    "comments": 1
   },
   {
@@ -2149,7 +2165,7 @@
    "posted": "2026-12-04T18:32:05Z",
    "title": "President Truman: Removing all price controls on livestock and food #Shorts",
    "duration": "PT23S",
-   "views": 29,
+   "views": 27,
    "likes": 0,
    "comments": 1
   }
