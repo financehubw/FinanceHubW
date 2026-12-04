@@ -16,7 +16,17 @@ Built from the repo. Each section names the source file it came from, so you can
   gold highlight `#F2B233`, card `#FAF8F3`.
 - **Shorts fonts** (`motion/fonts`): Fraunces 900 (big numbers, years), Archivo 800 (bold labels), Archivo 600 (sub-labels).
 - **Long-form fonts** (`longform/fonts`): Oswald (titles), Inter (body), Courier Prime (documents/typewriter).
-- **Magazine fonts** (`magazine/fonts`): Bodoni Moda (headlines), Schibsted Grotesk (body).
+- **Magazine (The Weekly / The Daily)**: source is the "FinanceHubW Weekly — Magazine Directions" canvas
+  (Instagram carousel page, 20 slides) and `magazine/daily_template`. The two agree.
+  - Fonts: **Bodoni Moda** 900 (headlines, big numbers; italic for the key word) + **Schibsted Grotesk** (body 500–600, labels 700).
+  - Ground `#141311` near-black, text `#FFFFFF`, muted `#C9C6C0`, rule grey `#474742`.
+  - Number blocks: red-orange `#FA5B3C` (dark text), blue `#2F5BFF` (white text), pink `#FF3D8B` (dark text). Deep red `#B4280E` for falls.
+  - Format: 1080×1350 (4:5), 64–72 px margins. Cover = full-bleed photo, white "The Weekly" masthead box,
+    huge italic Bodoni headline, one-line standfirst, `@FINANCEHUBW` + SWIPE →.
+  - Every slide: footer `NEXT: <teaser> →` · `@FINANCEHUBW · NN / 20`, plus a white progress bar along the bottom edge (width = slide/20).
+  - Photo credit line on any slide that has a photo (e.g. "File photo: … / ESA–NASA").
+  - Labels are uppercase with 0.14em tracking.
+  - Retired directions (don't use): A Ledger (Instrument Serif, gold), B Ticker, C Poster.
 - Assets: `brand/` (logo, icon, profile, YouTube banner, X header).
 
 ## §3 Edit style
