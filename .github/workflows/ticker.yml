@@ -36,7 +36,9 @@ jobs:
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run clips.yml -R "${{ github.repository }}" || true
+        run: |
+          gh workflow run clips.yml -R "${{ github.repository }}" || true
+          gh workflow run typefully.yml -R "${{ github.repository }}" || true   # posts only when 3 days have passed
       - name: Hand over to a fresh ticker
         if: always()
         env:
