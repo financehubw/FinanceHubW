@@ -5100,6 +5100,106 @@
    "sources": [
     "Intuit price history, Yahoo Finance (split-adjusted), at render time"
    ]
+  },
+  {
+   "file": "clip_truman_meat_1946_1.mp4",
+   "title": "President Truman: Removing all price controls on livestock and food",
+   "caption": "In October 1946, President Harry Truman announced the removal of price controls on livestock and food products. The decision came amid severe meat shortages and widespread post-WWII supply disruptions.\n\nFootage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1946-10-14_Truman_Lifts_Meat_Price_Controls",
+   "tags": [
+    "#Truman",
+    "#Economy",
+    "#PriceControls",
+    "#History",
+    "#Inflation"
+   ],
+   "comment": "Was ending price controls the right strategy to restore supply after the war?",
+   "thumb": "Truman ends *meat controls*",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-04",
+   "sources": [
+    "Footage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1946-10-14_Truman_Lifts_Meat_Price_Controls"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_truman_meat_1946_2.mp4",
+   "title": "President Truman: Lifting meat caps does not end overall price control",
+   "caption": "President Truman clarified that deregulating meat did not mean an immediate end to all government price regulations. Critical commodities experiencing severe shortages remained under federal control until output increased.\n\nFootage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1946-10-14_Truman_Lifts_Meat_Price_Controls",
+   "tags": [
+    "#PriceControls",
+    "#Truman",
+    "#USHistory",
+    "#Economics",
+    "#Inflation"
+   ],
+   "comment": "Can price controls ever successfully prevent inflation during shortages?",
+   "thumb": "Some *controls* must remain",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-04",
+   "sources": [
+    "Footage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1946-10-14_Truman_Lifts_Meat_Price_Controls"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_jfk_tax_cut_1962_1.mp4",
+   "title": "President Kennedy: Across-the-board cut in corporate and personal taxes",
+   "caption": "President John F. Kennedy outlines a proposed federal tax reduction. The plan aims to stimulate economic activity.\n\nFootage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1962-08-13_Income_Tax_Cut",
+   "tags": [
+    "#Economy",
+    "#Taxes",
+    "#History",
+    "#FinanceHubW",
+    "#Kennedy"
+   ],
+   "comment": "Do broad tax cuts effectively stimulate long-term economic growth?",
+   "thumb": "Kennedy proposes *tax cuts*",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-04",
+   "sources": [
+    "Footage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1962-08-13_Income_Tax_Cut"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
+  },
+  {
+   "file": "clip_jfk_tax_cut_1962_2.mp4",
+   "title": "President Kennedy: Tax cuts will benefit consumers and businessmen",
+   "caption": "Kennedy explains how returning capital to consumers and businesses impacts the national economy. The proposal targets January 1963 for implementation.\n\nFootage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1962-08-13_Income_Tax_Cut",
+   "tags": [
+    "#TaxReform",
+    "#Economy",
+    "#Business",
+    "#FinanceHubW",
+    "#USHistory"
+   ],
+   "comment": "How do consumer tax cuts compare to corporate incentives?",
+   "thumb": "Benefits of *tax cuts*",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-04",
+   "sources": [
+    "Footage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1962-08-13_Income_Tax_Cut"
+   ],
+   "format": "clip",
+   "series": "Money History, in Real Footage",
+   "ig_trial": true
   }
  ]
 }

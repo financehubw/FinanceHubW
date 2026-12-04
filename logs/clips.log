@@ -1,8 +1,14 @@
-  pick skipped (5s long): 1933 Narrator: Gold hits *$33 an ounce*
-  pick skipped (5s long): 1933 Narrator: Processing *$100 tons* daily
-  pick 40-70s: 1941 Narrator: *Best investment* in the world
-  pick skipped (8s long): 1941 Narrator: Moving on *speculators* and profiteers
-clip: clip_baby_bonds_1941_1
-  -> clip_baby_bonds_1941_1.mp4 | 1941 Narrator: The United States is the best investment in the world
-clips made: 1
+  pick 25-47s: President Truman lifts *meat controls*
+  pick 47-84s: President Truman warns *price controls* remain
+clip: clip_truman_meat_1946_1
+  -> clip_truman_meat_1946_1.mp4 | President Truman: Removing all price controls on livestock and food
+clip: clip_truman_meat_1946_2
+  -> clip_truman_meat_1946_2.mp4 | President Truman: Lifting meat caps does not end overall price control
+  pick 53-75s: President Kennedy Announces *Tax Cut* Plans
+  pick 76-98s: Kennedy Argues *Tax Cuts* Benefit Economy
+clip: clip_jfk_tax_cut_1962_1
+  -> clip_jfk_tax_cut_1962_1.mp4 | President Kennedy: Across-the-board cut in corporate and personal taxes
+clip: clip_jfk_tax_cut_1962_2
+  -> clip_jfk_tax_cut_1962_2.mp4 | President Kennedy: Tax cuts will benefit consumers and businessmen
+clips made: 4
 campaign sources to clip: none (add campaigns to social/campaigns.json)
