@@ -1,16 +1,16 @@
 # Shorts catalog
 
-Every Short FinanceHubW has published, newest first: 152 so far, 58,756 YouTube views in total.
+Every Short FinanceHubW has published, newest first: 152 so far, 58,759 YouTube views in total.
 Views and watch-through (the average share of the Short that people watch) come from the YouTube Data and Analytics
 APIs and refresh daily. Each video file is kept in the [`shorts` release](../../releases/tag/shorts).
 
-_Updated 04 Dec 2026, 11:21 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
+_Updated 04 Dec 2026, 11:43 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
 
 | Cover | Short | Posted | Views | Watched | Links |
 |---|---|---|--:|--:|---|
-| <a href="https://youtube.com/shorts/J1yOYOOllko"><img src="site/media/shorts/thumbs/vs_tsla_tm_2015.jpg" height="112" alt=""></a> | **Tesla vs Toyota: $1,000 in 2015, who wins?**<br><sub>Data race · Head to Head</sub> | 4 Dec | 20 |  | [YouTube](https://youtube.com/shorts/J1yOYOOllko) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/vs_tsla_tm_2015.mp4) |
+| <a href="https://youtube.com/shorts/J1yOYOOllko"><img src="site/media/shorts/thumbs/vs_tsla_tm_2015.jpg" height="112" alt=""></a> | **Tesla vs Toyota: $1,000 in 2015, who wins?**<br><sub>Data race · Head to Head</sub> | 4 Dec | 18 |  | [YouTube](https://youtube.com/shorts/J1yOYOOllko) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/vs_tsla_tm_2015.mp4) |
 | <a href="https://youtube.com/shorts/z8QILxx17S0"><img src="site/media/shorts/thumbs/clip_fdr_inaugural_1933_2.jpg" height="112" alt=""></a> | **President Roosevelt: Crisis requires wartime executive power**<br><sub>Real footage · Money History, in Real Footage</sub> | 3 Dec | 114 |  | [YouTube](https://youtube.com/shorts/z8QILxx17S0) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_fdr_inaugural_1933_2.mp4) |
-| <a href="https://youtube.com/shorts/UIYOkRSNRkg"><img src="site/media/shorts/thumbs/clip_fdr_inaugural_1933_1.jpg" height="112" alt=""></a> | **President Roosevelt: Stricken nation requires rapid recovery measures**<br><sub>Real footage · Money History, in Real Footage</sub> | 3 Dec | 141 |  | [YouTube](https://youtube.com/shorts/UIYOkRSNRkg) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_fdr_inaugural_1933_1.mp4) |
+| <a href="https://youtube.com/shorts/UIYOkRSNRkg"><img src="site/media/shorts/thumbs/clip_fdr_inaugural_1933_1.jpg" height="112" alt=""></a> | **President Roosevelt: Stricken nation requires rapid recovery measures**<br><sub>Real footage · Money History, in Real Footage</sub> | 3 Dec | 146 |  | [YouTube](https://youtube.com/shorts/UIYOkRSNRkg) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_fdr_inaugural_1933_1.mp4) |
 | <a href="https://youtube.com/shorts/4_yNIN3skSk"><img src="site/media/shorts/thumbs/monthly_dis_1990.jpg" height="112" alt=""></a> | **$100 a month into Disney since 1990 is now worth this**<br><sub>Data race · What If You Invested?</sub> | 3 Dec | 24 |  | [YouTube](https://youtube.com/shorts/4_yNIN3skSk) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/monthly_dis_1990.mp4) |
 | <a href="https://youtube.com/shorts/eCRWwOJ5ay8"><img src="site/media/shorts/thumbs/clip_reagan_1982_economy_2.jpg" height="112" alt=""></a> | **President Reagan: Fed cuts key interest rate below double digits**<br><sub>Real footage · Money History, in Real Footage</sub> | 3 Dec | 590 |  | [YouTube](https://youtube.com/shorts/eCRWwOJ5ay8) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_reagan_1982_economy_2.mp4) |
 | <a href="https://youtube.com/shorts/mxU3RNNFyEo"><img src="site/media/shorts/thumbs/clip_reagan_1982_economy_1.jpg" height="112" alt=""></a> | **President Reagan: Inflation falls while 11 million remain unemployed**<br><sub>Real footage · Money History, in Real Footage</sub> | 2 Dec | 704 |  | [YouTube](https://youtube.com/shorts/mxU3RNNFyEo) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_reagan_1982_economy_1.mp4) |
