@@ -1,0 +1,28 @@
+name: Site CSS
+
+# The homepage uses a prebuilt Tailwind stylesheet (site/tw.css) instead of the in-browser compiler.
+# Rebuild it whenever the homepage changes so new classes are always styled.
+on:
+  push:
+    branches: [main]
+    paths: ["site/index.html", "site/tailwind.config.js"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/site/media/
+      - run: npx -y tailwindcss@3.4.17 -c site/tailwind.config.js -i site/tw.in.css -o site/tw.css --minify
+      - run: |
+          git diff --quiet site/tw.css && exit 0
+          git config user.name FinanceHubW && git config user.email financehubw@gmail.com
+          git add site/tw.css && git commit -m "Rebuild site CSS" && git push
