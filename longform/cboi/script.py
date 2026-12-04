@@ -532,3 +532,42 @@ SOURCES += ["RBI press release 2022-2023/897, PCA Framework – Central Bank of 
 
 # Cold open: the cage first (the thumbnail's promise lands in the first 3 seconds), then the RBI letter.
 HERO3D[0] = "pca_cage_0"; HERO3D[1] = "letter_desk_0"
+
+# Story pass 2: tell the people's story in scenes (present tense, what they saw and did), not as encyclopedia lines.
+# Facts are unchanged from the versions above; only the telling changed.
+_STORY = {
+    7: "Bombay. The end of the nineteenth century. Indians are putting their savings into the city's banks. But walk inside "
+       "any of the big ones, and every person making a decision is British. Indians can deposit money. They cannot run the bank.",
+    8: "In 1881, a boy named Sorabji Pochkhanawala is born in this city. When he is six, his father dies. Then the bank holding "
+       "the family's savings fails, and most of that money is gone. He is still a child, and he has already learned what it "
+       "costs when a bank lets people down.",
+    9: "He fails his first university exams and leaves college. His brother finds him a job as a clerk at a British bank, the "
+       "Chartered Bank of India, Australia and China. Twenty rupees a month. On his own, he teaches himself banking from a "
+       "London journal, sits the exams, and becomes the first Indian ever to qualify as a Certificated Associate of the "
+       "Institute of Bankers.",
+    10: "It changes nothing. Inside the British bank, he is still a clerk, and he would later describe the racism he faced "
+        "there. Seven years in, in 1905, he walks out, and joins the newly formed Bank of India as its accountant.",
+    11: "Outside, the country is changing. The swadeshi movement is telling Indians to buy Indian, and build Indian. And "
+        "Pochkhanawala asks one question. If we can make our own cloth, why can't we run our own bank?",
+    12: "So he builds one. A business associate, Kalianji Vardhaman Jetsey, puts up money. He brings Hindu, Muslim and Parsi "
+        "merchants onto one board, and convinces Sir Pherozeshah Mehta, one of the most famous men in Bombay, to be its "
+        "chairman. In December 1911, the doors open. The Central Bank of India.",
+    13: "In the first week, more than seventy people walk in and open accounts. About one and a half lakh rupees. India now "
+        "has a commercial bank owned and run entirely by Indians.",
+    24: "London. The early 1980s. A young Indian trader named Rajendra Sethia is being called a billionaire. His company, "
+        "ESAL Commodities, moves sugar and other goods across Africa and beyond.",
+    26: "Then it all falls apart. Coups in Nigeria and Sudan wreck his trade. In 1984, ESAL goes into liquidation, owing huge "
+        "sums. The bank managers who approved his credit are accused of signing off on dubious loans, and regulators in "
+        "Britain and India order all three banks to shut their London branches.",
+    27: "March 1985. The Central Bureau of Investigation arrests Sethia in India. The charge: cheating the banks, together "
+        "with employees at those London branches. He is sent to Delhi's Tihar Jail.",
+    52: "Case one. Chennai, October 1996. The bank's own Nungambakkam branch goes to the CBI with a complaint about what "
+        "happened inside it. Loans worth more than ten crore rupees have gone to two film companies, Sujatha Films and "
+        "G.V. Films, on forged documents. And some of the people accused of making it happen work at the bank.",
+    53: "Then everyone waits. Twenty nine years. In August 2025, the verdict finally comes. Two former branch managers, "
+        "T.R. Venkatraman and P. Swaminathan, are each sentenced to nine years of rigorous imprisonment. A private person "
+        "gets six years, and the company is fined. Four others, including the main accused and three bank officials, never "
+        "hear it. They died before the verdict.",
+}
+for _i, _t in _STORY.items():
+    SCENES[_i] = (SCENES[_i][0], _t)
