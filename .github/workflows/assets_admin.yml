@@ -7,8 +7,14 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: "rename_photos | laptop"
+        description: "rename_photos | laptop | delete"
         required: true
+      release:
+        description: "delete: release tag"
+        default: longform
+      names:
+        description: "delete: space-separated asset names"
+        default: ""
 
 permissions:
   contents: write
@@ -47,3 +53,8 @@ jobs:
           gh release upload broll3d renders/*.mp4 --clobber
           ls -la renders
           git push origin --delete laptop-renders
+      - name: Delete release assets
+        if: inputs.task == 'delete'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: for n in ${{ inputs.names }}; do gh release delete-asset "${{ inputs.release }}" "$n" -y && echo "deleted $n"; done
