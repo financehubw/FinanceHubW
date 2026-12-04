@@ -15,13 +15,13 @@ TITLE = "The Government Bank That Lost ₹6,430 Crore in One Year"
 SCENES = [
     # ------------------------------------------------------------------ cold open
     # Opens on a dated moment (like the reference documentaries), then the stakes, then the question.
-    ("card|June 2017|The Reserve Bank of India steps in|No big new loans|No dividends|No expansion",
-     "In June 2017, the Reserve Bank of India sent a message to one of the oldest banks in the country. "
-     "Stop making big loans. Stop paying dividends. Stop opening new branches. "
-     "From now on, the regulator would be watching every move it made."),
-    ("stat|₹6,430 crore|lost in a single year|FY 2018-19, after RBI's own review",
-     "It did not get better. Two years later, the bank reported a loss of six thousand, four hundred and thirty crore rupees in a single year. "
-     "Almost one in every five rupees it had lent out had gone bad. And when it needed rescuing, the money came from the government. Which means it came from you."),
+    ("stat|₹6,430 crore|lost in one year|by a bank the government owns",
+     "In one year, a government bank in India lost six thousand, four hundred and thirty crore rupees. "
+     "The regulator locked it in a cage for five years. And the bill? It went to you."),
+    ("card|June 2017|The Reserve Bank of India steps in",
+     "It started with a letter. In June 2017, the Reserve Bank of India told one of the oldest banks in the country: "
+     "stop making big loans, stop paying dividends, stop opening branches. It did not get better. Two years later, "
+     "almost one in every five rupees it had lent out had gone bad."),
     ("stat|5 years|under emergency restrictions|June 2017 to September 2022",
      "It would stay under those restrictions for more than five years. Of every government bank caught in the same net, "
      "it was the very last to be let out."),
@@ -30,7 +30,7 @@ SCENES = [
      "who believed Indians should run their own money. So how did a bank born out of the freedom movement end up here? "
      "Frauds, fugitive diamond traders, court cases, a bank the government once wanted to sell. And how much of it was really shady? Hold on to one detail along the way: why its founder wanted a bank Indians could trust in the first place. Because at the very end, that reason comes back."),
     ("card|Sources on screen|RBI orders, court rulings, annual results|Allegations are labelled as allegations",
-     "Everything here comes from public records. Where something is only an allegation, we will say so. Where a court cleared someone, we will tell you that too."),
+     "Everything here comes from public records. And where a court cleared someone, we will tell you that too."),
     ("title|Central Bank of India|The Rise, The Fall, and The Scandals",
      "This is how it happened."),
 
@@ -529,3 +529,6 @@ SOURCES += ["Central Bank of India, Annual Report 2019-20, Schedule 18 notes 17 
 _pca = next(k for k, s in enumerate(SCENES) if s[0].startswith("card|20 September 2022"))
 PHOTOS[_pca] = "file:docs/rbi_pca_lifted_2022.jpg"; NEWS.pop(_pca, None)
 SOURCES += ["RBI press release 2022-2023/897, PCA Framework – Central Bank of India (20 Sep 2022): https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=54395"]
+
+# Cold open: the cage first (the thumbnail's promise lands in the first 3 seconds), then the RBI letter.
+HERO3D[0] = "pca_cage_0"; HERO3D[1] = "letter_desk_0"

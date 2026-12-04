@@ -450,12 +450,15 @@ def chrome(chapter):
 
 
 def headline_layers(head, lines):
-    """Kinetic lower third: red tab + white headline bar, then points sliding in."""
+    """Kinetic lower third: red tab + white headline bar, and at most ONE supporting fact (a number, date or name)
+    sliding in. No bullet lists: the narration carries the detail, the screen carries the picture."""
     layers = []
+    key = next((l for l in lines if re.search(r"[0-9₹%$]", l)), None)
+    lines = [key] if key else []
     im, d = rgba()
     hf = font("head", 92)
     hl = wrap(d, head.upper(), hf, 1500)[:2]
-    lf = font("body_b", 44)
+    lf = font("body_b", 54)
     wrapped = [wrap(d, l, lf, 1400) for l in lines]
     total = len(hl) * 150 + 40 + sum(len(w) * 58 + 22 for w in wrapped)
     y = H - 110 - total
@@ -471,9 +474,8 @@ def headline_layers(head, lines):
     y += 30
     for w in wrapped:
         im, d = rgba()
-        d.rectangle((96, y + 18, 112, y + 34), fill=RED)
         for l in w:
-            put(d, (136, y), l, lf, WHITE); y += 58
+            put(d, (104, y), l, lf, WHITE); y += 68
         y += 22
         layers.append(("slide", arr(im), 0, 0))
     return layers
@@ -714,7 +716,7 @@ def render_scene(job):
     if kind == "card" and doc is None:
         mode = "lower"
         dim = np.clip(0.55 + 0.45 * (1 - np.clip((y + 0.2) / 1.0, 0, 1)), 0, 1)[..., None] * vign
-        dim = (0.85 * dim).astype(np.float32)
+        dim = (0.95 * dim).astype(np.float32)          # let the picture breathe
         layers = headline_layers(args[0], args[1:])
     else:
         mode = kind
