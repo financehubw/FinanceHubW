@@ -5400,6 +5400,162 @@
    "format": "clip",
    "series": "Money in Congress",
    "ig_trial": true
+  },
+  {
+   "file": "clip_auto_oversight_of_federal_financial_management_part_2_1.mp4",
+   "title": "GAO head Gene Dodaro: U.S. is on unsustainable fiscal path",
+   "caption": "Comptroller General Gene Dodaro delivered testimony regarding the consolidated financial statements of the federal government. He highlighted long-term fiscal projections showing public debt approaching historic levels.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#USDebt",
+    "#GAO",
+    "#Economy",
+    "#NationalDebt",
+    "#FederalBudget"
+   ],
+   "comment": "How should Congress address the trajectory of federal public debt?",
+   "thumb": "U.S. on *unsustainable* fiscal path",
+   "thumb_photo": "",
+   "thumb_tag": "IN CONGRESS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-04",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Money in Congress",
+   "ig_trial": true,
+   "polish": false
+  },
+  {
+   "file": "clip_auto_oversight_of_federal_financial_management_part_2_2.mp4",
+   "title": "GAO head Gene Dodaro: Social Security facing negative cash flow",
+   "caption": "The Government Accountability Office reported that Social Security shifted into negative cash inflow status earlier than projected. Comptroller General Gene Dodaro emphasized the urgent need for structural policy changes.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#SocialSecurity",
+    "#Retirement",
+    "#GAO",
+    "#Economy",
+    "#FederalBudget"
+   ],
+   "comment": "What policy changes should lawmakers prioritize to stabilize Social Security?",
+   "thumb": "Social Security *negative cash flows*",
+   "thumb_photo": "",
+   "thumb_tag": "IN CONGRESS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-04",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Money in Congress",
+   "ig_trial": true,
+   "polish": false
+  },
+  {
+   "file": "clip_auto_federal_reserve_chair_testifies_on_monetary_policy_report_ju_1.mp4",
+   "title": "Fed Chair Powell: When will the Federal Reserve cut interest rates?",
+   "caption": "Federal Reserve Chair Jerome Powell addresses the timeline for potential interest rate cuts during a Senate hearing. He emphasizes the need for sustainable progress toward the 2% inflation target.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#InterestRates",
+    "#JeromePowell",
+    "#Inflation",
+    "#FederalReserve",
+    "#Economy"
+   ],
+   "comment": "Do you think the Fed should cut rates sooner?",
+   "thumb": "Rates *Hold Steady*",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-04",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true,
+   "polish": false
+  },
+  {
+   "file": "clip_auto_federal_reserve_chair_testifies_on_monetary_policy_report_ju_2.mp4",
+   "title": "Fed Chair Powell: Is a rate increase off the table?",
+   "caption": "Federal Reserve Chair Jerome Powell clarifies that a rate increase is unlikely as the next policy move. He notes the central bank is focused on balancing economic risks.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#RateCuts",
+    "#FederalReserve",
+    "#JeromePowell",
+    "#Economy",
+    "#MonetaryPolicy"
+   ],
+   "comment": "When do you expect the first rate cut?",
+   "thumb": "*Rate Cuts* Expected",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-04",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true,
+   "polish": true
+  },
+  {
+   "file": "clip_auto_securities_and_exchange_commission_chair_gary_gensler_testif_1.mp4",
+   "title": "SEC Chair Gensler: We are not a climate regulator",
+   "caption": "SEC Chair Gary Gensler stated that the agency's proposed climate rules focus strictly on public companies, not private agricultural producers. He emphasized that the SEC operates as a securities regulator, not an environmental regulator.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#SECCapital",
+    "#GaryGensler",
+    "#ClimateDisclosure",
+    "#FinanceNews",
+    "#Regulation"
+   ],
+   "comment": "Should the SEC regulate environmental disclosures for public companies?",
+   "thumb": "SEC *Climate* Rule *Exclusions*",
+   "thumb_photo": "",
+   "thumb_tag": "MARKETS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-04",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Money in Congress",
+   "ig_trial": true,
+   "polish": true
+  },
+  {
+   "file": "clip_auto_securities_and_exchange_commission_chair_gary_gensler_testif_2.mp4",
+   "title": "SEC Chair Gensler: Predictive data analytics proposal is technology neutral",
+   "caption": "SEC Chair Gary Gensler explained that the agency's predictive data analytics proposal applies equally to all computational tools. He noted the focus remains on neutralizing conflicts of interest when investment advice prioritizes advisory profits.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#ArtificialIntelligence",
+    "#GaryGensler",
+    "#SEC",
+    "#FinTech",
+    "#Investing"
+   ],
+   "comment": "How should regulators balance AI innovation with investor protection?",
+   "thumb": "*AI* and Analytics *Rules*",
+   "thumb_photo": "",
+   "thumb_tag": "MARKETS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-04",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Money in Congress",
+   "ig_trial": true,
+   "polish": true
   }
  ]
 }

@@ -415,5 +415,53 @@
   "moments": 2,
   "discovered": "Consumer Financial Protection Bureau",
   "pick_hint": "Prefer short, surprising, self-contained statements about money, prices, banks, debt or markets. Name the real speaker in the title."
+ },
+ "auto_senator_vance_questions_banking_officials_at_committee_heari": {
+  "kind": "commons",
+  "title": "Senator Vance Questions Banking Officials at Committee Hearing on Silicon Valley Bank.webm",
+  "date": "2023-03-23",
+  "credit": "Public domain, via Wikimedia Commons",
+  "speaker": "a senator or witness",
+  "tag": "IN CONGRESS",
+  "series": "Money in Congress",
+  "moments": 2,
+  "discovered": "Senate Banking Committee hearing",
+  "pick_hint": "Prefer short, surprising, self-contained statements about money, prices, banks, debt or markets. Name the real speaker in the title."
+ },
+ "auto_assessing_the_madoff_ponzi_scheme_and_regulatory_failures_pa": {
+  "kind": "commons",
+  "title": "Assessing the Madoff Ponzi Scheme and Regulatory Failures (Part 3 of 3).webm",
+  "date": "2009",
+  "credit": "Public domain, via Wikimedia Commons",
+  "speaker": "a member of Congress or witness",
+  "tag": "IN CONGRESS",
+  "series": "Money in Congress",
+  "moments": 2,
+  "discovered": "House Financial Services Committee hearing",
+  "pick_hint": "Prefer short, surprising, self-contained statements about money, prices, banks, debt or markets. Name the real speaker in the title."
+ },
+ "auto_monetary_policy_and_the_economy": {
+  "kind": "commons",
+  "title": "Monetary Policy and the Economy.webm",
+  "date": "2023-03-07",
+  "credit": "Public domain, via Wikimedia Commons",
+  "speaker": "the Fed chair",
+  "tag": "FED HISTORY",
+  "series": "Fed Watch",
+  "moments": 2,
+  "discovered": "Federal Reserve chair testimony Congress",
+  "pick_hint": "Prefer short, surprising, self-contained statements about money, prices, banks, debt or markets. Name the real speaker in the title."
+ },
+ "auto_state_and_federal_regulators_testify_on_bank_failures": {
+  "kind": "commons",
+  "title": "State and Federal Regulators Testify on Bank Failures.webm",
+  "date": "2023-05-18",
+  "credit": "Public domain, via Wikimedia Commons",
+  "speaker": "the FDIC",
+  "tag": "BANKS",
+  "series": "Fed Watch",
+  "moments": 2,
+  "discovered": "Federal Deposit Insurance Corporation",
+  "pick_hint": "Prefer short, surprising, self-contained statements about money, prices, banks, debt or markets. Name the real speaker in the title."
  }
 }
