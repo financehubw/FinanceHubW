@@ -15,6 +15,7 @@ YouTube itself is never downloaded from (it blocks cloud runners, and its terms 
 from __future__ import annotations
 
 import datetime as dt
+import hashlib
 import json
 import os
 import re
@@ -512,6 +513,12 @@ def render(spec_id: str) -> dict:
                                f"afade=t=out:st={a0 + dur - 0.35:.2f}:d=0.35,highpass=f=60,"
                                "loudnorm=I=-14:TP=-1.5:LRA=11",
                         "-ar", "48000", "-ac", "2", "-c:a", "aac", "-b:a", "192k", str(atmp)], check=True)
+        polish = int(hashlib.md5(spec["id"].encode()).hexdigest(), 16) % 2 == 0   # A/B: half the clips get film sound design
+        if polish:
+            try:
+                atmp = sound_design(atmp, dur + a0, td)
+            except Exception as e:  # noqa: BLE001  sound design is optional; never lose a clip over it
+                print("  sound design skipped:", e); polish = False
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(vtmp), "-i", str(atmp), "-map", "0:v", "-map", "1:a",
                         "-c:v", "copy", "-c:a", "copy", "-shortest", "-movflags", "+faststart", str(out)], check=True)
     page = info.get("page") or (f"https://archive.org/details/{info['id']}" if info["kind"] == "archive" else "")
@@ -520,7 +527,8 @@ def render(spec_id: str) -> dict:
              "tags": spec["tags"], "comment": spec["comment"], "thumb": spec.get("thumb", spec["headline"]),
              "thumb_photo": "", "thumb_tag": spec.get("tag", "MONEY HISTORY"), "ai_voice": False, "voice": "none",
              "made": dt.date.today().isoformat(), "sources": [credit_line], "format": "clip",
-             "series": spec.get("series", "Money History, in Real Footage"), "ig_trial": True}
+             "series": spec.get("series", "Money History, in Real Footage"), "ig_trial": True,
+             "polish": bool(polish)}
     camp = info.get("campaign")
     if camp:   # paid clipping campaign: its required credit and hashtags, and a record for payout submission
         entry.update({"format": "campaign", "campaign": camp["name"], "ig_trial": False,
@@ -528,6 +536,23 @@ def render(spec_id: str) -> dict:
                       "caption": spec["caption"].rstrip() + "\n\n" + camp.get("credit", credit_line),
                       "tags": (camp.get("hashtags") or []) + spec["tags"][:3]})
     return entry
+
+
+def sound_design(speech: Path, total: float, td: Path) -> Path:
+    """Film-style sound under real footage: a real whoosh into the clip, a low impact on the headline, and a faint dark
+    drone under the speech (ducked so every word stays clear). Real recordings from the `sfx` release (BigSoundBank,
+    royalty-free) with synthesised fallbacks (longform/sfx.py)."""
+    sys.path.insert(0, str(ROOT / "longform"))
+    import sfx
+    lib = str(td / "sfxlib")
+    hits = sfx.build([(0.0, "whoosh"), (0.05, "sub"), (0.35, "impact")], total + 1, td / "hits.wav", lib)
+    bed = sfx.eerie_bed(total + 1, [(0.0, "Intro")], td / "bed.wav")
+    out = td / "a_polished.m4a"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(speech), "-i", str(hits), "-i", str(bed), "-filter_complex",
+                    "[0:a]asplit=2[sp][sc];[2:a]volume=0.55[b];[b][sc]sidechaincompress=threshold=0.02:ratio=10:attack=15:release=350[bd];"
+                    "[1:a]volume=0.8[h];[sp][h][bd]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.95",
+                    "-ar", "48000", "-ac", "2", "-c:a", "aac", "-b:a", "192k", str(out)], check=True)
+    return out
 
 
 def make_cover(spec: dict, raw: bytes, vy: int, fg_h: int) -> Image.Image:
