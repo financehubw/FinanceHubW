@@ -6,6 +6,6 @@ Token-lean rules for every Claude session in this repo. The full system is in `e
 - Read files in the ranges you need (grep first). Don't open whole folders such as `site/media`, `logs`, or rendered output.
 - Show diffs or changed lines only. Don't reprint whole files.
 - Plan → wait for "GO" before anything that spends credits or publishes: ElevenLabs, image/video generation, posting, workflow dispatch.
-- Never re-run a paid generation to retry. Fix the input and run once.
+- **Run every paid or publishing call exactly once.** Before it, check the same output doesn't already exist (the tool's recent generations/projects/jobs, the platform's posts, the repo's `*_posted.json` and logs). After a timeout or error, check the job's status or the platform first. Run again only when it confirms nothing was made or charged. Record what ran (id, link) in your reply or the hand-off ticket.
 - One task per session. For a long task, end with a hand-off ticket (format: `editing-os/knowledge/job-ticket.md`).
 - Video and editing work follows the desks in `editing-os/desks/` and the style in `editing-os/knowledge/style-bible.md`.
