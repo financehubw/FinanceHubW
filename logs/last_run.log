@@ -1,52 +1,153 @@
-=== run 2026-12-04T11:15:57Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+=== run 2026-12-04T11:33:32Z
 daily cap: 12, room left in the last 24h: 12
-106/171 sources returned news, 1185 recent items
-265 new trusted stories, posting up to 3 this run
+106/171 sources returned news, 1222 recent items
+270 new trusted stories, posting up to 3 this run
 ---
-🇺🇸 OPENAI MISSES REVENUE GOAL, US STOCK FUTURES DROP
+🇺🇸 NASDAQ FUTURES DROP 2.4% ON OPENAI REVENUE CONCERNS
 
-📌 OpenAI missed its income goal, pulling Nasdaq futures down 2.4%.
-📊 Nasdaq futures: -2.4%
+📌 Nasdaq futures fell 2.4% after reports said OpenAI missed its revenue target.
+📊 Nasdaq Futures: -2.4%
 
-📍 US · 📰 Yahoo Finance UK · ✅ 9 sources
+📍 US · 📰 Yahoo Finance UK · ✅ 7 sources
 https://news.google.com/rss/articles/CBMifEFVX3lxTE1aWFRsaUptZWxuaDJweEo2cGJrVTZuWC03UVduTFdaS3dkN0JxcnM2MHNKTk82RmtlTjhxbm05Ri1jMnRDTkUyeExvMEp2cUVTZHAyVnVOOVh6Q3RJemFKRDhLZWgwWDM4TERDSXZHWl91Tk1ZeUZqM1h0VTM?oc=5
   written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about OpenAI missing its revenue target and Nasdaq futures falling 2.4% are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding OpenAI's revenue miss, the 2.4% drop in Nasdaq futures, and the source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-e53616da52a1
+  Groq GPT-OSS: FAIL - The post claims "✅ 7 sources" but only 5 sources are listed, so that claim is unsupported.
+  -> blocked by fact-check
 ---
-🇮🇳 INDIA CENTRAL BANK HIKES REPO RATE TO 6%
+🇮🇳 INDIA RAISES MAIN INTEREST RATE TO 6%
 
-📌 India's central bank raised its repo rate (main interest rate) by 0.50% to 6%.
-📊 Repo rate: 6%
+📌 India's central bank raised its repo rate (key lending rate) by 0.50% to 6%.
+📊 RBI Repo Rate: 6.00% (+0.50%)
 
-📍 India · 📰 Moneycontrol.com · ✅ 8 sources
-https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWnVGc1daRWhEbHBUWnk4TEcyeVFVcUpqbnFTNnVndnFkbFZMUHV3X2tyWnFZRkhhYXVMNWEwSjJPcXFCWkJzLWQ5a2E0Z2I3eHF4N21fN1FaemVWLWNIckxnTnRRYkhXYkJ4b1QyZ3V6Y0drdXk3cDdlOHUtdHVOME84c0dwU2YyWk1mRThOWUFDM2doeHpXdEFIeWdfOXprdWJJY0s0R3B5TnpqWUdQNHMwNlhCYXZCUFk0TV9YWFlHWTROeXN3Y3phblYybTJwQ1JFbmRJZGRNTllNaDhoeXc3UGQzVFg5cjVlcURPTHLSAfYBQVVfeXFMT3U4WHhLTi02NVZ3QkQybGs4Q3Y1LVZKQzhtZ2d0SEZyUnVqMFpXOUxfQ19nTFRqY21RMURhLTZQOEZ4anc2OW1BcEFscHE3VGUzcXd5Z2J2VF9PYWNDbURRNU9nNEFxblJjUlVaUE94dGJiSmJITk8yMXpSTTk0Nk41Zi1rcFJKcl9paHdGOVRPMGhJa09PVG9nR0xUS0JKVmRRU0ZPS3YzZmJsUGszcjhPM05qVE1CVWIyYWVHYkJYRFhhWVVjaWx2N0RqWnlBY0xXQ3FHdjl2TzcxUmpROHJTWmF4Smxxb1NBSHhPcDFkaDhfbHp3?oc=5
+📍 India · 📰 Economic Times · ✅ 5 sources
+https://economictimes.indiatimes.com/markets/forex/forex-news/outsized-rbi-rate-hike-helps-indian-rupee-hold-ground-in-face-of-firmer-dollar/articleshow/136449679.cms
   written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about the RBI's 0.50% repo rate hike to 6% are directly supported by the cited Moneycontrol.com sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Moneycontrol sources.
-  Groq Qwen: PASS - All factual claims regarding the 50 bps hike to 6% and the source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-efd8febceff9
+  Groq GPT-OSS: PASS - All rate figures, percentage increase, and source attribution are directly confirmed by the Economic Times article.
+  Groq GPT-OSS 20B: FAIL - The post claims 5 sources but lists 6, which is unsupported.
+  -> blocked by fact-check
 ---
-🇮🇳 CITY UNION BANK SHARES DROP 6%
+🇮🇳 SENSEX GAINS 429 POINTS AS RBI RAISES INTEREST RATES
 
-📌 City Union Bank shares fell 6.15% as higher deposit costs pressed margins.
+📌 India's Sensex index rose 429 points to 83,796 after a central bank rate hike.
+📊 Sensex: 83,796 (+429 pts)
+
+📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 2 sources
+https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-4th-december-2026/article71773937.ece
+  written by Gemini
+  Groq GPT-OSS: PASS - All figures, RBI rate hike, and Sensex movement are directly confirmed by the cited article.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the Sensex gain (429 points), closing level (83,796), and the cause (RBI rate hike) are directly supported by the provided source text.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: FAIL - The post attributes the Sensex gain to the RBI rate hike, but the source states the index ended a 3-day losing run as bank stocks led the rally following the hike, without explicitly stating the hike 
+  -> blocked by fact-check
+---
+🇮🇳 CITY UNION BANK SHARES FALL 6%
+
+📌 City Union Bank shares fell 6.15% on higher deposit costs.
 📊 City Union Bank: -6.15%
+📊 Two-day decline: ~11%
 💡 Higher deposit costs can reduce a bank's profit margins.
-#India
+#Banking
 
 📍 India · 📰 Mint · ✅ 2 sources
 https://www.livemint.com/market/stock-market-news/city-union-bank-shares-crash-6-despite-bank-niftys-big-fly-after-rbi-repo-rate-hike-what-went-wrong-for-the-psu-bank-11796375008503.html
   written by Gemini
-  Groq GPT-OSS: PASS - All numerical and contextual claims are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint source.
-  Groq Qwen: PASS - All factual claims regarding the stock drop percentage, the reason (deposit costs/margins), location, and source attribution are directly supported by the provided text.
+  Groq GPT-OSS: PASS - All numerical and factual claims are directly supported by the Mint article.
+  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
+  Groq Qwen: PASS - All factual claims regarding the stock decline percentage, two-day loss, date, and reasons are directly supported by the source text.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (HTTP 400: {"error":{"message":"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice","code":400,"metadata":{")
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇮🇳 BREAKING: RBI HIKES REPO RATE TO 6%
+
+📌 India's central bank raised the repo rate (key interest rate) by 0.50% to 6%.
+📊 Repo Rate: 6%
+💡 Higher rates usually make loans and borrowing more expensive.
+#RBI
+
+📍 India · 📰 Cnbc Tv18 · ✅ 3 sources
+https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSDRtdVBFQ3JDOEVfRFgyZHBHeWg5M2pfX0hBRkh3SnNMZmJRNDJlblpRa1NTQ2JXWFI4a2xXb24zMzlQVU1FYmtnNUxla2V2VEl2X2lHcFZvWEFyS1ZJR0oxd3RTRFozN0w3NER0NGd3WVlPbk5pQUR0NHRsSE0yXy1TWXI4RG1Ec2xmLWlRbjdyczQ3ZHR4RjQwZXdFQTVLb096WnRTejFpWFRvSFlSMm1LaUdSak1tQXF4Z2sxNndXVGlmWUFFVTNJb0dOSUhRcDFWbkc3V2J3aFRTRm84MlRn0gHnAUFVX3lxTE9TdVhCcGpsd0dXQUw0ZVI0Y1ZUUVNLZjJmWFI3WG9tNVRiMmdUNGR1Ymcxd2t2anhKX21aRjFPOXVIMG55RWdYMFF6MmdST1JmUDZYWVg5aGc2aWFzcjF3ZW9LaGY3QWRWUnE5cGNfSTZYa2tObnhRUXJqRTJYWnJPUFlQTTZLRkd2UDV6Y1psb1NvQUpOTUJlNDNxWThOMVhNWVVubVkxaEZxZXJtVV9KMDZWX0xPRGRDY0RUS1kwbzM3TE5ZMUVDV2R3c0NQdExVYTRTTmR5Y2JpZU1BNjZpNHhWLThvdw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about the RBI repo rate increase to 6% by 0.5% are supported by the cited sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
+  Groq Qwen: PASS - All factual claims regarding the RBI's 0.50% rate hike to 6% are directly supported by the provided sources, and the location and source attribution are correct.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: PASS - All factual claims regarding the rate hike, percentage, and source details are directly supported by the provided sources.
+  -> HOLD by risk gate: breaking/unconfirmed: BREAKING
+---
+🇮🇳 INDIA CENTRAL BANK RAISES KEY INTEREST RATE TO 6%
+
+📌 India's central bank raised the repo rate (key rate) by 0.50% to 6%.
+📊 Repo rate: 6%
+💡 Higher interest rates usually make loans costlier for borrowers.
+#RBI
+
+📍 India · 📰 Mint · ✅ 5 sources
+https://www.livemint.com/market/stock-market-news/rbis-50-bps-rate-hike-impact-will-fintech-lenders-face-higher-funding-costs-what-it-means-for-loan-platforms-brokers-11796373225842.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about the RBI's 0.5% rate hike to 6% are supported by the cited sources, and the general explanation is correct.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
+  Groq Qwen: PASS - All factual claims regarding the 50 bps hike to 6%, the entity (RBI), and the location (India) are directly supported by the provided sources.
 published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-34d68186a8f1
+  -> posted https://x.com/FinanceHubW/status/web-b65d1dd672b9
+---
+🇮🇳 SENSEX GAINS 430 POINTS, ENDS 3-DAY LOSING STREAK
+
+📌 India's Sensex rose 430 points today, ending a three-day losing streak.
+📊 Sensex: +430 pts
+
+📍 India · 📰 Times Now · ✅ 3 sources
+https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUUREd3BCZE5EMFFBU1dhWUF1cElCUERiSWltOFgteUwtOUJ4eV9Za19MZFEtUnktMzlsZW9DQkNpbF9ZMVZSd1lDS1plX3FsU21sU29RNnJmblR3TjdIbEZUYlM2Q2ZhdUZNTENPdjhObHd4Qy16ZkpKb0U2dFA3QXBlRlRSMmxaREpOSURlLWJ5aE5KXzI5OFNscTV2WWpMMkVxanI0d1hneTV6RGVtV1JuSzRwQ3RLQnNHRmdocjFCVmR6U2pwUU9pX3lVVkh4NFlCeTRzSkU5VW1fZnFaNGtNbWxhR0VVVC1BTXItbFZvMzjSAfgBQVVfeXFMT3IwY3Nldi1TbmF0Z0h5bG9IMWVtaGVfT3FPQXF4aWJhcldvNkxrZFNEUURiVkNrM1BSZFNpZ3NhUTBqR19xZHJWQmQxVjl2bDg0TG15NVk5eW5kSWZTejJCOWN0V2JMTHhGVmRZNW1YalJ5Z3hWQ2JyUDU3ZU9fbG1xQUMyWmg5QVEyRXZLMzhKMnk4WndSbjhVNlF5eloxRzhhdkU2WlF3amM4NlhZOE82Uy0xNEFxTkNzSnNEMU9WbTJSZVBHTDg5MjhGM0piZlREUFA2d2pZZjN3WVFNN25TVHg4TDNETEo5a0pwWTByck8zZWMxbU8?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (Sensex +430 points, ending three‑day losing streak, India source Times Now) are directly supported by the cited article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the Sensex gain of 430 points, the end of the 3-day losing streak, and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-f61f7254bfaf
+---
+🇬🇧 OECD RAISES UK ECONOMIC GROWTH FORECAST
+
+📌 The OECD raised UK growth forecasts, but sees inflation (price rises) at 4.5%.
+📊 UK Inflation Forecast: 4.5%
+
+📍 UK · 📰 BBC News · ✅ 6 sources
+https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about the OECD raising UK growth forecasts and forecasting 4.5% inflation are directly supported by the BBC source.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the OECD raising UK growth forecasts and the 4.5% inflation prediction are directly supported by the provided sources, and the location and source attribution are correct.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (HTTP 400: {"error":{"message":"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice","code":400,"metadata":{")
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇮🇳 RBI RAISES INTEREST RATES BY 0.50%
+
+📌 India's central bank raised rates by 0.50%, and stock markets jumped.
+📊 Sensex: +430 pts
+💡 Higher interest rates usually make loans more expensive for borrowers.
+
+📍 India · 📰 Moneycontrol.com · ✅ 2 sources
+https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWnVGc1daRWhEbHBUWnk4TEcyeVFVcUpqbnFTNnVndnFkbFZMUHV3X2tyWnFZRkhhYXVMNWEwSjJPcXFCWkJzLWQ5a2E0Z2I3eHF4N21fN1FaemVWLWNIckxnTnRRYkhXYkJ4b1QyZ3V6Y0drdXk3cDdlOHUtdHVOME84c0dwU2YyWk1mRThOWUFDM2doeHpXdEFIeWdfOXprdWJJY0s0R3B5TnpqWUdQNHMwNlhCYXZCUFk0TV9YWFlHWTROeXN3Y3phblYybTJwQ1JFbmRJZGRNTllNaDhoeXc3UGQzVFg5cjVlcURPTHLSAfYBQVVfeXFMT3U4WHhLTi02NVZ3QkQybGs4Q3Y1LVZKQzhtZ2d0SEZyUnVqMFpXOUxfQ19nTFRqY21RMURhLTZQOEZ4anc2OW1BcEFscHE3VGUzcXd5Z2J2VF9PYWNDbURRNU9nNEFxblJjUlVaUE94dGJiSmJITk8yMXpSTTk0Nk41Zi1rcFJKcl9paHdGOVRPMGhJa09PVG9nR0xUS0JKVmRRU0ZPS3YzZmJsUGszcjhPM05qVE1CVWIyYWVHYkJYRFhhWVVjaWx2N0RqWnlBY0xXQ3FHdjl2TzcxUmpROHJTWmF4Smxxb1NBSHhPcDFkaDhfbHp3?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (rate hike size, market jump, Sensex gain, and general effect of higher rates) are directly supported by the cited sources.
+  Groq GPT-OSS 20B: FAIL - The post claims there are 2 sources, but three sources are listed.
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN STOCKS RISE AFTER RBI RAISES RATES
+
+📌 Indian stocks ended higher after India's central bank raised interest rates.
+💡 Higher interest rates usually make loans and borrowing more expensive.
+#Sensex
+
+📍 India · 📰 Cnbc Tv18 · ✅ 2 sources
+https://news.google.com/rss/articles/CBMizwFBVV95cUxNS2pJRGQweVBBWEJyRGstTEd2N0Jydl9ZNG5kbUJuMTR3NTc2UFlvRjVCUTFVMU1oY2pJb0ItNVdlQ1NpUV9CV3YwQTNPWU9QWDhDSkdoU3pkRTRtdFlENF92NExPVVV6cV9GVlFrLXdvbkZRWXlQOGhSSENQOFVpUDlXNVF4dzRvVFpmOFh4NTdremhPcXFvakduSHFVR3h6ZXZTbkVXWmw1SXU0LVR6UHBROUpwME54QmVHX09RSDZzdGpXa1dqRmJhTjFZYzDSAdQBQVVfeXFMUEwwUjZHUmNOLXpwVlQwV2p4Vms1d29HdDR0bFRqeGRqZkJqNzlZenRyVU9NZFdVRFlMS3NKaGNZNVRzbnBSUlphaGxOV18zdUpfNlVrV19LZEctajdQbGhuMFRjMkhCNHFnTW1uaENnZXk0ZzBMMGVOZlZDODFEMHlRcXBTcFVDYXdjVzRWUlJaQ294VlJNNUQ1OGR1WVJMc1NxQ3Ftdlh0VS01U3FrLTdUNHJMbFpRVWx0VDk1OG5GZFdCMVpmS3RTQ0ZJcFlTX1VRUEw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about Indian stocks rising after RBI's rate hike are confirmed by the CNBC TV18 article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited CNBC TV18 article.
+  Groq Qwen: PASS - The post accurately reflects the source headlines stating that Indian stocks (Sensex, Nifty) ended higher (in green) following an RBI rate hike, and the general explanation of interest rates is correc
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-70d7a7b297e2
 done: 3 post(s) this run
 === run 2026-12-03T21:45:33Z
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
@@ -1397,104 +1498,3 @@ daily cap: 12, room left in the last 24h: 6
 
 📍 US · 📰 Moneyweb · ✅ 11 sources
 https://www.moneyweb.co.za/news/ai/us-stock-futures-fall-as-anthropic-ipo-fails-to-quell-ai-worries/
-  written by Gemini
-  Groq GPT-OSS: FAIL - Exact -2% figure and "11 sources" claim are not supported by the cited Moneyweb article
-  -> blocked by fact-check
----
-🌐 GOLD FACES WORST WEEK IN EIGHT MONTHS
-
-📌 Gold fell in its worst week in 8 months as bets on US rate hikes grew.
-📊 Gold: Worst week in 8 months
-
-📍 Global · 📰 CoinCodex · ✅ 2 sources
-https://news.google.com/rss/articles/CBMivAFBVV95cUxPZzdXVG9iYzYwekZCTi1lNG5wNGpWRmZEVnhPdHdsYjFmNXNYU0NITDBKcXQyUURqdmNwX1NpczFtT2x2Nmx1ZFVTbk5iSTZqU2hvNjJZWndVYjVTWlhwRm9ZbjhXbUVxc3B1cWNLcDZhYjhsTkNyRnI5ZDNLSFBDcmtmRVlvbmtlOFhxTXk2bFpGMF9ySE5ubXo0cHdYOEF2bXBvR2NCaVpYRWJybXIzaWRaOGdRU1lqMG5NUg?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (worst week in 8 months, gold fell, US rate‑hike bets) are directly supported by the two cited sources.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the worst week in 8 months, the cause (US rate hike bets), and the source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-7c84213b7040
----
-🇺🇸 ANTHROPIC SHARES SURGE 34% IN RECORD NASDAQ IPO
-
-📌 AI firm Anthropic launched on the Nasdaq stock market, with shares jumping 34%.
-📊 Anthropic debut: +34%
-
-📍 US · 📰 Mint · ✅ 4 sources
-https://www.livemint.com/market/stock-market-news/missed-anthropics-record-ipo-shares-cool-off-after-nasdaq-debut-heres-how-indians-can-invest-11795176413482.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about the 34% surge, record IPO, Nasdaq launch, and source attribution are directly supported by the Livemint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the 34% surge, Nasdaq debut, and source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-ae00f7e89fe2
-done: 2 post(s) this run
-=== run 2026-11-20T03:52:52Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 6
---- special
-📊 Tweets give you the headline. YouTube gives you the why.
-
-Subscribe to FinanceHubW for daily market explainers 👇
-https://www.youtube.com/@FinanceHubW
-published to: website, Instagram Story
-78/171 sources returned news, 720 recent items
-192 new trusted stories, posting up to 3 this run
----
-🇯🇵 JAPAN INFLATION RISES IN OCTOBER
-
-📌 Japan's core inflation picked up in October, raising expectations for a rate hike.
-
-📍 Japan · 📰 The Straits Times World News · ✅ 9 sources
-https://www.straitstimes.com/business/japans-core-inflation-accelerates-in-october-cementing-rate-hike-expectations
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims "✅ 9 sources" but only five distinct sources are listed, so the source count is unsupported.
-  -> blocked by fact-check
----
-🌐 GOLD HEADS FOR WORST WEEK SINCE MARCH
-
-📌 Gold is on track to fall about 7% this week as the US dollar gains strength.
-📊 Weekly decline: About 7%
-
-📍 Global · 📰 Economic Times · ✅ 9 sources
-https://economictimes.indiatimes.com/markets/commodities/news/gold-set-for-worst-week-since-march-as-rate-hike-expectations-grow/articleshow/136009768.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All numbers, percentages, and context about a ~7% weekly gold decline and a stronger US dollar are directly supported by the cited sources.
-  Groq GPT-OSS 20B: FAIL - The claim that the post cites 9 sources is unsupported by the listed sources.
-  -> blocked by fact-check
----
-🇺🇸 US STOCK FUTURES FALL AFTER ANTHROPIC DEBUT
-
-📌 US stock futures fell despite a record market debut by AI company Anthropic.
-💡 Falling stock futures usually mean markets may open lower.
-#Stocks
-
-📍 US · 📰 Benzinga · ✅ 3 sources
-https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRkVrV2RSSGRDZjJlUmNZQW15b056ZG9XMElyUncwUlp3LTJKMUN4ZnJCUkxxQml2QUNna0VIRTduT0lPVXIzTVlLTTJWTGJWSGZPdjFwb093MDltM2NNVTVzTExKRWdKaEZ1YnRkbWdMRFJHem5FUFdyamt6OVFzdi1zbGJnVXpkaURCOTBIZEQzMnpxT3lUVjdyU05RU2k3Z0x2NGQtY1dmNEZyYnZ2TjJMNEZTQTZvWlh5ZkxjcFY?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim that Anthropic's IPO was a "record market debut" is not directly supported by the cited sources
-  -> blocked by fact-check
----
-🌐 US DOLLAR NEAR 19-MONTH HIGH
-
-📌 The US dollar stayed near a 19-month high as investors sought safe assets.
-📊 US Dollar: Near 19-month high
-💡 A strong dollar usually makes imported goods more expensive.
-
-📍 Global · 📰 Economic Times · ✅ 4 sources
-https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-near-19-month-peak-as-ai-jitters-sap-risk-appetite/articleshow/136009931.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the Economic Times article and the general explanation is correct.
-  Groq GPT-OSS 20B: FAIL - The explanation that a strong dollar makes imported goods more expensive is incorrect; it actually makes imports cheaper for U.S. consumers.
-  -> blocked by fact-check
----
-🇮🇳 INDIAN BONDS OFFER HIGHER YIELDS THAN STOCKS
-
-📌 India's 10-year bond yield (return) is 7.27%, beating stock yield of 5.3%.
-📊 10-Year Bond Yield: 7.27%
-
-📍 India · 📰 Economic Times · ✅ 2 sources
-https://economictimes.indiatimes.com/markets/stocks/news/indias-stock-rally-faces-valuation-test-as-bond-allure-grows/articleshow/136010605.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All numbers and comparisons are directly supported by the Economic Times article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Economic Times article.
