@@ -571,3 +571,47 @@ _STORY = {
 }
 for _i, _t in _STORY.items():
     SCENES[_i] = (SCENES[_i][0], _t)
+
+# Story pass 3: chapters 4-6 as scenes. Same facts and the same caveats; only the telling changed.
+_STORY3 = {
+    30: "Now jump to 2008. India is booming. Power plants, steel mills, highways, telecom networks, and public sector banks "
+        "are lending to all of them, in enormous amounts. Then, one by one, the projects stall. Some borrowers are honestly "
+        "stuck. Others, investigators will later allege, have moved the money somewhere else entirely.",
+    32: "2015. The Reserve Bank of India runs an Asset Quality Review, and it tells every bank the same thing: stop dressing "
+        "up failing loans as restructured. Call them what they are. Bad. Across the system, the hidden damage comes pouring out.",
+    35: "And this is where it gets uncomfortable. For financial year 2019, the bank tells the public its net bad loans are "
+        "about eleven thousand three hundred crore rupees. Then the RBI sends in its own inspectors. Their number: about "
+        "thirteen thousand nine hundred crore. More than two and a half thousand crore that the bank's books didn't show. "
+        "Bankers have a polite word for this. Divergence.",
+    36: "Put the RBI's numbers in, and that year's loss jumps from five thousand six hundred and forty one crore rupees to "
+        "six thousand four hundred and thirty crore. And it isn't the first time. The RBI found divergence the year before "
+        "too. Under-reporting bad loans is not automatically fraud; banks and regulators can honestly disagree. But two years "
+        "running, people are entitled to ask how much they were being told. And by now, the regulator has already pulled the brake.",
+    38: "Go back to June 2017. The RBI looks at this bank and sees net bad loans above ten percent, and a bank losing money "
+        "on what it owns. So it puts the Central Bank of India under what it calls Prompt Corrective Action.",
+    39: "Think of it as the regulator taking the car keys. No large new loans. No dividends. Spending and expansion cut back. "
+        "Every move watched. The idea is to stop a weak bank from digging itself any deeper.",
+    40: "And someone has to keep it alive. That someone is the government, which means you. September 2018: two thousand "
+        "three hundred and fifty crore rupees. March 2021: it is one of four weak banks splitting fourteen thousand five "
+        "hundred crore. Those later bonds pay no interest at all, and rating agencies ask how much real capital they even create.",
+    41: "February 2021. The bank's outgoing chief, Pallav Mohapatra, sits down with Business Standard and says the bank is out "
+        "of the mess. His proof: a return on assets of zero point one nine percent. Positive, yes. Barely.",
+    42: "Meanwhile, one by one, the other weak banks leave. Some are quietly merged into bigger banks, and their problems "
+        "vanish from view. In September 2021, Indian Overseas Bank and UCO Bank are let out. And the Central Bank of India "
+        "is left in the cage alone. The last one.",
+    43: "Then, on the twentieth of September, 2022, five years and three months after the brake was pulled, the RBI lets "
+        "it go. Net bad loans are under four percent. Capital is above thirteen percent. Even then, the RBI keeps watching, "
+        "and the bank has to promise in writing to keep to the rules. The bank survived. But one question is still hanging "
+        "in the air. Who borrowed all that money, and why didn't they pay it back?",
+    44: "Three days later, the managing director, M. V. Rao, tells Business Standard that the five years helped the bank grow "
+        "in a more orderly and controlled way. Five years in the cage. Described as discipline.",
+    46: "Before any names, start with the bank's own confession. Open its annual report for 2019-20. Frauds reported that year: "
+        "three thousand nine hundred and ninety four crore rupees, across nine hundred cases. The year before: two thousand eight "
+        "hundred and ninety five crore. And nearly all of it, three thousand nine hundred and eighty four crore, sits in just "
+        "one hundred and one loan accounts. This isn't cash stolen from a counter. These are big loans, declared as fraud.",
+    49: "Some names carry a darker history. Gitanjali Gems, linked to Mehul Choksi, the fugitive at the centre of the Punjab "
+        "National Bank scam: about two thousand eight hundred crore. Winsome Diamonds, linked to the diamond trader Jatin "
+        "Mehta: about fourteen hundred crore. In both cases, the promoters left India. The banks stayed behind with the losses.",
+}
+for _i, _t in _STORY3.items():
+    SCENES[_i] = (SCENES[_i][0], _t)
