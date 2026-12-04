@@ -34,10 +34,9 @@ jobs:
           [ -z "$SHOTS" ] && SHOTS=$(python -c "import re;s=open('longform/blender/hero.py').read();b=s[s.index('SHOTS = {'):];print(__import__('json').dumps([x for x in re.findall(r'(\w+)[,)]',b[b.index('('):b.index('}')]) if x not in ('f','photo_shot')]))")
           mkdir k && cp longform/kaggle/render.py k/
           echo "{\"repo\":\"${{ github.repository }}\",\"shots\":$SHOTS,\"variants\":${{ inputs.variants }},\"frames\":250,\"samples\":${{ inputs.samples }}}" > k/job.json
-          cat > k/kernel-metadata.json <<J
-          {"id":"$KAGGLE_USERNAME/financehubw-3d","title":"financehubw-3d","code_file":"render.py","language":"python",
-           "kernel_type":"script","is_private":true,"enable_gpu":true,"enable_internet":true}
-          J
+          echo "username length: ${#KAGGLE_USERNAME}, key length: ${#KAGGLE_KEY}"
+          python -c "import json,os;json.dump({'id':os.environ['KAGGLE_USERNAME'].strip()+'/financehubw-3d','title':'financehubw-3d','code_file':'render.py','language':'python','kernel_type':'script','is_private':True,'enable_gpu':True,'enable_internet':True,'machine_shape':'NvidiaTeslaT4'},open('k/kernel-metadata.json','w'))"
+          cat k/kernel-metadata.json
           kaggle kernels push -p k
       - name: Wait for it
         env:
