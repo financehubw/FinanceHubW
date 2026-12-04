@@ -5008,6 +5008,98 @@
    "format": "clip",
    "series": "Money History, in Real Footage",
    "ig_trial": true
+  },
+  {
+   "file": "top5_companies_2026_12.mp4",
+   "title": "The 5 most valuable companies in the world (December 2026)",
+   "caption": "The 5 most valuable companies in the world right now, by market value:\n#1 Apple: about $5 trillion\n#2 Nvidia: about $3.6 trillion\n#3 Alphabet (Google): about $3.6 trillion\n#4 Microsoft: about $3.5 trillion\n#5 Amazon: about $2.8 trillion",
+   "tags": [
+    "#stocks",
+    "#business",
+    "#investing",
+    "#money",
+    "#top5",
+    "#companies"
+   ],
+   "comment": "Who will be #1 a year from now? 👇",
+   "thumb": "World's *TOP 5* companies",
+   "thumb_photo": "city skyline night",
+   "thumb_tag": "COUNTDOWN",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-04",
+   "sources": [
+    "Market values: Yahoo Finance, at render time"
+   ]
+  },
+  {
+   "file": "whatif_bkng_2003.mp4",
+   "title": "$1,000 in Booking.com in 2003 is now worth this",
+   "caption": "In 2003, Booking.com was selling travel online.\n$1,000 in it then would be worth about $369,062 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Booking.com in 2003? 👇",
+   "thumb": "$1,000 in Booking.com 2003 = *$369,062*",
+   "thumb_photo": "hotel travel",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-04",
+   "sources": [
+    "Booking.com price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_cmg_2006.mp4",
+   "title": "$1,000 in Chipotle in 2006 is now worth this",
+   "caption": "In 2006, Chipotle was a burrito chain.\n$1,000 in it then would be worth about $43,864 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Chipotle in 2006? 👇",
+   "thumb": "$1,000 in Chipotle 2006 = *$43,864*",
+   "thumb_photo": "burrito",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-04",
+   "sources": [
+    "Chipotle price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_intu_2000.mp4",
+   "title": "$1,000 in Intuit in 2000 is now worth this",
+   "caption": "In 2000, Intuit was making tax software.\n$1,000 in it then would be worth about $9,046 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Intuit in 2000? 👇",
+   "thumb": "$1,000 in Intuit 2000 = *$9,046*",
+   "thumb_photo": "tax forms",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-04",
+   "sources": [
+    "Intuit price history, Yahoo Finance (split-adjusted), at render time"
+   ]
   }
  ]
 }

@@ -1,0 +1,51 @@
+{
+ "id": "whatif_cmg_2006",
+ "title": "$1,000 in Chipotle in 2006 is now worth this",
+ "thumb": "$1,000 in Chipotle 2006 = *{growth:CMG:2006-01-26}*",
+ "thumb_photo": "burrito",
+ "thumb_tag": "WHAT IF",
+ "caption": "In 2006, Chipotle was a burrito chain.\n$1,000 in it then would be worth about {growth:CMG:2006-01-26} today (price growth only, no dividends).",
+ "comment": "What would you have done with Chipotle in 2006? 👇",
+ "tags": [
+  "#investing",
+  "#stocks",
+  "#money",
+  "#whatif",
+  "#finance",
+  "#compounding"
+ ],
+ "sources": [
+  "Chipotle price history, Yahoo Finance (split-adjusted), at render time"
+ ],
+ "scenes": [
+  {
+   "say": "In 2006, Chipotle was a burrito chain.",
+   "photo": "burrito",
+   "clip": {
+    "kicker": "Denver",
+    "year": "2006",
+    "text": "Chipotle: a burrito chain"
+   }
+  },
+  {
+   "say": "Say you put in one thousand dollars.",
+   "photo": "dollar bills",
+   "big": "$1,000",
+   "sub": "2006"
+  },
+  {
+   "say": "Watch what it turns into. Today, it would be worth about {growth:CMG:2006-01-26}.",
+   "growth": {
+    "tick": "CMG",
+    "name": "Chipotle",
+    "start": "2006-01-26"
+   }
+  },
+  {
+   "say": "Time in the market does the heavy lifting.",
+   "photo": "hourglass",
+   "big": "Time",
+   "sub": "the real ingredient"
+  }
+ ]
+}
