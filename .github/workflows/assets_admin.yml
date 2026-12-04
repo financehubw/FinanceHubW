@@ -1,0 +1,49 @@
+name: Release asset admin
+
+# Housekeeping for release assets that a Claude session cannot touch directly:
+#  - rename_photos: rename photo_<film>_NNN.* in broll3d to subject slugs (photo_<film>_<slug>.*)
+#  - laptop: move clips pushed to the `laptop-renders` branch into broll3d, then delete that branch
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "rename_photos | laptop"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  admin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Rename 3D photos
+        if: inputs.task == 'rename_photos'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, re, subprocess, urllib.request
+          R = "repos/${{ github.repository }}"
+          gh = lambda *a: subprocess.run(["gh", "api", *a], capture_output=True, text=True, check=True).stdout
+          assets = {a["name"]: a for a in json.loads(gh(f"{R}/releases/tags/broll3d"))["assets"]}
+          for n, a in assets.items():
+              m = re.match(r"photo_(\w+?)_(\d{3})\.json$", n)
+              if not m: continue
+              q = json.loads(urllib.request.urlopen(a["browser_download_url"]).read())["query"]
+              slug = re.sub(r"[^a-z0-9]+", "_", q.lower()).strip("_")[:60]
+              for ext in ("json", "mp4"):
+                  old = f"photo_{m.group(1)}_{m.group(2)}.{ext}"; new = f"photo_{m.group(1)}_{slug}.{ext}"
+                  if new in assets: gh("-X", "DELETE", f"{R}/releases/assets/{assets[new]['id']}")
+                  if old in assets: gh("-X", "PATCH", f"{R}/releases/assets/{assets[old]['id']}", "-f", f"name={new}"); print(old, "->", new)
+          PY
+      - name: Move laptop renders into broll3d
+        if: inputs.task == 'laptop'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git fetch origin laptop-renders && git checkout origin/laptop-renders -- renders
+          gh release upload broll3d renders/*.mp4 --clobber
+          ls -la renders
+          git push origin --delete laptop-renders
