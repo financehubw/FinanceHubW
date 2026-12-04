@@ -1,3 +1,53 @@
+=== run 2026-12-04T11:15:57Z
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 12
+106/171 sources returned news, 1185 recent items
+265 new trusted stories, posting up to 3 this run
+---
+🇺🇸 OPENAI MISSES REVENUE GOAL, US STOCK FUTURES DROP
+
+📌 OpenAI missed its income goal, pulling Nasdaq futures down 2.4%.
+📊 Nasdaq futures: -2.4%
+
+📍 US · 📰 Yahoo Finance UK · ✅ 9 sources
+https://news.google.com/rss/articles/CBMifEFVX3lxTE1aWFRsaUptZWxuaDJweEo2cGJrVTZuWC03UVduTFdaS3dkN0JxcnM2MHNKTk82RmtlTjhxbm05Ri1jMnRDTkUyeExvMEp2cUVTZHAyVnVOOVh6Q3RJemFKRDhLZWgwWDM4TERDSXZHWl91Tk1ZeUZqM1h0VTM?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about OpenAI missing its revenue target and Nasdaq futures falling 2.4% are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding OpenAI's revenue miss, the 2.4% drop in Nasdaq futures, and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-e53616da52a1
+---
+🇮🇳 INDIA CENTRAL BANK HIKES REPO RATE TO 6%
+
+📌 India's central bank raised its repo rate (main interest rate) by 0.50% to 6%.
+📊 Repo rate: 6%
+
+📍 India · 📰 Moneycontrol.com · ✅ 8 sources
+https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWnVGc1daRWhEbHBUWnk4TEcyeVFVcUpqbnFTNnVndnFkbFZMUHV3X2tyWnFZRkhhYXVMNWEwSjJPcXFCWkJzLWQ5a2E0Z2I3eHF4N21fN1FaemVWLWNIckxnTnRRYkhXYkJ4b1QyZ3V6Y0drdXk3cDdlOHUtdHVOME84c0dwU2YyWk1mRThOWUFDM2doeHpXdEFIeWdfOXprdWJJY0s0R3B5TnpqWUdQNHMwNlhCYXZCUFk0TV9YWFlHWTROeXN3Y3phblYybTJwQ1JFbmRJZGRNTllNaDhoeXc3UGQzVFg5cjVlcURPTHLSAfYBQVVfeXFMT3U4WHhLTi02NVZ3QkQybGs4Q3Y1LVZKQzhtZ2d0SEZyUnVqMFpXOUxfQ19nTFRqY21RMURhLTZQOEZ4anc2OW1BcEFscHE3VGUzcXd5Z2J2VF9PYWNDbURRNU9nNEFxblJjUlVaUE94dGJiSmJITk8yMXpSTTk0Nk41Zi1rcFJKcl9paHdGOVRPMGhJa09PVG9nR0xUS0JKVmRRU0ZPS3YzZmJsUGszcjhPM05qVE1CVWIyYWVHYkJYRFhhWVVjaWx2N0RqWnlBY0xXQ3FHdjl2TzcxUmpROHJTWmF4Smxxb1NBSHhPcDFkaDhfbHp3?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about the RBI's 0.50% repo rate hike to 6% are directly supported by the cited Moneycontrol.com sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Moneycontrol sources.
+  Groq Qwen: PASS - All factual claims regarding the 50 bps hike to 6% and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-efd8febceff9
+---
+🇮🇳 CITY UNION BANK SHARES DROP 6%
+
+📌 City Union Bank shares fell 6.15% as higher deposit costs pressed margins.
+📊 City Union Bank: -6.15%
+💡 Higher deposit costs can reduce a bank's profit margins.
+#India
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/market/stock-market-news/city-union-bank-shares-crash-6-despite-bank-niftys-big-fly-after-rbi-repo-rate-hike-what-went-wrong-for-the-psu-bank-11796375008503.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All numerical and contextual claims are directly supported by the Mint article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint source.
+  Groq Qwen: PASS - All factual claims regarding the stock drop percentage, the reason (deposit costs/margins), location, and source attribution are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-34d68186a8f1
+done: 3 post(s) this run
 === run 2026-12-03T21:45:33Z
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
 daily cap: 12, room left in the last 24h: 12
@@ -1448,53 +1498,3 @@ https://economictimes.indiatimes.com/markets/stocks/news/indias-stock-rally-face
   written by Gemini
   Groq GPT-OSS: PASS - All numbers and comparisons are directly supported by the Economic Times article.
   Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Economic Times article.
-  Groq Qwen: PASS - All factual claims regarding the 10-year bond yield (7.27%) and stock earnings yield (5.3%) are directly supported by the sources, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-029e0f94db9e
----
-🇮🇳 FOREIGN FUNDS POUR $12.21B INTO INDIAN STOCKS
-
-📌 Foreign investors put a record $12.21 billion into Indian shares this month.
-📊 Foreign inflows: $12.21 billion
-
-📍 India · 📰 Mint · ✅ 3 sources
-https://www.livemint.com/market/indian-stocks-seen-falling-from-nine-month-highs-asia-market-rout-deepens-11795143190742.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All monetary and record inflow claims are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Mint article.
-  Groq Qwen: PASS - The post accurately reflects the source's claim of record monthly foreign inflows worth $12.21 billion into Indian stocks, with correct attribution to Mint and India.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-15550fb6453e
----
-🇮🇳 GIFT NIFTY DROPS 200 PTS AFTER US MARKETS SLUMP
-
-📌 GIFT Nifty dropped over 200 points after the US Nasdaq fell 2.3%.
-📊 GIFT Nifty: -200 pts
-
-📍 India · 📰 The Financial Express · ✅ 5 sources
-https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYktMTmJFa3R2SWgySlpJYjVwRDI0aktfVDNFaEd4bUsxNThPcjdEYVVwakhaOGk5bzZiSVNRRm1IbHBsdjgzaDdrWUF3VC15bTFOSUlpcnpJQ0gxOUNQWGc2MHhKc3B1bWtMTmJJWkdMVUNZNnJIMWRtV1NrNHBINWktSGw5YV9KaEVrakFvelplTjRoUlFhSHAwR0JqMDZITWlTY0JLMnFXTFpvcm1VNFFCOFpfT3F6SENlX0R5dnl0clNBbnl0YjZIbk9iSUhmek9DcVhqWk1Ybjd3dDFVa2xvVHhfdlBkTDhqZ2xYQlRJM1pITGhRZNIB_wFBVV95cUxNZGZabkk0bXp1U3lvaTNnbDdmRWhkZlFndHZRME9rVXEwNG5kVU04ejIyUWE5OXhEdDJ0dUVlYVdxWVpLZUlsYXRVY3ZxbGt5VUVLUzNEX1B0QzNBLUFFbWNBWTBWVEVGOUpNMk5vbWxhSlduUjlXM2ljUmRWTml2Z016WnpkS0xrelJwWlVJYldNZXNfanV2bi10cWtMd0JENHRkWVc5YXQzQVJUYm9HOHNRTW1xWWRwcHRKX0NKd0U5WFN2VXpkYzUxcXFCWkRoblBmYWRUdnpwc1dtc19VTGx3ODVIcUd5bl9qYWV0TjlxWkQ4dFl3eVBGTkJ2Um8?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The Financial Express source cites a ~2% US market drop and does not specify a 200‑point GIFT Nifty fall, so the numeric claims are unsupported.
-  -> blocked by fact-check
----
-🇮🇳 INDIAN STOCKS SET TO OPEN LOWER TODAY
-
-📌 Sensex and Nifty face a lower start after reaching 9-month highs.
-💡 A lower market start often leads to early drops in stock prices.
-#Nifty
-
-📍 India · 📰 Mint · ✅ 5 sources
-https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-coal-india-paytm-ashoka-buildcon-hexaware-tech-jk-cement-acme-solar-5-others-in-fo-11795140323116.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about the lower opening, nine‑month highs, and source details are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint source.
-  Groq Qwen: PASS - All factual claims regarding the market direction, indices, and source attribution are directly supported by the provided Mint source.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-ad95042435c4
-done: 4 post(s) this run
-=== run 2026-11-19T22:24:22Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 6
-88/171 sources returned news, 809 recent items
-203 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
