@@ -20,6 +20,25 @@ img{height:auto}
 :focus-visible{outline:2px solid #fabc4d;outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 </style>
+<style id="fh-design">
+/* hero: 3D sits behind the right side, fades out under the headline so the words stay readable */
+#fh-hero3d{opacity:.35}
+@media (min-width:1024px){#fh-hero3d{opacity:.7;-webkit-mask-image:linear-gradient(90deg,transparent 0%,transparent 22%,#000 55%);mask-image:linear-gradient(90deg,transparent 0%,transparent 22%,#000 55%)}}
+#top h1{letter-spacing:-.02em}
+/* more breathing room between sections */
+main>section:not(#markets){padding-top:clamp(56px,7vw,104px);padding-bottom:clamp(56px,7vw,104px)}
+main>section+section:not(#markets){border-top:1px solid #211f1d}
+/* feed cards */
+.fh-card{border:1px solid #2b2a27;border-radius:10px;overflow:hidden;transition:transform .2s ease,border-color .2s ease,background-color .2s ease}
+.fh-card:hover{transform:translateY(-3px);border-color:#5a413b}
+.fh-thumb{aspect-ratio:4/5;overflow:hidden;background:#0f0e0c}
+.fh-thumb img,.fh-thumb video{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .4s ease}
+.fh-card:hover .fh-thumb img{transform:scale(1.04)}
+/* softer, consistent corners on panels and buttons */
+#live .bg-surface-container-low,#live button,#calculators .bg-surface-container-low,#follow a{border-radius:10px}
+a.bg-primary-container,button.bg-primary-container{border-radius:8px}
+@media (prefers-reduced-motion:reduce){.fh-card,.fh-card:hover,.fh-thumb img{transform:none!important}}
+</style>
 </head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"><canvas aria-hidden="true" id="fh-shader" style="position:fixed;inset:0;width:100vw;height:100vh;display:block;z-index:-1;pointer-events:none"></canvas><style>body{background:#0b0a08!important}.bg-surface{background-color:rgba(20,19,17,.78)!important}.bg-surface-container-low{background-color:rgba(29,27,25,.84)!important}.bg-surface-container-lowest{background-color:rgba(15,14,12,.72)!important}header.bg-surface\/90{background-color:rgba(20,19,17,.85)!important}</style><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md"><div class="h-20 w-full px-space-md lg:px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><div class="flex items-center gap-space-sm"><a aria-label="FinanceHubW home" class="block w-11 h-11" href="#top"><div class="w-11 h-11" id="fh-logo3d"></div></a><div class="flex flex-col"><span class="font-headline-sm text-headline-sm tracking-tight text-on-surface leading-none">FinanceHubW</span><span class="font-label-caps text-label-caps uppercase text-outline tracking-widest text-[9px] mt-0.5">Where Money Makes Sense</span></div></div></div><nav class="hidden xl:flex items-center gap-space-xs bg-surface-container-lowest p-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-label-caps"><a aria-current="page" class="uppercase px-space-md py-space-xs transition-colors bg-primary-container text-on-primary-container font-label-caps" data-path="watch" href="#latest-video">Watch</a><a class="font-label-caps text-label-caps uppercase px-space-md py-space-xs text-on-surface-variant hover:text-on-surface transition-colors" data-path="learn" href="#magazine">Magazine</a><a class="font-label-caps text-label-caps uppercase px-space-md py-space-xs text-on-surface-variant hover:text-on-surface transition-colors" data-path="archive" href="#archive">Archive</a><a class="font-label-caps text-label-caps uppercase px-space-md py-space-xs text-on-surface-variant hover:text-on-surface transition-colors" data-path="tools" href="#calculators">Tools</a><a class="font-label-caps text-label-caps uppercase px-space-md py-space-xs text-on-surface-variant hover:text-on-surface transition-colors" data-path="markets" href="#live">Live</a><a class="font-label-caps text-label-caps uppercase px-space-md py-space-xs text-on-surface-variant hover:text-on-surface transition-colors" data-path="newsletter" href="#newsletter">Newsletter</a></nav><div class="flex items-center gap-space-sm shrink-0"><a class="hidden sm:flex items-center justify-center w-8 h-8 bg-surface-container-lowest text-outline hover:text-primary-container transition-colors" href="https://youtube.com/@FinanceHubW" rel="noopener" target="_blank" title="YouTube"><span class="material-symbols-outlined text-base">play_circle</span></a></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full">
 <!-- MARKET SNAPSHOT & EXECUTIVE TICKER -->
 <section class="w-full bg-surface-container-lowest py-space-sm px-space-md lg:px-margin shadow-sm" id="markets">
@@ -205,7 +224,7 @@ img{height:auto}
 </div>
 <div class="lg:col-span-8 min-w-0">
 <div class="flex items-center justify-between mb-space-sm"><span class="font-label-caps text-label-caps uppercase text-secondary" id="tw-head">Latest</span><span class="font-data-mono text-data-mono text-outline" id="tw-count"></span></div>
-<div class="flex flex-col gap-space-sm" id="tw-list"><div class="bg-surface-container-low p-space-md text-on-surface-variant">Loading posts…</div></div>
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-space-md items-start" id="tw-list"><div class="bg-surface-container-low p-space-md text-on-surface-variant">Loading posts…</div></div>
 </div>
 </div>
 </section>
@@ -1142,16 +1161,16 @@ function all(){return posts.concat(arch);}
 function ad(s){var p=s.split('-');return new Date(+p[0],p[1]-1,+p[2],12);}
 function byDay(){var m={};all().forEach(function(p){var k=key(p.type?ad(p.date):new Date(p.date));(m[k]=m[k]||[]).push(p);});return m;}
 function tag(t){var c=TYPES[t]||TYPES.x;return '<span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background:'+c[1]+'"></span>'+c[0]+'</span>';}
-function acard(p){var media=p.thumb?'<img loading="lazy" style="width:80px;height:96px;object-fit:cover;flex-shrink:0" class="w-20 h-24 object-cover shrink-0" alt="" src="'+esc(p.thumb)+'"/>':(p.video?'<video style="width:80px;height:96px;object-fit:cover;flex-shrink:0" class="w-20 h-24 object-cover shrink-0" muted preload="none" src="'+esc(p.video)+'#t=2"></video>':'');var ext=/^https?:/.test(p.link);
- return '<a href="'+esc(p.link||'#')+'"'+(ext?' target="_blank" rel="noopener"':'')+' class="flex gap-space-md bg-surface-container-low hover:bg-surface-container p-space-md transition-colors">'+media+'<div class="min-w-0"><div class="font-label-caps text-label-caps uppercase text-on-surface-variant mb-1">'+tag(p.type)+'</div><p class="font-headline-sm text-[17px] leading-snug text-on-surface">'+esc(p.title)+'</p>'+(p.text?'<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">'+esc(p.text)+'</p>':'')+'</div></a>';}
+function acard(p){var media=p.thumb?'<div class="fh-thumb"><img loading="lazy" alt="" src="'+esc(p.thumb)+'"/></div>':(p.video?'<div class="fh-thumb"><video muted preload="none" src="'+esc(p.video)+'#t=2"></video></div>':'');var ext=/^https?:/.test(p.link);
+ return '<a href="'+esc(p.link||'#')+'"'+(ext?' target="_blank" rel="noopener"':'')+' class="fh-card flex flex-col bg-surface-container-low hover:bg-surface-container transition-colors">'+media+'<div class="min-w-0 p-space-md"><div class="font-label-caps text-label-caps uppercase text-on-surface-variant mb-1">'+tag(p.type)+'</div><p class="font-headline-sm text-[17px] leading-snug text-on-surface">'+esc(p.title)+'</p>'+(p.text?'<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">'+esc(p.text)+'</p>':'')+'</div></a>';}
 function card(p){if(p.type)return acard(p);var d=new Date(p.date);var lines=esc(p.text).split('\n');
- return '<a href="'+esc(p.url||'https://x.com/FinanceHubW')+'" target="_blank" rel="noopener" class="block bg-surface-container-low hover:bg-surface-container p-space-md transition-colors">'+
+ return '<a href="'+esc(p.url||'https://x.com/FinanceHubW')+'" target="_blank" rel="noopener" class="fh-card block bg-surface-container-low hover:bg-surface-container p-space-md transition-colors">'+
  '<div class="flex items-center justify-between gap-2 mb-1"><span class="font-label-caps text-label-caps uppercase text-on-surface">FinanceHub <span class="text-outline normal-case">@FinanceHubW</span></span><span class="font-data-mono text-[12px] text-outline">'+d.toLocaleString('en-IN',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+'</span></div>'+
  '<p class="font-headline-sm text-[17px] leading-snug text-on-surface">'+lines[0]+'</p>'+
  (lines.length>1?'<p class="font-body-sm text-body-sm text-on-surface-variant whitespace-pre-line mt-1" style="overflow-wrap:anywhere">'+lines.slice(1).join('\n')+'</p>':'')+'</a>';}
 function show(list,head){document.getElementById('tw-head').textContent=head;document.getElementById('tw-count').textContent=list.length+(list.length===1?' item':' items');
  document.getElementById('tw-list').innerHTML=list.length?list.map(card).join(''):'<div class="bg-surface-container-low p-space-md text-on-surface-variant">'+(all().length?'Nothing published on this day. Pick a highlighted date.':'Posts will appear here as soon as they go out.')+'</div>';}
-function latest(){sel=null;var l=all().slice().sort(function(a,b){return (b.type?ad(b.date):new Date(b.date))-(a.type?ad(a.date):new Date(a.date));});show(l.slice(0,10),'Latest');drawCal();}
+function latest(){sel=null;var l=all().slice().sort(function(a,b){return (b.type?ad(b.date):new Date(b.date))-(a.type?ad(a.date):new Date(a.date));});show(l.slice(0,9),'Latest');drawCal();}
 function drawCal(){var m=byDay(),y=view.getFullYear(),mo=view.getMonth();document.getElementById('cal-title').textContent=MONTHS[mo]+' '+y;
  var first=(new Date(y,mo,1).getDay()+6)%7,days=new Date(y,mo+1,0).getDate(),h='',today=key(new Date());
  for(var i=0;i<first;i++)h+='<span></span>';
