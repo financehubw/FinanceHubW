@@ -35,6 +35,7 @@ jobs:
           mkdir k && cp longform/kaggle/render.py k/
           echo "{\"repo\":\"${{ github.repository }}\",\"shots\":$SHOTS,\"variants\":${{ inputs.variants }},\"frames\":250,\"samples\":${{ inputs.samples }}}" > k/job.json
           echo "username length: ${#KAGGLE_USERNAME}, key length: ${#KAGGLE_KEY}"
+          python -c "import json;c=json.load(open('k/job.json'));s=open('k/render.py').read();open('k/render.py','w').write('CFG = '+repr(c)+chr(10)+s)"
           python -c "import json,os;json.dump({'id':os.environ['KAGGLE_USERNAME'].strip()+'/financehubw-3d','title':'financehubw-3d','code_file':'render.py','language':'python','kernel_type':'script','is_private':True,'enable_gpu':True,'enable_internet':True,'machine_shape':'NvidiaTeslaT4'},open('k/kernel-metadata.json','w'))"
           cat k/kernel-metadata.json
           kaggle kernels push -p k
@@ -52,4 +53,6 @@ jobs:
       - name: Attach to broll3d
         env:
           GH_TOKEN: ${{ github.token }}
-        run: ls out/*.mp4 && gh release upload broll3d out/*.mp4 --clobber
+        run: |
+          tail -c 6000 out/*.log || true
+          ls out/*.mp4 && gh release upload broll3d out/*.mp4 --clobber

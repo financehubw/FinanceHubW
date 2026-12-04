@@ -2,7 +2,7 @@
 motion blur) and leaves the mp4s in /kaggle/working for the GitHub workflow to collect."""
 import json, os, subprocess, sys
 W = "/kaggle/working"
-cfg = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "job.json")))
+cfg = globals().get("CFG") or json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "job.json")))
 subprocess.run("pip install -q bpy==4.2.0 pillow", shell=True, check=True)
 subprocess.run(f"git clone -q --depth 1 https://github.com/{cfg['repo']}.git {W}/repo", shell=True, check=True)
 env = dict(os.environ, CYCLES_GPU="1", FRAME_STEP="1", NOISE="0.005", DIRECT_MP4="1")   # every frame rendered natively, very low noise
