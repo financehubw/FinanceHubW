@@ -1,14 +1,2024 @@
-  pick 25-47s: President Truman lifts *meat controls*
-  pick 47-84s: President Truman warns *price controls* remain
-clip: clip_truman_meat_1946_1
-  -> clip_truman_meat_1946_1.mp4 | President Truman: Removing all price controls on livestock and food
-clip: clip_truman_meat_1946_2
-  -> clip_truman_meat_1946_2.mp4 | President Truman: Lifting meat caps does not end overall price control
-  pick 53-75s: President Kennedy Announces *Tax Cut* Plans
-  pick 76-98s: Kennedy Argues *Tax Cuts* Benefit Economy
-clip: clip_jfk_tax_cut_1962_1
-  -> clip_jfk_tax_cut_1962_1.mp4 | President Kennedy: Across-the-board cut in corporate and personal taxes
-clip: clip_jfk_tax_cut_1962_2
-  -> clip_jfk_tax_cut_1962_2.mp4 | President Kennedy: Tax cuts will benefit consumers and businessmen
-clips made: 4
+  pick 139-181s: 1947 educational film explains why modern society cannot rely on *barter*
+  pick 336-369s: 1947 educational film explains what gives *paper money* its value
+clip: clip_what_is_money_1947_1
+  -> clip_what_is_money_1947_1.mp4 | 1947 educational film: Why modern society cannot run on barter
+clip: clip_what_is_money_1947_2
+  -> clip_what_is_money_1947_2.mp4 | 1947 educational film: What gives paper currency its value?
+  pick 173-202s: 1947 Educational Film explains how banks *invest customer cash*
+  pick 220-260s: 1947 Educational Film shows small business *loan application*
+clip: clip_using_bank_1947_1
+  -> clip_using_bank_1947_1.mp4 | 1947 Film: Where banks invest customer money to turn a profit
+clip: clip_using_bank_1947_2
+  -> clip_using_bank_1947_2.mp4 | 1947 Film: How entrepreneurs secured business loans in 1947
+  pick 451-470s: 1975 Documentary: Oil prices *quadrupled* after 1973 embargo
+  pick 534-564s: 1975 Documentary: Energy embargo cost *half a million jobs*
+clip: clip_energy_crisis_1975_1
+  -> clip_energy_crisis_1975_1.mp4 | 1975 Documentary: Oil prices jumped fourfold after 1973 embargo
+clip: clip_energy_crisis_1975_2
+  -> clip_energy_crisis_1975_2.mp4 | 1975 Documentary: Oil shortage forced half a million out of work
+scout auto_senate_banking_committee_hearing_on_silicon_valley_bank_coll: Senate Banking Committee Hearing on Silicon Valley Bank Collapse.webm | {'width': 1024, 'height': 576, 'duration': 9164.808}
+  commons: date=2023-03-28 | license=Public domain | "A total of $100 billion was scheduled to go out of the door that day. The bank did not have enough collateral to meet that … and they were shut down," said Federal Reserve Vice Chair for Supervision Michael Barr. His testimony came before the Senate Banking Committee. He was joined by other officia
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  [    8.2-   12.6] The Senate Committee on Banking, Housing and Urban Affairs will come to order.
+  [   15.9-   21.4] Thanks to the new deal and the hard work of our regulators today, most bank failures, of
+  [   21.4-   24.9] course, never a good thing, are generally not a big deal.
+  [   25.1-   30.9] But the quick collapses of Silicon Valley Bank and Signature Bank are no ordinary failures.
+  [   31.4-   37.2] In less than a day, Silicon Valley Bank customers pulled $42 billion out of the bank fueled
+  [   37.2-   40.3] by venture capitalists in their social media accounts.
+  [   40.5-   44.1] They created the largest and fastest bank run in history,
+  [   44.1-   47.4] and the following day, Signature Bank lost $17 billion.
+  [   48.4-   50.5] Regulators, both Republicans and Democrats,
+  [   50.6-   53.7] came together to prevent the panic from spreading.
+  [   54.3-   56.8] They increased liquidity, they promoted confidence
+  [   56.8-   59.2] in our banking system, they protected the deposits
+  [   59.2-   61.4] of customers in small businesses,
+  [   61.9-   66.6] not notably the investments of executives and shareholders.
+  [   67.2-   70.9] spent that weekend on the phone with Ohio small businesses and banks and
+  [   70.9-   75.6] credit unions. Ohio small business owners simply wanted to make payroll. They
+  [   75.6-   79.2] didn't want to see years of hard work go down the drain because of venture
+  [   79.2-   85.0] capitalists panicking panicking on Twitter 2,000 miles away. One woman told
+  [   85.0-   88.5] me she was terrified she wouldn't be able to pay her workers the next week
+  [   88.5-   93.3] and I heard that story over and over. Ohio banks and credit union institutions
+  [   93.3-   97.8] institutions that are sound and well capitalized didn't want to see deposits
+  [   97.8-  102.8] flee their institutions for the biggest Wall Street banks. For anyone who lived
+  [  102.8-  107.9] through the global financial crisis it's impossible not to think of 2008. Once
+  [  107.9-  111.8] again small businesses and workers feared they would pay the price for
+  [  111.8-  116.2] others bad decisions were left with many questions and justified
+  [  116.2-  120.1] anger toward bank executives and boards toward venture capitalists toward
+  [  120.1-  123.0] federal and state bank regulators toward policymakers.
+  [  124.1-  128.1] The scene of the crime does not start with the regulators before us.
+  [  128.4-  134.2] Instead, we must look inside the bank at the bank's CEOs, at the Trump-era banking regulators
+  [  134.2-  139.2] who made it their mission, again, to give Wall Street everything it wanted.
+  [  139.9-  144.8] Monday morning, quarterbacking aimed only at the actions of regulators this month is
+  [  144.8-  147.1] as convenient as it is misplaced.
+  [  147.8-  150.8] Coming from those who never met a Wall Street wish list
+  [  150.8-  152.3] they didn't want to grant.
+  [  153.2-  155.5] Many who are the first to scold the regulators
+  [  155.5-  157.8] for their failures offer ready years
+  [  157.8-  160.6] whenever bank CEOs line up at their offices
+  [  160.6-  164.0] complaining about out of control bank examiners.
+  [  164.4-  166.3] Remember some of those complaints that are hearing
+  [  166.3-  170.3] with Fed Chair Powell over the Fed merely reviewing capital
+  [  170.3-  173.7] just three days before Silicon Valley Bank failed?
+  [  173.7-  179.4] how soon we choose to forget. When we ask who should have known how the risks were
+  [  179.4-  183.8] building in these banks, we should start at the source with the executives. Silicon
+  [  183.8-  188.7] Valley Bank almost quadrupled in size over three years. Signature Bank more
+  [  188.7-  192.6] than doubled in that time. The principles here aren't complicated. Banks
+  [  192.6-  196.6] should be prudently managed, should be mindful of the full scope of risks they
+  [  196.6-  201.0] face, should diversify across companies and products. The committee must
+  [  201.0-  205.7] consider how these banks exploded in size in a way that was clearly unsustainable.
+  [  205.9-  211.4] Some explanations will focus on complicated sounding concepts like balance sheets, balance
+  [  211.4-  215.5] risk and moral hazard and stress tests and liquidity ratios.
+  [  216.6-  222.3] Really though, it comes down to more basic concepts, hubris, entitlement, greed, and
+  [  222.3-  227.3] always, always, always with big pay days at the end for the executives at the top.
+  [  227.3-  234.6] the CEO's own pay was tied directly to the growth of SVB. At SVB, executive
+  [  234.6-  239.0] bonuses were pegged to return on equity, so they took more risk by buying assets
+  [  239.0-  243.5] with higher yields to make higher profits. When those investments started
+  [  243.5-  247.4] to lose money, they didn't back down. It won't surprise anyone that Silicon
+  [  247.4-  252.1] Valley Bank went nearly a year without a chief risk officer. Venture
+  [  252.1-  256.2] capitalists fueled the bank's growth by forcing the companies they invested in
+  [  256.2-  258.9] and advised to keep their money at Silicon Bank.
+  [  259.6-  263.0] And then those same VCs turned around and sparked the bank run
+  [  263.0-  265.6] by telling the companies to pull their money out,
+  [  265.6-  267.3] creating more chaos, more panic.
+  [  268.6-  270.5] Signature Bank found itself in the middle
+  [  270.5-  273.1] of a Sam Bank when freed crime spree
+  [  273.1-  275.5] at the crypto exchange FTX.
+  [  275.8-  277.4] The bank let him open multiple accounts,
+  [  277.6-  280.0] ignored red flag after red flag.
+  [  280.5-  282.6] It's all just a variation of the same theme,
+  [  282.7-  285.5] the same root cause of most of our economic problems,
+  [  285.5-  291.0] wealthy elites do anything, anything to make a quick profit and pocket the rewards and when
+  [  291.0-  295.4] their risky behavior leads to catastrophic failures, they turn to the government.
+  [  295.7-  300.4] They turn to the government asking for help expecting workers and taxpayers to pay the
+  [  300.4-  302.2] price and too often workers do.
+  [  302.7-  307.8] Even though no taxpayer money is being used to save these depositors, I understand why
+  [  307.8-  312.4] Americans are angry, even disgusted at how quickly the government mobilized when a bunch
+  [  312.4-  314.4] of elites in California were demanding it.
+  [  314.4-  319.3] People have a pretty good sense of whose problems get taken more seriously than others
+  [  319.3-  320.1] in this town.
+  [  320.8-  325.3] Of course, we have to prevent systemic threats to the economy, but corporate trade deals
+  [  325.3-  330.0] are a systemic threat to towns like I grew up in, in Mansfield, Ohio and across the
+  [  330.0-  330.9] industrial Midwest.
+  [  331.5-  337.9] So is a Wall Street business model that rewards short-term profits over investments and innovation
+  [  337.9-  338.6] in workers?
+  [  339.0-  343.3] And those threats are not only tolerated, they've been actively pushed by the same
+  [  343.3-  347.6] crowd that this month clamored for the government to save them.
+  [  348.0-  353.4] Just as there are no atheists in foxholes, it appears that when there is a bank crash,
+  [  353.8-  356.4] there are no libertarians in the Silicon Valley.
+  [  357.5-  361.7] I hope that from now on, those who have no problem with government intervention to protect
+  [  361.7-  366.8] their own livelihoods will think a little bit harder about what their warped version
+  [  366.8-  370.1] of the free market has done to workers in Ohio.
+  [  370.1-  374.5] And maybe attempting to look at all this and say, we don't need new rules.
+  [  374.8-  377.0] The problem was those arrogant executives.
+  [  377.5-  379.9] But there'll always be arrogant executives.
+  [  380.1-  382.8] That's exactly why we need strong rules.
+  [  383.1-  388.6] In public servants, with the courage, with the courage and guts to stand up to bank lobbyists
+  [  388.6-  390.1] and enforce those rules.
+  [  390.8-  395.6] The official sitting board before us today know that their predecessors rolled back protections
+  [  395.6-  398.0] like capital liquidity standards, stress tests,
+  [  398.3-  401.0] brokered deposit limits, and even basic supervision.
+  [  401.2-  403.9] They green-lighted those banks to grow and grow
+  [  403.9-  405.8] and grow too big, too fast.
+  [  406.2-  408.3] They're important questions about deposit insurance
+  [  408.3-  410.9] we must consider, whether the current amount works
+  [  410.9-  412.9] for everyone, including small businesses
+  [  412.9-  415.6] whose real goal is to meet payroll.
+  [  416.0-  417.9] We expect bank executives to understand
+  [  417.9-  419.8] the basic principles of bank management,
+  [  420.0-  422.9] to know they can't grow a bank by over-concentrating
+  [  422.9-  428.1] business and specialized area then pay themselves huge bonuses right up until
+  [  428.1-  434.0] things blow up. That's not being a trusted partner to your customers it's
+  [  434.0-  437.6] taking advantage of them. These executives must answer for their banks
+  [  437.6-  442.4] downfalls. I've called on the former CEOs of those banks those failed banks to
+  [  442.4-  446.9] test-fight. I thank ranking member Scott for joining us in that effort but they
+  [  446.9-  451.4] must also face real consequences for their actions. Right now none of the
+  [  451.4-  455.3] executives who ran these banks into the ground are barred from taking other
+  [  455.3-  458.8] banking jobs. None have had their compensation clawed back. None have paid
+  [  458.8-  464.6] any fines. Some executives have decamped to Hawaii. Others have already gone to
+  [  464.6-  470.3] work for other banks. Some simply wandered off into the sunset. It will
+  [  470.3-  475.4] surprise no one in Ohio that these bank executives face less accountability than
+  [  475.4-  480.0] a cashier who miscounts the cashier's box, the cash box. That's
+  [  480.0-  483.9] First of all, I'll be introducing legislation to strengthen regulators' ability to impose
+  [  483.9-  488.4] fines and penalties, to claw back bonuses, to ban executives who caused bank failures
+  [  488.4-  490.3] from ever working in another bank.
+  [  490.6-  495.1] We need to look at bank regulators' ability to not only identify risks and problems at
+  [  495.1-  498.6] banks, but also be empowered to actually make the banks fix them.
+  [  499.0-  504.3] Today, my colleagues and I are asking GAO to follow up on a 2019 report where they
+  [  504.3-  508.9] highlighted communication failures and the extent to which senior bank management fully
+  [  508.9-  510.9] addressed identified deficiencies.
+  [  511.6-  514.9] I'm looking forward to hearing from our financial watchdogs today.
+  [  515.0-  519.2] We'll be watching them to make sure they assess the damage, hold accountable those
+  [  519.2-  521.4] response will fix what is broken.
+  [  521.9-  526.3] Last, I asked my colleagues to work together to make sure that our financial system is
+  [  526.3-  527.9] stronger after this crisis.
+  [  528.3-  531.5] Americans have watched the same pattern over and over and over again.
+  [  531.9-  534.9] A crisis occurs, some of us push for reforms.
+  [  534.9-  538.6] If we're lucky, we'll be able to seize the moment and actually pass some.
+  [  539.1-  543.0] But then the bank lobbyists go to work, and they are so good at their jobs.
+  [  543.6-  548.5] Politicians spend the ensuing years rolling back reforms right up until the next crisis.
+  [  549.0-  553.8] And that crisis happens because, you guessed it, we rolled back regulations in this body,
+  [  554.0-  556.8] enabling the regulators to roll them back even further.
+  [  557.3-  559.6] We know who's the first to get help in any crisis.
+  [  559.8-  560.5] It's little wonder.
+  [  560.5-  566.5] It's little wonder that workers in Ohio and around the country don't trust banks. They don't trust their own government
+  [  566.5-  573.1] It's time. We proved them wrong ignore the corporate lobbyists and put workers in their families first
+  [  574.0-  574.9] Sooner Scott
+  [  575.5-  576.5] Thank You mr. Chairman
+  [  577.0-  584.0] Today we are here to understand just how we found ourselves in the middle of the second and third largest bank failure in the United
+  [  584.0-  584.7] States history
+  [  585.6-  587.9] Though our questions are nowhere near answered
+  [  587.9-  594.0] This is an important first step in providing transparency and accountability necessary to the American taxpayer.
+  [  594.9-  601.7] I'd like to thank Mr. Chairman for taking the time and working with me to try to bring the bank CEOs into this hearing.
+  [  602.2-  612.4] I think it's incredibly important that we hear from the folks specifically and uniquely responsible for the failure of these banks, the folks who manage them.
+  [  612.4-  618.8] By all accounts, this is a classic tale of negligence, and it started with the banks
+  [  618.8-  620.0] themselves.
+  [  620.5-  623.2] Without any question, that's where the buck stops.
+  [  623.7-  629.1] So it is imperative that we hear straight from the horse's mouth, so to speak, to find
+  [  629.1-  634.6] out why these banks were so poorly managed and so poorly managed the risks.
+  [  635.7-  639.6] Unfortunately, the bank execs aren't the only managers we're missing.
+  [  639.6-  644.9] The Secretary of the Treasury and the Chairman of the Federal Reserve are also not here to
+  [  644.9-  645.3] testify.
+  [  645.8-  650.6] I don't mean to offend the witnesses that are here, but it is hard to believe that the
+  [  650.6-  656.3] Biden administration seriously is concerned about the failure that we're seeing when
+  [  656.3-  662.5] they themselves are shielding the top official at the Department of Treasury, the same official
+  [  662.5-  666.9] that briefed the President and invoked the system risk exception.
+  [  666.9-  671.5] nor do we have Chairman Powell here. Instead we have the Vice Chair of
+  [  671.5-  676.1] Supervision here to use the committee as a platform to talk about the wrongs
+  [  676.1-  680.2] under his supervision. As the Federal Reserve has already announced he is
+  [  680.2-  684.8] conducting a review to assess any supervisory failures which is an obvious
+  [  684.8-  689.1] inherent conflict of interest and a classic case of the Fox guarding the
+  [  689.1-  694.0] henhouse. The Fed should focus on its mission and not the climate arena. This
+  [  694.0-  702.1] This is a waste of time, attention, and manpower, all things that could have gone into bank supervision.
+  [  702.9-  709.2] Banks, like any other businesses, must manage their risk and be good stewards for their customers.
+  [  709.6-  713.6] But unlike other businesses, banks are highly regulated.
+  [  714.1-  720.0] Sometimes banks even have their regulators sitting in their banks and
+  [  720.0-  726.4] and continually monitoring the risk in activities, as is the case with Silicon Valley Bank.
+  [  726.8-  734.7] For the last two and a half weeks, the regulators have consistently described Silicon Valley as unique and highly idiosyncratic.
+  [  735.0-  739.2] Meaning, the warning signs should have been flashing red and
+  [  739.2-  743.3] SVP should have stood out as what it was.
+  [  744.4-  746.6] Absolutely a problem child.
+  [  746.6-  753.5] clear as a bill were the warning signs. In fact, reports indicate that these
+  [  753.5-  759.3] warning signs were already flashing and on March 19th, the New York Times wrote
+  [  759.3-  764.9] that Silicon Valley's bank risky practices were on the Federal Reserve's
+  [  764.9-  771.8] radar for more than a year. Moreover, Silicon Valley suffered from extreme
+  [  771.8-  776.3] interest rate risk due to investment in long-term securities that declined
+  [  776.3-  779.0] in value because of soaring inflation.
+  [  779.9-  784.8] Of all our supervisors, the Federal Reserve should have been keenly aware of the impact
+  [  784.8-  790.0] interest rate hikes would have on the value of these securities, and it should have been
+  [  790.0-  797.7] actively working to ensure the bank it supervises were hedging their bets and covering their
+  [  797.7-  798.4] risk accordingly.
+  [  799.5-  806.0] But now we know, based off your testimony Mr. Barr, that the Fed was aware, in fact
+  [  806.0-  814.2] In 2021, your supervisors found deficiencies in the bank's liquidity and its management,
+  [  814.4-  817.0] resulting in six supervisory findings.
+  [  817.2-  824.5] Later in 2022, supervisors then issued three findings related to ineffective board oversight,
+  [  825.0-  829.0] risk management weaknesses, and the bank's internal audit function.
+  [  829.0-  834.8] And what were the supervisors thinking?
+  [  836.2-  839.9] The law and the regulations are crystal clear.
+  [  840.2-  847.6] The Federal Reserve can take any supervisory or enforcement action it deems necessary to
+  [  847.6-  850.9] address unsafe and unsound practices.
+  [  851.6-  853.8] Recent reports confirm what we already know.
+  [  854.3-  858.6] Your priorities and your work with the San Francisco Federal Reserve Bank President Mary
+  [  858.6-  865.5] daily, centered on climate change, an issue wholly unrelated to the Federal Reserve's
+  [  865.5-  867.8] dual mandate and role of supervisor.
+  [  868.1-  875.8] Given SVP's social and climate agenda, one must ask if SVP's infestments in climate
+  [  875.8-  880.4] cause the regulators to be a bit more permissive of its risks.
+  [  880.4-  887.5] If you can't stay on mission and enforce the laws as they already are on the books,
+  [  888.9-  895.0] how can you ask Congress for more authority with a straight face?
+  [  895.9-  901.6] To that end, I hope to learn how the Federal Reserve could know about such risky practices
+  [  901.6-  907.6] for more than a year and fail to take definitive corrective action.
+  [  907.6-  914.6] By all accounts, our regulators appear to have been asleep at the wheel.
+  [  915.7-  922.6] In addition, I also hope to learn more from the FDIC about the role in the receivership
+  [  922.6-  929.5] and sale of both SBB and Signature Bank, especially on the auction and the bid process.
+  [  930.2-  935.6] I am very concerned that private sector offers appear to have been submitted and yet were
+  [  935.6-  941.8] denied, if Silicon Valley Bank had been purchased before it failed, the panic and the shock
+  [  941.8-  946.8] to the market and the market's confidence we've seen over the past two and a half weeks
+  [  946.8-  948.2] may have been avoided.
+  [  948.7-  953.7] If Silicon Valley had been purchased over the weekend of March 10, confidence in the
+  [  953.7-  958.1] marketplace may have sustained Signature Bank and prevented its failure.
+  [  958.6-  964.1] The FDIC's bid auction process has been a black hole for Congress and the American
+  [  964.1-  970.3] people, and we deserve answers. I know in hindsight it's 2020, but when you hear
+  [  970.3-  974.7] rumors that this process was delayed because the White House doesn't like
+  [  974.7-  981.8] mergers in any shape, form, or fashion, it makes you wonder what actually is going
+  [  981.8-  991.3] on. Sometimes when it looks like a duck, quacks like a duck, it's just a duck. As I
+  [  991.3-  997.8] on this opening statement, three things remain clear to me regarding SVP. First,
+  [  998.5- 1004.3] the bank was rife with mismanagement. Second, there was a clear supervisory
+  [ 1004.3- 1009.2] failure. Our regulators were simply asleep at the wheel. And finally,
+  [ 1010.0- 1015.2] President Biden's reckless spending caused 40-year high-end inflation. And
+  [ 1015.5- 1022.5] the country, as well as the bank, experienced tremendous loss. Thank you,
+  [ 1022.5- 1025.3] Ranking Member Scott, I'll introduce the three witnesses today.
+  [ 1025.5- 1032.2] Martin Gruenberg was sworn in as chair of the Federal Deposit Insurance Corporation Board of Directors, January of 2023.
+  [ 1032.9- 1040.7] Michael Barr took office as vice chair for supervision of the Board of Governors of the Federal Reserve in July of 2022 for a four year term.
+  [ 1041.1- 1043.7] He serves also as a member, of course, of the Board of Governors.
+  [ 1044.2- 1050.9] Nellie Liang has been the Undersecretary for Domestic Finance, the US Department of Treasury since July of 2021.
+  [ 1050.9- 1055.7] Thanks for all of you for joining us and, Mr. Gruenberg, if you would begin. Thank you.
+  [ 1057.1- 1062.9] Thank you, Mr. Chairman. Chairman Brown, Ranking Member Scott, members of the committee,
+  [ 1063.6- 1069.3] thank you for the opportunity to appear before you today to address the recent bank failures
+  [ 1069.9- 1072.2] and the federal regulatory response.
+  [ 1072.2- 1080.8] On March 10, just over two weeks ago, Silicon Valley banker SVB, as it's known, with $209
+  [ 1080.8- 1087.3] billion in assets at year-end 2022, was closed by the California Department of Financial
+  [ 1087.3- 1091.9] Protection and Innovation, which appointed the FDIC as receiver.
+  [ 1092.8- 1100.1] The failure of SVB, following the March 8 announcement by Silvergate Bank that it would voluntarily
+  [ 1100.1- 1105.8] early liquidate, signaled the possibility of a contagion effect on other banks.
+  [ 1106.8- 1113.1] On Sunday, March 12th, just two days after the failure of SVB, another institution,
+  [ 1114.3- 1118.8] Signature Bank of New York with $110 billion in assets a year in 2022,
+  [ 1119.6- 1122.8] was closed by the New York State Department of Financial Services,
+  [ 1123.1- 1125.9] which also appointed the FDIC as receiver.
+  [ 1125.9- 1132.2] With other institutions experiencing stress, serious concerns arose
+  [ 1132.2- 1136.5] about a broader economic spillover from these failures.
+  [ 1137.4- 1142.5] After careful analysis and deliberation, the boards of the FDIC
+  [ 1142.5- 1146.8] and the Federal Reserve voted unanimously to recommend,
+  [ 1147.3- 1149.5] and the Treasury Secretary in consultation
+  [ 1149.5- 1151.9] with the President determined
+  [ 1151.9- 1156.5] that the FDIC could use emergency systemic risk authorities under the
+  [ 1156.5- 1162.6] Federal Deposit Insurance Act to fully protect all depositors in winding down
+  [ 1162.6- 1171.9] SVP and Signature Bank. It's worth noting that these two institutions were allowed
+  [ 1171.9- 1177.8] to fail. Shareholders lost their investment, unsecured creditors took
+  [ 1177.8- 1183.0] losses, the boards and the most senior executives were removed.
+  [ 1184.2- 1190.2] The FDIC has authority to investigate and hold accountable the directors and officers
+  [ 1190.2- 1196.8] of the banks for the losses they caused and for any misconduct in the management of the
+  [ 1196.8- 1202.0] institutions, and the FDIC has already commenced these investigations.
+  [ 1202.0- 1211.0] Further, any losses to the FDIC's Deposit Insurance Fund as a result of uninsured deposit insurance
+  [ 1211.0- 1217.2] coverage will be repaid by a special assessment on banks as required by law.
+  [ 1218.6- 1232.0] The FDIC has now completed the sale of both bridge banks to acquiring institutions, New
+  [ 1232.0- 1251.5] My written testimony today describes the events leading up to the failures of SVB and Signature Bank and the facts and circumstances that prompted the decision to utilize the authority in the FDI Act to protect all depositors in those banks following those failures.
+  [ 1251.5- 1256.8] It further describes the management and disposition of the bridge institutions that were established.
+  [ 1257.7- 1263.2] It also discusses the FDIC's assessment of the current state of the U.S. financial system,
+  [ 1263.5- 1266.1] which remains sound despite recent events.
+  [ 1267.0- 1272.7] In addition, it shares some preliminary lessons learned as we look back on the immediate aftermath
+  [ 1273.4- 1274.4] of this episode.
+  [ 1274.4- 1280.4] In that regard, the FDIC will undertake a comprehensive review
+  [ 1280.4- 1286.0] of the deposit insurance system and will release a report by May 1
+  [ 1286.0- 1290.4] that will include policy options for consideration relating
+  [ 1291.0- 1295.4] to deposit insurance coverage levels, excess deposit insurance,
+  [ 1296.0- 1298.3] and the implications for risk-based pricing
+  [ 1298.3- 1300.8] and deposit insurance fund adequacy.
+  [ 1300.8- 1308.4] In addition, the FDIC's Chief Risk Officer will undertake a review of the FDIC Supervision
+  [ 1308.4- 1313.2] of Signature Bank and will also release a report by May 1.
+  [ 1314.1- 1321.9] Further, the FDIC will issue in May a proposed rulemaking for the special assessment for
+  [ 1321.9- 1322.6] public comment.
+  [ 1323.4- 1330.0] The two bank failures demonstrate the implications that banks with assets over $100 billion can
+  [ 1330.0- 1337.7] have for financial stability. The prudential regulation of these institutions merits serious
+  [ 1337.7- 1345.3] attention, particularly for capital, liquidity, and interest rate risk. Resolution plan requirements
+  [ 1345.3- 1350.5] for these institutions also merit review, including a long-term debt requirement to
+  [ 1350.5- 1358.5] facilitate orderly resolution. Recent efforts to stabilize the banking system and stem potential
+  [ 1358.5- 1365.4] contagion from the failures of FSB and Signature have ensured that depositors will continue
+  [ 1365.4- 1370.6] to have access to their savings, that small businesses and other employers can continue
+  [ 1370.6- 1377.0] to make payrolls, and that other banks, small, medium, and large, can continue to extend
+  [ 1377.0- 1383.3] credit to borrowers and serve as a source of support. The FDIC continues to monitor
+  [ 1383.3- 1387.8] developments and is prepared to use all of its authorities as needed.
+  [ 1388.8- 1393.6] The FDIC is committed to working cooperatively with our counterparts at the other federal
+  [ 1393.6- 1400.1] regulators, as well as with policymakers in the Congress, to better understand what
+  [ 1400.1- 1405.7] brought these institutions to failure and what measures can be taken to prevent similar
+  [ 1405.7- 1406.9] failures in the future.
+  [ 1407.4- 1410.8] That concludes my statement, and I would be glad to respond to questions.
+  [ 1411.0- 1411.4] Thank you, Mr. Chairman.
+  [ 1411.7- 1412.0] Thank you, Mr. Barr.
+  [ 1412.0- 1418.2] you're recognized. Thank you. Chairman Brown, Ranking Member Scott, other members of the
+  [ 1418.2- 1423.5] committee, thank you for the opportunity to testify today on the Federal Reserve's
+  [ 1423.5- 1427.5] supervisory and regulatory oversight of Silicon Valley Bank.
+  [ 1428.9- 1433.6] Our banking system is sound and resilient, with strong capital and liquidity.
+  [ 1434.6- 1438.0] The Federal Reserve, working with the Treasury Department and FDIC,
+  [ 1438.0- 1443.7] took decisive actions to protect the U.S. economy and to strengthen public confidence
+  [ 1443.7- 1444.9] in the banking system.
+  [ 1446.0- 1450.5] These actions demonstrate that we are committed to ensuring that all deposits are safe.
+  [ 1451.2- 1456.1] We will continue to closely monitor conditions in the banking system and are prepared to
+  [ 1456.1- 1461.9] use all of our tools for any size institution as needed to keep the system safe and sound.
+  [ 1462.7- 1470.7] At the same time, the events of the last few weeks raise questions about what more can be done and what more should be done,
+  [ 1470.7- 1479.5] so that isolated banking problems do not undermine confidence in healthy banks and threaten the stability of the banking system as a whole.
+  [ 1480.7- 1489.3] At the forefront of my mind is the importance of maintaining the strength and diversity of banks of all sizes that serve communities across the country.
+  [ 1490.6- 1496.1] SVB failed because the bank's management did not effectively manage its interest rate and
+  [ 1496.1- 1502.6] liquidity risk, and the bank then suffered a devastating and unexpected run by its uninsured
+  [ 1502.6- 1506.1] depositors in a period of less than 24 hours.
+  [ 1507.4- 1512.3] Immediately following SVB's failure, Chair Powell and I agreed that I should oversee
+  [ 1512.3- 1515.7] a review of the circumstances leading up to SVB's failure.
+  [ 1515.7- 1525.8] In this review, we are looking at SPBs growth and management, our supervisory engagement with the bank, and regulatory requirements that applied to the bank.
+  [ 1526.8- 1536.4] The picture that has emerged thus far shows SPB had inadequate risk management and internal controls that struggled to keep pace with the growth of the bank.
+  [ 1537.4- 1542.3] Supervisors began delivering supervisory warnings near the end of 2021.
+  [ 1542.3- 1547.7] one. Our review will consider whether these supervisory warnings were sufficient and whether
+  [ 1547.7- 1552.9] supervisors had sufficient tools to escalate them. We are also focusing on whether the
+  [ 1552.9- 1557.5] Federal Reserve supervision was appropriate for the rapid growth and vulnerabilities of
+  [ 1557.5- 1563.6] the bank. While the Federal Reserve's framework focuses on size threshold, size is not always
+  [ 1563.6- 1568.4] a good proxy for risk, particularly when a bank has a nontraditional business model.
+  [ 1569.2- 1575.1] Turning to regulation, we are evaluating whether application of more stringent standards would
+  [ 1575.1- 1578.3] have prompted the bank to better manage the risk that led to its failure.
+  [ 1579.4- 1584.7] Staff are also assessing whether SVP would have had higher levels of capital and liquidity
+  [ 1584.7- 1589.5] under those standards, and whether such higher levels of capital and liquidity could have
+  [ 1589.5- 1592.9] forestalled the bank's failure or provided further resilience to the bank.
+  [ 1593.9- 1599.6] We need to move forward with our work to improve the resilience of the banking system, including
+  [ 1599.6- 1605.5] the Basel III endgame reforms, a long-term debt requirement for large banks, and enhancements
+  [ 1605.5- 1610.7] to stress testing with multiple scenarios so that it captures a wider range of risk
+  [ 1610.7- 1615.7] and uncovers channels for contagion like those we saw in the recent series of events.
+  [ 1616.7- 1621.7] We must also explore changes to our liquidity rules and other reforms to improve the resilience
+  [ 1621.7- 1622.9] of the financial system.
+  [ 1624.3- 1627.4] In addition, recent events have shown that we must evolve
+  [ 1627.4- 1630.7] our understanding of banking in light of changing technology
+  [ 1630.7- 1631.8] and emerging risk.
+  [ 1633.0- 1635.3] Part of the Federal Reserve's core mission is to promote
+  [ 1635.3- 1637.7] the safety and soundness of the banks we supervise,
+  [ 1638.1- 1640.5] as well as the stability of the financial system,
+  [ 1640.7- 1644.0] to help ensure that the system supports a healthy economy
+  [ 1644.0- 1647.2] for U.S. households, businesses, and communities.
+  [ 1648.5- 1651.3] Deeply interrogating SVB's failure and probing its
+  [ 1651.3- 1656.0] broader implications, is critical to our responsibility for upholding that mission.
+  [ 1657.1- 1658.9] Thank you, and I look forward to your questions.
+  [ 1659.7- 1662.0] Mr. Barr, Ms. Liang, nice to see you.
+  [ 1662.1- 1662.8] Thank you for being here.
+  [ 1663.7- 1664.3] Thank you.
+  [ 1665.2- 1669.7] Chairman Brown, Ranking Member Scott, other members of the committee, thank you for inviting
+  [ 1669.7- 1675.6] me here to testify and for the opportunity to speak several times in recent days to share
+  [ 1675.6- 1678.5] updates from Treasury regarding current events.
+  [ 1678.5- 1693.2] The American economy relies on a healthy and diverse banking system, one that includes large, small and midsize banks and provides for the financial needs of families, businesses and local communities.
+  [ 1694.6- 1703.9] Nearly three weeks ago, problems emerged at two banks with the potential for immediate and significant impacts on the broader banking system and the economy.
+  [ 1703.9- 1710.9] economy. The situation demanded a swift response. In the days that followed, the federal government
+  [ 1710.9- 1716.8] took decisive actions to strengthen public confidence in the U.S. banking system and
+  [ 1716.8- 1718.1] to protect the U.S. economy.
+  [ 1719.3- 1726.3] On March 9th, depositors at Silicon Valley Bank withdrew $42 billion in deposits in
+  [ 1726.3- 1732.7] a period of just a few hours. After concluding that significant deposit withdrawals would
+  [ 1732.7- 1738.3] continue the next day, the California State Regulator closed SBB and
+  [ 1738.3- 1740.6] appointed the FDIC as receiver.
+  [ 1741.5- 1746.1] Two days later, the New York Regulator closed Signature Bank,
+  [ 1746.2- 1752.4] which also had experienced a depositor run and appointed the FDIC as receiver.
+  [ 1753.7- 1758.2] Treasury worked to assess the effects of these failures on the broader banking system,
+  [ 1758.2- 1762.4] consulting regularly with the Federal Reserve and FDIC.
+  [ 1763.3- 1768.2] On Sunday evening, recognizing the urgency of reducing uncertainty for
+  [ 1768.2- 1774.2] Monday morning, Treasury, the Federal Reserve, and the FDIC announced a number of actions
+  [ 1774.2- 1780.9] to stem uninsured depositor runs and to prevent significant disruptions to households and businesses.
+  [ 1782.1- 1788.0] First, the boards of the FDIC and the Federal Reserve recommended unanimously.
+  [ 1788.6- 1792.2] And Secretary Yellen approved, after consulting with the President,
+  [ 1792.7- 1801.5] two actions that would enable the FDIC to complete its resolutions of the two banks in a manner that fully protects all of their depositors.
+  [ 1802.3- 1808.7] These actions ensured that businesses could continue to make payroll and the families could access their funds.
+  [ 1808.7- 1813.4] Depositors were protected by the Deposit Insurance Fund.
+  [ 1814.2- 1817.6] Equity holders and bond holders were not protected.
+  [ 1819.1- 1823.0] Second, the Federal Reserve created the Bank Term Funding Program,
+  [ 1823.5- 1827.4] a new facility to provide term funding to all insured
+  [ 1827.4- 1832.3] depository institutions eligible for primary credit at the discount window,
+  [ 1832.9- 1836.5] based on their holdings of Treasury and Government agency securities.
+  [ 1836.5- 1843.8] activities. This program, along with the pre-existing discount window, has helped banks meet depositor
+  [ 1843.8- 1847.1] demands and bolstered liquidity in the banking system.
+  [ 1848.5- 1855.2] This two-pronged, targeted approach was necessary to reassure depositors at all banks and to
+  [ 1855.2- 1861.3] protect the U.S. banking system and economy. These actions have helped to stabilize deposits
+  [ 1861.3- 1865.8] throughout the country and provided depositors with confidence that their
+  [ 1865.8- 1872.4] funds were safe. In addition to these actions on March 16th, 11 banks
+  [ 1872.4- 1877.8] deposited 30 billion dollars into First Republic Bank. The actions of these
+  [ 1877.8- 1882.2] large and mid-sized banks represent a vote of confidence in the banking
+  [ 1882.2- 1887.9] system and demonstrate the importance of banks of all sizes working to keep
+  [ 1887.9- 1894.0] our economy strong. Moreover, on March 20, the deposits and certain assets of Signature
+  [ 1894.0- 1901.1] Bridge Bank were acquired from the FDIC, and on March 26, the deposits and certain assets
+  [ 1901.1- 1905.0] of Silicon Valley Bridge Bank were acquired from the FDIC.
+  [ 1906.5- 1911.8] We continue to closely monitor developments across the banking and financial system and
+  [ 1911.8- 1916.8] to coordinate with the federal and state regulators. As Secretary Yellen has said,
+  [ 1916.8- 1922.5] Instead, we have used important tools to act quickly to prevent contagion, and they are
+  [ 1922.5- 1926.8] tools we would use again to ensure that Americans' deposits are safe.
+  [ 1928.4- 1933.2] Looking forward, while we do not yet have all the details about the failures of the
+  [ 1933.2- 1939.4] two banks, we know that the recent developments are different from those of the global financial
+  [ 1939.4- 1940.0] crisis.
+  [ 1941.2- 1946.5] Back then, many financial institutions came under stress because they held low credit
+  [ 1946.5- 1947.4] quality assets.
+  [ 1948.4- 1951.8] This was not at all the catalyst for recent events.
+  [ 1952.5- 1956.8] Our financial system is significantly stronger than it was 15 years ago.
+  [ 1957.4- 1962.7] This is in large part due to the post-crisis reforms for stronger capital and liquidity.
+  [ 1964.0- 1970.8] As you know, the Federal Reserve announced a review of the failure of SBB and the FDIC
+  [ 1970.8- 1972.6] a review of Signature Bank.
+  [ 1972.6- 1972.8] bank.
+  [ 1973.2- 1979.2] I fully support these reviews and look forward to learning more in order to inform any regulatory
+  [ 1979.2- 1981.2] and supervisory responses.
+  [ 1982.0- 1988.5] We must ensure that our bank regulatory policies and supervision are appropriate for the risks
+  [ 1988.5- 1991.3] and challenges that banks face today.
+  [ 1992.2- 1996.4] Thank you to the committee for its leadership on these important issues and for inviting
+  [ 1996.4- 1997.5] me here to testify.
+  [ 1998.1- 1999.2] I look forward to your questions.
+  [ 2001.3- 2005.2] And almost every member of this committee will be here today on both sides of the aisle.
+  [ 2006.0- 2010.4] Make your answers as brief and as quick as you possibly can.
+  [ 2011.0- 2011.9] So thank you for that.
+  [ 2013.1- 2020.3] In 2019, by votes of four to one and five to one, now chair of the NEC, Lael Brainard,
+  [ 2020.4- 2025.7] the only dissenter in every one of those votes, the Fed rolled back stronger rules and was
+  [ 2025.7- 2028.0] responsible for supervising Silicon Bank.
+  [ 2028.0- 2033.2] Mr. Vice-Chair Barr, did the Fed drop the ball because it didn't see the risk that was building?
+  [ 2035.0- 2041.5] Thank you Chairman Brown for that question. Fundamentally, the bank failed because its
+  [ 2041.5- 2049.0] management failed to appropriately address clear interest rate risk and clear liquidity risk.
+  [ 2049.7- 2058.0] That interest rate risk and liquidity risk was cited, was highlighted by the supervisors of the
+  [ 2058.0- 2069.0] 2021, the Federal Reserve Bank brought forward these problems to the bank, and they failed
+  [ 2069.0- 2070.6] to address them in a timely way.
+  [ 2071.3- 2079.0] That exposure led the firm to be highly vulnerable to a shock, and that shock came on the evening
+  [ 2079.0- 2085.8] of Wednesday, March 8th, when it very belatedly attempted to adjust its liquidity position
+  [ 2085.8- 2091.5] and reported losses on its available-for-sales securities,
+  [ 2092.3- 2094.6] the market reaction to that was quite negative,
+  [ 2095.5- 2098.5] and that eventually on Thursday sparked a depositor run.
+  [ 2099.5- 2103.1] So some of their practices appear to have violated
+  [ 2103.1- 2105.0] the basic principles of Banking 101,
+  [ 2105.4- 2109.1] concentration risk of reliance on uninsured deposits,
+  [ 2109.3- 2111.3] inadequate liquidity, poor risk management.
+  [ 2111.6- 2112.1] The list goes on.
+  [ 2112.3- 2114.6] How poorly managed was this bank?
+  [ 2114.6- 2121.3] like. Supervisors had raided the bank at a very low rating. Normally, we would not be
+  [ 2121.3- 2127.3] describing these matters, confidential matters, but given that the firm failed and triggered
+  [ 2127.3- 2133.3] a systemic risk determination, I'm prepared to talk about that confidential information,
+  [ 2133.5- 2139.9] that the firm was raided a three in the camel scale, which is not well managed. And at
+  [ 2139.9- 2144.9] At the holding company level, it was rated deficient, which is also clearly not well
+  [ 2144.9- 2145.3] managed.
+  [ 2145.8- 2146.3] Thank you.
+  [ 2146.9- 2151.9] Chair Gruenberg, I heard from many small businesses over that weekend who had money and S.V.B.
+  [ 2151.9- 2156.5] and were worried about making payroll in Ohio, making payroll as a result of the failure.
+  [ 2157.0- 2161.7] I heard from Ohio small banks and credit unions worried about deposits, leaving their
+  [ 2161.7- 2162.1] institutions.
+  [ 2162.5- 2163.5] I know that I'm not unique.
+  [ 2163.7- 2167.8] Many of my colleagues from both sides of the aisle heard those same concerns in their
+  [ 2167.8- 2168.1] state.
+  [ 2168.1- 2172.7] Given the unprecedented scale of the bank run, what would have been the impact on small
+  [ 2172.7- 2177.7] banks and small businesses across the nation if you and other regulators had not taken
+  [ 2177.7- 2181.7] action to protect depositors at SVB and Signature Bank?
+  [ 2182.9- 2185.9] Senator, that was our central concern.
+  [ 2186.8- 2197.2] I think the evidence suggested from the sequential failures of first Silicon Valley and then
+  [ 2197.2- 2204.3] a significant risk of contagion to other institutions. And in fact, over that weekend, we were seeing
+  [ 2204.3- 2210.7] serious stress at other institutions. And I think that and the potential knock-on effects
+  [ 2211.4- 2218.0] of that contagion is really what led the Federal Reserve Board and the FDIC Board unanimously
+  [ 2218.0- 2220.6] to recommend to the Treasury Secretary.
+  [ 2221.0- 2225.3] So you're saying the actions taken were the least bad option for small businesses and
+  [ 2225.3- 2229.7] banks across the nation. If you hadn't acted that way, you'd think there would have been
+  [ 2229.7- 2230.3] a contagion.
+  [ 2230.8- 2234.2] I think there would have been a contagion, and I think it would be in a worse situation
+  [ 2235.3- 2241.9] today with consequences for the actors in our economic system that you have.
+  [ 2242.1- 2246.4] Regulators, Republicans, Democrats all across the board, there was agreement on those actions.
+  [ 2247.1- 2248.3] Undersecretary Lange, do you agree with that?
+  [ 2250.9- 2256.9] Senator Brown, I do agree with that. I think the actions that were taken have been
+  [ 2256.9- 2262.9] working to stabilize deposits, had they not been taken the runs by uninsured depositors
+  [ 2263.5- 2269.3] from many small and regional sized banks and mid-sized banks would have intensified and
+  [ 2269.3- 2275.4] caused serious problems for small banks, liquidity, and their ability to support small businesses.
+  [ 2276.1- 2279.8] Thank you, and if you could answer this really briefly, because I don't want to go over my five minutes.
+  [ 2279.8- 2285.8] Mr. Chair, Gruenberg, the FDIC announced the sale of SBB and to First Citizens Bank and
+  [ 2285.8- 2290.4] Trust from Senator Tillis' North Carolina, estimated it would cost the Deposit Insurance
+  [ 2290.4- 2292.3] Fund approximately $20 billion.
+  [ 2292.8- 2294.0] How's that cost covered?
+  [ 2295.3- 2299.5] Oh, that is required by law, and I indicate it in my opening statement.
+  [ 2300.1- 2308.0] The FDIC has to impose an assessment on the banking industry to cover the cost of a
+  [ 2308.0- 2313.7] coverage for any uninsured deposits, and I would note that the law provides the FDIC authority
+  [ 2313.7- 2319.3] in implementing that assessment to consider the types of entities that benefit from any
+  [ 2319.3- 2325.8] action or assistance provided. And as I also indicated in my statement, we expect to issue
+  [ 2325.8- 2332.6] a notice of proposed rulemaking for public comment in May to implement the assessment.
+  [ 2332.6- 2338.3] Thank you, and I would point out in your testimony and in your answer, there are no tax dollars,
+  [ 2338.5- 2342.0] nothing funded through the congressional appropriations process, Senator Scott.
+  [ 2342.5- 2343.1] Thank you, Mr. Chairman.
+  [ 2344.7- 2347.4] What is the future of regional banking?
+  [ 2351.9- 2359.4] I think we have a strong set of regional banks in the United States.
+  [ 2360.4- 2364.3] I think it was, as a general matter,
+  [ 2364.3- 2369.3] their liquidity has remained stable through this episode and I think it was
+  [ 2369.3- 2374.6] a good indication frankly that in the two failed institutions in both of those
+  [ 2374.6- 2380.1] cases the strongest bids we received to acquire those failed institutions were
+  [ 2380.1- 2386.6] from two other regional banks that had the capability and strategic business
+  [ 2386.6- 2392.2] interest to acquire them. So there are a lot of cautionary lessons to be learned
+  [ 2392.2- 2396.9] from the Senator, I completely agree with that, and we're going to need to carefully
+  [ 2396.9- 2403.3] review this episode, but as a general proposition, I think the regional banks in the United States
+  [ 2403.3- 2405.9] remain a source of strength for the system.
+  [ 2406.6- 2411.5] I say I walked in on the Chairman's comments about the actions that were taken the weekend
+  [ 2411.5- 2416.8] of the March 9th and how important it was and the importance of making sure we get credit
+  [ 2416.8- 2421.0] for doing something that actually I thought could have been avoided, frankly.
+  [ 2421.0- 2426.0] I thought it could have been avoided if we had someone in the private sector make the
+  [ 2426.0- 2428.8] decision to buy the bank, buy the assets.
+  [ 2430.0- 2437.3] Had that been done on Friday, March the 10th, I think we could have literally eliminated
+  [ 2437.3- 2439.9] the fiasco that we saw over the weekend.
+  [ 2440.6- 2447.3] Were there folks interested in buying Silicon Valley Bank on Friday?
+  [ 2448.0- 2452.5] Senator, just to be clear, before the bank failed, on an open institution basis?
+  [ 2452.8- 2453.0] After.
+  [ 2453.7- 2456.3] Oh, after the failure, on a closed basis.
+  [ 2456.5- 2456.7] Yes.
+  [ 2457.2- 2458.9] We had expressions of interest.
+  [ 2459.7- 2462.7] I mean, remember, this was a very rushed process, if I may say.
+  [ 2463.1- 2465.1] The bank failed on Friday morning.
+  [ 2466.8- 2469.2] The other institution failed over the weekend.
+  [ 2469.3- 2474.1] We had to set up two bridge institutions to manage those failed banks.
+  [ 2474.1- 2477.4] To your point though, we had expressions of interest.
+  [ 2477.9- 2482.4] We quickly set up a bidding process that we ran on Sunday.
+  [ 2482.4- 2483.8] We received two bids.
+  [ 2484.8- 2487.1] One wasn't valid because it had not been approved
+  [ 2487.1- 2488.5] by the board of the bank.
+  [ 2489.1- 2491.8] And the other, after we evaluated it,
+  [ 2492.2- 2496.1] indicated that it was more expensive than a liquidation
+  [ 2496.1- 2498.8] of the institution would have been to the FDIC.
+  [ 2499.0- 2502.2] So, in effect, we did not have an acceptable bid
+  [ 2502.2- 2509.2] And it was really a determination that we made to try to set up two bridge institutions
+  [ 2510.1- 2515.6] to manage for a short period of time these two failed banks and then to organize a bidding
+  [ 2515.6- 2522.1] process, an open bidding process for both institutions which we ultimately were able
+  [ 2522.1- 2531.5] to implement successfully and sell Signature Bank previous weekend, two weekends ago and
+  [ 2531.5- 2534.4] then to sell SVP this past weekend.
+  [ 2536.5- 2544.0] Are you suggesting that the fact that the board had not approved the decision, the offer
+  [ 2544.0- 2548.9] that was on the table, was the primary reason why you turned down that offer?
+  [ 2548.9- 2555.2] It was one of the bids, as a matter, we required for a bank to make a valid offer for the board
+  [ 2555.2- 2555.7] of the bank.
+  [ 2555.9- 2556.5] To approve the offer.
+  [ 2556.5- 2556.7] Yes.
+  [ 2556.9- 2559.5] That was the primary reason why you did not go for that bid.
+  [ 2559.8- 2567.7] The other bid did not have that issue, but the other bid was more costly than liquidation
+  [ 2567.7- 2568.2] would have been.
+  [ 2569.3- 2574.2] So you're suggesting that a private sector engagement would have increased the cost,
+  [ 2574.6- 2575.7] not decreased the cost?
+  [ 2575.7- 2581.8] Well, at that point I think in part because it takes a bit of time for, this is a substantial
+  [ 2581.8- 2587.2] institution, it takes some time for a bank to do appropriate due diligence to evaluate
+  [ 2587.2- 2594.7] the assets and liabilities and to make an informed bid for the institution and I think
+  [ 2594.7- 2599.4] as a practical matter that was difficult to do given the compressed time frame over
+  [ 2599.4- 2600.4] that initial weekend.
+  [ 2600.4- 2606.9] And I think that's why we set up the bridge institutions to try to put in place quickly
+  [ 2606.9- 2612.8] an orderly bidding process where any interested party could submit a bid, have an opportunity
+  [ 2612.8- 2619.0] to do due diligence in order to evaluate the institution, and to make an informed bid.
+  [ 2619.4- 2623.0] I think we were ultimately able to do that for both of these failed institutions.
+  [ 2623.0- 2626.1] I'll just say with my remaining time that I look forward to the second round of questions,
+  [ 2626.1- 2631.7] But I will say without question that if we would have had a better private sector engagement
+  [ 2631.7- 2638.5] with quicker action from the feds, I think we could have avoided the concept that rushed
+  [ 2638.5- 2642.3] us to a decision which was a concern of contagion in part.
+  [ 2642.7- 2646.9] That could have been avoided if we had had a decision made on Friday, if there were
+  [ 2646.9- 2648.7] a private sector folks willing to make a decision.
+  [ 2648.8- 2651.5] But we'll have an opportunity hopefully on the second round.
+  [ 2652.9- 2658.4] Thank you. Senator Warner from Virginia. Thank you Mr. Chairman and thank you for having
+  [ 2658.4- 2665.4] this hearing. It's good to see all of you. A couple weeks ago when we were in a finance
+  [ 2665.4- 2670.2] committee hearing, I asked Secretary Yellen that I thought it was very important that
+  [ 2670.2- 2676.7] we try to get all the facts out about what happened here. I very much appreciate Vice
+  [ 2676.7- 2683.9] Chairman Barr, you're taking on this unenviable task of sorting this out, because I've got
+  [ 2683.9- 2691.7] real questions. Was this a regulatory and bank management failure? Or was it, as some
+  [ 2691.7- 2697.3] of my side of the aisle have indicated, was it a statutory failure? If it was a statutory
+  [ 2697.3- 2704.7] failure and an additional test or activity was needed, I'm all for putting it in place.
+  [ 2706.1- 2711.7] But my operating premise at this point is, if this had been not a $200 billion bank but
+  [ 2711.7- 2721.1] a $5 billion bank, that management's mistakes, not having a risk office or other items, and
+  [ 2721.1- 2724.9] failure of basic potential regulation should have caught this.
+  [ 2725.0- 2729.4] We had two chief regulators, a state regulator, that at some point, Mr. Chairman, I hope
+  [ 2729.4- 2730.4] we would get in front too.
+  [ 2730.5- 2731.1] Where were they?
+  [ 2731.7- 2733.3] And, obviously, the San Francisco Fed.
+  [ 2733.8- 2739.0] So I'm going to be very interested in making sure we get to the bottom of this.
+  [ 2739.4- 2743.6] I think some of the things you've already pointed out, Vice Chair Barr, is the bank's business
+  [ 2744.7- 2747.9] concentrating in one industry, an industry that I used to be part of.
+  [ 2749.1- 2752.4] But the fact that there was such high concentration of counterparty risk,
+  [ 2753.2- 2758.2] my understanding 10 depositors alone had about $13 billion of deposits.
+  [ 2758.2- 2766.8] Again, it seems to me interest rate mismanagement is banking 101, and again, even at a $5 billion
+  [ 2766.8- 2768.2] bank, they should have been called out.
+  [ 2768.9- 2774.1] I also think the speed, I've often cited the fact that the largest bank failure we've
+  [ 2774.1- 2776.3] seen was WAMU back in the crisis.
+  [ 2777.0- 2779.7] $16 billion left that bank over a 10-day period.
+  [ 2779.7- 2789.2] And in this case, $42 billion, the equivalent of 25 cents on every deposit, went out in
+  [ 2789.2- 2789.8] six hours.
+  [ 2790.0- 2795.5] I'm not sure at that point what regulatory structure could have prevented that.
+  [ 2796.5- 2803.3] And at least from reports, it seems to me that – and I say this as somebody who used
+  [ 2803.3- 2809.4] to be in the VC industry – some of the very VCs who banked for a long time at SVP may
+  [ 2809.4- 2816.9] We have started this run and demanded all of their ancillary companies all go out at once.
+  [ 2818.0- 2823.1] So Vice Chairman Barr, can you take us through with a little more detail, starting Wednesday
+  [ 2823.1- 2828.4] night through Friday afternoon, how this happened, how we got here, and what you've seen so far.
+  [ 2830.0- 2831.3] Thank you very much, Senator.
+  [ 2831.9- 2837.0] I'll start where you did, which is this is a textbook case of bank mismanagement.
+  [ 2837.0- 2841.3] The risk the bank faced, interest rate risk and liquidity risk,
+  [ 2841.4- 2843.6] those are bread and butter banking issues.
+  [ 2844.5- 2847.4] The firm was quite aware of those issues.
+  [ 2847.5- 2848.8] They've been told by regulators,
+  [ 2849.5- 2854.2] investors were talking about problems with interest rate and liquidity risk publicly.
+  [ 2854.8- 2856.6] And they didn't take the action necessary.
+  [ 2856.7- 2860.3] They were quite vulnerable to risk, to shocks, and
+  [ 2860.3- 2862.5] they didn't take the actions necessary to meet that.
+  [ 2862.5- 2870.5] What happened on Wednesday night is they belatedly attempted to improve their liquidity position,
+  [ 2871.3- 2876.3] and they did it in a way that spooked investors, that spooked depositors, that spooked the market.
+  [ 2878.1- 2884.1] Nonetheless, on Thursday morning, things appeared calm, according to the bank's report to supervisors.
+  [ 2884.9- 2888.7] But later Thursday afternoon, deposit outflows started,
+  [ 2888.7- 2897.3] And by Thursday evening, we learned that more than $42 billion, as you indicated, had rushed
+  [ 2897.3- 2898.1] out of the bank.
+  [ 2899.1- 2901.7] That's an extraordinary pace and scale.
+  [ 2902.6- 2909.2] Federal Reserve Bank staff worked with the bank through the afternoon, evening and overnight
+  [ 2909.8- 2915.6] to try and find enough collateral that the Federal Reserve could continue discount window
+  [ 2915.6- 2922.9] lending against. On Friday morning it appeared that it might be possible to
+  [ 2922.9- 2927.8] meet the outflow that was expected the day before, but that morning the bank let
+  [ 2927.8- 2933.2] us know that they expected the outflow to be vastly larger based on client
+  [ 2933.2- 2938.7] requests and what was in the queue. A total of a hundred billion dollars was
+  [ 2938.7- 2942.5] scheduled to go out the door that day. The bank did not have enough collateral
+  [ 2942.5- 2948.5] to meet that, and therefore they were not able to actually meet their obligations to
+  [ 2948.5- 2951.9] pay their depositors over the course of that day, and they were shut down.
+  [ 2956.1- 2957.7] Senator Crapo is recognized from Idaho.
+  [ 2958.4- 2959.5] Thank you very much, Mr. Chairman.
+  [ 2960.6- 2965.8] In your testimony, Mr. Barr, you indicated that you were going to be in one of the aspects
+  [ 2965.8- 2968.9] of what you're working on, you're going to be looking at whether more stringent standards
+  [ 2968.9- 2969.6] are needed.
+  [ 2970.2- 2975.1] And I want to follow up on Senator Warner's questions relating to this argument that has
+  [ 2975.1- 2978.3] has been put out there, I think, as a part of the blame shifting game.
+  [ 2978.3- 2982.8] And there's a lot of that going on right now, that it was a statutory failure.
+  [ 2985.1- 2989.3] That brings us to the 2018 reforms, 21 Senate Bill 2155.
+  [ 2990.2- 2995.6] And I just want to read to you a couple of sentences out of Senate Bill 2155.
+  [ 2996.1- 3001.8] With regard to the question of whether that legislation prohibited our federal regulators,
+  [ 3001.8- 3008.7] particularly the Fed, from doing anything they needed to do with regard to applying the appropriate strict standards.
+  [ 3009.4- 3017.9] And to start out with, I will read what Senate Bill 2155 did was to stop a one size fits all system.
+  [ 3018.3- 3022.1] And mandate, by changing the word may to shall,
+  [ 3022.7- 3027.1] mandate that the Federal Reserve tailor its regulations to the risk and so forth.
+  [ 3027.6- 3028.5] I want to read the language.
+  [ 3028.5- 3033.9] It mandates that the Federal Reserve differentiate, as it tailors,
+  [ 3034.3- 3037.8] differentiate among companies on an individual basis or by category,
+  [ 3038.4- 3043.9] taking into consideration their capital structure, riskiness, complexity, financial activities,
+  [ 3044.1- 3048.3] including financial activities of their subsidiaries, size, and
+  [ 3048.3- 3052.7] any other risk-related factors that the Board of Governors deems appropriate.
+  [ 3052.7- 3057.8] And then at the conclusion of the statute, that section of the statute,
+  [ 3058.3- 3062.0] it makes it crystal clear, and this is the statutory language.
+  [ 3063.0- 3072.1] Nothing in subsection A shall be construed to limit the authority of the Board of Governors of the Federal Reserve System in prescribing prudential standards under this section.
+  [ 3072.7- 3078.6] Or any other law to tailor or differentiate among companies on an individual basis or
+  [ 3078.6- 3083.8] by category, taking into consideration their capital structure, riskiness, complexity,
+  [ 3084.1- 3089.3] financial activities, including financial activities of their subsidiaries, size, and
+  [ 3089.3- 3093.3] any other risk-related factors that the Board of Governors deems appropriate.
+  [ 3093.8- 3097.4] And I could go on with multiple times that that language was repeated.
+  [ 3098.0- 3105.2] My question to you is, was there any statutory restriction faced by the Federal Board of
+  [ 3105.2- 3110.8] reserves as it issued its regulations on tailoring that would have prohibited them from applying
+  [ 3110.8- 3115.9] the strictest standards they could to address the prudential needs of our banking system.
+  [ 3117.4- 3118.9] Thank you, Senator Crapo.
+  [ 3119.1- 3119.9] I agree with you.
+  [ 3120.0- 3127.5] There was substantial discretion under that act for the Federal Reserve to put in place
+  [ 3127.5- 3131.2] tailoring rules that were different from the tailoring rules that it put in place
+  [ 3131.2- 3133.4] in 2019.
+  [ 3133.4- 3140.6] I think there is, still to this day, a substantial discretion in changing those by notice and
+  [ 3140.6- 3141.5] comment rulemaking.
+  [ 3142.1- 3146.4] That's one of the areas that we'll be looking at in our review, whether there should be
+  [ 3146.4- 3147.8] appropriate changes.
+  [ 3148.6- 3154.0] There are some areas for, particularly for smaller firms, firms between 50 and 100 billion,
+  [ 3154.5- 3156.7] where the act is more prescriptive.
+  [ 3157.4- 3162.5] But for the firms of the category that we're addressing today, there's substantial discretion
+  [ 3162.5- 3167.7] for the Federal Reserve to change those rules in a way that is supportive of safety and
+  [ 3167.7- 3169.1] soundness and financial stability.
+  [ 3169.5- 3170.9] Thank you, and I appreciate your answer.
+  [ 3171.6- 3177.8] You said recently that the bank failed, referring to SVEB, as the public began to focus on
+  [ 3177.8- 3181.8] changes in values of securities in the bank's held-to-maturity account.
+  [ 3182.4- 3183.3] That's correct, right?
+  [ 3184.4- 3196.9] My question to you there is, did the standards on that risk that are used for supervision, were those changed at all in Senate Bill 2155 in 2018?
+  [ 3197.9- 3202.4] The standards for capital rules are determined by the bank agencies.
+  [ 3202.4- 3210.8] agencies. The bank agencies made a decision for smaller categories of these large banks
+  [ 3211.3- 3219.4] to not require the pass-through of AOCI into the capital structure. But that was a decision
+  [ 3219.4- 3226.1] that is available to be altered by the discretion of the bank agencies.
+  [ 3226.1- 3228.1] And was not mandated by 2155?
+  [ 3229.6- 3231.4] No, it was not mandated by 2155.
+  [ 3232.5- 3237.2] Last question is, under the current standards that are applied with regard to capital,
+  [ 3238.2- 3241.6] was SVB adequately capitalized?
+  [ 3243.4- 3250.7] Prior to its failure, it was categorized under current capital rules as well capitalized.
+  [ 3251.1- 3252.1] All right, thank you very much.
+  [ 3252.1- 3256.1] I think Senator Crapo, Senator Cortez Masto from Nevada is recognized.
+  [ 3256.5- 3257.1] Thank you Mr. Chair.
+  [ 3257.3- 3259.0] Thank you all three of you for being here.
+  [ 3259.7- 3261.5] Vice Chair Inbar, let me start with you.
+  [ 3261.8- 3267.2] You've talked about how the Federal Reserve is undergoing an investigation to determine
+  [ 3267.2- 3271.0] whether the Federal Reserve actually failed in this instance.
+  [ 3271.9- 3275.8] Is the Federal Reserve the appropriate body to conduct this investigation or should we
+  [ 3275.8- 3276.8] have an independent investigation?
+  [ 3277.7- 3278.6] Thank you Senator.
+  [ 3279.1- 3280.5] It's a terrific question.
+  [ 3280.5- 3282.9] and we describe what we're doing as a review.
+  [ 3283.5- 3285.1] We're reviewing our own practices.
+  [ 3285.7- 3287.8] I think it's an important part of risk management
+  [ 3288.2- 3289.5] to do self-assessment.
+  [ 3289.8- 3292.1] I think it would be irresponsible and imprudent of us
+  [ 3292.1- 3293.9] not to do self-assessment.
+  [ 3294.4- 3295.9] We're going to take that very seriously.
+  [ 3296.1- 3296.7] We're going to be thorough.
+  [ 3296.8- 3297.7] We're going to be transparent.
+  [ 3298.1- 3299.1] And we're going to be far-reaching
+  [ 3299.1- 3300.3] in that self-assessment.
+  [ 3301.0- 3303.5] I also think it's appropriate for outsiders
+  [ 3304.0- 3305.9] to have independent reviews.
+  [ 3306.1- 3308.8] And we expect and welcome independent reviews
+  [ 3308.8- 3309.4] of our actions.
+  [ 3309.4- 3316.5] And if the if you uncover in your investigation that the Federal Reserve failed here in some of its supervisory roles
+  [ 3316.5- 3319.9] Will you make that public? Yes, we intend to make our report
+  [ 3320.5- 3325.1] fully public on May 1st and that report will include
+  [ 3325.7- 3332.6] Normally, it's not our practice to include but that report will include confidential supervisory information such as the exam reports
+  [ 3332.6- 3338.4] And in the scope of your review you identify the scope of that review in your written testimony
+  [ 3338.4- 3344.2] Is there anything in addition that's not in your written testimony that you will be reviewing here in that scope?
+  [ 3345.0- 3348.3] Thank You senator. I've asked the staff to be
+  [ 3349.0- 3353.4] Far-reaching so if they determine that an issue should be in scope
+  [ 3353.4- 3358.7] They have full discretion to put that issue in scope and to address it in the review
+  [ 3358.7- 3363.6] So there there are no limitations on their ability to review how the Federal Reserve
+  [ 3364.2- 3367.4] Conducted its supervision and the regulatory oversight of the firm
+  [ 3367.4- 3371.7] Thank you. And then one final thing, because there's been a lot of discussion about the
+  [ 3371.7- 3379.4] previous rollback of some of the regulation in votes in this body just recently, if you
+  [ 3379.4- 3385.8] find that that change in the law impacted the Federal Reserve's ability to conduct
+  [ 3385.8- 3392.3] the appropriate tests based on the tiering of the bank's assets, would you be forthcoming
+  [ 3392.3- 3394.2] with that and say so?
+  [ 3394.2- 3400.4] Yes, we intend to describe where we think supervisory and regulatory failings occurred.
+  [ 3400.8- 3406.4] If changing those to make them what we think is the right standard would require an act
+  [ 3406.4- 3408.5] of Congress, we will say so in that review.
+  [ 3408.8- 3411.6] And then Chairman Gruenberg, same to you.
+  [ 3412.0- 3414.6] You're conducting a scope of the FDIC.
+  [ 3414.9- 3418.5] Are you comfortable that you can conduct that and be transparent and accountable, or should
+  [ 3418.5- 3420.3] there be an independent body looking at this?
+  [ 3420.6- 3421.9] I think there's room for both.
+  [ 3421.9- 3427.0] as Michael indicated, I think it's important for each of our agencies to look internally
+  [ 3427.0- 3432.0] at our supervision of these institutions and draw lessons from it.
+  [ 3432.0- 3435.9] In our case, we've asked our chief risk officer who's not directly involved
+  [ 3435.9- 3441.6] in the supervision process and whose role is to evaluate risk at the FDIC
+  [ 3442.3- 3447.0] to undertake this internal review of our supervision of Signature Bank.
+  [ 3447.0- 3453.5] Thank you. And then there's been a lot of talk in the media about the executive salaries,
+  [ 3454.2- 3461.9] about the executive bonuses, about the sale of stock. Let me ask the three of you. My first
+  [ 3461.9- 3468.1] question is, what authority do you have to claw back any of those bonuses or the executive
+  [ 3468.1- 3472.7] pay or even deal with the sale of the stock? And maybe, Mr. Gruenberg, let's start with you.
+  [ 3472.7- 3480.8] Thank you, Senator. You know, as I indicated in my opening statement, the FDIC, for every
+  [ 3480.8- 3487.8] failed institution, is required to undertake an investigation of the conduct of the members
+  [ 3487.8- 3493.7] of the board, the management of the institution, as well as professional service providers
+  [ 3493.7- 3500.9] and other institution-affiliated parties. We've already begun that investigation, and
+  [ 3500.9- 3506.9] We have significant authority under the law, depending on the findings of the investigation,
+  [ 3507.7- 3514.1] to impose civil money penalties, restitution, and as well bar individuals from the business
+  [ 3514.1- 3514.6] of banking.
+  [ 3515.7- 3522.8] So the authorities are substantial, and we're going to pursue this as expeditiously as
+  [ 3522.8- 3523.3] we can.
+  [ 3524.1- 3530.2] I know there's interest – we do not have under the Federal Deposit Insurance Act explicit
+  [ 3530.2- 3535.3] authority for clawback of compensation. We can get to some of that with our other
+  [ 3535.3- 3540.1] authorities. We have that specific authority under Title II of the Dodd-Frank
+  [ 3540.1- 3543.9] Act. If you are looking for an additional authority, specific authority
+  [ 3543.9- 3548.8] under the FDI Act for clawbacks probably would have some value here. Thank you.
+  [ 3549.0- 3555.3] Mr. Barr. Thank you. The board does have authority to pursue actions against
+  [ 3555.3- 3561.5] individuals who engage in violations of the law, who engage in unsafe or unsound
+  [ 3561.5- 3567.3] practices, who have engaged in breaches of fiduciary duty. We retain this
+  [ 3567.3- 3573.6] authority even after a bank fails and we stand ready to use this authority to
+  [ 3573.6- 3579.0] the fullest extent based on the facts and circumstances and as with chair
+  [ 3579.0- 3584.2] Gruenberg, potential consequences include a prohibition from banking, civil money
+  [ 3584.2- 3589.2] penalties or the payment of restitution, we intend to use these authorities to the fullest
+  [ 3589.2- 3590.2] extent we are able.
+  [ 3590.8- 3591.2] Thank you.
+  [ 3592.3- 3595.4] Ms. Lang, I know with the Chairman's indulgence.
+  [ 3595.6- 3596.3] Briefly, Ms. Lang.
+  [ 3596.3- 3599.4] Yes, I defer to the FDIC and Federal Reserve on this.
+  [ 3599.8- 3600.1] Thank you.
+  [ 3600.2- 3600.7] Thank you, Mr. Chairman.
+  [ 3600.8- 3601.3] That was brief.
+  [ 3601.6- 3602.9] Thank you, Madam Undersecretary.
+  [ 3603.0- 3604.8] Senator Rounds of South Dakota is recognized.
+  [ 3605.7- 3606.5] Thank you, Mr. Chairman.
+  [ 3607.5- 3610.4] First of all, thank you to all of you for appearing before our committee today.
+  [ 3610.4- 3616.2] Vice Chair Barr, in your testimony, you said that in November,
+  [ 3616.9- 3623.7] the Fed supervisors delivered a supervisory finding on interest rate risk management to Silicon Valley Bank.
+  [ 3624.3- 3631.6] As you know, the communication of supervisory findings must be focused on significant matters that require attention.
+  [ 3632.8- 3636.7] Matters requiring immediate attention, or MRIAs,
+  [ 3636.7- 3641.7] are matters of significant importance that the Fed believes need to be resolved right away.
+  [ 3642.4- 3648.8] Including matters that have the potential to pose significant risk to the safety and soundness of the banking organization.
+  [ 3649.9- 3655.0] My question, Vice Chair Barr, was managing interest rate risk listed
+  [ 3655.0- 3662.9] in the MRIA section of the supervisory finding issued to SVB, and if it was not, why not?
+  [ 3664.4- 3670.7] Senator, we're still reconstructing the supervisory record, we just started the review, but my
+  [ 3670.7- 3677.2] understanding is that they were issued a matter requiring immediate attention based on the
+  [ 3677.2- 3680.2] inaccuracy of their interest rate risk modeling.
+  [ 3681.4- 3686.1] Essentially, the risk model was not at all aligned with reality.
+  [ 3687.7- 3692.3] A pretty interesting statement if it was not aligned with reality.
+  [ 3693.3- 3700.8] I recognize that you're going to have a complete report, and I'm not going to try to push you too far into this, but I'm really curious.
+  [ 3701.7- 3709.2] What's the timeframe that's expected for a response for an MRIA, one that requires immediate attention?
+  [ 3710.4- 3713.2] Senator, there's not a fixed amount of time.
+  [ 3713.8- 3717.9] It depends on the issue, the scope of the issue, the complexity of resolving the issue.
+  [ 3717.9- 3724.2] So, I don't have a way of giving you a firm baseline on the action, but they're expected
+  [ 3724.2- 3729.6] to be a top priority for management to address, and particularly in the interest rate environment
+  [ 3729.6- 3735.4] that we're in, and knowing that the firm had been cited previously for other problems
+  [ 3735.4- 3740.7] with liquidity risk management and interest rate risk management, supervisors would expect
+  [ 3740.7- 3744.0] that that would take a high priority attention by top management.
+  [ 3744.0- 3755.6] The supervisors met with the CFO of the firm in the fall in October of 2021 to convey the seriousness of the findings directly.
+  [ 3758.0- 3766.6] During this time period, perhaps for as much as six months during that previous year, Bank was without a risk management officer, is that correct?
+  [ 3767.4- 3774.9] That's my understanding. I think it's terrible risk management, obviously, not to have a CRO at the firm.
+  [ 3774.9- 3779.3] You need an effective CRO as part of risk management of the firm.
+  [ 3779.5- 3784.7] And as I indicated previously, the supervisors had told the firm
+  [ 3785.3- 3791.3] in the summer that they had deficiencies in governance and controls at the management level and the board level.
+  [ 3791.3- 3794.4] And that was related to their failure to appropriately manage risk.
+  [ 3794.8- 3798.5] My understanding is that there was a period of time there in which they were without a CFO as well.
+  [ 3798.5- 3799.1] Is that correct?
+  [ 3800.0- 3803.6] I don't have the details of that, but I'm happy to get back to you.
+  [ 3803.6- 3807.9] Okay, and I recognize that there is a difference
+  [ 3807.9- 3811.0] between a matter requiring immediate attention
+  [ 3811.5- 3814.0] and a matter requiring attention.
+  [ 3814.9- 3816.6] Can you kind of share with us the difference?
+  [ 3816.8- 3820.5] I mean, there clearly is a defined difference
+  [ 3820.5- 3822.9] between a matter of such importance
+  [ 3822.9- 3824.5] that it requires immediate attention
+  [ 3825.0- 3827.5] versus one where it requires attention.
+  [ 3827.7- 3829.6] Can you talk a little bit about what the expectations are
+  [ 3829.6- 3830.2] between the two?
+  [ 3830.2- 3836.4] They both really signal that bank management should pay attention to what's in front of them.
+  [ 3836.5- 3842.5] They're not issued lightly. A matter of immediate attention is, as its name suggested,
+  [ 3843.6- 3848.2] telling managers that they should place a priority on fixing this issue over other issues.
+  [ 3849.1- 3853.8] But the exercise of the line between the two is a matter of supervisory judgment.
+  [ 3854.6- 3858.7] Just to follow up a little bit, recognizing once again that we'll get a full report
+  [ 3858.7- 3865.5] in the next couple of weeks, but it seems to me that when it turns into an MRIA, there
+  [ 3865.5- 3872.1] is an expectation that the board or the executive officers would respond fairly quickly.
+  [ 3873.2- 3877.5] To your knowledge at this point, was that expectation met?
+  [ 3878.5- 3883.4] Well, I think the fundamental fact is, you know, the firm failed because of its interest
+  [ 3883.4- 3888.2] rate risk and its liquidity risk, and that is, I think, evidence of the fact that
+  [ 3888.2- 3891.0] they didn't respond strongly enough and promptly enough.
+  [ 3891.3- 3895.9] In other words, with the information that you had and that the regulators had, they
+  [ 3895.9- 3901.1] were able to determine that there was a problem at the bank and they directed that there
+  [ 3901.1- 3907.3] be a response immediately, an immediate response, based upon the data that they were able
+  [ 3907.3- 3909.0] to gather at that time.
+  [ 3909.1- 3911.4] That's a reasonable assumption, is it not?
+  [ 3911.8- 3916.6] I don't know what the time frame set out in each of the individual orders were, so
+  [ 3916.6- 3921.3] I'm not able to answer your question with precision, and I want to be very careful to be able to do that.
+  [ 3921.5- 3921.7] That's fair.
+  [ 3922.0- 3923.6] And not go beyond the record, but...
+  [ 3923.6- 3928.3] Let me just finish this, though, but we will receive that information when the full report comes out.
+  [ 3928.6- 3933.3] Yes. On May 1st, we'll release the full report, and it will include the reports of examination,
+  [ 3933.8- 3936.3] and so people will be able to see what's in the record.
+  [ 3936.5- 3937.7] Very good. Thank you.
+  [ 3938.0- 3940.4] Senator Menendez of New Jersey is recognized.
+  [ 3940.9- 3941.4] Thank you, Mr. Chairman.
+  [ 3941.4- 3947.2] In 2018, Congress passed a bill which was signed to law by President Trump that relaxed
+  [ 3947.2- 3951.1] regulation for institutions like Silicon Valley Bank.
+  [ 3951.7- 3956.2] That law, which I opposed, exempted those banks from enhanced prudential standards.
+  [ 3957.1- 3962.6] Stress tests raised the threshold at which a bank would be considered systemically important.
+  [ 3963.4- 3969.2] But even as that law kept Silicon Valley Bank off the list of systemically important
+  [ 3969.2- 3976.9] institutions, the Fed and the FDIC rightly cited systemic risk to justify their actions
+  [ 3976.9- 3978.6] to prevent runs on other banks.
+  [ 3979.5- 3984.6] So Mr. Bohr and Mr. Gruenberg, each of you voted to invoke what is known as the quote
+  [ 3984.6- 3989.7] systemic risk exception, so with a simple yes or no, can you tell me that the situation
+  [ 3989.7- 3992.8] at Silicon Valley Bank posed systemic risk?
+  [ 3994.4- 3995.7] Thank you, Senator.
+  [ 3995.7- 3998.2] Senator, I think it's an absolutely crucial question.
+  [ 3999.8- 4006.8] The invocation, the systemic risk exception required judgment as well as incoming data,
+  [ 4007.0- 4012.4] and our best assessment, the assessment of a unanimous Federal Reserve Board and a unanimous
+  [ 4012.4- 4018.2] board of the FDIC and the Treasury Secretary, was that we were seeing signs of contagion
+  [ 4018.2- 4026.3] in the banking system that threatened to put at risk depositors and banks across the country
+  [ 4026.3- 4031.0] and to make sure that banks could continue to lend in their communities,
+  [ 4031.4- 4035.7] to make sure that depositors were safe, to make sure that businesses could pay payroll.
+  [ 4036.4- 4042.4] We thought it was important to invoke that systemic risk determination and prevent them.
+  [ 4042.4- 4045.9] Because you felt that Silicon Valley Bank was a systemic risk at that point in time?
+  [ 4045.9- 4056.3] The judgment was really broadly about the risk that the failures of these institutions and other stresses in the system were posing as a whole, as opposed to a particular decision only about that.
+  [ 4056.3- 4059.4] It seems to me that that sounds like a distinction without a difference.
+  [ 4060.7- 4069.6] If any single bank's failure can cause contagion, that threatens the system, and it seems that the bank should be considered systemically important.
+  [ 4070.6- 4077.8] And so we need, you all need to have an obligation to be clear with us and with the American
+  [ 4077.8- 4084.3] people when you took extraordinary steps to protect uninsured depositors that could very
+  [ 4084.3- 4087.4] well lead to increased fees charged to banks and ultimately to consumers.
+  [ 4087.9- 4092.2] So I think we need to be clear about what is a systemic risk.
+  [ 4093.0- 4098.2] And so I'm looking forward a more crystallized version of that.
+  [ 4098.2- 4100.4] I was here in 2008, I don't want to live through it again.
+  [ 4101.8- 4105.9] Do you agree with President Biden's statement two weeks ago that Congress should strengthen
+  [ 4105.9- 4110.6] rules for banks to make it less likely that we will see another failure similar to that
+  [ 4110.6- 4111.7] of Silicon Valley Bank?
+  [ 4114.0- 4114.9] Thank you, Senator.
+  [ 4115.0- 4118.7] I think it's important for us to strengthen capital and liquidity rules.
+  [ 4119.1- 4123.5] We're working on strengthening them as part of our Basel III reforms and our holistic
+  [ 4123.5- 4128.5] review of capital and I think we need to move forward with that and as both Chair
+  [ 4128.5- 4134.1] Grunberg and I suggested with a long-term debt requirement that would provide an additional
+  [ 4134.1- 4138.0] cushion in addition to capital for large institutions.
+  [ 4138.5- 4142.6] That work will need to go through notice and common rulemaking, there will be transition
+  [ 4142.6- 4146.7] periods for it, but I think that is really important work for us to do and I'm committed
+  [ 4146.7- 4147.4] to doing it.
+  [ 4148.2- 4153.2] Well, let me ask you, Mr. Barr, this morning I along with Senator Rounds and other members
+  [ 4153.2- 4158.8] of this committee sent a letter to Chairman Powell asking him to explain whether the Fed's
+  [ 4158.8- 4165.0] had applied enhanced supervision or prudential standards to Silicon Valley Bank or any similar
+  [ 4165.0- 4170.6] size bank using the Fed's existing authority. We've also learned from public reporting that
+  [ 4170.6- 4178.4] Fed supervisors began flagging problems as a SVB as far back as 2021. Now, I understand we have
+  [ 4178.4- 4182.3] a lot more to learn about the facts of what transpired, both at the bank with any
+  [ 4182.3- 4183.3] management failures.
+  [ 4183.9- 4186.8] But I expect that we're going to see that all factored
+  [ 4186.8- 4188.6] in as part of a review.
+  [ 4188.9- 4191.4] So as you begin that review, let me ask you,
+  [ 4191.8- 4194.8] do you agree with Chairman Powell's statement last week
+  [ 4194.8- 4196.9] that from what we know, it is, quote,
+  [ 4197.5- 4199.8] clear that we do need to strengthen supervision
+  [ 4199.8- 4200.5] and regulation?
+  [ 4201.3- 4203.1] Yes, I absolutely agree with that statement.
+  [ 4203.3- 4203.8] Thank you for that.
+  [ 4204.2- 4209.5] Now, lastly, I would love to know, Mr. Greenberg,
+  [ 4209.5- 4216.7] about as we think about should we raise the federal deposit insurance what
+  [ 4216.7- 4221.1] percentage of account holders is that account for how much is private versus
+  [ 4221.1- 4227.5] business and what are the costs that are associated with itself I'll just put
+  [ 4227.5- 4230.2] that out there for you to submit an answer to the record because it will
+  [ 4230.2- 4234.2] take more time than what I have but the last point I want to make is we have
+  [ 4234.2- 4240.8] seen a flight from regional and community banks to quote unquote too big to fail banks.
+  [ 4242.0- 4249.2] And a concentration of deposits at a select few institutions also brings about its own
+  [ 4249.2- 4251.2] risks to the financial system.
+  [ 4252.0- 4259.7] At the end of the day it seems that we are incentivizing entities to go to too big to
+  [ 4259.7- 4264.2] It only makes it even more consequential in terms of too big to fail.
+  [ 4264.5- 4268.1] Is that what we want to ultimately achieve in this process?
+  [ 4270.1- 4277.3] Senator, I think that the goal of the actions that we took are to make sure that we have
+  [ 4277.3- 4284.1] a thriving and diverse system of banking in the United States, including community
+  [ 4284.1- 4288.8] banks and regional banks that are the lifeblood of many communities all across the country.
+  [ 4290.5- 4290.6] Thank you.
+  [ 4290.7- 4290.8] Thank you, Senator.
+  [ 4290.9- 4292.9] Senator Kennedy of Louisiana is recognized.
+  [ 4293.7- 4294.5] Thank you, Mr. Chairman.
+  [ 4294.7- 4296.0] Thank you all for being here today.
+  [ 4296.2- 4306.5] Chairman Barr, we, the Federal Reserve, rather, stress-tested 34 banks in 2022, is that correct?
+  [ 4309.3- 4313.0] Senator, I don't have the exact number in front of me, but that's incorrect.
+  [ 4313.0- 4313.9] Well, I have your report.
+  [ 4314.2- 4314.7] That's incorrect.
+  [ 4314.7- 4324.9] It says 34 and the cutoff was $100 billion. Is that right? Yes. Okay. You didn't stress
+  [ 4324.9- 4331.4] test Silicon Valley Bank, did you? No, under the Federal Reserve Board's rules that were
+  [ 4331.4- 4338.3] put in place for the transition into the stress testing, it takes a while for a firm
+  [ 4338.7- 4343.8] to be considered above the threshold. They need to have a rolling four-quarter average.
+  [ 4343.8- 4347.0] Did you stress test Silicon Valley Bank in 2022?
+  [ 4348.2- 4348.4] OK.
+  [ 4349.8- 4355.2] Silicon Valley Bank had $100 billion, more than $100 billion
+  [ 4355.2- 4359.5] in assets at the end of 2021, did it not?
+  [ 4360.4- 4363.4] Senator, as I was explaining, the transition rules
+  [ 4363.4- 4367.5] in place at the time require a rolling four-quarter average
+  [ 4367.5- 4368.9] to be above that amount.
+  [ 4369.0- 4373.0] And then if the firm happens to be in a year that
+  [ 4373.0- 4377.1] isn't the year that since it's an every other year test that a test is running
+  [ 4377.1- 4380.9] right then it waits till the next year so for Silicon Valley Bank that would
+  [ 4380.9- 4385.8] have meant 2024 would be its first stress test but the point is you didn't
+  [ 4385.8- 4390.9] you didn't test Silicon Valley Bank we did not apply a stress test to Silicon
+  [ 4390.9- 4394.7] Valley Bank it was of course using its own stress test did you have the
+  [ 4394.7- 4401.1] authority to do it under our existing regulations no we would have to change
+  [ 4401.1- 4403.2] are regulations to have that authority.
+  [ 4403.7- 4413.8] Under the Congress's amendment to Dodd-Frank, Senator Crapo talked about it, 2155.
+  [ 4415.5- 4424.9] Section 252.3, isn't that a fact that we gave the Federal Reserve the authority to
+  [ 4424.9- 4426.6] stress test Silicon Valley Bank?
+  [ 4427.6- 4437.4] Under that legislation, the Federal Reserve could have put in place a rule defining the word periodic in a different way than was done.
+  [ 4437.5- 4438.7] Right, but you didn't, did you?
+  [ 4438.9- 4440.4] The Federal Reserve did not do that.
+  [ 4440.7- 4447.4] Okay. If you had stress tested – well, let me put it this way.
+  [ 4447.5- 4456.2] If you had stress tested Silicon Valley Bank in 2022, it wouldn't have made any difference, would it?
+  [ 4456.2- 4458.7] I don't know the answer to that question.
+  [ 4459.3- 4463.9] Well, you didn't test for Silicon Valley Bank's problem.
+  [ 4464.6- 4465.7] I've read your report.
+  [ 4466.9- 4474.8] Your stress test, you stress tested these 34 banks for falling GDP, spiking unemployment
+  [ 4474.8- 4476.9] and defaults in commercial real estate.
+  [ 4478.1- 4478.6] Isn't that correct?
+  [ 4479.2- 4479.3] Yes.
+  [ 4479.5- 4484.3] In a typical adverse scenario for banks, we're testing falling interest rates.
+  [ 4484.3- 4486.7] But that wasn't our problem in 2020.
+  [ 4487.1- 4488.2] I completely agree with you.
+  [ 4488.2- 4489.2] And it's not our problem today.
+  [ 4489.4- 4494.7] The problem is inflation, high interest rate, and loss of value in government bonds, isn't
+  [ 4494.7- 4494.9] it?
+  [ 4495.2- 4496.4] I completely agree with you.
+  [ 4496.6- 4501.2] So you stress tested in 2022 for the wrong thing.
+  [ 4501.8- 4506.5] The stress test is not the primary way that the Federal Reserve or other regulators test
+  [ 4506.5- 4507.5] for interest rate risks.
+  [ 4507.6- 4510.0] But you stress tested for the wrong thing.
+  [ 4510.0- 4515.4] As I said, Senator, I agree with you that it would be useful to test for higher rising
+  [ 4515.4- 4516.1] interest rates.
+  [ 4516.6- 4521.7] That's why in our alternative scenario, multiple scenario that we put in place for this year's
+  [ 4521.7- 4522.9] stress test, we do that.
+  [ 4523.6- 4527.0] These decisions were made before I arrived, but I agree with you.
+  [ 4527.2- 4533.2] But it's like somebody going in for a test for COVID and getting a test for COVID,
+  [ 4534.3- 4535.1] isn't it?
+  [ 4536.3- 4545.6] I don't know enough about either of those tests to know yeah well they're different saw this
+  [ 4545.6- 4552.7] business about well the dud the amendment to Dodd-Frank kept them from stress testing the way
+  [ 4552.7- 4558.8] I see it you chose not to stress test and if you had stress test Silicon Valley Bank you wouldn't
+  [ 4558.8- 4565.9] have caught the problem as I said senator I agree with you that the statute requires periodic
+  [ 4565.9- 4571.6] stress testing. The Federal Reserve made a decision about how to implement that in 2019
+  [ 4572.2- 4578.6] that resulted in SVP not being tested until, planned to be tested until 2024. But as I
+  [ 4578.6- 4580.2] said, the stress test requirements.
+  [ 4580.6- 4584.2] You knew from the – I'm sorry to cut you off, but the chairman's going to cut me off
+  [ 4584.2- 4591.5] in a second. But you knew – the Federal Reserve knew well in advance that Silicon
+  [ 4591.5- 4598.4] Silicon Valley Bank had a problem with holding too much of its money in interest rates since
+  [ 4598.4- 4600.4] they've won government bonds, didn't you?
+  [ 4600.8- 4606.0] I think the investing public and the Federal Reserve, which cited it for interest rate
+  [ 4606.0- 4608.6] risk problems, knew that it had interest rate risk.
+  [ 4608.8- 4610.1] I think nobody anticipated anything.
+  [ 4610.1- 4611.5] The Federal Reserve didn't do anything about it, did it?
+  [ 4612.2- 4613.3] I'm sorry, I couldn't hear you.
+  [ 4613.4- 4616.1] The Federal Reserve didn't do anything about it, did it?
+  [ 4616.3- 4619.1] I disagree with that, Senator, respectfully.
+  [ 4619.1- 4625.7] The Federal Reserve did cite these problems to the bank and require them to take action.
+  [ 4626.2- 4628.1] Bank management failed to act on those situations.
+  [ 4628.1- 4629.4] You didn't follow up, did you?
+  [ 4632.2- 4633.4] Senator's time has expired.
+  [ 4633.6- 4641.8] I think that I sit here and watch Mr. Barr reluctant to criticize some of the moves of his predecessors at the Federal Reserve.
+  [ 4642.0- 4642.6] I'll leave it at that.
+  [ 4642.9- 4644.7] Senator Smith from Minnesota is recognized.
+  [ 4645.6- 4650.0] Thank you, Mr. Chair, and thanks to our folks for being here today.
+  [ 4650.0- 4651.4] I really very much appreciate it.
+  [ 4651.9- 4654.8] So I want to just start by reiterating what I know
+  [ 4654.8- 4656.3] some of my colleagues have said, which
+  [ 4656.3- 4658.8] was that as these two banks collapsed,
+  [ 4659.1- 4662.2] I heard you say very clearly, Vice Chair Barr,
+  [ 4663.1- 4664.6] the Silicon Valley Bank in particular
+  [ 4664.6- 4668.0] collapsed because of what looks like gross mismanagement
+  [ 4668.0- 4670.9] and failure to manage even the most basic of risks
+  [ 4670.9- 4672.6] and liquidity and interest rate risks.
+  [ 4673.2- 4675.3] The Biden administration and regulators
+  [ 4675.3- 4677.9] took strong and decisive action to protect people
+  [ 4677.9- 4679.2] and to keep our banking system.
+  [ 4679.2- 4684.1] safe and secure and the reality is that that action that you took was necessary
+  [ 4684.6- 4688.7] but it was also extraordinary extraordinary actions were called for
+  [ 4688.7- 4691.8] in the moment and you of course don't want to have to use extraordinary
+  [ 4691.8- 4697.2] actions you want to be able to rely on banks to do to make good decisions and
+  [ 4697.2- 4702.3] to protect their shareholders and to protect their depositors but let me just
+  [ 4702.3- 4705.2] clarify one thing before I want to follow up a little bit on Senator
+  [ 4705.2- 4715.1] Kennedy's questions, the Fed, under the previous vice chair of supervision, put into place
+  [ 4715.1- 4721.8] rules that I think there's a question about whether those rules, I mean, I think even
+  [ 4721.8- 4724.8] in the moment, you were critical of those rules, is that right?
+  [ 4725.9- 4726.9] Yes, that's correct.
+  [ 4727.5- 4734.1] And so your review will take a look at what would have happened if those rules hadn't been
+  [ 4734.1- 4740.1] in place, and then you can make decisions about what new rules need to be in place to
+  [ 4740.1- 4744.5] protect from this kind of extraordinary situation that we saw with these new, these two banks.
+  [ 4744.6- 4745.5] Is that correct?
+  [ 4745.8- 4746.6] Yes, that's correct.
+  [ 4746.8- 4751.3] So I think that's just important for us all to understand here as we understand, as we
+  [ 4751.3- 4752.7] think about what has happened.
+  [ 4754.5- 4758.9] The Silicon Valley Bank's failure was the result, it appears, of management failures
+  [ 4758.9- 4762.6] at many levels, all coming together at the worst possible time, and I'm particularly
+  [ 4762.6- 4767.3] struck by the banks failure to manage interest rate risk. You and I talked
+  [ 4767.3- 4774.2] about this last week which is basic bank management. It's not rocket science to
+  [ 4774.2- 4779.5] manage interest rate risks and you know interest rate risks interest rates use
+  [ 4779.5- 4783.2] me we're near zero for more than a decade and a lot of business models that
+  [ 4783.2- 4787.2] appears including Silicon Valley banks business model was predicated on
+  [ 4787.2- 4792.6] basically free money and that obviously presents risks when that changes. So I
+  [ 4792.6- 4798.2] I'm concerned, Vice Chair Barr, about other institutions, banks and
+  [ 4798.2- 4803.1] non-banks alike, how they are managing what must be similar interest rate risks.
+  [ 4803.2- 4807.3] Could you just address that and talk about how the Fed right now and
+  [ 4807.3- 4810.4] others are monitoring that interest rate risk and
+  [ 4810.4- 4812.4] what that tells you about what we need to do differently?
+  [ 4813.3- 4814.1] Thank you, Senator.
+  [ 4815.0- 4819.8] Let me just start with the basic point, which is the banking system is sound and resilient.
+  [ 4819.8- 4825.6] Most banks are highly effective in managing interest rate risk and liquidity risk.
+  [ 4826.2- 4829.8] It is the bread and butter kind of work of bank management.
+  [ 4830.7- 4834.9] So we are monitoring the financial system, monitoring the banking system.
+  [ 4835.3- 4841.0] We're looking at interest rate risk and liquidity risk across the banking system to assess that.
+  [ 4841.4- 4846.6] Where banks need to do better at interest rate risk and liquidity risk management, we're pointing that out.
+  [ 4846.6- 4850.7] But I think the the fundamental point is the banking system is sound and resilient
+  [ 4850.7- 4856.5] I might have mentioned to you when we spoke that I had a chance to meet with a group of Minnesota bankers
+  [ 4856.5- 4859.8] I'm including a Minnesota has more community bankers
+  [ 4859.8- 4865.3] I think per capita than any state in the country and they were eager to point out to me that their business models are
+  [ 4865.3- 4872.2] very different from the business models of highly risky enterprises like Silicon Valley Bank and so I appreciate you
+  [ 4872.2- 4876.4] you're raising that. In fact, I've been getting texts from some of my bankers today watching
+  [ 4876.4- 4883.8] this hearing and wanting to point out, wanting to point out that difference. Mr. Barr, can
+  [ 4883.8- 4890.9] you talk about the risks of interest rate, sort of this interest rate risk, as it might
+  [ 4890.9- 4896.4] affect non-banking institutions as, for example, mortgage loan companies?
+  [ 4896.4- 4902.8] Thank you. First, let me just, you know, say, as you indicated, I hear from community bankers
+  [ 4902.8- 4908.7] as well, and I know many other senators have in your home states, the vibrancy and the
+  [ 4908.7- 4914.8] health of that community banking sector, and we see that too. We are obviously looking
+  [ 4914.8- 4919.7] at interest rate risk as it affects not only banks, but also the non-bank sector.
+  [ 4920.8- 4926.3] We look at, of course, at non-bank mortgage servicers, at hedge funds, we're looking
+  [ 4926.3- 4932.2] broadly across the financial landscape to see where those risks might arise and how
+  [ 4932.2- 4936.1] those might propagate in other ways into the banking system.
+  [ 4936.2- 4940.8] So we're highly attuned to that, but again, I think the basic point is that the banking
+  [ 4940.8- 4947.3] system is sound and resilient, depositors are safe, and we've, through our actions,
+  [ 4947.4- 4948.2] demonstrated that.
+  [ 4948.5- 4949.2] Thank you very much.
+  [ 4949.4- 4950.0] Thank you, Mr. Chair.
+  [ 4950.7- 4953.1] Senator Smith, Senator Lummis of Wyoming is recognized.
+  [ 4953.1- 4955.9] Thank you, Mr. Chairman, and thank you, panel.
+  [ 4956.7- 4961.7] I want to follow up a little bit on Senator Kennedy's line of questioning.
+  [ 4962.6- 4970.1] As I read statute 5365 section C,
+  [ 4970.4- 4973.8] risks to financial stability, safety, and soundness.
+  [ 4974.0- 4980.2] The Board of Governors may order or rule, excuse me.
+  [ 4980.2- 4987.2] The Board of Governors may by order or rule promulgated pursuant to Section 553 apply
+  [ 4987.2- 4993.8] any prudential standard established under this section to any bank holding company with
+  [ 4993.8- 4997.8] consolidated assets equal to or greater than $100 billion.
+  [ 4998.4- 5000.3] So that was Silicon Valley Bank.
+  [ 5000.3- 5022.4] Then you've got Section, uh, Statute 2155 that when it was changed from made a shell, made mandatory a new duty on the Federal Reserve to take into account higher risk profiles presented by certain banks and to strengthen supervision of those banks.
+  [ 5022.4- 5027.2] So you look at Silicon Valley Bank, they had a number of activities
+  [ 5027.2- 5030.3] with above average risk profiles.
+  [ 5030.9- 5037.4] Their concentration of deposits, the quantity of uninsured deposits,
+  [ 5037.7- 5040.5] 94% uninsured deposits.
+  [ 5041.4- 5049.2] Then you look at Federal Reserve authority under regulation double Y
+  [ 5050.2- 5055.3] to impose additional risk-based or leverage capital or liquidity requirements,
+  [ 5055.7- 5060.9] or other requirements the board deems necessary to carry out the purposes of Dodd-Frank.
+  [ 5061.3- 5065.9] I look at all this and I think that among all these statutes and
+  [ 5065.9- 5073.5] regulations, the Fed had plenty of authority to prevent Silicon Valley Bank.
+  [ 5073.5- 5082.6] and the problems it encountered and was aware pretty early on that there were unique problems
+  [ 5082.6- 5087.8] there and that it was a very, very unique financial institution because of its risk
+  [ 5087.8- 5090.4] profile but didn't do it.
+  [ 5092.0- 5100.3] As I look at what authority you've been given, I can't think of another additional rule or
+  [ 5100.3- 5103.8] regulation or law, that you need it.
+  [ 5104.7- 5107.3] Tell me whether you agree with that or not.
+  [ 5108.3- 5112.9] Senator, I agree that the Federal Reserve has substantial discretion to alter,
+  [ 5113.1- 5117.7] through notice and comment rule making, the rules that were put in place in 2019.
+  [ 5118.7- 5123.6] With respect to firms over 100 billion, there are some areas that
+  [ 5123.6- 5128.0] the statute would provide some limitation to, but
+  [ 5128.0- 5135.2] substantial discretion for the Federal Reserve to change its rules for firms in the $100-250
+  [ 5135.2- 5136.3] billion range.
+  [ 5136.6- 5137.3] Change its rules.
+  [ 5137.5- 5138.4] What would it have to do?
+  [ 5139.3- 5142.4] We'd have to go through a notice and comment rulemaking process.
+  [ 5142.5- 5144.7] I don't mean the procedure for changing a rule.
+  [ 5144.9- 5147.1] I mean, what changes would you make to the rule?
+  [ 5147.9- 5150.8] Senator, we haven't made a definitive conclusion on that.
+  [ 5150.9- 5157.0] We're undertaking this review of SBV's failure in order to better assess whether it would
+  [ 5157.0- 5162.4] appropriate to change capital rules and liquidity rules for this size firm, for firms more generally.
+  [ 5163.4- 5165.6] We're looking at that right now.
+  [ 5167.3- 5173.6] Is fractional reserve banking overly risky in this age of online banking?
+  [ 5174.7- 5182.3] Senator, let me just say, repeat what I said before, which is that overall the safety
+  [ 5182.3- 5184.6] and soundness of the banking system is strong.
+  [ 5184.6- 5190.0] banks are safe and sound depositors should feel assured that their deposits
+  [ 5190.0- 5195.7] are safe well here's the problem though as I see it the way that these banks have
+  [ 5195.7- 5201.9] been managed Wyoming's community banks may end up paying for this through higher
+  [ 5201.9- 5209.0] assessments from the FDIC am I correct mr. Gruenberg well as I indicated
+  [ 5209.0- 5217.6] Senator, in regard to these two institutions, any cost to the deposit insurance fund from
+  [ 5217.6- 5224.2] covering uninsured deposits is required by law to be recovered through an assessment
+  [ 5224.2- 5225.5] on the banking industry.
+  [ 5225.6- 5226.0] Exactly.
+  [ 5226.4- 5232.7] If I make just one additional point, the law does give the FDIC authority in implementing
+  [ 5232.7- 5238.1] that assessment to consider the types of entities that benefit from any action taken
+  [ 5238.1- 5243.1] assistance provided so are you saying that you're able to exempt Wyoming's
+  [ 5243.1- 5247.0] community banks from paying for this I'm suggesting we have some discretion
+  [ 5247.0- 5253.1] there and we're going to consider that carefully will you exempt community
+  [ 5253.1- 5256.9] banks from having to pay for this that's a judgment our board is going to have to
+  [ 5256.9- 5263.5] make and as I indicated we anticipate going out for notice and comment public
+  [ 5263.5- 5268.3] rulemaking in May to implement the assessment and as indicated we have
+  [ 5268.3- 5274.2] discretion. You have to go through APA rulemaking to assess. That's the law
+  [ 5274.2- 5279.6] that was that's a legal requirement. Thank you Mr. Chairman. Thank you Senator
+  [ 5279.6- 5284.1] Loomis. Senator Warren of Massachusetts is recognized. Thank you Mr. Chairman so we
+  [ 5284.1- 5288.6] just experienced the second and third largest bank failures in American
+  [ 5288.6- 5295.9] in history. Executives at SVB and Signature took wild risks and must be held accountable
+  [ 5295.9- 5303.3] for exploding their banks. And I'll soon introduce a bipartisan bill to do exactly that. But
+  [ 5303.3- 5309.3] let's be clear, these collapses also represent a massive failure in supervision over our
+  [ 5309.3- 5310.1] nation's banks.
+  [ 5311.0- 5317.7] So coming out of the 2008 crisis, Congress put tough banking rules in place. Now, big
+  [ 5317.7- 5324.1] banks hated them and their CEOs lobbied hard to weaken those rules. Ultimately, Congress
+  [ 5324.1- 5330.6] signed off and then it got bad, really bad. Regulators burned down dozens of safeguards
+  [ 5330.6- 5337.5] that were meant to stop banks from making risky bets. Now, the three of you here today
+  [ 5337.5- 5343.6] represent the U.S. Treasury and two of our top banking regulators. I'd like to know if
+  [ 5343.6- 5350.1] you believe that we need to strengthen our banking rules going forward to ensure the
+  [ 5350.1- 5352.7] safety of our financial system.
+  [ 5353.5- 5355.3] Vice Chair Barr, let me start with you.
+  [ 5355.4- 5359.4] Do you believe we should strengthen our financial rules going forward?
+  [ 5360.5- 5361.2] Yes, I do, Senator.
+  [ 5361.7- 5362.3] Thank you.
+  [ 5363.7- 5366.8] President Biden agrees with you as well.
+  [ 5367.0- 5372.7] Two weeks ago, he stated that we must, quote, strengthen the rules for banks to make it
+  [ 5372.7- 5377.2] less likely that this kind of bank failure would happen again. Chairman
+  [ 5377.2- 5382.2] Gruenberg, what about you? Do you agree with President Biden that we need to
+  [ 5382.2- 5387.7] strengthen our banking rules? I do agree, Senator. Good. And now under
+  [ 5387.7- 5394.0] Secretary Liang, do you agree with the president on this? Senator, I agree that
+  [ 5394.0- 5397.7] we do need to prevent these types of bank failures. Well, I'm asking you, of
+  [ 5397.7- 5402.1] Of course, we need to prevent them, but that's not by simply wishing it.
+  [ 5402.5- 5404.0] It's by stronger regulation.
+  [ 5404.2- 5404.7] Is that right?
+  [ 5404.9- 5405.3] I agree, Senator.
+  [ 5405.4- 5406.2] Okay, good.
+  [ 5406.7- 5411.8] Now, we need better laws here in Congress, but let's also talk about how we can strengthen
+  [ 5411.8- 5415.1] the rules today, even before Congress acts.
+  [ 5415.9- 5420.6] Under current law, the Federal Reserve has the discretion to apply stronger prudential
+  [ 5420.6- 5429.3] standards on banks with assets between $100 billion and $250 billion, exactly the size
+  [ 5429.3- 5430.8] of Silicon Valley Bank.
+  [ 5431.3- 5434.2] That authority is not being used right now.
+  [ 5434.8- 5440.3] Vice Chair Barr, will you use your authority to strengthen rules for the largest banks
+  [ 5440.3- 5446.3] in this country, as you use your authority to strengthen the rules for the largest banks
+  [ 5446.3- 5447.1] in this country?
+  [ 5447.1- 5453.2] will you be reaching banks with assets of at least a hundred million dollars a
+  [ 5453.6- 5458.9] hundred billion dollars? Senator we of course would need to go through a notice
+  [ 5458.9- 5463.8] and comment rulemaking in this process but I anticipate the need to strengthen
+  [ 5463.8- 5468.5] capital and liquidity standards for firms over a hundred billion dollars.
+  [ 5468.7- 5473.3] Okay so this is the area we're looking at we're going to push down further in
+  [ 5473.3- 5478.7] terms of the greater scrutiny. Chairman Gruenberg, let me turn to you. Once the
+  [ 5478.7- 5487.0] Fed began torching rule after rule in 2018 for big banks, the FDIC under your
+  [ 5487.0- 5493.0] predecessor joined in on the fund and also started weakening FDIC rules
+  [ 5493.0- 5499.3] across the board. Capital and liquidity requirements, stress tests, you name it.
+  [ 5499.3- 5508.3] In fact, your predecessor explicitly told these banks that if FDIC bank examiners were
+  [ 5508.3- 5515.2] asking too many questions that they should, quote, let us know, end quote.
+  [ 5515.7- 5520.9] Now there's a banking regulator who makes it clear that she is there to serve the big
+  [ 5520.9- 5522.9] banks instead of the American public.
+  [ 5523.7- 5528.3] Chairman Gruenberg, will you commit to using your authority to undo the rollbacks that
+  [ 5528.3- 5534.4] your predecessor initiated, and to strengthen the rules and supervision for banks with
+  [ 5534.4- 5536.9] greater than $100 billion in assets.
+  [ 5537.9- 5542.4] Senators, I think you know I was a member of the board at that time and voted against
+  [ 5542.4- 5543.1] those measures.
+  [ 5543.7- 5550.1] And I certainly think it's appropriate for us to go back and review those actions in
+  [ 5550.1- 5554.3] light of the recent episode and consider what changes should be.
+  [ 5554.3- 5557.9] Well, I have to say, review sounds a little wishy here.
+  [ 5557.9- 5564.4] You didn't think they were good rules to begin with my views haven't changed senator. All right, so you still think they were bad idea
+  [ 5564.4- 5566.2] I do got it
+  [ 5566.2- 5574.0] you know each of you at this table has authority that you could exercise right now to strengthen rules for big banks and
+  [ 5574.4- 5578.7] To ensure that our banking system and our economy are safer
+  [ 5578.7- 5583.9] I urge you to use that authority and I urge my colleagues here in Congress
+  [ 5583.9- 5590.0] to do our part to protect American families and small businesses from yet
+  [ 5590.0- 5594.8] another banking crisis. Thank you. Thank you, Mr. Chairman. Senator Haggerty from
+  [ 5594.8- 5598.2] Tennessee is recognized. Thank you, Mr. Chairman. If you'd allow me just a
+  [ 5598.2- 5602.4] moment to speak to the tragedy that occurred at the Covenant School of
+  [ 5602.4- 5609.0] Nashville, Tennessee yesterday. A depraved person, a sick person, executed a
+  [ 5609.0- 5617.7] tragic act and yielded terrible result. And my entire community is mourning. We're mourning
+  [ 5617.7- 5622.6] for the families, for the victims, for everybody concerned. I also want to acknowledge the
+  [ 5622.6- 5626.9] bravery of the National Police Department. They stepped into harm's way and within 14
+  [ 5626.9- 5631.5] minutes brought the situation under control. Tremendous bravery at a time when it's called
+  [ 5631.5- 5633.9] for, and I want to acknowledge their sacrifices.
+  [ 5635.5- 5642.1] Now let's turn to the matter at hand, and I know that politics in Washington always
+  [ 5642.1- 5648.0] seizes upon any crisis as an opportunity to achieve whatever regulatory or legislative
+  [ 5648.5- 5652.6] opportunity or goal that may be in front of them, but I'd like to talk about managerial
+  [ 5652.6- 5653.4] execution here.
+  [ 5654.2- 5655.8] Specifically, I'd like to start with you, Chairman Grinberg.
+  [ 5655.8- 5659.5] I'd like to talk through a series of events that followed SBB's failure two weeks ago.
+  [ 5659.5- 5663.8] As you know, Silicon Valley Bank was taken into receivership on a Friday morning that
+  [ 5663.8- 5669.0] gave the FDIC three days to find a buyer before markets opened on Sunday night. You had tremendous
+  [ 5669.0- 5676.1] resources at your disposal, 18 years of experience on the FDIC board yourself, detailed resolution
+  [ 5676.1- 5680.9] plans, over 5,000 employees, and interest from a number of banks to bid, including at
+  [ 5680.9- 5685.2] least one formal offer, as I understand it. Instead of successfully executing this process,
+  [ 5685.2- 5692.7] However, the FDIC used the systemic risk exemption to guarantee all deposits at SVP, creating tremendous uncertainty across our economy.
+  [ 5693.9- 5700.8] And now, two weeks later, the FDIC has announced the sale of less than half the failed bank's assets at a loss of $16.5 billion.
+  [ 5701.7- 5706.4] So my first question, in the joint statement released on March 12th, you said, quote,
+  [ 5706.7- 5710.7] no losses associated with the resolution of Silicon Valley Bank will be worn by the taxpayer.
+  [ 5711.2- 5712.6] Is that still your position?
+  [ 5714.0- 5716.8] Senator, yes, as you know.
+  [ 5716.9- 5721.7] Well, the problem is, with two partial sales completed and over $22 billion in losses already
+  [ 5721.7- 5724.3] accrued, that position just doesn't square with reality.
+  [ 5725.1- 5727.5] These losses are borne by the Deposit Insurance Fund.
+  [ 5728.2- 5732.2] That fund is going to be replenished by banks across the nation that had nothing to do with
+  [ 5732.2- 5735.1] the mismanagement at Silicon Valley Bank or the failure of supervision here.
+  [ 5735.7- 5739.1] In fact, that's going to be addressed by a special assessment to those banks.
+  [ 5739.1- 5745.4] banks. And as we all know, these banks will have to pass these costs along. Last time
+  [ 5745.4- 5750.4] I checked, those costs will get passed along to the consumer. Those consumers are American
+  [ 5750.4- 5750.8] taxpayers.
+  [ 5752.1- 5755.6] Chairman Ginsburg, invoking the systemic risk exemption is the last resort emergency
+  [ 5755.6- 5760.1] option to the typical methods of resolution, and it begs the question of why you had to
+  [ 5760.1- 5765.1] invoke that extraordinary exception. Just this past Sunday's announcement of a new purchaser,
+  [ 5765.1- 5770.9] are a part of SVB, not only were serious losses incurred, but the FDIC entered into a loss
+  [ 5770.9- 5775.1] sharing agreement with the acquiring bank and a $70 billion line of credit was extended
+  [ 5775.1- 5780.1] to the purchaser. That's a pretty sweet deal. This makes me wonder what prevented the FDIC
+  [ 5780.1- 5784.7] from coming to a deal like this two weeks prior. You told Ranking Member Scott that
+  [ 5784.7- 5788.5] you received bids for SVB over the weekend following its collapse, but that they were
+  [ 5788.5- 5794.7] insufficient. What was your counteroffer? And did you engage with the board of the
+  [ 5794.7- 5796.7] to get them to step up and approve it.
+  [ 5797.4- 5805.7] We received one offer that was frankly more expensive than the cost of liquidation. It
+  [ 5805.7- 5808.6] didn't appear to be a viable offer at that moment.
+  [ 5809.0- 5810.2] Was there a counteroffer to that?
+  [ 5811.3- 5815.5] I would have to check with our staff in terms of how much of a back and forth occurred.
+  [ 5815.5- 5821.0] Let's talk about the bidding process itself. Were certain banks dissuaded by you or anyone
+  [ 5821.0- 5825.9] else associated with this from bidding on SVB, either before or after the bank was taken
+  [ 5825.9- 5826.8] into receivership?
+  [ 5826.9- 5827.4] No, Senator.
+  [ 5828.1- 5832.8] Throughout the course of that weekend, I was inundated with phone calls, telling me that
+  [ 5832.8- 5838.2] legitimate bidders were being waved off of the process. It is one thing to reject a bid
+  [ 5838.2- 5843.2] if it is bad, but if ideology had anything to do with this, this entire Committee is
+  [ 5843.2- 5847.0] going to be deeply concerned about that. I look forward to the GAO's report on this
+  [ 5847.0- 5850.7] because the result of this failure places the banking sector in a state of disarray
+  [ 5850.7- 5852.3] that we've never seen before.
+  [ 5853.0- 5856.7] In spite of all the preparation and tools at your disposal, the FDIC failed to do its
+  [ 5856.7- 5857.0] job.
+  [ 5857.6- 5859.6] There was obviously enough demand to orchestrate a sale.
+  [ 5860.2- 5863.0] What it looks like to the American people is that you simply didn't feel the incentive
+  [ 5863.0- 5868.8] to execute and leaned on the systemic risk exemption to buy time, and in doing so, it
+  [ 5868.8- 5871.8] placed the entire U.S. banking sector into uncharted waters.
+  [ 5872.8- 5876.3] I don't see any apparent improvement in outcome, and this is a disgrace.
+  [ 5876.3- 5879.9] I look forward to the G.O. review, and I hope that we get to the bottom of this.
+  [ 5881.3- 5883.6] Vice Chair Barr, very quickly I'd like to come to you.
+  [ 5886.4- 5890.0] In response to the 2008 financial crisis, the size and scope of the regulatory regime
+  [ 5890.0- 5891.6] was dramatically expanded by Congress.
+  [ 5891.9- 5895.6] Regulators like yourselves are giving powers not to mention hundreds of academics at
+  [ 5895.6- 5899.6] your disposal with the sole job of monitoring and addressing risk to the financial system.
+  [ 5900.1- 5904.0] All of this was in hopes of identifying and preventing bank failures that pose systemic
+  [ 5904.0- 5904.4] risk.
+  [ 5905.8- 5913.0] And in spite of all these tools, we find ourselves in a situation today that is unprecedented.
+  [ 5913.5- 5916.3] It is pretty clear that the Silicon Valley Bank was woefully mismanaged.
+  [ 5916.8- 5920.7] Their management team, which didn't have a chief risk officer for eight months last year,
+  [ 5920.7- 5923.8] yet created and maintained a chief diversity, equity and inclusion officer,
+  [ 5923.9- 5926.5] allowed their bank to accumulate truly shocking levels of risk.
+  [ 5927.1- 5931.5] And while this was occurring, the San Francisco Fed was focused on researching left wing policies
+  [ 5931.5- 5933.8] that they had absolutely no expertise in.
+  [ 5933.8- 5938.7] ignoring one of the most basic risks in banking, interest rate risks. Perhaps most damning
+  [ 5938.7- 5943.9] of all, until the day of their failure, SVB's CEO sat on the board of the San Francisco
+  [ 5943.9- 5944.2] Fed.
+  [ 5945.1- 5950.2] So, Mr. Barr, in your review of what went wrong in your supervision, will you consider
+  [ 5950.2- 5953.9] the level of managerial distraction that was evident at the San Francisco Fed?
+  [ 5956.1- 5961.0] Mr. Barr, Senator, the staff have free rein to examine any issue that might have addressed
+  [ 5961.0- 5965.4] supervision, I think the core issues are the ones I suggested at the outside, and they're
+  [ 5965.4- 5970.6] really basic, interest rate risk mismanagement by the bank, liquidity risk mismanagement
+  [ 5970.6- 5977.3] by the bank. The San Francisco examiners at the San Francisco Federal Reserve Bank
+  [ 5977.3- 5982.5] called those issues out to the board, called them out to the bank, and those actions were
+  [ 5982.5- 5988.0] not acted upon in a timely way. And so I think, in a way, the issue is pretty straightforward.
+  [ 5988.0- 5992.7] The sense of urgency that was brought to bear on this and the sense of pressure and if every tool at their disposal was used
+  [ 5992.7- 5996.3] Because they certainly were doing other things well beyond their remit. Thank you. Thank you, mr. Chairman
+  [ 5996.9- 5998.8] Absolutely. Thank you for your questions
+  [ 5999.7- 6003.3] I'm gonna ask the questions now if I might in 2008
+  [ 6003.3- 6007.4] I voted against the bailouts of the big banks because they don't support
+  [ 6008.9- 6014.2] Taxpayer bailouts we do need to protect American consumers and small business folks
+  [ 6014.7- 6018.2] We need to hold bank executives accountable when they screw up.
+  [ 6019.5- 6023.8] And if the regulators are asleep at the wheel, we need to hold them accountable.
+  [ 6025.4- 6030.3] Look, a correlation I would say is when I run my farm, if I look at the price of diesel fuel and seed,
+  [ 6030.4- 6032.4] and that's all I look at, I don't get the whole picture.
+  [ 6033.7- 6035.9] And quite frankly, I won't be in business long.
+  [ 6036.8- 6041.9] If regulators are only looking at capital, that isn't everything that's going on.
+  [ 6041.9- 6047.7] At Silicon Bank, they had a concentration in a highly volatile industry.
+  [ 6047.9- 6053.1] They had grown rapidly, had mostly uninsured deposits, their investments were poorly timed
+  [ 6053.1- 6059.7] with interest rate increases that were clearly forecasted, all setting the conditions for
+  [ 6059.7- 6066.0] a classic bank run, one that happened quickly due to new technologies that are out there.
+  [ 6066.0- 6073.6] So, Vice Chair Barr, from 2020 to 2022, the Silicon Valley Bank grew from 71 billion to
+  [ 6073.6- 6075.3] more than 200 billion.
+  [ 6075.9- 6077.8] This was a very rapid growth.
+  [ 6078.1- 6082.4] It was heavily concentrated with techs and startups, industries that have always been
+  [ 6082.4- 6082.8] volatile.
+  [ 6083.4- 6088.3] Then, the bank took those mostly uninsured deposits to invest in long-term U.S. Treasuries
+  [ 6088.9- 6094.1] when the Fed had been clearly forecasting that rates were going to go up, which the
+  [ 6094.1- 6098.3] executive should have known because their CEO was a director at the San
+  [ 6098.3- 6105.1] Francisco Fed. And for two years it seems that federal regulators were flagging
+  [ 6105.1- 6110.0] concerns about this situation. Is that a fair statement that for two years that
+  [ 6110.0- 6116.3] the Fed was flagging concerns about this bank's financial viability? Senator
+  [ 6116.3- 6121.2] the examiners were focused on interest rate risk and liquidity risk at the big
+  [ 6121.2- 6125.7] beginning in November 2021 there at least as far as I know from the
+  [ 6125.7- 6131.3] supervisory record thus far I have not seen something that said that the
+  [ 6131.3- 6136.3] supervisors were focused on whether the firm was viable but but our review is
+  [ 6136.3- 6141.3] underway but doesn't that impact the viability yes senator is it a core
+  [ 6141.3- 6145.5] safety and soundness risk a liquidity risk and interest rate risk our core
+  [ 6145.5- 6147.6] risk that the bank mismanaged.
+  [ 6148.9- 6152.0] So were the regulators physically in the bank?
+  [ 6152.6- 6155.1] So I've talked to a lot of intermediate sized banks.
+  [ 6155.3- 6159.7] They tell me that the regulators are right there five days a week, seven days a week
+  [ 6159.7- 6161.0] if they're open seven days a week.
+  [ 6161.3- 6162.6] Were the regulators in that bank?
+  [ 6163.8- 6168.2] Physically speaking, I actually don't know that the part of the supervisory period is
+  [ 6168.2- 6172.3] during the pandemic when activities were happening in part remote.
+  [ 6172.3- 6175.2] So, I don't have yet, but we will have.
+  [ 6175.4- 6182.8] But I just want to point out the fact that the pandemic's been over for a bit, for quite
+  [ 6182.8- 6183.2] a bit.
+  [ 6184.1- 6189.7] And the opportunity for those regulators to be in there would have been long before a
+  [ 6189.7- 6190.2] month ago.
+  [ 6191.2- 6194.1] Yes, Senator, I just I don't have the full supervisory record.
+  [ 6194.3- 6197.5] We've just begun our review and I want to be very careful to answer only questions
+  [ 6197.5- 6198.0] I know.
+  [ 6198.2- 6202.1] Do you know if the Fed supervisors met with the board of directors of Silicon Valley
+  [ 6203.0- 6206.8] I don't know that yet. I know they met with senior management but I'm still
+  [ 6206.8- 6211.6] reviewing. You wouldn't know if Silicon Valley Bank had a risk committee and if
+  [ 6211.6- 6217.4] in fact the Fed supervisors met with the risk committee? I will know that by
+  [ 6217.4- 6224.5] the May 1st report. So were they warned about potential fines? I'm sorry could
+  [ 6224.5- 6228.0] you say that again? So I mean look they had some problems. Were they warned to
+  [ 6228.0- 6229.7] either fix them or they were going to get fined?
+  [ 6230.7- 6234.8] The matters requiring attention and matters requiring immediate attention, to my understanding,
+  [ 6234.8- 6241.4] require the fixing of the problem, but I don't know whether they've highlighted any additional
+  [ 6241.4- 6246.5] steps that might be taken. Certainly the firm was on notice that they needed to fix those
+  [ 6246.5- 6249.3] problems quite clearly since November of 2021.
+  [ 6250.9- 6251.9] But yet they didn't?
+  [ 6252.4- 6253.0] They did not.
+  [ 6253.9- 6259.4] So, at what point in time does the Fed regulators drop the hammer on this outfit?
+  [ 6260.3- 6270.4] I mean, I don't even need to get going on the bank CEO taking a ton of money right before
+  [ 6270.4- 6271.4] this thing went belly up.
+  [ 6272.4- 6278.2] As it was going belly up, at what point in time, we could have all the regulations on
+  [ 6278.2- 6278.5] the book.
+  [ 6278.6- 6282.2] I've talked to a lot of bankers who said, if this happened before Dodd-Frank, the regulations
+  [ 6282.2- 6283.6] where to stop this to happen.
+  [ 6284.5- 6289.2] And we have Dodd-Frank, and we did make 21.55
+  [ 6289.2- 6291.4] to tailor the regulations to fit the risk.
+  [ 6291.5- 6294.3] That was a big part of it on the intermediate banks,
+  [ 6294.3- 6296.0] and in fact on the small banks, too.
+  [ 6296.9- 6302.6] But yet, for over a year, correct me if I'm wrong, Mr. Barr,
+  [ 6302.8- 6306.5] for over a year, regulators were saying to this bank,
+  [ 6307.2- 6308.8] straighten up and fly right,
+  [ 6309.4- 6311.3] and they never did a damn thing about it.
+  [ 6311.3- 6318.0] the regulators didn't make it so damn miserable, which my understanding is
+  [ 6318.0- 6321.2] regulators are pretty good at that when they want to be, making so damn
+  [ 6321.2- 6326.7] miserable these folks would adjust their business plan to take care of the
+  [ 6326.7- 6332.4] risks that was in their bank. Senator, I agree that the risks were there, that
+  [ 6332.4- 6335.6] the regulators were pointing them out and the bank didn't take action. It's
+  [ 6335.6- 6340.0] ultimately, in the first instance, the bank management responsibility to fix
+  [ 6340.0- 6345.3] these problems and they and they failed to do it. We didn't take enough action if the
+  [ 6345.3- 6349.2] Federal Reserve supervisors didn't take enough action. We're going to be talking about that
+  [ 6349.2- 6351.6] in our review and we expect to be held accountable for it.
+  [ 6351.7- 6357.9] So I got to tell you Michael Barr, I am not a banker. I ain't even close to being a banker.
+  [ 6358.7- 6362.5] I'm a dirt farmer and I'm going to tell you when they laid out what this bank had happened
+  [ 6362.5- 6367.5] over the last two years, you did not have to be an accountant to figure out what the
+  [ 6367.5- 6373.8] hell was going on here. I agree. And all I've got to say is as you do your look
+  [ 6373.8- 6382.3] back into what transpired, it better be fixed. If it's a regulator's fault, it
+  [ 6382.3- 6386.6] better be fixed. If it's a regulation fault, it better be fixed. If it's
+  [ 6386.6- 6390.2] something else, I hope there's a report to this committee saying, you know what
+  [ 6390.2- 6395.5] guys, this can happen again unless this happens. But it looks to me like,
+  [ 6395.5- 6400.8] I'll just tell you this and I'm looking out from the outside in it looks to me like the regulators knew the problem
+  [ 6401.4- 6403.2] But nobody dropped the hammer
+  [ 6404.8- 6409.1] Thank You senator tester as I said our review is going to be thorough
+  [ 6409.1- 6413.4] It's going to be open and if we find problems like the ones that you just described
+  [ 6413.4- 6417.9] We're going to say it clearly and describe what we think should be done when do you think that report will be done?
+  [ 6417.9- 6422.5] And I'm way over time. Sorry. What do you think that word may first may first so we got a month
+  [ 6422.5- 6424.8] We should have them back after the report is done.
+  [ 6425.4- 6426.3] We look forward to that.
+  [ 6426.5- 6426.8] Thank you.
+  [ 6426.8- 6427.0] Senator Vance.
+  [ 6428.5- 6429.4] Thank you, Mr. Chair.
+  [ 6430.3- 6432.1] And thanks to the three of you for being here.
+  [ 6432.6- 6435.3] I want to talk just a little bit about the inherent unfairness
+  [ 6435.3- 6437.3] and what I think transpired with Silicon Valley Bank.
+  [ 6437.5- 6439.6] And I come from the venture capital industry,
+  [ 6439.6- 6441.2] and this is a statement against interest
+  [ 6441.2- 6442.9] and certainly a statement against the interests
+  [ 6442.9- 6444.1] of some of my friends.
+  [ 6444.4- 6447.3] But the business model of Silicon Valley Bank
+  [ 6447.3- 6449.9] was to provide banking services to venture capital firms
+  [ 6449.9- 6451.2] and to venture backed companies.
+  [ 6451.2- 6456.2] companies. And if you think about the fundamental trade that was implied, and I would even say
+  [ 6456.2- 6461.4] explicit in their business model, what they did is they offered highly beneficial financial
+  [ 6461.4- 6467.0] products to venture backed companies and venture capitalists in exchange for having a large
+  [ 6467.0- 6472.3] number of deposits in your Silicon Valley bank account, sometimes often exclusively.
+  [ 6472.7- 6477.4] So a common practice, for example, was to say that you would provide a line of credit
+  [ 6477.4- 6483.0] to a venture capital firm but only if that firm put all of its money, 100% of its deposits
+  [ 6483.0- 6488.1] in Silicon Valley Bank or they would offer private jet financing and other goodies that
+  [ 6488.1- 6493.2] are basically beneficial only to the very wealthy in exchange for having all of your deposits at
+  [ 6493.2- 6498.3] Silicon Valley Bank. Now given that that was implied in the business model of the bank,
+  [ 6498.8- 6502.7] I think it's important that we use the term bailout and I know that some of you don't like
+  [ 6502.7- 6507.7] that term but I think it's the only term that applies fairly here because we, using excess
+  [ 6507.7- 6513.3] fees on community banks all across the country, effectively chose to bail out the uninsured
+  [ 6513.3- 6515.2] depositors of Silicon Valley Bank.
+  [ 6515.7- 6517.7] Now there are some outrageous examples there.
+  [ 6517.8- 6522.5] I think, you know, one firm had deposits over $3 billion, another, I think Roku had
+  [ 6522.5- 6527.4] deposits of $500 million, but there are a lot of people, a lot of firms at Silicon
+  [ 6527.4- 6532.2] Valley Bank that had deposits well over a million, well over $5 million, and what we
+  [ 6532.2- 6538.2] did in practice do was bail them out. I guess my first question, I put this to all three
+  [ 6538.2- 6545.0] of you, and because time is limited, I'd like to, I'd like you to answer quickly, is what
+  [ 6545.0- 6551.9] is the threshold? Whether you guys meant to or not, I think the implication of what happened
+  [ 6551.9- 6556.7] with Silicon Valley Bank is that there are a lot of people who expect that their uninsured
+  [ 6556.7- 6562.8] deposits are effectively insured at an unlimited level, or if you're a banker, there's an
+  [ 6562.8- 6567.5] assumption from a lot of people that at a certain level, if you're systemically important
+  [ 6567.5- 6570.3] enough, your uninsured depositors are going to get bailed out.
+  [ 6571.1- 6575.4] Maybe just go from left to right starting with Mr. Greenberg, but at what level do
+  [ 6575.4- 6582.5] you think uninsured deposits in theory are effectively unlimited, uninsured in our banking
+  [ 6582.5- 6583.2] system today?
+  [ 6583.2- 6589.3] If I may say, Senator, you are asking important questions. I think we have a lot of lessons
+  [ 6589.3- 6595.7] to learn from this episode. The decision to cover uninsured depositors at these two institutions
+  [ 6595.7- 6602.1] was a highly consequential one that has implications for the system. I think we need, and I indicated
+  [ 6602.1- 6608.7] in my statement earlier, we need to do a comprehensive review of our deposit insurance system and
+  [ 6608.7- 6613.0] considered the questions that you raised, the FDIC is going to undertake that and by
+  [ 6613.0- 6618.9] May 1, we'll deliver a report including policy considerations to take into account.
+  [ 6619.0- 6621.5] So we want to try to be responsive on that.
+  [ 6621.5- 6621.8] Thank you.
+  [ 6622.0- 6622.2] Mr. Mark.
+  [ 6624.6- 6627.8] I also think you raised important questions.
+  [ 6628.7- 6635.5] When we were looking at the systemic risk determination with respect to these institutions,
+  [ 6635.5- 6643.0] We were thinking about the risk to the broader financial system, not the particular depositors
+  [ 6643.0- 6649.5] at one or two institutions. We were thinking about and concerned about the extent to which
+  [ 6649.5- 6654.4] that could impact regional banks across the country, community banks across the country.
+  [ 6655.1- 6660.8] We were hearing concerns from bankers and from depositors, from businesses around the country.
+  [ 6660.8- 6667.1] It's a difficult judgment, but one that at the end of the day, a unanimous FDIC board
+  [ 6667.1- 6671.7] and a unanimous Federal Reserve Board of the Treasury Secretary agreed that that risk
+  [ 6671.7- 6675.7] to the system was not a risk that was worth taking.
+  [ 6676.9- 6681.4] And so, you know, today I think we can, you know, say that the banking system is sound
+  [ 6681.4- 6686.8] and resilient, and the steps we took demonstrated that resilience and the safety of deposits
+  [ 6686.8- 6687.6] around the country.
+  [ 6687.6- 6693.6] So, I'm less concerned with the decision itself, though obviously I have a lot of questions
+  [ 6693.6- 6694.0] there.
+  [ 6694.4- 6698.5] I think there's an open question about whether we could have provided the confidence to the
+  [ 6698.5- 6702.5] banking system, the liquidity that was needed in case of a bank run without bailing out
+  [ 6702.5- 6704.3] the uninsured Silicon Valley bank depositors.
+  [ 6704.6- 6707.2] I think that's maybe a topic for a follow-on hearing.
+  [ 6707.8- 6713.3] But what I worry about is the fundamental unfairness here, that we've drawn a line.
+  [ 6713.4- 6715.9] And I don't know whether the line stops at Silicon Valley Bank.
+  [ 6716.1- 6717.1] Maybe it goes much further.
+  [ 6717.1- 6722.6] there, maybe it stops there, where if you're systemically important, which is a term that
+  [ 6722.6- 6728.3] impossible for anybody here to define with confidence, if you're systemically important,
+  [ 6728.5- 6734.6] your uninsured deposits are effectively unlimited in their insurance, whereas if you're not
+  [ 6734.6- 6739.1] systemically important, if you're a regional bank in Ohio, there's a very good chance that
+  [ 6739.1- 6742.2] your uninsured depositors will not receive that bailout. And I think that uncertainty
+  [ 6742.2- 6745.9] is a really, really big problem with what you guys have done.
+  [ 6746.5- 6748.2] I'm not saying that in an accusatory way.
+  [ 6748.3- 6750.9] I understand that there were reasons to do what you did,
+  [ 6750.9- 6752.7] even though I don't think it was the right decision.
+  [ 6753.1- 6755.7] I'm just saying I think it has some real moral hazard here.
+  [ 6756.1- 6757.8] I know I'm over time here,
+  [ 6757.9- 6760.9] so the one thing I'd ask here is just
+  [ 6760.9- 6763.9] unanimous consent to introduce a letter to the record
+  [ 6763.9- 6765.2] from American Share Insurance.
+  [ 6766.0- 6768.1] This company provides private deposit insurance
+  [ 6768.1- 6770.0] to most state-charted credit unions,
+  [ 6770.0- 6774.7] including the 43 in Ohio and just on this point of moral hazard and on this
+  [ 6774.7- 6779.1] point of unfairness what I what I'd like to I'd like you guys to consider doing
+  [ 6779.1- 6785.6] is extending the same implied offer that you gave to the Silicon Valley Bank
+  [ 6785.6- 6790.7] uninsured depositors to do it a little bit further down the banking ladder so
+  [ 6790.7- 6794.1] that everybody benefits from the rule that you guys have created for Silicon
+  [ 6794.1- 6803.7] Valley Bank without objection thank you thank you mr. Chairman thank all
+  [ 6803.7- 6806.3] of you for your service and testimony today.
+  [ 6807.3- 6811.2] Mr. Gruenberger, you're aware, are you not, of the fact
+  [ 6811.2- 6817.1] that the CEO of SVB sold $3.6 million in company stock
+  [ 6817.1- 6820.0] just 10 days before the bank collapsed
+  [ 6820.0- 6822.1] and the FDIC took over its deposit?
+  [ 6822.5- 6823.3] So you're aware of that, right?
+  [ 6823.5- 6824.3] I am, Senator.
+  [ 6824.6- 6828.4] And are you aware of the fact that other executives
+  [ 6828.4- 6831.2] of the bank and employees of the bank
+  [ 6831.2- 6835.9] received bonuses literally hours before SVB collapsed.
+  [ 6837.0- 6837.4] Yes, Senator.
+  [ 6838.3- 6842.3] Now, I believe we need to have an independent
+  [ 6843.6- 6846.5] investigation into any criminal culpability,
+  [ 6846.8- 6850.9] possibility of insider trading in this case,
+  [ 6851.4- 6854.5] but regardless of any criminal culpability
+  [ 6854.5- 6857.4] that may be there, I think it's simply wrong.
+  [ 6858.0- 6860.8] And I think almost every American would agree
+  [ 6860.8- 6868.1] it's simply wrong for the CEO and top executives to profit from their own mismanagement and
+  [ 6868.1- 6873.5] then leave FDIC to be holding the bag. Would you agree with that proposition that that
+  [ 6873.5- 6874.0] would be wrong?
+  [ 6874.6- 6874.9] Yes, Senator.
+  [ 6875.9- 6884.2] Now, Dodd-Frank provides clawback authority that applies to the biggest banks under the
+  [ 6884.2- 6886.7] orderly liquidation authority under OLA.
+  [ 6887.8- 6891.8] But as I understand it, that authority does not apply
+  [ 6892.5- 6894.7] to SVB Bank.
+  [ 6895.2- 6896.1] Am I right about that?
+  [ 6896.8- 6897.7] That is correct, Senator.
+  [ 6898.0- 6899.6] Could I elaborate on that briefly?
+  [ 6900.3- 6901.4] If you could briefly, Judge.
+  [ 6901.4- 6902.0] Very briefly.
+  [ 6902.4- 6904.7] We do not have explicit clawback authority.
+  [ 6905.3- 6909.4] We do have an obligation to investigate any misconduct
+  [ 6909.4- 6915.8] by the board and management of the institution and we do have authorities
+  [ 6915.8- 6921.5] to impose consequences including civil money penalties, restitution, and barring
+  [ 6921.5- 6925.7] individuals from the business of banking. So we can get at some of the issues
+  [ 6925.7- 6930.5] raised but it's true we do not have explicit clawback authority and they
+  [ 6930.5- 6934.2] indicated earlier there would be reasonable to create parity between the
+  [ 6934.2- 6939.1] Dodd-Frank Act and the Federal Deposit Insurance Act in that regard. Well I'm
+  [ 6939.1- 6939.9] I'm glad you raised that.
+  [ 6940.0- 6941.2] I heard your response earlier.
+  [ 6941.6- 6947.2] And Senator Kennedy, a member of this committee, and I are working right now on bipartisan
+  [ 6947.8- 6950.4] legislation to accomplish exactly what you said.
+  [ 6950.5- 6954.6] I hope we can introduce it this week, and I know the chairman of the committee is interested
+  [ 6954.6- 6957.1] as well in pursuing that.
+  [ 6957.9- 6964.5] And I asked Secretary Yellen in another hearing last week whether she and the Biden administration
+  [ 6965.0- 6965.9] fully supported it.
+  [ 6966.1- 6967.0] The answer was yes.
+  [ 6967.0- 6973.5] So, I hope we can move forward on that piece as quickly as possible, because there does
+  [ 6973.5- 6976.3] seem to be a hole in your authority.
+  [ 6976.5- 6980.4] You have some authorities you indicated, but there is a hole in that authority that we
+  [ 6980.4- 6981.0] have to plug.
+  [ 6981.2- 6982.0] And you agree with that?
+  [ 6982.7- 6983.6] I do, Senator.
+  [ 6986.7- 6996.3] So Vice Chair Barr, I wanted to ask you about some guidance, in fact, a rule that was issued
+  [ 6996.3- 7002.4] by your predecessor former Vice Chair of Supervision Quarles shortly before his
+  [ 7002.4- 7011.7] departure in March 2021 and this rule established that supervisory guidance
+  [ 7011.7- 7017.7] does not have the force of law and it cannot be used in the event where it
+  [ 7017.7- 7021.5] would halt banks abilities to conduct mergers and acquisitions and that sort
+  [ 7021.5- 7025.8] of thing. I fully understand the distinction between
+  [ 7025.8- 7031.9] supervisory guidance and black letter law, but I think it's important to note that this
+  [ 7031.9- 7039.8] request for this rule, according to the Fed's staff memo, that this guidance was issued
+  [ 7040.4- 7051.4] upon industry request. And they specifically note the Bank Policy Institute and the American
+  [ 7051.4- 7060.5] asking for this rule to provide guidance to try to weaken the punch of the
+  [ 7060.5- 7068.3] supervisory rules. Are you aware of that? Yes, Senator. This goes into the frame
+  [ 7068.3- 7071.2] that the chairman of the committee made earlier on, where we've got a lot of
+  [ 7071.2- 7077.7] folks that had been saying for months and years, let's rein in the bank
+  [ 7077.7- 7082.1] supervisors and and now all of a sudden it's like where were the supervisors
+  [ 7082.1- 7088.6] why weren't they being more aggressive do you agree that that guidance putting
+  [ 7088.6- 7094.0] that in the rule sent a message that you don't have to listen to supervisors
+  [ 7094.0- 7100.2] guidance that much and would you be willing to take a look at whether or
+  [ 7100.2- 7105.7] not that should be repealed senator I'm I'm not sure of the impact of that
+  [ 7105.7- 7110.3] guidance. I think it's an appropriate area for us to be looking at. I know that
+  [ 7110.3- 7114.8] staff are gonna be thinking about that with respect to the S. B. B. Case
+  [ 7114.8- 7118.5] whether it mattered or it didn't matter. I do think it's an appropriate area to
+  [ 7118.5- 7122.4] look at, but I do not have a firm conclusion about it. Well, I hope you'll
+  [ 7122.4- 7127.4] take a look at it because it was done at the behest of the industry and
+  [ 7127.4- 7139.3] clearly, the intent was to undermine the impact of the guidance provided by the regulators.
+  [ 7139.7- 7146.7] So it seems to be part of a pattern of an effort to push back on regulators' authority
+  [ 7146.7- 7150.5] and then come back and do the Monday morning quarterbacking and saying, where were they?
+  [ 7150.5- 7151.3] Thank you, Mr. Chairman.
+  [ 7151.3- 7157.7] Thank you Senator Bethel and Senator Daines yield to Senator Brett, right?
+  [ 7158.1- 7159.6] Senator Brett's recognized from Alabama.
+  [ 7160.7- 7163.0] Thank you Mr. Chairman, thank you Senator Daines.
+  [ 7163.4- 7168.0] I appreciate the opportunity to be able to ask you all a few questions.
+  [ 7168.5- 7174.4] I want to start by saying I am proud to be from the great state of Alabama where our financial institutions are strong.
+  [ 7174.8- 7177.9] Our regional banks, our community banks, our credit unions.
+  [ 7177.9- 7184.5] And the critical role they play from our main streets to our rural roads could not be understated.
+  [ 7184.6- 7189.1] So I am proud of the work they do and proud of the strength they continue to exhibit.
+  [ 7189.9- 7193.5] Mr. Barr, I want to follow up on a question that one of my colleagues brought up.
+  [ 7193.7- 7198.0] You keep talking about the Fed focusing on the size of SBB and banks.
+  [ 7198.2- 7203.9] However, 2155 also requires the Fed to take into consideration riskiness,
+  [ 7203.9- 7208.2] complexity, financial activities, along with other risk related factors.
+  [ 7208.9- 7213.2] Tailored supervision ensures that the Fed focuses on the most risky banks.
+  [ 7213.7- 7218.8] You've said repeatedly that bank mix management led to SBB's failure.
+  [ 7219.5- 7224.9] The whole point of 2155 was so that you could tailor your regs and your supervision to risk.
+  [ 7225.3- 7232.0] So why did you not require definitive corrective action based on the flaws that you saw?
+  [ 7234.0- 7238.1] Thank you very much, Senator Britt, and I appreciate your comments about the Alabama
+  [ 7238.1- 7243.5] banking sector, which I think is a thriving sector and is contributing to its communities.
+  [ 7244.6- 7248.5] And like bankers across the country, it's strong and vibrant.
+  [ 7249.4- 7250.7] You should be very proud.
+  [ 7251.0- 7251.3] Thank you.
+  [ 7251.7- 7252.0] We are.
+  [ 7252.4- 7257.4] We are looking at the range of tailoring approaches the Federal Reserve took.
+  [ 7257.4- 7262.2] The decision to set those lines by acid size
+  [ 7262.2- 7265.4] and other risk factors was made back in 2019.
+  [ 7266.2- 7269.3] You know, I joined the board in July of 2022 and began looking
+  [ 7269.3- 7270.1] at that approach.
+  [ 7271.1- 7275.2] I expect to continue to review it as part of the SVP review
+  [ 7275.2- 7278.2] and I believe we have substantial discretion
+  [ 7278.2- 7279.7] to alter that framework.
+  [ 7280.7- 7283.3] So you've talked about your review, which is ongoing.
+  [ 7283.6- 7287.1] In that review, will you take a look at if you used all
+  [ 7287.1- 7292.1] of the tools in your toolbox to prevent this, both before and after, will that be part of
+  [ 7292.1- 7292.5] your review?
+  [ 7292.9- 7293.3] Yes, Senator.
+  [ 7293.5- 7298.5] The staff are reviewing the steps that supervisors took and whether they should have taken more
+  [ 7298.5- 7299.3] aggressive action.
+  [ 7299.5- 7304.2] So, at current rate, though, you can't speak to whether or not you utilized all of the powers
+  [ 7304.2- 7305.1] that were given to you.
+  [ 7305.8- 7311.0] I really would like to wait for the formal review for the staff to come evaluate the
+  [ 7311.0- 7313.3] full supervisory record to make an assessment.
+  [ 7313.9- 7314.0] Absolutely.
+  [ 7314.0- 7316.2] We're certainly very focused on that question.
+  [ 7316.4- 7319.6] And if we didn't do the right steps, we're going to say that.
+  [ 7320.5- 7322.6] Well, I find it concerning, though,
+  [ 7322.7- 7324.9] when you all were asked, each one of you were asked,
+  [ 7325.2- 7327.5] would you like to see more powers, more strength
+  [ 7327.5- 7328.2] in this?
+  [ 7328.4- 7329.8] Every single one of you said yes,
+  [ 7329.9- 7331.9] when you don't actually know if you utilize
+  [ 7331.9- 7333.5] the tools in your toolbox correctly,
+  [ 7334.1- 7336.3] or if the people that were under your supervision
+  [ 7336.3- 7337.7] were supervising appropriately.
+  [ 7338.2- 7340.7] I think that's what people hate about Washington.
+  [ 7341.1- 7342.9] We have a crisis, and you come in here
+  [ 7342.9- 7345.4] without knowing whether or not you did your job,
+  [ 7345.6- 7346.8] you say you want more.
+  [ 7347.1- 7348.6] That's not the way this works.
+  [ 7348.7- 7350.8] You need to be held accountable, each and every one of you.
+  [ 7350.8- 7352.6] I'm a big believer you got to own your own space.
+  [ 7352.9- 7356.0] And speaking of, Mr. Greenberg, I want to talk about yours.
+  [ 7356.3- 7358.8] So you are not the primary supervisor here.
+  [ 7358.9- 7360.0] Obviously, that's the Fed.
+  [ 7360.1- 7363.8] But you are the non-primary supervisor for SVP, or were.
+  [ 7364.3- 7364.8] Is that correct?
+  [ 7365.1- 7366.9] Yes, we have backup supervision as well.
+  [ 7366.9- 7367.8] You have backup supervision.
+  [ 7367.9- 7369.4] You had that before Dodd-Frank, correct?
+  [ 7370.2- 7370.6] Yes.
+  [ 7370.8- 7372.2] You had it after Dodd-Frank, correct?
+  [ 7372.2- 7377.4] Yes, and 21 55 did not change that responsibility that you had that's correct, right?
+  [ 7377.5- 7384.6] So in that role, what did you do prior to the bank's failure to exercise that that power?
+  [ 7384.8- 7389.6] And this in this instance we were working with the Fed as the institution was
+  [ 7390.2- 7396.3] Experiencing difficulties, but I think it's fair to say that it was in a supportive role with the primary regulator
+  [ 7396.3- 7399.7] Okay, but you did raise this to the primary regulator you did exercise
+  [ 7399.7- 7402.9] We were working with the primary regulator in regard to the institution.
+  [ 7403.4- 7407.8] Excellent. I am so glad to hear that. We have to make sure that we are working together and
+  [ 7407.8- 7414.2] doing our job in order to prevent these things from happening in the future. One of the things
+  [ 7414.2- 7420.2] I also want to talk about is just the different responsibilities that each of you have and
+  [ 7420.2- 7427.7] whether they were executed. And then additionally, we'll move into the FDIC's bank auction process
+  [ 7427.7- 7431.1] us for just a minute, although I only have 33 seconds left.
+  [ 7431.9- 7434.7] It seems that you failed to put the bank in receivership
+  [ 7434.7- 7437.8] and the FDIC passed on allowing the Silicon Valley
+  [ 7437.8- 7439.9] Bank to be purchased.
+  [ 7440.3- 7442.5] Is that a correct assessment, or do you
+  [ 7442.5- 7445.3] feel like that's been incorrectly identified
+  [ 7445.3- 7446.3] throughout the new cycles?
+  [ 7447.0- 7448.0] Yes, Senator.
+  [ 7448.6- 7452.3] The bank was placed in receivership on Friday morning,
+  [ 7452.3- 7459.1] and we endeavored to solicit bids over the weekend.
+  [ 7459.8- 7463.2] As I indicated previously, it was a rapid failure,
+  [ 7463.4- 7468.3] so there was no opportunity prior to failure to prepare for a resolution.
+  [ 7468.6- 7469.5] We tried to market it.
+  [ 7469.7- 7471.2] We did two bids.
+  [ 7471.8- 7476.4] Neither would have been less costly than liquidation.
+  [ 7476.9- 7481.2] So we then proceeded to put in place a process where we were able to bid out.
+  [ 7481.2- 7485.5] Yes, and I am out of time, but I will say, and six months prior, J.P. Morgan noticed
+  [ 7485.5- 7489.8] that there was a problem, their equity research team, and then Moody's obviously met with
+  [ 7489.8- 7492.4] SVP prior to saying that they were going to downgrade.
+  [ 7492.9- 7495.1] So I've heard you all say this was a rushed process.
+  [ 7495.5- 7499.4] If the outside sector knew this was happening, you and the Fed and the 4,000 examiners
+  [ 7499.4- 7501.1] should have known that this was coming as well.
+  [ 7501.5- 7503.4] Senator Warnock of Georgia is recognized.
+  [ 7503.9- 7505.4] Thank you very much, Mr. Chairman.
+  [ 7506.4- 7515.3] Many Americans, in fact all of us, would remember the unfairness of 2008 and that crisis when
+  [ 7515.3- 7523.6] bankers who made bad decisions, who played games with our economy, not only did they
+  [ 7523.6- 7533.0] not go to jail, they got to keep their jobs and their multi-million dollar salaries.
+  [ 7533.8- 7540.8] I feel that in a particular way as someone who pastors and moves and communities where
+  [ 7541.4- 7545.8] poor and marginalized people have the weight of the law come down upon them for the smallest
+  [ 7545.8- 7546.5] of infractions.
+  [ 7546.8- 7550.4] Not one banker went to jail and kept their multi-million dollar salaries.
+  [ 7551.2- 7556.1] When bankers made risky bets that threaten our entire economy, they got to cash in.
+  [ 7558.0- 7559.4] They should be held accountable.
+  [ 7559.4- 7572.7] We discovered shortly after regulators took control of Silicon Valley Bank that top executives at the bank offloaded millions of dollars worth of stock in the weeks leading up to the collapse.
+  [ 7574.4- 7583.8] Very convenient, including a former CEO who sold $3.6 million worth of stock two weeks before the bank crashed.
+  [ 7584.9- 7591.6] The Dodd-Frank Banking Reform Law included a compensation clawback provision for executives
+  [ 7591.6- 7597.4] identified as excessive risk takers, or in other words, those who put their banks and
+  [ 7597.4- 7599.9] the entire economy in jeopardy.
+  [ 7601.2- 7607.3] Mr. Gruenberg, the FDIC in conjunction with the other financial regulators began working
+  [ 7607.3- 7614.5] on a rule to implement this provision in Dodd-Frank in 2011 and then again in 2016, but a final
+  [ 7614.5- 7616.1] rule was never issued.
+  [ 7616.4- 7619.1] Does the FDIC have plans to revisit this rule?
+  [ 7619.8- 7622.7] It has been discussed, Senator, and it seems to me appropriate.
+  [ 7623.7- 7629.6] It's appropriate, and I would say urgent, and I know that the Justice Department and
+  [ 7629.6- 7636.6] the SEC are looking closely into this matter, and I would encourage them to include any
+  [ 7636.6- 7643.7] evidence of insider trading that seems only appropriate given the
+  [ 7643.7- 7649.0] circumstances that that should be a part of the scope of their probe but
+  [ 7649.0- 7652.2] there is a scenario where these executives not only get away scott
+  [ 7652.2- 7660.5] free but also with sizable paydays and the FDIC should use every tool it has
+  [ 7660.5- 7666.0] at its disposal to prevent it we certainly don't want to incentivize this
+  [ 7666.0- 7672.4] kind of behavior. So again, Mr. Gruenberg, outside of this rule, tell me where can Congress
+  [ 7672.4- 7679.9] step in to stop incentivizing this type of high risk behavior? Does the FDIC need additional
+  [ 7679.9- 7682.7] legal tools to hold excessive risk takers accountable?
+  [ 7684.0- 7690.5] Thank you, Senator. First is a matter of law. Whenever a bank fails, the FDIC is required
+  [ 7690.5- 7696.5] to conduct an investigation of the conduct of the board and the executives of the institution,
+  [ 7697.1- 7702.9] and we have authorities under the law to impose accountability, including civil money penalties,
+  [ 7703.4- 7708.0] restitution, and barring individuals from the business of banking. So we have significant
+  [ 7708.0- 7713.2] civil authorities under the law now. It was mentioned earlier, and I think it's appropriate,
+  [ 7713.2- 7720.4] that we do not have explicit clawback authority in regard to compensation. We can get at
+  [ 7720.4- 7725.6] that issue through our existing authorities, but certainly providing explicit clawback
+  [ 7725.6- 7732.0] authority under the Federal Deposit Insurance Act, as the FDIC has under the Dodd-Frank
+  [ 7732.0- 7739.1] Act would be appropriate, in addition to completing the rulemaking that you raised previously.
+  [ 7739.6- 7744.0] Now, both of these things are important. We've got to complete the rulemaking and look at
+  [ 7744.0- 7750.3] and see whatever additional tools may be necessary. Certainly, as the ship is sinking, we don't
+  [ 7750.3- 7754.1] I don't want bankers to be able to move all of their products on a lifeboat.
+  [ 7755.9- 7756.9] And so we've got to address this.
+  [ 7757.0- 7759.5] I want to switch to a related topic.
+  [ 7759.6- 7763.4] For several days, payroll providers banking with SVB or
+  [ 7763.4- 7766.2] Signature Bank had no way to access their deposits.
+  [ 7767.4- 7773.8] Every day folks, leading to many Americans receiving their paychecks late or
+  [ 7773.8- 7777.7] having missing paychecks, too many Americans live paycheck to paycheck.
+  [ 7777.7- 7779.6] and in this case they got it late.
+  [ 7781.1- 7787.4] And as a result some of the 64 million Americans living paycheck to paycheck were hit with
+  [ 7787.4- 7794.1] overdraft fees, non-sufficient fund fees due to the disruption, something I've addressed
+  [ 7796.3- 7797.4] in other settings.
+  [ 7798.8- 7803.3] And that's why I sent a letter with Senator Booker urging regulators to impose a temporary
+  [ 7803.3- 7807.6] moratorium on overdraft and non-sufficient fund fees for folks who
+  [ 7807.6- 7813.4] incurred these fees at no fault of their own. Mr. Gruenberg, does the FDIC have a
+  [ 7813.4- 7818.4] plan surrounding overdraft and non-sufficient fund fee protections in
+  [ 7819.1- 7823.8] the event that we experience broader systemic issues? Senator, you raised an
+  [ 7823.8- 7829.0] important question. We received your letter. As a starting point, we know
+  [ 7829.0- 7834.1] there were delays we really want to get the facts in terms of if overdraft fees
+  [ 7834.1- 7839.5] were really imposed as a result of those delays if we if we can confirm that
+  [ 7839.5- 7844.9] information then we can can consider what actions to undertake and we're glad to
+  [ 7844.9- 7848.0] work with you and your staff as we follow up on that. I look forward to
+  [ 7848.0- 7852.5] working with you on this here's the bottom line ordinary folks who just
+  [ 7852.5- 7857.5] showed up put their deposits they shouldn't have to bear the brunt and
+  [ 7857.5- 7861.6] burden of these bad decisions made by bank. Thanks, Senator Warnock. Senator
+  [ 7861.6- 7865.3] Danes from Montana is recognized. Chairman, thank you. The failure of
+  [ 7865.3- 7868.9] Silicon Valley Bank, Signature Bank and the general terminal on the banking
+  [ 7868.9- 7873.7] sector are the direct result of the failures of regulators, including the
+  [ 7873.7- 7878.1] agencies we have before us today. Also, the executive teams, these financial
+  [ 7878.1- 7882.7] institutions and the inflationary environment sparked in no small part
+  [ 7882.7- 7886.0] by the Biden administration's reckless spending. I remember having debates
+  [ 7886.0- 7891.9] right here with the Banking Committee about these massive stimulus bills, that $1.9 trillion
+  [ 7892.5- 7896.8] spending bill that even Lawrence Summers said was inflationary on a purely partisan
+  [ 7896.8- 7900.1] vote it passed with Democrats supporting and Republicans opposing.
+  [ 7900.8- 7905.1] But each of these groups, back to Silicon Valley Bank and Signature Bank, failed to
+  [ 7905.1- 7910.3] prioritize properly clear and present risks of the inflationary environment, rising interest
+  [ 7910.3- 7915.9] rates, what it did to bond values, instead opting to focus on climate change, equity,
+  [ 7916.5- 7920.9] and other factors that did not contribute in any way the crisis we have before us.
+  [ 7921.3- 7926.4] I raise these issues of misaligned priorities with Secretary Yellen during a finance committee
+  [ 7926.4- 7932.9] hearing back in June of 2021, when she identified climate change, non-bank financial intermediation,
+  [ 7933.2- 7937.4] and Treasury market resilience as the key priorities for FSOC.
+  [ 7937.4- 7943.8] Now, we're facing a situation where responsible banks in my home state of Montana and elsewhere
+  [ 7943.8- 7948.6] will be on the hook for providing tens of billions of dollars and potentially more to
+  [ 7948.6- 7956.1] bail out irresponsible coastal banks for risk-taking that regulators failed to act upon despite
+  [ 7956.1- 7959.0] first noticing as far back as 2019.
+  [ 7959.8- 7963.5] During my question, Vice Chair Barr, you state in your testimony that your review
+  [ 7963.5- 7968.6] is, quote, focusing on whether the Federal Reserve's supervision was appropriate for
+  [ 7968.6- 7972.6] the rapid growth and vulnerabilities of the bank, end quote.
+  [ 7973.6- 7978.2] Questions if you find as part of your review that certain individuals were clearly negligent
+  [ 7978.2- 7981.9] in the performance of their duties, are you willing to recommend they be fired?
+  [ 7983.8- 7987.0] Senator, I don't want to prejudge in any way the review.
+  [ 7987.4- 7989.4] I'm going to get that evidence back.
+  [ 7989.6- 7991.1] I'm going to understand it fully.
+  [ 7991.1- 7995.4] I say, but if part of your review you find they're negligent, would you recommend they
+  [ 7995.4- 7995.8] be fired?
+  [ 7997.5- 7999.8] It's hard for me to answer in the abstract, sir.
+  [ 8000.2- 8005.3] I believe we'll take appropriate action with respect to the supervisory structure as a
+  [ 8005.3- 8007.5] whole, whether, with respect to the particular.
+  [ 8007.5- 8010.0] Are you willing to, is termination one of the options?
+  [ 8011.6- 8012.6] That's an easy question.
+  [ 8012.8- 8013.4] I just had an option.
+  [ 8013.6- 8015.0] I'm going to say if the exercise, is that an option?
+  [ 8016.0- 8017.9] Could somebody be fired for this?
+  [ 8018.6- 8024.0] I would have to understand the the basis in our human resources law and I think
+  [ 8024.0- 8030.5] executives lost their jobs as should some of these regulators. Shouldn't
+  [ 8030.5- 8035.1] that be the case if they're asleep at the wheel? Senator I want to be very
+  [ 8035.1- 8039.6] careful there there are laws and procedures with respect to how you
+  [ 8039.6- 8043.4] treat employees. You can make a recommendation to HR and they can tell you whether or not that's
+  [ 8043.4- 8046.4] allowed or not. I've been in the corporate world for most of my career.
+  [ 8046.4- 8048.7] I've worked at HR, but as is true within the federal government.
+  [ 8049.0- 8052.0] You can make a recommendation if somebody is asleep at the wheel and negligent.
+  [ 8052.9- 8054.9] I would be happy to follow up with you, Senator.
+  [ 8055.2- 8060.7] I promise we will take appropriate action based on the review, but I don't have a definitive
+  [ 8060.7- 8062.1] answer for you at this moment.
+  [ 8063.0- 8068.1] I do find it ridiculous that you're unwilling to say that if people fail to perform the
+  [ 8068.1- 8072.3] responsibilities that you might recommend they be fired.
+  [ 8072.3- 8076.7] Vice Chair Barr, did you visit the San Francisco Fed in October of last year?
+  [ 8079.1- 8088.8] October last year? What year? I mean in 2022. I don't believe so. Okay well the
+  [ 8088.8- 8092.2] the San Francisco Fed published a supervision and brief memo stating the
+  [ 8092.2- 8097.0] top priorities that you outlined with that visit aligned with their top
+  [ 8097.0- 8102.3] priorities. It may be that I did a virtual seminar for a range of
+  [ 8102.3- 8107.5] supervisors, and so the San Francisco Fed folks were in attendance for that.
+  [ 8108.1- 8110.5] But I don't believe I was in San Francisco.
+  [ 8110.7- 8114.8] So the regulator's perspective that came out from the 12th district, the San Francisco
+  [ 8114.8- 8119.1] Fed, said they were aligned with what was top of mind for the work being done in the
+  [ 8119.1- 8119.6] 12th district.
+  [ 8119.7- 8123.3] The first thing it says is financial risks from climate change.
+  [ 8123.7- 8127.0] This is at a time back in October of 22 when you saw the discount rate was always
+  [ 8127.0- 8127.8] up to 3 percent.
+  [ 8128.4- 8131.8] We were seeing those three-quarter point increases coming out of the Federal Reserve
+  [ 8131.8- 8137.1] over and over and target and they were communicating is going to probably
+  [ 8137.1- 8145.9] continue and that was about the time that also the Richmond Fed in the 5th
+  [ 8146.4- 8150.3] District they had a little different view in terms of prioritizing risks and
+  [ 8150.7- 8156.2] they thought perhaps a rising rate environment might be the highest risk
+  [ 8156.2- 8159.9] in terms of priority to look at versus San Francisco Fed says it's about
+  [ 8159.9- 8165.7] But climate change was their number one listed stacked rank of the three that they placed
+  [ 8165.7- 8166.0] out.
+  [ 8166.1- 8171.4] It's clear in hindsight that the Richmond Fed was focused on the clear and present risks
+  [ 8172.2- 8176.8] of rising interest rates, while the San Francisco Fed was not.
+  [ 8177.9- 8182.5] My question is, since you were confirmed in July, what percentage of your time have you
+  [ 8182.5- 8188.2] spent focusing on climate policy and financial inclusion versus how the Federal Reserve's
+  [ 8188.2- 8192.7] monetary policy might impact banks like Silicon Valley be as brief as you can
+  [ 8192.7- 8196.4] in that answer thank you senator I've been focused on risk throughout the
+  [ 8196.4- 8200.3] system both short-term and long-term risks and interest rate risk is a bread
+  [ 8200.3- 8204.3] and butter issue in banking it's what our supervisors do all the time thank
+  [ 8204.3- 8207.0] you San Francisco Fed said it was climate change risk and by the way a
+  [ 8207.0- 8211.8] senator senator was recognized thank you mr. chairman and thank you to our
+  [ 8211.8- 8216.5] witnesses for being here today you know today's hearing is about trust whose
+  [ 8216.5- 8222.8] Trust has been broken, who broke that trust, and how all of us work together to reaffirm
+  [ 8222.8- 8223.9] and rebuild that trust.
+  [ 8224.8- 8228.4] Trust is a key principle that the modern banking system is built on.
+  [ 8229.0- 8232.9] Families trust that their hard-earned savings are safe in the U.S. banking system.
+  [ 8233.9- 8238.6] Congress entrusts our federal banking regulators with the power to supervise, regulate, and
+  [ 8238.6- 8239.6] examine banks.
+  [ 8240.1- 8244.1] We trust you to be the cops on the beat, and have given you the tools to do that
+  [ 8244.1- 8244.4] job.
+  [ 8244.4- 8251.0] The failure of Silicon Valley Bank on the Federal Reserve's watch very clearly calls into question
+  [ 8251.0- 8256.9] whether or not some of that trust was misplaced. Make no mistake, the lion's share of the blame
+  [ 8256.9- 8263.1] is on incompetent bank executives. And it's outrageous that these people took bonuses
+  [ 8263.1- 8268.2] and sold stock in the days leading up to the bank's failure. We should hold these executives
+  [ 8268.2- 8273.2] accountable for the fullest extent of the law and claw back those bonuses and stock sales.
+  [ 8273.2- 8278.1] I'm co-sponsoring a bill to do just that, but as I laid out in a letter to you Vice
+  [ 8278.1- 8282.8] Chair Barr that by the way was signed by 11 other senators spanning the
+  [ 8282.8- 8287.9] ideological spectrum, it's gravely concerning that retail participants,
+  [ 8288.3- 8292.6] literally just regular everyday people, were able to figure out that something
+  [ 8292.6- 8296.2] was wrong with Silicon Valley Bank before your regulators took appropriate
+  [ 8296.2- 8300.2] action. Now these folks don't have access to non-public information like the
+  [ 8300.2- 8303.7] bank examiners do, but when people on Reddit and Twitter
+  [ 8303.7- 8306.4] can spot bank mismanagement before the regulators,
+  [ 8307.2- 8308.5] something is terribly wrong.
+  [ 8309.4- 8311.6] So my questions today are for you, Vice Chair Barr.
+  [ 8311.7- 8314.1] I have lots of questions, so I'd like concise answers
+  [ 8314.1- 8315.6] and we'll follow up in writing.
+  [ 8316.5- 8318.4] You were sworn in as Vice Chair for supervision
+  [ 8318.4- 8320.3] on July 19th, 2022.
+  [ 8321.0- 8323.5] Your testimony indicates that due to ongoing review,
+  [ 8323.8- 8326.7] you'll focus on what you know, so let's start there.
+  [ 8326.7- 8330.2] the Fed knew of problems at the bank dating back to 2019.
+  [ 8331.0- 8334.0] Were you personally made aware of major deficiencies
+  [ 8334.0- 8336.7] at Silicon Valley Bank prior to the collapse?
+  [ 8336.9- 8340.1] And if so, which ones and when were you notified?
+  [ 8343.0- 8343.7] Thank you, Senator.
+  [ 8344.0- 8348.7] The staff made a presentation to the Board of Governors
+  [ 8349.4- 8352.4] in the middle of February of this year
+  [ 8353.0- 8356.3] that was focused on interest rate risk broadly
+  [ 8356.3- 8361.2] in the banking system and how banks and managers and supervisors were
+  [ 8361.2- 8366.0] addressing those risks. And as part of that presentation the staff highlighted
+  [ 8366.0- 8374.3] the interest rate risk that was present at Silicon Valley Bank and indicated
+  [ 8374.3- 8378.3] that they were in the middle of a further review and expected to be
+  [ 8378.3- 8384.1] basically coming back to the bank shortly with further information
+  [ 8384.1- 8388.9] about their status. I believe that is the first time that I was told about
+  [ 8388.9- 8394.9] interest rate risk at Silicon Valley Bank. So you were first notified shortly
+  [ 8395.9- 8404.1] shortly after folks on your staff learned about these deficiencies. Senator
+  [ 8404.1- 8409.2] the the supervisors began highlighting these deficiencies at the firm and
+  [ 8409.2- 8416.7] interest rate risk management and liquidity risk management in a serious way in November
+  [ 8416.7- 8423.9] of 2021, as far as I know, so about a little bit more than a year prior to that. They intensified
+  [ 8423.9- 8433.0] that supervisory review as part of its full scope exam in the summer of 2022 when the
+  [ 8433.0- 8438.6] firm was downgraded for deficiencies in its risk management practices. And they brought
+  [ 8438.6- 8445.2] those issues again according to the record to the CFO of the firm in October and issued
+  [ 8445.2- 8452.8] additional findings in November of 2022. So that as far as we know from the current supervisory
+  [ 8452.8- 8458.6] record is the picture. And that's when you, so you were first notified in October and
+  [ 8458.6- 8464.4] November of 2022? No, Senator, to the best of my knowledge I first learned about the
+  [ 8464.4- 8470.7] use at Silicon Valley Bank with respect to interest rate risk in mid-February of 2023.
+  [ 8471.7- 8476.4] So several weeks before the bank failed, staff made a presentation to the board
+  [ 8476.9- 8483.3] about interest rate risk broadly and with a particular highlight, if you will, on Silicon
+  [ 8483.3- 8488.3] Valley Bank and indicated that they were following up with the bank with further measures.
+  [ 8488.8- 8493.3] So your testimony says that asset size is not necessarily an indicator of complexity,
+  [ 8493.3- 8497.0] and I agree, which is why section 401 of S2155
+  [ 8497.0- 8500.7] gives the Fed explicit authority to impose the regulations
+  [ 8500.7- 8502.9] and enhance supervision normally reserved
+  [ 8502.9- 8504.1] for the largest institutions.
+  [ 8504.7- 8507.8] And you can do that on any bank between 100 and 250 billion
+  [ 8507.8- 8509.1] in assets like SVP.
+  [ 8509.8- 8512.5] The Fed is given this authority to prevent or mitigate risks
+  [ 8512.5- 8513.9] to the financial stability of the US.
+  [ 8514.7- 8516.9] We both agree that this is existing authority
+  [ 8516.9- 8521.8] that the Fed has had since the enactment of S2155 in 2018,
+  [ 8521.9- 8522.2] correct?
+  [ 8522.8- 8528.9] Yes, the Fed has broad authority to change the rules it uses for different approaches
+  [ 8528.9- 8531.1] to supervision of firms.
+  [ 8531.7- 8537.0] Under the rules that were put in place in 2019, the firm was bucketed by a set of categories.
+  [ 8538.1- 8542.7] I think that is important to revisit those, as I have been doing since arriving at the
+  [ 8542.7- 8543.8] Federal Reserve in July.
+  [ 8544.2- 8547.1] So given the documented issues that –
+  [ 8547.1- 8549.5] Your time will wrap up if you can.
+  [ 8549.8- 8550.7] This will be my last question.
+  [ 8550.9- 8551.5] Thank you, Mr. Chairman.
+  [ 8551.5- 8555.7] So, given the document and issues that your supervisors found with the SVP that we just
+  [ 8555.7- 8561.7] kind of went over, did the Fed ever consider using its existing Section 401 authority before
+  [ 8561.7- 8563.8] the failure to more aggressively regulate the bank?
+  [ 8565.3- 8570.0] Based on the current supervisory record, it looked like the escalations that had occurred
+  [ 8570.0- 8576.9] were in the format of MRAs and, sorry, matters requiring attention and matters requiring immediate
+  [ 8576.9- 8577.6] attention.
+  [ 8577.6- 8584.3] and the supervisors also put in place what's called a 4M agreement which is a
+  [ 8584.3- 8589.3] limitation on the firm's ability to engage in merger transactions with
+  [ 8589.3- 8595.2] financial companies. Thank you Senator Tillis. Thank you Mr. Chair.
+  [ 8595.4- 8604.7] Thank you all for being here. I want to start maybe with a question that I think
+  [ 8604.7- 8609.0] Vice Chair Barr, you answered Senator Warren saying that you thought banks over a hundred
+  [ 8609.0- 8614.9] billion dollars should have additional prudential requirements. Did I hear that correctly?
+  [ 8616.4- 8620.8] I think it's important for us to strengthen capital and liquidity requirements for large
+  [ 8620.8- 8629.7] banks really up the spectrum. Is there any of the tools? Just going back, Mr. Chair, I'd like
+  [ 8629.7- 8634.6] without objection to submit this to the record. This is the regulatory regimen that applies to
+  [ 8635.4- 8643.1] banks of certain categories and so I'm curious I always worry about when we
+  [ 8643.1- 8647.9] create an arbitrary asset limit for doing something because it was the
+  [ 8647.9- 8653.1] activities of Silicon Valley that got them in trouble and so I'm I just want
+  [ 8653.1- 8656.2] to ask briefly I got a lot of questions that I will get them done on time
+  [ 8656.2- 8663.8] you've mentioned a couple of times Vice Chair Barr that the 2019 I guess
+  [ 8663.8- 8670.2] implementation of Senate Bill 2155, I'm inferring that, bucket at Silicon Valley
+  [ 8670.2- 8676.4] and in a certain regulatory regimen. Did that mean that it restricted it from
+  [ 8676.4- 8681.0] having supervisors make the judgment that the additional that the increased
+  [ 8681.0- 8688.7] prudential regulations or supervisory functions could not occur? Senator, we're
+  [ 8688.7- 8693.2] bound by the rules we put out. So if we want a new framework, we need to...
+  [ 8693.2- 8698.9] different administration predates your tenure are you saying that 20 the
+  [ 8698.9- 8704.1] promulgation and the implementation of 2155 took certain supervisory or
+  [ 8704.1- 8709.6] regulatory regiments off the table for Silicon Valley Bank it the Federal
+  [ 8709.6- 8714.1] Reserve's implementation in 2019 set basically the standard for how that
+  [ 8714.1- 8718.6] would that firm would apply yeah I think that regulators supervisors do
+  [ 8718.6- 8722.3] You have judgment and they can put in place
+  [ 8722.3- 8722.8] communicating matters.
+  [ 8722.8- 8722.9] That's my point.
+  [ 8723.1- 8726.9] Because when I hear bucketing, I think about ring fencing and I wonder if that meant that
+  [ 8726.9- 8733.1] a supervisor, that in my opinion, if you take a look at the matters requiring immediate
+  [ 8733.1- 8738.9] attention and then our attention and immediate attention, do you know yet, I know we'll
+  [ 8738.9- 8743.8] get the report in May, but do you know yet how many of those MRAs were followed by an
+  [ 8743.8- 8744.2] MRI?
+  [ 8744.2- 8749.6] In other words, the six that were issued over the course of a year and a half or two years,
+  [ 8749.7- 8755.5] how many of them was an escalation of the matter requiring attention to immediate attention,
+  [ 8755.6- 8756.0] if any?
+  [ 8756.4- 8759.5] And if you don't know that, you can submit it, actually, if you will, just submit it
+  [ 8759.5- 8760.0] for the record.
+  [ 8760.6- 8766.7] Look, I, we've got a CEO of Silicon Valley Bank that is a Class A member of the board
+  [ 8766.7- 8772.6] of the San Francisco Federal Reserve who got summarily terminated on the day of the
+  [ 8772.6- 8779.0] bank's collapse. In your review, will we also have insight into
+  [ 8779.0- 8782.2] California's role in regulating this bank, or will this be purely
+  [ 8782.2- 8783.1] federal jurisdiction?
+  [ 8783.8- 8786.2] CHAIRMAN BERNANKE. We are looking only at the Federal
+  [ 8786.2- 8789.3] Reserve. The State of California is initiating its own review.
+  [ 8789.4- 8790.8] CHAIRMAN BERNANKE. I think that is going to be very helpful
+  [ 8790.8- 8798.5] because, in my opinion, I agree with former Fed Tarillo that
+  [ 8798.5- 8801.0] that he sees this as a regulatory lapse.
+  [ 8801.4- 8803.9] Tarillo was never complimentary of Senate Bill 2155.
+  [ 8804.5- 8807.0] He was implementing Dodd-Frank when we were doing it.
+  [ 8807.5- 8808.5] He was hammering it.
+  [ 8809.1- 8813.1] He's made the statement, and Mr. Chair, I'd also like to submit for the record an article
+  [ 8813.1- 8821.1] interview with Mr. Tarillo from Marketplace that he specifically says in here, you know,
+  [ 8822.0- 8826.7] 2155 is likely or impossible to be a root cause of the problem, I'm paraphrasing.
+  [ 8826.7- 8830.2] He was saying it looks like a regulatory and supervisory lapse.
+  [ 8831.0- 8835.4] And I think we're going to find that that lapse is not only with the Fed, but more
+  [ 8835.4- 8840.8] likely even the supervision that the State of California was involved in.
+  [ 8843.0- 8847.9] So I'm also kind of curious in the report, are we going to see any movement, and I'm
+  [ 8847.9- 8852.3] not a conspiracy theorist, but there is one question of did we have a level of comfort
+  [ 8852.3- 8855.1] with this bank among some of the supervisors.
+  [ 8855.5- 8858.2] Do we know or have any insight over the past few years
+  [ 8858.2- 8860.6] if anybody who had worked for the Fed works for this bank?
+  [ 8861.1- 8864.1] We know that the CEO was on the Fed board
+  [ 8864.1- 8866.0] but are on a board at the Fed.
+  [ 8867.5- 8870.3] Senator, just with respect to the Class A directors
+  [ 8870.8- 8873.5] that you mentioned, Class A directors are prohibited
+  [ 8873.5- 8876.7] from participating in any way in supervision.
+  [ 8877.2- 8878.5] Yeah, no, I get that.
+  [ 8878.7- 8881.5] But it's just people in proximity,
+  [ 8881.5- 8886.9] committee, maybe people calling balls and strikes, the supervisors didn't get that
+  [ 8887.6- 8893.7] quite right. But, you know, I think that there are some people who, and I want to find the
+  [ 8893.7- 8897.7] root cause of the problem, and I think that you all will find a lot of information when
+  [ 8897.7- 8904.4] you issue your report. I don't think that we're doing the banking industry any service
+  [ 8904.4- 8909.4] going forward if we talk about now we just got to rein in the small banks, we've got
+  [ 8909.4- 8916.6] to increase by default regardless of the activities of the bank. We ve got increased by default
+  [ 8917.4- 8923.0] their prudential requirements and with your holistic review capital requirements a number
+  [ 8923.0- 8928.9] of other things. If when you have a run on a bank like you did with Silicon Valley could
+  [ 8928.9- 8933.9] any bank possibly have enough to cover the run any bank?
+  [ 8933.9- 8939.0] You know, Senator, the particular bank in question is quite unique in its structure,
+  [ 8939.3- 8942.7] its liability approach, and its interest rate risk management.
+  [ 8943.2- 8945.1] I can just speak to that particular bank.
+  [ 8945.4- 8946.9] That particular bank had –
+  [ 8946.9- 8946.9] Well, that's what I mean.
+  [ 8946.9- 8951.5] If you look at their bank, if you looked at their internal liquidity stress testing,
+  [ 8951.6- 8957.9] if you took a look at their contracts on an interest rate exposure, this does not
+  [ 8957.9- 8963.4] take a highly sophisticated person to understand the risk, and it damn sure had to be known
+  [ 8963.4- 8970.2] months before the chickens came home to roost and I wish that we could just focus on that
+  [ 8970.2- 8976.7] problem and not use the red herring of some lapse in regulatory oversight that was the
+  [ 8976.7- 8981.3] root cause of this bank collapse. It simply was not and I would love to find anybody
+  [ 8981.3- 8986.2] to prove it wrong. I don't care how you feel about regulatory tailoring but use a valid
+  [ 8986.2- 8991.1] argument to fight against it. Do not use Silicon Valley Bank as an example not suggesting
+  [ 8991.1- 8995.5] thing that you have. But there are many people that sit up here who have had the expense
+  [ 8995.5- 8999.5] of looking at how we can prevent this in the future. And I do have questions for the record
+  [ 8999.5- 9000.8] that I'll submit. Thank you all.
+  [ 9001.7- 9005.2] Thank you, Senator Telles. Thanks all of the three of you for your testimony, your public
+  [ 9005.2- 9010.8] service. I look forward to the reviews on these bank failures. And thank you for helping
+  [ 9010.8- 9015.6] start that process. It's interesting. Many of my Republican colleagues are now so eager
+  [ 9015.6- 9020.8] for bank regulators to crack down on banks for taking on too many risks. I hope they
+  [ 9020.8- 9025.5] remember that when it comes time to empower regulators and strengthen guardrails, including
+  [ 9025.5- 9029.0] protecting the independent funding of financial regulators.
+  [ 9029.4- 9034.1] The events of last month have shown why we need independent regulators' funding and stability
+  [ 9034.6- 9036.4] for all of our financial watchdogs.
+  [ 9037.0- 9042.9] But now, as the Supreme Court considers whether the CFPB's independent funding is constitutional,
+  [ 9043.6- 9049.5] these independent watchdogs' ability to keep our financial system stable faces an existential
+  [ 9049.5- 9054.6] financial threat. U.S. financial regulators, as we know, are independently funded so they
+  [ 9054.6- 9059.8] can quickly respond when crises happen. On this and every issue, I'll continue to fight
+  [ 9059.8- 9065.5] to protect American workers from Wall Street arrogance and greed. Thank you for joining
+  [ 9065.5- 9065.8] us.
+  [ 9066.1- 9066.9] The meeting is adjourned.
+  [ 9160.9- 9164.8] this afternoon, Attorney General Merrick Garland testifies on press.
+  pick 1491-1506s: Fed Vice Chair Barr explains *SVB failure*
+  pick 2832-2863s: Fed Vice Chair Barr calls SVB *textbook mismanagement*
+clip: clip_auto_senate_banking_committee_hearing_on_silicon_valley_bank_coll_1
+  -> clip_auto_senate_banking_committee_hearing_on_silicon_valley_bank_coll_1.mp4 | Fed Vice Chair Barr: Why Silicon Valley Bank failed
+clip: clip_auto_senate_banking_committee_hearing_on_silicon_valley_bank_coll_2
+  -> clip_auto_senate_banking_committee_hearing_on_silicon_valley_bank_coll_2.mp4 | Fed Vice Chair Barr: SVB was a textbook case of mismanagement
+clips made: 8
 campaign sources to clip: none (add campaigns to social/campaigns.json)
