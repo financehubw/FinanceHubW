@@ -1,0 +1,47 @@
+{
+ "id": "news_20261204",
+ "title": "Openai misses revenue goal, US stock futures drop (today's money news)",
+ "thumb": "*TODAY:* Openai misses revenue goal, US stock fut",
+ "thumb_photo": "wall street new york",
+ "thumb_tag": "NEWS",
+ "caption": "OpenAI missed its income goal, pulling Nasdaq futures down 2.4%.\nNasdaq futures: -2.4%",
+ "comment": "Good news or bad news for your money? 👇",
+ "tags": [
+  "#news",
+  "#finance",
+  "#stockmarket",
+  "#money",
+  "#economy",
+  "#breaking"
+ ],
+ "sources": [
+  "US,  Yahoo Finance UK,  9 sources"
+ ],
+ "scenes": [
+  {
+   "say": "Today in money. Openai misses revenue goal, US stock futures drop.",
+   "chat": "Openai misses revenue goal, US stock futures drop."
+  },
+  {
+   "say": "OpenAI missed its income goal, pulling Nasdaq futures down 2.4%.",
+   "photo": "wall street new york",
+   "clip": {
+    "kicker": "US",
+    "year": "4 Dec",
+    "text": "Openai misses revenue goal, US stock futures drop"
+   }
+  },
+  {
+   "say": "Nasdaq futures: -2.4%.",
+   "photo": "wall street new york",
+   "big": "-2.4%",
+   "sub": "Nasdaq futures"
+  },
+  {
+   "say": "Follow for the day's money news in under a minute.",
+   "photo": "newspaper",
+   "big": "Follow",
+   "sub": "daily money news"
+  }
+ ]
+}
