@@ -1,0 +1,38 @@
+name: Ticker
+
+# GitHub silently drops most scheduled runs on busy days (the X bot's "every 2 hours" schedule was firing about once
+# a day). This keeps a reliable clock instead: it starts the poster every 2 hours, then hands over to a fresh copy of
+# itself before the 6-hour job limit. Public repo, so the idle minutes cost nothing. The schedule below only restarts
+# the chain if it ever breaks.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "11 */6 * * *"
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: ticker
+  cancel-in-progress: true
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Start the X poster every 2 hours
+        env:
+          GH_TOKEN: ${{ github.token }}
+          R: ${{ github.repository }}
+        run: |
+          for i in 1 2; do
+            gh workflow run post.yml -R "$R" && echo "$(date -u) started post.yml"
+            sleep 7140
+          done
+      - name: Hand over to a fresh ticker
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run ticker.yml -R "${{ github.repository }}"
