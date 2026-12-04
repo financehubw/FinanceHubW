@@ -23,6 +23,12 @@ jobs:
     timeout-minutes: 360
     steps:
       - uses: actions/checkout@v5
+        with:
+          # skip the ~900 MB of queued Shorts in site/media: this job never reads them
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/site/media/
       - run: pip install -q -U "kaggle>=1.8"
       - name: Push the notebook
         env:

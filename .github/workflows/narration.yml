@@ -18,6 +18,12 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v5
+        with:
+          # skip the ~900 MB of queued Shorts in site/media: this job never reads them
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/site/media/
       - uses: actions/setup-python@v6
         with:
           python-version: "3.11"

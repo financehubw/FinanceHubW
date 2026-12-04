@@ -12,6 +12,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          # skip the ~900 MB of queued Shorts in site/media: this job never reads them
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/site/media/
       - run: python longform/tools/fetch_pbr.py && zip -qr pbr.zip pbr && ls -la pbr pbr.zip
       - env:
           GH_TOKEN: ${{ github.token }}

@@ -28,6 +28,12 @@ jobs:
       - name: Free disk space
         run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
       - uses: actions/checkout@v5
+        with:
+          # skip the ~900 MB of queued Shorts in site/media: this job never reads them
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/site/media/
       - uses: actions/setup-python@v6
         with:
           python-version: "3.11"
@@ -71,6 +77,12 @@ jobs:
       - name: Free disk space
         run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
       - uses: actions/checkout@v5
+        with:
+          # skip the ~900 MB of queued Shorts in site/media: this job never reads them
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/site/media/
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
@@ -110,6 +122,12 @@ jobs:
     timeout-minutes: 180
     steps:
       - uses: actions/checkout@v5
+        with:
+          # skip the ~900 MB of queued Shorts in site/media: this job never reads them
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/site/media/
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"

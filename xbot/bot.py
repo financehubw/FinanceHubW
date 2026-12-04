@@ -17,6 +17,7 @@ Optional: DRY_RUN=1, POSTS_PER_RUN (default 2), YOUTUBE_URL, X_HANDLE.
 from __future__ import annotations
 
 import calendar
+import datetime as dt
 import hashlib
 import json
 import os
@@ -33,6 +34,7 @@ import tweepy
 import markets
 import newsroom
 import verify
+import risk
 from sources import FEEDS, REGIONS, TIER1
 
 HERE = Path(__file__).parent
@@ -579,6 +581,35 @@ def check_corrections(stories: list[dict], state: dict, x) -> None:
 
 
 # ------------------------------------------------------------------ main
+HELD = Path(__file__).with_name("held.json")
+
+
+def hold(text: str, why: list[str], quote_id: str | None) -> None:
+    """Saves a post for a human to approve (set "approved": true in xbot/held.json). Held posts expire after 24 h."""
+    items = json.loads(HELD.read_text()) if HELD.exists() else []
+    items.append({"id": hashlib.sha1(text.encode()).hexdigest()[:10], "text": text, "why": why, "quote_tweet_id": quote_id,
+                  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+    HELD.write_text(json.dumps(items, indent=1, ensure_ascii=False))
+
+
+def post_approved(x, dry: bool) -> int:
+    """Posts held items a human approved; drops anything older than 24 hours (news goes stale)."""
+    if not HELD.exists():
+        return 0
+    now, keep, n = dt.datetime.utcnow(), [], 0
+    for it in json.loads(HELD.read_text()):
+        age = (now - dt.datetime.strptime(it["held_at"], "%Y-%m-%dT%H:%M:%SZ")).total_seconds() / 3600
+        if age > 24:
+            print("held post expired:", it["id"]); continue
+        if it.get("approved") and not dry:
+            tid = publish(x, it["text"], **({"quote_tweet_id": it["quote_tweet_id"]} if it.get("quote_tweet_id") else {}))
+            if tid:
+                print("approved post published:", it["id"], tid); n += 1; continue
+        keep.append(it)
+    HELD.write_text(json.dumps(keep, indent=1, ensure_ascii=False))
+    return n
+
+
 def main() -> None:
     dry = os.environ.get("DRY_RUN") == "1"
     need = [] if dry else ["X_API_KEY", "X_API_SECRET", "X_ACCESS_TOKEN", "X_ACCESS_SECRET"]
@@ -592,7 +623,7 @@ def main() -> None:
 
     state = load_state()
     x = None if dry else x_client()
-    posted_now = 0
+    posted_now = post_approved(x, dry)
     left_today = MAX_POSTS_PER_DAY - posts_last_24h()
     print(f"daily cap: {MAX_POSTS_PER_DAY}, room left in the last 24h: {max(left_today, 0)}")
     if left_today <= 0 and not dry:
@@ -651,6 +682,14 @@ def main() -> None:
             if not ok:
                 print("  -> blocked by fact-check")
                 stat(state, "blocked")
+                continue
+            passes = sum(1 for l in log if ": PASS" in l)
+            verdict, why = risk.assess(text, passes, int(os.environ.get("MIN_PASSES") or 2))
+            if verdict != "post":
+                print(f"  -> {verdict.upper()} by risk gate: " + "; ".join(why))
+                stat(state, "risk_" + verdict)
+                if verdict == "hold" and not dry:
+                    hold(text, why, prev["tweet_id"] if prev else None)
                 continue
             if dry:
                 print("  -> DRY_RUN: not posted")
