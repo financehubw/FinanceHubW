@@ -37,6 +37,14 @@ def ig_numbers(mid: str, tok: str) -> dict:
 
 
 def fb_numbers(vid: str, tok: str) -> dict:
+    # Facebook Reels report plays under their own metrics; plain videos use total_video_views
+    rr = requests.get(f"{G}/{vid}/video_insights", params={"metric": "fb_reels_total_plays,blue_reels_play_count,post_impressions_unique",
+                                                            "access_token": tok}, timeout=30).json()
+    if "data" in rr and rr["data"]:
+        d = {m["name"]: (m.get("values") or [{}])[0].get("value", 0) for m in rr["data"]}
+        v = d.get("fb_reels_total_plays") or d.get("blue_reels_play_count") or 0
+        if v:
+            return {"views": v, "reach": d.get("post_impressions_unique", 0)}
     r = requests.get(f"{G}/{vid}/video_insights", params={"metric": "total_video_views,total_video_views_unique",
                                                            "access_token": tok}, timeout=30).json()
     if "data" in r:
