@@ -23,11 +23,12 @@ jobs:
     timeout-minutes: 360
     steps:
       - uses: actions/checkout@v5
-      - run: pip install -q kaggle
+      - run: pip install -q -U "kaggle>=1.8"
       - name: Push the notebook
         env:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_KEY }}
         run: |
           SHOTS='${{ inputs.shots }}'
           [ -z "$SHOTS" ] && SHOTS=$(python -c "import re;s=open('longform/blender/hero.py').read();b=s[s.index('SHOTS = {'):];print(__import__('json').dumps([x for x in re.findall(r'(\w+)[,)]',b[b.index('('):b.index('}')]) if x not in ('f','photo_shot')]))")
@@ -42,6 +43,7 @@ jobs:
         env:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_KEY }}
         run: |
           for i in $(seq 1 340); do
             s=$(kaggle kernels status $KAGGLE_USERNAME/financehubw-3d 2>&1); echo "$s"
