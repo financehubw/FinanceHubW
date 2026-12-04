@@ -1,3 +1,9 @@
+=== run 2026-12-04T22:43:21Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-04T21:07:59Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://news.google.com/rss/articles/CBMifkFVX3lxTFBZX1hpVHZtVlNnYlFxdHo2TTREeFZ
   Groq GPT-OSS 20B: FAIL - The claim that Nifty fell below 25,600 is not supported by the cited Punjab Newsline source, and the description of a crash is not directly corroborated by that source.
   -> blocked by fact-check
 ---
-🇸🇬 SINGAPORE CORE INFLATION FALLS TO 1.5% IN OCTOBER
-
-📌 Singapore's core inflation (key price index) dropped to 1.5% in October.
-📊 Core inflation: 1.5%
-
-📍 Singapore · 📰 The Straits Times World News · ✅ 6 sources
