@@ -106,8 +106,10 @@
   "topic": "MONEY RULE",
   "glow": "#10304a",
   "source": "RBI / DICGC press release, 4 Feb 2020",
-  "say": "Got more than five lakh rupees in one bank? Listen. If your bank fails, deposit insurance covers you up to five lakh rupees. Per bank. Not per account. Until February 2020, it was just one lakh. So ten lakh in one bank? Only five is insured. The fix is simple. Spread it across banks. Because five lakh is the line.",
+  "say": "Your ten lakh rupee FD? If your bank fails, only half of it is safe. Deposit insurance covers you up to five lakh rupees. Per bank. Not per account. Until February 2020, it was just one lakh. So ten lakh in one bank? Five lakh, at risk. The fix is simple. Spread it across banks. Because your ten lakh FD is only half safe.",
   "gold": [
+   "half",
+   "safe.",
    "five",
    "lakh",
    "per",
@@ -116,11 +118,11 @@
   ],
   "beats": [
    {
-    "cue": "Got",
-    "big": "₹5 lakh+",
-    "sub": "in one bank?",
-    "style": "gold",
-    "bg": "notes_stack"
+    "cue": "Your",
+    "big": "₹10 lakh FD",
+    "sub": "only half is safe",
+    "style": "alert",
+    "bg": "vault_door"
    },
    {
     "cue": "insurance",
@@ -132,7 +134,7 @@
      500000
     ],
     "pre": "₹",
-    "bg": "vault_door"
+    "bg": "notes_stack"
    },
    {
     "cue": "Per",
@@ -149,9 +151,9 @@
     "bg": "notes_stack"
    },
    {
-    "cue": "ten",
-    "big": "₹10L → ₹5L",
-    "sub": "only half insured",
+    "cue": "risk.",
+    "big": "₹5 lakh at risk",
+    "sub": "",
     "style": "alert",
     "bg": "chart_crash"
    },
@@ -182,7 +184,7 @@
     "big": "1992",
     "sub": "India's biggest market scam",
     "style": "gold",
-    "bg": "boardroom"
+    "bg": "vault_door"
    },
    {
     "cue": "pieces",
