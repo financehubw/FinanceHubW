@@ -19,7 +19,7 @@
    of sending "no, I meant...". The bad branch drops out of the chat.
 8. **Batch.** Put three related asks in one message instead of three round trips.
 9. **Ask before you run.** For credit-burning tools (ElevenLabs, image/video generation),
-   desks first show the plan with a cost estimate. Approve it once and they run it once. Before any paid call they check that the output doesn't already exist. After a timeout they check status instead of re-running.
+   desks state the cost in one line and run it once, without asking. Before any paid call they check that the output doesn't already exist. After a timeout they check status instead of re-running.
 
 ## Tier 3 · polish
 10. **Terse replies.** Desks answer in bullets, with no recap of what you just said.
@@ -33,5 +33,4 @@
 | `HANDOFF` | Writes a Job Ticket for a fresh chat, then stops |
 | `CHANGES ONLY` | Returns a list of edits, not a full rewrite |
 | `PLAN` | Shows the steps and cost estimate, runs nothing |
-| `GO` | Runs the approved plan |
 | `RETURN` | Writes the ≤80-token Return Note for the Front Desk |
