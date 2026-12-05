@@ -43,27 +43,40 @@ def frame(slide: Path, out: Path) -> None:
     bg.save(out, quality=95)
 
 
-def music(seconds: float, out: Path) -> None:
-    chords = [[0, 3, 7], [-4, 0, 3], [-2, 2, 5], [-5, -1, 2]]   # Am  F  G  Em, slow
-    step = 4.0
-    n = int(seconds * sound.SR)
-    mix = np.zeros(n)
-    t = 0.0
-    i = 0
-    while t < seconds:
-        seg = sound.pad([sound.note(c) for c in chords[i % 4]], min(step + 0.8, seconds - t + 0.01), vol=0.16)
-        a = int(t * sound.SR)
-        mix[a:a + len(seg)] += seg[: max(0, n - a)]
-        t += step
-        i += 1
-    for k in range(int(seconds / step)):                       # felt piano on each chord change
-        p = sound.piano(sound.note(chords[k % 4][2] + 12), 2.0, 0.10)
-        a = int(k * step * sound.SR)
-        mix[a:a + len(p)] += p[: max(0, n - a)]
-    fade = np.minimum(1, np.arange(n) / sound.SR / 1.0) * np.minimum(1, (n - np.arange(n)) / sound.SR / 2.0)
+def music(seconds: float, out: Path, hits=()) -> None:
+    """Dark tense pulse (owned outright, synthesized): a low A drone, a dissonant high cluster, filtered-noise air,
+    and a 92 bpm heartbeat kick. Optional `hits` (seconds) add a deep sub impact on the big numbers."""
+    sr = sound.SR
+    n = int(seconds * sr)
+    t = np.arange(n) / sr
+    rng = np.random.default_rng(7)
+    drone = 0.30 * np.sin(2 * np.pi * 55 * t) + 0.18 * np.sin(2 * np.pi * 55.4 * t) + 0.10 * np.sin(2 * np.pi * 110.3 * t)
+    drone *= 0.75 + 0.25 * np.sin(2 * np.pi * 0.11 * t)
+    cluster = 0.035 * (np.sin(2 * np.pi * 880 * t) + np.sin(2 * np.pi * 932.3 * t)) * (0.5 + 0.5 * np.sin(2 * np.pi * 0.07 * t))
+    air = rng.standard_normal(n)
+    k = 400                                                         # cheap low-pass: moving average
+    air = np.convolve(air, np.ones(k) / k, mode="same") * 0.9 * (0.6 + 0.4 * np.sin(2 * np.pi * 0.05 * t))
+    mix = drone + cluster + air
+    beat = 60 / 92
+    kick_len = int(0.35 * sr)
+    kt = np.arange(kick_len) / sr
+    kick = np.sin(2 * np.pi * (48 + 60 * np.exp(-kt * 30)) * kt) * np.exp(-kt * 9)
+    for b0 in np.arange(0.0, seconds, beat):
+        for off, g in ((0.0, 0.55), (0.18, 0.30)):                   # lub-dub heartbeat
+            a = int((b0 + off) * sr)
+            seg = kick[: max(0, min(kick_len, n - a))] * g
+            mix[a:a + len(seg)] += seg
+    sub_len = int(1.6 * sr)
+    st_ = np.arange(sub_len) / sr
+    sub = np.sin(2 * np.pi * (38 + 40 * np.exp(-st_ * 6)) * st_) * np.exp(-st_ * 2.2)
+    for h in hits:
+        a = int(h * sr)
+        seg = sub[: max(0, min(sub_len, n - a))] * 1.1
+        mix[a:a + len(seg)] += seg
+    fade = np.minimum(1, t / 0.6) * np.minimum(1, (seconds - t) / 1.5)
     mix *= fade
     st = np.stack([mix, mix], 1)
-    wavfile.write(out, sound.SR, (st / max(1e-6, np.abs(st).max()) * 0.8 * 32767).astype(np.int16))
+    wavfile.write(out, sr, (st / max(1e-6, np.abs(st).max()) * 0.8 * 32767).astype(np.int16))
 
 
 def build(date: str) -> Path:

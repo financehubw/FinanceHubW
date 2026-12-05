@@ -66,13 +66,15 @@ def build(sid, mp3, out):
         caps.append(f'<div id="c{g}" class="cap clip" data-start="{t0:.2f}" data-duration="{max(0.2, t1 - t0):.2f}" data-track-index="6">{inner}</div>')
         for j, (_, tw, _) in enumerate(grp):
             js.append(f'tl.fromTo("#c{g} .w:nth-child({j + 1})",{{opacity:0,y:40,scale:.7}},{{opacity:1,y:0,scale:1,duration:.18,ease:"back.out(3)"}},{tw:.2f});')
-    beats = []
+    beats, hits = [], []
     for k, b in enumerate(spec["beats"]):   # big visual beat, triggered when its cue word is spoken
         norm = lambda x: re.sub(r"[^a-z0-9₹]", "", x.lower())
         idx = next((i for i, (w, _, _) in enumerate(wt) if norm(w) == norm(b["cue"])), 0)
         t0 = wt[idx][1]
         nxt = spec["beats"][k + 1]["cue"].lower() if k + 1 < len(spec["beats"]) else None
         t1 = next((tw for i, (w, tw, _) in enumerate(wt) if i > idx and nxt and norm(w) == norm(nxt)), dur)
+        if b.get("style") in ("alert", "gold"):
+            hits.append(t0)
         if b.get("bg"):
             beats.append(f'<video id="v{k}" class="bgv clip" src="{b["bg"]}.mp4" muted data-start="{t0:.2f}" data-duration="{max(0.4, t1 - t0):.2f}" data-track-index="2"></video>')
             js.append(f'tl.fromTo("#v{k}",{{opacity:0,scale:1.12}},{{opacity:1,scale:1,duration:.35,ease:"power2.out"}},{t0:.2f});')
@@ -120,7 +122,16 @@ tl.fromTo(".bar",{{scaleX:0}},{{scaleX:1,duration:{dur:.2f},ease:"none"}},0);
 {chr(10).join(js)}
 window.__timelines["main"]=tl;tl.seek(0);</script></body></html>"""
     (work / "index.html").write_text(html, encoding="utf-8")
-    subprocess.run(["npx", "hyperframes", "render", "-o", str(Path(out).resolve())], cwd=work, check=True)
+    raw = work / "render.mp4"
+    subprocess.run(["npx", "hyperframes", "render", "-o", str(raw)], cwd=work, check=True)
+    # dark tense pulse under the voice (social/daily_short.py music), sub hits on the big beats, ducked under speech
+    sys.path.insert(0, str(ROOT / "social"))
+    from daily_short import music
+    music(dur, work / "bed.wav", hits=hits)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(raw), "-i", str(work / "bed.wav"), "-filter_complex",
+                    "[1:a]volume=0.32[b];[b][0:a]sidechaincompress=threshold=0.05:ratio=6:attack=20:release=350[bd];"
+                    "[0:a][bd]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5[a]",
+                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", str(Path(out).resolve())], check=True)
 
 
 if __name__ == "__main__":
