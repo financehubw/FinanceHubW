@@ -1,3 +1,9 @@
+=== run 2026-12-05T02:41:37Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-05T00:42:31Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ published to: website, Instagram Story
 ---
 🇮🇳 INDIAN STOCK MARKET DROPS SHARPLY
 
-📌 Indian stocks crashed today, taking Nifty below 25,600.
-📊 $NIFTY: Below 25,600
-💡 Falling stock prices lower the total value of people's investments.
-#Nifty
-
-📍 India · 📰 Punjab Newsline · ✅ 3 sources
