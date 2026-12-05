@@ -5631,6 +5631,110 @@
    "series": "Fed Watch",
    "ig_trial": true,
    "polish": true
+  },
+  {
+   "file": "hf_bank_freeze.mp4",
+   "title": "Your bank can freeze your money overnight",
+   "caption": "March 2020: the RBI capped Yes Bank withdrawals at ₹50,000. Salary, savings, rent: capped.\n\nSources: RBI order on Yes Bank (5 Mar 2020); Business Standard (16 Mar 2020).\nVoice: ElevenLabs.",
+   "tags": [
+    "#yesbank",
+    "#banking",
+    "#money",
+    "#india",
+    "#rbi"
+   ],
+   "comment": "Would you keep all your money in one bank? 👇",
+   "thumb": "",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY TRUTH",
+   "ai_voice": true,
+   "voice": "elevenlabs-rudra",
+   "made": "2026-12-06",
+   "sources": [
+    "s: RBI order on Yes Bank (5 Mar 2020); Business Standard (16 Mar 2020)."
+   ],
+   "format": "hf_short",
+   "series": "Money Truth, India",
+   "not_before": "2026-12-06T13:00",
+   "priority": true
+  },
+  {
+   "file": "hf_pmc_1000.mp4",
+   "title": "₹1,000. That's all you could withdraw.",
+   "caption": "September 2019: PMC Bank depositors were capped at ₹1,000 from their own accounts. The reason: huge loans to HDIL.\n\nSources: RBI directions on PMC Bank (24 Sep 2019); The Week (4 Oct 2019).\nVoice: ElevenLabs.",
+   "tags": [
+    "#pmcbank",
+    "#banking",
+    "#money",
+    "#india",
+    "#scam"
+   ],
+   "comment": "Did you or your family bank with PMC? 👇",
+   "thumb": "",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY TRUTH",
+   "ai_voice": true,
+   "voice": "elevenlabs-rudra",
+   "made": "2026-12-06",
+   "sources": [
+    "s: RBI directions on PMC Bank (24 Sep 2019); The Week (4 Oct 2019)."
+   ],
+   "format": "hf_short",
+   "series": "Money Truth, India",
+   "not_before": "2026-12-07T13:00",
+   "priority": true
+  },
+  {
+   "file": "hf_five_lakh.mp4",
+   "title": "Your ₹10 lakh FD is only half safe",
+   "caption": "Deposit insurance covers up to ₹5 lakh per depositor, per bank. Above that is at risk if a bank fails. Spread it across banks.\n\nSource: RBI / DICGC press release (4 Feb 2020).\nVoice: ElevenLabs.",
+   "tags": [
+    "#fd",
+    "#personalfinance",
+    "#money",
+    "#india",
+    "#banking"
+   ],
+   "comment": "How many banks do you keep money in? 👇",
+   "thumb": "",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY TRUTH",
+   "ai_voice": true,
+   "voice": "elevenlabs-rudra",
+   "made": "2026-12-06",
+   "sources": [
+    ": RBI / DICGC press release (4 Feb 2020)."
+   ],
+   "format": "hf_short",
+   "series": "Money Truth, India",
+   "not_before": "2026-12-08T13:00",
+   "priority": true
+  },
+  {
+   "file": "hf_harshad.mp4",
+   "title": "1992: India's banks were robbed with pieces of paper",
+   "caption": "Harshad Mehta used bank receipts not backed by real securities. Banks lent against them. The Sensex crashed from about 4,500 to 2,500, and banks lost around ₹4,000 crore.\n\nSource: 1992 Indian stock market scam (JPC findings, via Wikipedia).\nVoice: ElevenLabs.",
+   "tags": [
+    "#harshadmehta",
+    "#scam1992",
+    "#stockmarket",
+    "#india",
+    "#money"
+   ],
+   "comment": "Have you watched Scam 1992? 👇",
+   "thumb": "",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY TRUTH",
+   "ai_voice": true,
+   "voice": "elevenlabs-rudra",
+   "made": "2026-12-06",
+   "sources": [
+    ": 1992 Indian stock market scam (JPC findings, via Wikipedia)."
+   ],
+   "format": "hf_short",
+   "series": "Money Truth, India",
+   "not_before": "2026-12-09T13:00",
+   "priority": true
   }
  ]
 }

@@ -49,10 +49,15 @@ def next_item() -> dict | None:
     items = load(QUEUE, {"items": []})["items"]
     tags = {i["file"]: i.get("thumb_tag", "") for i in items}
     last = tags.get(log[-1]["file"], "") if log else ""
-    ready = [i for i in items if i["file"] not in done and (SHORTS / i["file"]).exists()]
+    import datetime as _dt
+    now = _dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M")
+    ready = [i for i in items if i["file"] not in done and (SHORTS / i["file"]).exists()
+             and i.get("not_before", "") <= now]                 # scheduled items wait for their slot
     if not ready:
         return None
-    import datetime as _dt
+    pri = [i for i in ready if i.get("priority")]                  # hand-approved Shorts go first once due
+    if pri:
+        return pri[0]
     today = f"news_{_dt.datetime.utcnow():%Y%m%d}.mp4"
     news = [i for i in ready if i["file"] == today]
     if news:                       # today's news Short always goes out at the next slot, while it's fresh
