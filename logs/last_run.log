@@ -1,3 +1,52 @@
+=== run 2026-12-05T11:34:27Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 856de85c74
+held post expired: 49a5465adf
+daily cap: 12, room left in the last 24h: 5
+60/171 sources returned news, 582 recent items
+146 new trusted stories, posting up to 2 this run
+---
+🇮🇳 RBI MAY HIKE INTEREST RATES TWO MORE TIMES: REPORT
+
+📌 Bank of Baroda expects two rate hikes to take India's key rate up to 6.5%.
+📊 Repo rate forecast: 6.25% - 6.5%
+
+📍 India · 📰 Economic Times
+https://economictimes.indiatimes.com/news/economy/policy/el-nino-global-inflation-risks-may-push-rbi-to-deliver-two-more-rate-hikes-bank-of-baroda-research/articleshow/136475546.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about two RBI hikes, target repo rate range, and source attribution are directly supported by the Economic Times article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source.
+  Groq Qwen: PASS - All factual claims regarding the entity (Bank of Baroda), the forecast (two hikes to 6.25-6.5%), and the source attribution are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-50186891a922
+---
+🇮🇳 GOLD PRICES RISE ACROSS MAJOR INDIAN CITIES
+
+📌 Prices of 22 and 24 carat gold rose across major Indian metro cities.
+
+📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 5 sources
+https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-5-2026/article71780297.ece
+  written by Gemini
+  Groq GPT-OSS: FAIL - The source name (📰) listed does not match the actual source (The Hindu Business Line) cited.
+  -> blocked by fact-check
+---
+🇸🇦 SAUDI ARABIA CUTS OIL PRICES TO ASIA FOR JANUARY
+
+📌 Saudi Arabia cut crude prices for Asian buyers for a third straight month.
+💡 Cheaper crude oil can help reduce fuel costs for importing countries.
+#Oil
+
+📍 Saudi Arabia · 📰 Mint · ✅ 6 sources
+https://www.livemint.com/market/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027-11796461412812.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about the price cut, third straight month, and general effect are directly supported by the Mint source.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the price cut, the target region (Asia), the duration (third straight month), and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-34ef90f9f7b8
+done: 2 post(s) this run
 === run 2026-12-05T09:31:48Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1449,52 +1498,3 @@ https://news.google.com/rss/articles/CBMipwFBVV95cUxOeVJYS2N1alBScUE1TXY0QldLMVZ
   written by Gemini
   Groq GPT-OSS: PASS - All numerical and factual statements are directly supported by the cited Greater Kashmir and theopenpress sources
   Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the Sensex drop of 1,484 points and investor losses of over Rs 5 lakh crore are directly supported by the provided sources, and the location and source attribution are cor
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: PASS - The Sensex drop of 1,484 points and investor losses over Rs 5 lakh crore (Rs 5.19 lakh crore) are directly supported by the cited Greater Kashmir and TheOpenPress reports, with correct country and sou
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-158cde7101b2
-done: 1 post(s) this run
-=== run 2026-11-23T08:12:59Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 10
-99/171 sources returned news, 1062 recent items
-224 new trusted stories, posting up to 3 this run
----
-🇮🇳 INDIAN STOCK MARKET DROPS 1% ON PROFIT-TAKING
-
-📌 India's Sensex and Nifty fell over 1% as investors sold shares to lock in gains.
-📊 Sensex: -1.1%
-
-📍 India · 📰 Mint · ✅ 5 sources
-https://www.livemint.com/market/stock-market-news/bull-vs-bear-why-is-stock-market-down-today-sensex-nifty-succumb-to-profit-booking-plunge-nearly-1-top-3-reasons-11795411485763.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All numbers, percentages, and descriptions are directly supported by the cited Mint and other listed sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint source.
-  Groq Qwen: PASS - All factual claims regarding the 1.1% drop, profit-taking, and source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-988101825b73
----
-🇮🇳 NEW CPI DATA SERIES TO REDUCE INFLATION SWINGS: RBI
-
-📌 An RBI official said new CPI (price index) data will lower inflation swings.
-
-📍 India · 📰 Fortune India · ✅ 3 sources
-https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbnBaakxJZEdMcm1wSzFIcGVLekQ4SmF5dW4tZWdDTG9GVXc0ZjJ4S2FFQTVhSnJFYlliVWdwUXczbngzRm1xdExobUdPMklWQlp4bDRMTlZuTmtKUlVlZkcwQTlOMTRPYzVqc1l2cl9QRFdSSl9kX1RtVThkRUNScThzQlljQmpNX2pQclZEeGdnS3k5SDFKZ2JDd3U2T3RTdkN1eVBTVHRNVVJwVXB0VzBXN3dYc3M4a29pQ1hBNHphbGNJdjRiQXhnRTRGVmJFTnFaQndfOEo3NWhzaTV4RUVpN21LMDjSAfQBQVVfeXFMTllYZkxCaWVwTWVOSU9wQnJiN1BrUVBMcFg0d2lyc3FrY3RvczYtS015Q0lxVDh1T29TSVQ4dzByMnFRdmxIWDZOcGQxWkxOZE9XQUozQ29BdFRGTDAyLTUtZDhyZkYxbFRLVnlFYlgxbXZ5UjI2c3FvUkxvMDl0T1c3QXFsRnpVNE1qY3JNVHBSOW5JR0VEa2NKU1NEWHlNZ0t0NUstRVJjQ2NVTHdKdHdWUkNqWmdSYm1qMkYxekFtdFRReGxJd0l6Yk1sbXdkalN6V0F5THNsbGo0YWJNc244Rm9VTFZkSGp4WjdEOTJjQUNySQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about the new CPI series reducing inflation volatility are directly supported by the cited Fortune India and other sources.
-  Groq GPT-OSS 20B: FAIL - The post claims 3 sources, but 4 are listed.
-  -> blocked by fact-check
----
-🇮🇳 INDIAN MARKETS DROP AS SENSEX FALLS 1,000 POINTS
-
-📌 India's Sensex fell over 1,000 points and Nifty dropped below 25,500.
-📊 Sensex: -1,000 pts
-💡 Market drops can reduce the value of stock investments.
-#Sensex
-
-📍 India · 📰 Moneyweb · ✅ 8 sources
-https://www.moneyweb.co.za/moneyweb-podcasts/moneyweb-now/market-sell-off-may-not-be-over/
-  written by Gemini
-  Groq GPT-OSS: FAIL - The cited source (Moneyweb) does not support the claim about the Sensex drop
-  -> blocked by fact-check
