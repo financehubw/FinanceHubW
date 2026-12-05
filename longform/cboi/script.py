@@ -742,3 +742,6 @@ _HEART = {
 }
 for _i, _t in _HEART.items():
     SCENES[_i] = (SCENES[_i][0], _t)
+
+# Branded intro (HyperFrames plate on the title scene) and a 22 s end screen for YouTube end-screen elements.
+HOLD = {5: 7.0, len(SCENES) - 1: 22.0}

@@ -132,6 +132,43 @@ def chart(head, labels, values, unit, note, dur=26, horizontal=False):
     return page(dur, css, "\n".join(parts), "\n".join(js))
 
 
+def intro(name, sub, dur=7):
+    """Branded intro: FINANCEHUBW wordmark reveal, then the film's title."""
+    css = """#wm{position:absolute;left:0;right:0;top:300px;text-align:center;font-family:Oswald;font-weight:700;font-size:64px;letter-spacing:.42em;color:#F4EFE6}
+#ln{position:absolute;left:50%;top:400px;width:520px;margin-left:-260px;height:4px;background:var(--red);transform-origin:center}
+#pr{position:absolute;left:0;right:0;top:425px;text-align:center;font-family:Oswald;font-size:26px;letter-spacing:.6em;color:var(--muted)}
+#t{position:absolute;left:100px;right:100px;top:520px;text-align:center;font-family:Oswald;font-weight:700;font-size:120px;line-height:1.02;text-transform:uppercase}
+#s{position:absolute;left:0;right:0;top:810px;text-align:center;font-family:Inter;font-weight:600;font-size:40px;color:#d8cfc2}"""
+    body = "".join(f'<div id="{k}" class="clip" data-start="0" data-duration="{dur}" data-track-index="{n}">{v}</div>' for n, (k, v) in
+                   enumerate([("wm", "FINANCEHUBW"), ("ln", ""), ("pr", "A DOCUMENTARY"), ("t", name), ("s", sub)], 2))
+    js = """tl.fromTo("#wm",{opacity:0,letterSpacing:"1.2em",filter:"blur(10px)"},{opacity:1,letterSpacing:".42em",filter:"blur(0px)",duration:1.2,ease:"power3.out"},0.1)
+.fromTo("#ln",{scaleX:0},{scaleX:1,duration:.6,ease:"power4.out"},0.9)
+.fromTo("#pr",{opacity:0},{opacity:1,duration:.6},1.2)
+.fromTo("#t",{opacity:0,y:40,filter:"blur(14px)"},{opacity:1,y:0,filter:"blur(0px)",duration:.8,ease:"power3.out"},1.9)
+.fromTo("#s",{opacity:0,y:20},{opacity:1,y:0,duration:.6},2.5)
+.to("#t",{scale:1.04,duration:4.5,ease:"none"},1.9);"""
+    return page(dur, css, body, js)
+
+
+def outro(dur=22):
+    """End screen: room for YouTube's end-screen elements (next video left, subscribe right) + sources line."""
+    css = """#h{position:absolute;left:0;right:0;top:120px;text-align:center;font-family:Oswald;font-weight:700;font-size:62px;letter-spacing:.06em}
+.box{position:absolute;top:330px;height:420px;border:3px solid rgba(244,239,230,.35);border-radius:10px}
+#v{left:180px;width:747px}#c{right:260px;width:420px;border-radius:50%}
+.lab{position:absolute;top:780px;font-family:Oswald;font-size:30px;letter-spacing:.3em;color:#cfc8bc;text-align:center}
+#lv{left:180px;width:747px}#lc{right:260px;width:420px}
+#src{position:absolute;left:0;right:0;bottom:90px;text-align:center;font-family:Inter;font-size:28px;color:#9c958a}"""
+    body = "".join(f'<div id="{k}" class="{c} clip" data-start="0" data-duration="{dur}" data-track-index="{n}">{v}</div>' for n, (k, c, v) in
+                   enumerate([("h", "", "WHO IS THIS BANK REALLY PROTECTING?"), ("v", "box", ""), ("c", "box", ""),
+                              ("lv", "lab", "WATCH NEXT"), ("lc", "lab", "SUBSCRIBE"),
+                              ("src", "", "Every source is in the description · FinanceHubW")], 2))
+    js = """tl.fromTo("#h",{opacity:0,y:-20},{opacity:1,y:0,duration:.8,ease:"power3.out"},0.2)
+.fromTo(".box",{opacity:0,scale:.92},{opacity:1,scale:1,duration:.7,stagger:.15,ease:"back.out(1.6)"},0.7)
+.fromTo(".lab",{opacity:0},{opacity:1,duration:.5,stagger:.15},1.1)
+.fromTo("#src",{opacity:0},{opacity:1,duration:.8},1.6);"""
+    return page(dur, css, body, js)
+
+
 def jobs():
     for i, (spec, _n) in enumerate(SCENES):
         a = spec.split("|")
@@ -140,12 +177,14 @@ def jobs():
                 ch = int(a[1].split()[1])
                 yield i, title(a[1], a[2], cage={5: .35, 6: .3, 7: .3, 8: .3, 9: .35, 10: .6}.get(ch, 0.0))
             else:
-                yield i, title("A FinanceHubW documentary", a[1] + " — " + a[2] if len(a) > 2 else a[1])
+                yield i, intro(a[1], a[2] if len(a) > 2 else "")
         elif a[0] == "chart":
             yield i, chart(a[1], a[2].split(","), a[3].split(","), a[4] if len(a) > 4 else "", a[5] if len(a) > 5 else "",
                            horizontal=i == 48)
         elif i == 42:
             yield i, exits()
+        elif i == len(SCENES) - 1:
+            yield i, outro()
 
 
 def main(only=None):

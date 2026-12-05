@@ -709,7 +709,7 @@ def render_scene(job):
         # scene's drawing. Its last frame is held if the narration runs longer than the plate.
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", job["plate"], "-i", job["mp3"], "-filter_complex",
                         f"[0:v]fps={FPS},scale={W}:{H},tpad=stop_mode=clone:stop_duration=600,trim=0:{dur:.3f},setpts=PTS-STARTPTS[v];"
-                        f"[1:a]apad=pad_dur=3,atrim=0:{dur:.3f},aresample=48000[a]", "-map", "[v]", "-map", "[a]",
+                        f"[1:a]apad,atrim=0:{dur:.3f},aresample=48000[a]", "-map", "[v]", "-map", "[a]",
                         "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", out],
                        check=True)
         keyf.write_text(sig)
@@ -940,6 +940,7 @@ def main(name):
         words = json.loads(js.read_text())
         # pacing: 1.6 s on chapter cards (music swells), ~1 s after big reveals, 0.4 s between ordinary beats
         dur = R.dur(mp3) + (1.6 if kind == "title" else 1.0 if kind in ("stat", "chart") or i in mod.DOCS else 0.4)
+        dur = max(dur, getattr(mod, "HOLD", {}).get(i, 0))   # e.g. the 20 s end screen YouTube needs for end-screen elements
         jobs.append({"i": i, "kind": kind, "args": args, "chapter": "" if kind == "title" else chapter, "dur": dur,
                      "mp3": str(mp3), "out": str(work / f"{i:03}.mp4"), "doc": mod.DOCS.get(i), "news": getattr(mod, "NEWS", {}).get(i),
                      "map": mod.MAPS.get(i), "places": mod.PLACES, "label": getattr(mod, "LABELS", {}).get(i),
