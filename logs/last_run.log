@@ -1,3 +1,82 @@
+=== run 2026-12-05T13:53:49Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 6
+82/171 sources returned news, 730 recent items
+re-check of earlier post: 2 fail / 2 pass
+166 new trusted stories, posting up to 3 this run
+---
+🌐 BINANCE AND OKX PLEDGE $10M EACH FOR CRYPTO SECURITY
+
+📌 Binance and OKX pledged at least $10 million each to upgrade post-quantum security.
+📊 Binance pledge: $10 million
+
+📍 Global · 📰 Gulf News · ✅ 5 sources
+https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLUw2UTJSa2VrUjh5dTJEcU5STkdDcnpDMHlwUFBkZDBMVkhBVDdXV2tfSlBreTJqTldRcURRMHNfbGhKaWtJTWRZR05JZXZZRl9VSkJia3J3N24yOXBOSFRxd3VNVXE1WExvc2h4bGtFZFdHc3VJWktyZkNhdTZGVl9LWWFOMEhDajRvVnd4dkFpT1ZRdUljM3BNSGhtVnV3ak5CaWxXU3UtMUZGMko3elhlY1NRZDlBVWlOem1zTEN5LUXSAdYBQVVfeXFMTkFObDBaekcxZ0xLMWpvNXF5ZEpUTzkzMDFFQnlRUEUwaEdtWkNscDNoMWVJWEtLS1BkZUU1QmVNaUVGNU9PYTYyMlUtWEl3WTRZdnpoeGlXbUMtN0Q2M1lPWDQ0NlhWSnoxMi1QSFEycEVVZVphZDgxMkJGamJEVl9Lbi1Jb3RwX0FOR19qa3NpVktzYTNTcmtEM3ZNb2taSHVFWGFBdlVTekUwY2w0NV9FX1BJS2xUUmRrS1hxYnc5TlVnWllIeGtET0pwdkloanJXXzV3QQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The location tag 'Global' does not match the Gulf News source, which is region-specific
+  -> blocked by fact-check
+skip (off-topic or nothing new): Global brokerages see further RBI repo rate hikes to contain inflation
+---
+🌐 BITCOIN FALLS BELOW $41,000
+
+📌 Bitcoin dropped below $41,000 as over $7 billion in crypto bets were wiped out.
+📊 $BTC: Below $41,000
+💡 Big market drops can quickly wipe out traders who use borrowed money.
+
+📍 Global · 📰 CryptoSlate · ✅ 3 sources
+https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/
+  written by Gemini
+  Groq GPT-OSS: FAIL - CryptoSlate source reports Bitcoin fell below $42,000, not $41,000, so the price claim isn’t supported.
+  -> blocked by fact-check
+---
+🇬🇧 BANK SEPAH TO ENTER ADMINISTRATION
+
+📌 Bank Sepah plans to enter administration after the UK reintroduced sanctions on it.
+💡 Sanctions can stop a bank from carrying out normal business activities.
+#Banking
+
+📍 UK · 📰 FCA · 🏛️ Official
+https://www.fca.org.uk/news/statements/bank-sepah-international-plc-intention-enter-administration
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about the bank's intention, sanction reintroduction, and general sanction effect are directly supported by the FCA source.
+  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
+  Groq Qwen: PASS - All factual claims regarding the bank's intention to enter administration, the reintroduction of UK sanctions on 1 October 2025, and the source attribution are directly supported by the provided text.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: PASS - All factual claims, including the intention to enter administration and the reintroduction of UK sanctions, are supported by the source.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-332e7d85ff64
+---
+🌐 WORLD BANK TARGETS RECORD $100B FOR POOREST NATIONS
+
+📌 The World Bank aims to raise $100B to help the world's poorest countries.
+📊 Funding target: $100 billion
+
+📍 Global · 📰 Reuters · ✅ 4 sources
+https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3JBckZRbEZZbmxQNHZPaU9uQ1dRUTBicXNJTVdIZzNKRXgwZjgzTXpCemRubWFZaXR3N1NHcWlXMy1PWDNHMEhnSGJGek9zNTFmc1l4SjlHak5XXzh5bE50SlNJdVhadWlaTkY0YTF0X001VnJlV1ExSXFqRjBhNm0zbXo0QzBzVU0tenBkeFJNRW4yUzZrcllsdnpidjhDRVFZOS1LVHgxTnJ1YnEtamdkc2xwanRXVE0tRllpRXc?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about the World Bank's $100 billion target for poorest nations are directly supported by the Reuters source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Reuters source.
+  Groq Qwen: PASS - All factual claims regarding the $100 billion target, the entity (World Bank), and the beneficiaries (poorest nations) are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-c51f3e1d00a7
+---
+🇮🇳 INDIA BUDGET 2027 TO FOCUS ON GROWTH AND REFORMS
+
+📌 India's next budget will focus on economic growth while watching inflation.
+💡 Inflation (rising prices) usually increases everyday living costs for families.
+#India
+
+📍 India · 📰 NDTV Profit
+https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWlBhdVpObVplRUZlS3o3aVRWQjhGZU5VTzk4SzdOcFdwTkh2WWNkSWZlQkdMV19WN2pmSktRNkdZZjRzZzBYWmNPNFBncm1hUXNqVlU1Q3o4MGdxMEowa01ucWRnUC1weUYwM0lLYVZHNFBfNWdZU2JtMEZyWEw2U0Q1U0NENUYyYjNzUEtxVHotLWg2TUtEaTZaMVFBcF9DSUU0V2dIQ2NnM2dtU2xYc296aGtJeVZkdGNpQjVKWkVWSHRvMHVnT0c3VzJYMVZyLTVnNnRR0gHeAUFVX3lxTE5fZG81TVFBTW5YbkdHaWhsaDFjWGE3a0Q1enU0dVIzLVVXaTFwbUNhMnZ1eHFRVUxENm5LRzF4T2VwYnU1SW1sTFNXTThOUGtoNXd2R2k4alRqZ1N0RlIzcFRYa2ZwRmJCb2pLdU9ENkliMUg2SGdMQTd1SlVZdm84eU9RUnpOUWRaMTVaRnd2UXI2T1I3MTdUTW5YaFo5X2FERUZHRTZfeFFOeFZ1RlhGYUY1NXVCdU00dGJqNEJkR2FHQU5pRWZmdkFLOUhrMG1VQkF0bklka1VMaW42dw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about the budget focus and inflation are directly supported by the NDTV Profit source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the NDTV Profit source and the general explanation is accurate.
+  Groq Qwen: PASS - The post accurately reflects the source headline regarding the focus on growth and reforms and the attention to inflation, with correct location and source attribution.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-32dbf0d6fa7a
+done: 3 post(s) this run
 === run 2026-12-05T13:38:02Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1419,82 +1498,3 @@ https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSTdTSVk1YVg0WC1SRVJKVW1XYTZ
 published to: website, Instagram Story
   -> posted https://x.com/FinanceHubW/status/web-8fb53f89bba0
 done: 3 post(s) this run
-=== run 2026-11-24T05:02:49Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 8
-88/171 sources returned news, 797 recent items
-160 new trusted stories, posting up to 3 this run
----
-🌏 NVIDIA STOCK SOARS 31% AS CEO RETURNS
-
-📌 Nvidia stock rose 31% after CEO Jensen Huang returned, boosting Asian markets.
-📊 $NVDA: +31.5%
-
-📍 Asia · 📰 Mint · ✅ 40 sources
-https://www.livemint.com/market/stock-market-news/asian-markets-follow-wall-street-nikkei-kospi-jump-up-to-8-as-jensen-huang-s-return-sparks-rally-in-ai-stocks-11795485047635.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All numerical and factual statements are directly supported by the Mint source.
-  Groq GPT-OSS 20B: FAIL - Unsupported claim about 40 sources
-  -> blocked by fact-check
----
-🇺🇸 US DOLLAR CLIMBS NEAR 20-MONTH HIGH ON AI PUSH
-
-📌 The US dollar rose near a 20-month high as tech news raised US rate hike bets.
-📊 Dollar: Near 20-month high
-
-📍 US · 📰 Economic Times · ✅ 5 sources
-https://economictimes.indiatimes.com/markets/forex/dollar-climbs-as-renewed-ai-euphoria-fuels-fed-hike-bets/articleshow/136118031.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about the dollar near a 20‑month high and AI‑driven Fed hike bets are directly supported by the Economic Times article and listed sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: FAIL - The draft claims the dollar 'climbs' and is 'near a 20-month high', but the specific FXStreet sources state the Dollar Index 'softens below 104.50', contradicting the direction of movement.
-  -> blocked by fact-check
----
-🇯🇵 JAPAN BOND YIELDS FALL
-
-📌 The cost for the government to borrow money dropped to a two-week low.
-📊 10-year yield: 2.715%
-📊 Nikkei 225: +5%
-💡 Lower yields often reflect easing worries about rising prices.
-#Japan
-
-📍 Japan · 📰 Economic Times
-https://economictimes.indiatimes.com/markets/bonds/japanese-bond-yields-fall-as-lower-oil-prices-ease-inflation-concerns/articleshow/136118046.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements match the Economic Times article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source.
-  Groq Qwen: PASS - All factual claims regarding the 10-year yield, Nikkei 225 movement, and source attribution are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-ba01913bb235
-skip (off-topic or nothing new): Gold price in Bangalore today, 24 November Tuesday: Check latest 24K, 22K and 20K gold rates in Silicon Valley of India
----
-🇮🇳 GOLD AND SILVER PRICES FALL
-
-📌 Gold and silver prices dropped in world markets due to US interest rate worries.
-#Gold
-
-📍 India · 📰 Mint · ✅ 4 sources
-https://www.livemint.com/money/personal-finance/gold-silver-prices-today-24-nov-tuesday-check-24k-22k-gold-999-silver-rates-in-delhi-mumbai-kolkata-and-others-11795491016117.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about price declines and US rate concerns are directly supported by the Mint source.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
-  Groq Qwen: PASS - The post accurately reflects the source information regarding the decline in gold and silver prices due to US Fed rate hike concerns, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-3d82ce943292
-skip (off-topic or nothing new): India’s rupee has become an accidental carry star
----
-🇹🇼 TAIWAN STOCKS JUMP RECORD 3,316 POINTS
-
-📌 Taiwan stocks had their biggest-ever daily point jump, rising over 3,300 points.
-📊 Taiwan stocks: +3,316 points
-
-📍 Taiwan · 📰 Big News Network.com · ✅ 4 sources
-https://news.google.com/rss/articles/CBMiygFBVV95cUxNTmNXTGFGRDNERVZmVWU5RVluS3pfN1Q2NzVBeTJNTkZIMExrTWZ6OUZIY1VPNHZxRnZDcHFqZXFtemFaZUV4dUJ1LWxHSGxQRXdaNTB4elozN0xCS3YxWGx5aDNYRUdtSHl6SW5xb1NwcFFGejlvRVdkZml6N1VobGNuUjRyaFpHS0F0R1ktU0Z3UERNalEtQjRRM3JrN2l4LXI0bW1rSFJyUm0xWlhGTTF6VjhleUVKd1UwS1ZzU1J6b3FZNU9tZE9B?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about the 3,316‑point record rise are directly confirmed by the cited sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: FAIL - The post claims a 'daily point jump' and 'biggest-ever daily point jump', but the sources explicitly state it was the 'biggest-ever intraday gain' or 'Largest Intraday Point Gain', which are distinct 
-  -> blocked by fact-check
----
-🌐 BITCOIN FALLS DESPITE NVIDIA BOOST
-
