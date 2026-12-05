@@ -724,3 +724,25 @@ PHOTOS[73] = "Bharat Bandh trade union strike India"
 PHOTOS[74] = "trade union rally India workers protest"
 LABELS = {73: "File photo: a nationwide union strike, not the 2022 Central Bank of India strike",
           74: "File photo: a union rally in India"}
+
+# Emotional pass: real, sourced human stakes (no invented people, no names of private individuals).
+_HEART = {
+    40: "And someone has to keep it alive. That someone is the government, which means you. September 2018: two thousand "
+        "three hundred and fifty crore rupees. March 2021: it is one of four weak banks splitting fourteen thousand five "
+        "hundred crore. Split that one year's loss across the country, and it's more than forty rupees for every person "
+        "in India. Your parents. Your grandparents. You.",
+    59: "Case four. HDIL, the real estate company of the Wadhawan family. In 2019, HDIL's collapse helped bring down PMC "
+        "Bank, and the RBI capped what its depositors could withdraw from their own accounts at one thousand rupees. "
+        "Families stood outside, locked out of their own savings. HDIL had also borrowed three hundred and forty six crore "
+        "rupees from the Central Bank of India.",
+    64: "Picture it. Money vanishes from your account, in a fraud you had nothing to do with. The rules say the bank must "
+        "put it back, at least temporarily, within ten days. At the Central Bank of India, the RBI found, that did not happen.",
+    66: "The biggest, in June 2024: one crore, forty five and a half lakh rupees. A loan secured only against government "
+        "subsidies, which the rules restrict. And, once again, people who had been robbed were left waiting for their money.",
+    73: "Around the same time, about three thousand three hundred clerical staff are transferred, many far from home. "
+        "The union's general secretary, C.H. Venkatachalam, put it bluntly: management, he said, wants freedom to "
+        "transfer employees from one station to another. The union calls it a breach of a signed settlement. Staff go on "
+        "strike, twice.",
+}
+for _i, _t in _HEART.items():
+    SCENES[_i] = (SCENES[_i][0], _t)
