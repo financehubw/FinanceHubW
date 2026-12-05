@@ -792,6 +792,13 @@ def render_scene(job):
                              "-threads", "2", "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-profile:v", "high",
                              "-tune", "film", "-g", "50", "-bf", "3", "-pix_fmt", "yuv420p",
                              "-c:a", "aac", "-b:a", "160k", out], stdin=subprocess.PIPE)
+    lab = None
+    if job.get("label"):   # honest tag on illustrative pictures, e.g. "FILE PHOTO: a 2020 nationwide strike"
+        im_, d_ = rgba(); f_ = font("body_b", 26)
+        tw = d_.textlength(job["label"].upper(), font=f_)
+        d_.rectangle((40, H - 78, 40 + tw + 28, H - 36), fill=(0, 0, 0, 170))
+        d_.text((54, H - 74), job["label"].upper(), font=f_, fill=(230, 226, 218, 255))
+        lab = arr(im_)
     for fno in range(frames):
         t = fno / FPS
         sfade = 0.0
@@ -809,6 +816,8 @@ def render_scene(job):
             # brightness while the narration carries on (no 12-second static number on screen)
             sfade = ease((t - 4.5) / 0.6) if kind == "stat" and not split and dur > 7 else 0.0
             frame = fr * (dim * (1 - sfade) + (0.95 * vign) * sfade) if sfade else fr * dim
+        if lab is not None:
+            frame = comp(frame, lab)
         if mode == "lower":
             for k, (style, L, *_r) in enumerate(layers):
                 e = ease((t - starts[k]) / 0.55)
@@ -933,7 +942,7 @@ def main(name):
         dur = R.dur(mp3) + (1.6 if kind == "title" else 1.0 if kind in ("stat", "chart") or i in mod.DOCS else 0.4)
         jobs.append({"i": i, "kind": kind, "args": args, "chapter": "" if kind == "title" else chapter, "dur": dur,
                      "mp3": str(mp3), "out": str(work / f"{i:03}.mp4"), "doc": mod.DOCS.get(i), "news": getattr(mod, "NEWS", {}).get(i),
-                     "map": mod.MAPS.get(i), "places": mod.PLACES,
+                     "map": mod.MAPS.get(i), "places": mod.PLACES, "label": getattr(mod, "LABELS", {}).get(i),
                      "plate": str(HERE / name / "hf" / f"scene_{i:02d}.mp4") if (HERE / name / "hf" / f"scene_{i:02d}.mp4").exists() else None,
                      "archive": mod.BROLL[i].startswith("archive:") or i in getattr(mod, "PHOTOS", {})})
         if words:

@@ -717,3 +717,10 @@ _TIGHT2 = {
 }
 for _i, _t in _TIGHT2.items():
     SCENES[_i] = (SCENES[_i][0], _t)
+
+# Real protest pictures: openly licensed (Wikimedia Commons, CC/PD only) photos of Indian union strikes. No licensed
+# photo of the 2022 Central Bank of India strike itself exists, so these are labelled on screen as file photos.
+PHOTOS[73] = "Bharat Bandh trade union strike India"
+PHOTOS[74] = "trade union rally India workers protest"
+LABELS = {73: "File photo: a nationwide union strike, not the 2022 Central Bank of India strike",
+          74: "File photo: a union rally in India"}
