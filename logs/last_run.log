@@ -1,3 +1,45 @@
+=== run 2026-12-05T13:38:02Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 163ec527f9
+held post expired: ff38e612a5
+daily cap: 12, room left in the last 24h: 7
+81/171 sources returned news, 751 recent items
+184 new trusted stories, posting up to 1 this run
+---
+🇮🇳 GLOBAL BROKERAGES EXPECT MORE RBI RATE HIKES
+
+📌 Global brokerages expect India's central bank to raise interest rates further.
+💡 Higher rates usually make loans costlier.
+#RBI
+
+📍 India · 📰 Mathrubhumi English · ✅ 2 sources
+https://news.google.com/rss/articles/CBMivAFBVV95cUxOZDFKZ3YyaXhuTjZlaDQxOFV3RktWdThlNU9sYmFoRG1yc1czNTJRazdZWWpDNzRER3J1eHBFdENlYUFqazlJOTQyOE5vMDVHWUp6T2Njdm85dkV0MDJDeTlTQlNUTEtxVWNOVTRVNnJYcktrZldDSTdUT1VsemI5Q3NDa3huQ2RVU2VyVkNYdFFrQ0FSX2J5em5hcUZSTXhEOS1LQ1ozQnFjWnhlNFZSVDRKazV1dHVOY1dWRdIBwgFBVV95cUxQY1YwRFdCQnkwQ2dtUS1UTXNIX2I2SGgzNWxJbmNEWFBnUDRjTFpDQi1mWFNjamhFZzhCMGFiYnQ5M09CZUpiX0FJaDI0YmVQbFprSktTb1EwellVREtwdVJ6d3N1RkJXSm9ya1k1X29KYUhnd3lCeWQ1QVhxMkZrNm5hdHlYWEFNQk13cXNvakEzRnhGRGZ4ek9ZZXpqMzhKUjd1Z2UxaEJUaFpSTkc0RWdRaGNfWGF5NWNWR2hWeFJoZw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims are directly supported by the cited sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - The post accurately reflects the source headlines regarding global brokerages expecting further RBI rate hikes, and the general explanation of higher rates is correct.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (HTTP 400: {"error":{"message":"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice","code":400,"metadata":{")
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇮🇳 INDIA FM SPEAKS ON GDP GROWTH AND ECONOMY
+
+📌 India's Finance Minister spoke about economic growth, the rupee, and the Union Budget.
+#India
+
+📍 India · 📰 Moneycontrol.com · ✅ 2 sources
+https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUm1mTlVVUzg1ZE9KcXE3WGgxOFNDUUpkajVWN0k0VmQ5QTJ5MFJwZXBwb3pBMV9vQ0cxOFEzMmhfWGVwYnh4S2VGSWNBWkRBaXVWOUZseTd2T1FXalZXQ0dDLWlHaFk0ZFpRQWY5SVBuQzk2WTZrQ3JJNzY2RDhmNjRBTGt4N3hmUHdJSjZjMTJpaWYtY2JZOHhPVUMyQW1HRGx6c0RCQVdHcDRzNExuNHNSVlFLWHlJaGxBUEdkZzV1WFd5VjJpZ3BIb0s4WHFtLU44SXdOejBFMHFDSEUxVNIB5gFBVV95cUxNSi13MFB2ZjJUUjUyeTZTaVlkMVc3QXBnOFF3Ti1xTnB5TmFmcGVabURuUXlWWU00bGJ4UmtMMlpqZmM4VmpzU2pCQVVaOFowQzVUZThvTC1lQnRoN1pUTER3bE96LWRKMkdxMFNpV3NSZUFiTEZsUnM1MkNXdG56eFprR1NSU2pNYXZMdFM3SFNXQUhqTW12TU00QmFyam9kZzNJR1U1a0h3SFgxVTNSbjUxRTRsS2xmeE1Lb2E4VlZJZi1HaDdCMXdwVWZ5eXFoZ3ktOHZObDVKd0pyMVV6Y1NpYXlDZw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims are directly supported by the cited Moneycontrol and Firstpost interviews
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Moneycontrol article.
+  Groq Qwen: PASS - The post accurately reflects the subject matter (FM speaking on GDP, rupee, and Union Budget) and correctly attributes the source and location as per the provided links and titles.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-9d42a904d195
+done: 1 post(s) this run
 === run 2026-12-05T11:34:27Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1456,45 +1498,3 @@ https://news.google.com/rss/articles/CBMiygFBVV95cUxNTmNXTGFGRDNERVZmVWU5RVluS3p
 ---
 🌐 BITCOIN FALLS DESPITE NVIDIA BOOST
 
-📌 Bitcoin fell 1% due to security issues and money leaving funds.
-📊 $BTC (-1%)
-💡 Lower market confidence often makes crypto prices swing more.
-#Crypto
-
-📍 Global · 📰 Economic Times
-https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-fails-to-hold-nvidia-bump-with-crypto-headwinds-in-focus/articleshow/136119619.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the Economic Times article.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
-  Groq Qwen: PASS - All factual claims regarding the 1% decline, Nvidia context, security issues (Binance hack), and fund outflows (ETF outflows) are directly supported by the source text, and the metadata matches.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-65b9f12f8472
-done: 3 post(s) this run
-=== run 2026-11-23T20:31:25Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 9
-91/171 sources returned news, 805 recent items
-186 new trusted stories, posting up to 1 this run
----
-🇺🇸 JENSEN HUANG RETURNS AS NVIDIA CEO, STOCK SURGES 33%
-
-📌 Nvidia reinstated CEO Jensen Huang, sending its stock up nearly 33%.
-📊 $NVDA: +33%
-💡 Big stock gains in top tech companies can lift broader stock markets.
-
-📍 US · 📰 BBC News · ✅ 12 sources
-https://www.bbc.co.uk/news/articles/cq62pn6j42jko?at_medium=RSS&at_campaign=rss
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post states a 33% surge, but the source reports the rise as "nearly 33%", not an exact 33%.
-  -> blocked by fact-check
----
-🇮🇳 INDIAN STOCKS CRASH AS INVESTORS LOSE OVER RS 5 LAKH CRORE
-
-📌 India's stock market plunged today, with the main Sensex index falling by 1,484 points.
-📊 Sensex: -1,484 pts
-
-📍 India · 📰 Greater Kashmir · ✅ 2 sources
-https://news.google.com/rss/articles/CBMipwFBVV95cUxOeVJYS2N1alBScUE1TXY0QldLMVZobk9UTjNoZGlBR01nbXF3SmpFX0pzWkhnMXFJMV9WRFFLNEpRYllxT1ZJeDZkQ05PSUFHUE9FMFlfUUp3ZGRWVk9FQ2oxcFI1U3IzZzE0c1BtZmhvN1lLbWhYeFd6cUpwblZZZ1lJSUFtZ3lWY3F1Skltb2p4c3dZNjhrYmdpZUliMlRLUFRRSEZ5UdIBrAFBVV95cUxPVm04Y21xWXVXZjdpSXgyb1lOQkxqSVpqaVczSFlnWm1FekhZRmN1dHhvY2hXMmp3S290NEQ2MVU1LXdmdEVaVGxROEJyTi1OVWxaempRUXBUTzVPUTJwd3ZqS2Q5Vlhxc3VPRWpEVXJKN1pJUlotYlpISlJOV1FNLWI2ZF9Kd2pYVEU0LUVXYV9vVHhoYXNlRUhWNnVPNG93MzFjZm5LS3JhTlhK?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All numerical and factual statements are directly supported by the cited Greater Kashmir and theopenpress sources
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
