@@ -1,25 +1,9 @@
 {
  "totals": {
-  "ig_views": 20003,
+  "ig_views": 19976,
   "fb_views": 0
  },
  "shorts": [
-  {
-   "file": "clip_fomc_20261028_1.mp4",
-   "title": "Fed Chair Warsh: Why not raise interest rates today?",
-   "posted": "2026-11-05T11:33:04Z",
-   "ig": {
-    "views": 122,
-    "reach": 108,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "saved": 0
-   },
-   "fb": {
-    "views": 0
-   }
-  },
   {
    "file": "janitor_millionaire.mp4",
    "title": "A janitor quietly left $8 million | Money Stories #7",
@@ -1865,8 +1849,8 @@
    "title": "Tesla vs Toyota: $1,000 in 2015, who wins?",
    "posted": "2026-12-04T06:07:54Z",
    "ig": {
-    "views": 170,
-    "reach": 137,
+    "views": 171,
+    "reach": 138,
     "likes": 1,
     "comments": 1,
     "shares": 0,
@@ -1913,8 +1897,24 @@
    "title": "Openai misses revenue goal, US stock futures drop (today's money news)",
    "posted": "2026-12-04T22:32:32Z",
    "ig": {
-    "views": 14,
+    "views": 16,
     "reach": 12,
+    "likes": 1,
+    "comments": 1,
+    "shares": 0,
+    "saved": 0
+   },
+   "fb": {
+    "views": 0
+   }
+  },
+  {
+   "file": "clip_truman_meat_1946_2.mp4",
+   "title": "President Truman: Lifting meat caps does not end overall price control",
+   "posted": "2026-12-05T05:32:30Z",
+   "ig": {
+    "views": 92,
+    "reach": 83,
     "likes": 0,
     "comments": 1,
     "shares": 0,
