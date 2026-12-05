@@ -1,3 +1,26 @@
+=== run 2026-12-05T17:30:01Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 4
+80/171 sources returned news, 635 recent items
+149 new trusted stories, posting up to 1 this run
+---
+🇺🇸 US FED UPDATES INTEREST RATE POLICY
+
+📌 The US Federal Reserve is updating its interest rate policy this week.
+💡 Changes in central bank rates usually affect loan and mortgage costs.
+#Fed
+
+📍 US · 📰 AP News · ✅ 4 sources
+https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEJERGFtMkVESU1rUzBhSWJSU251NExlMVFXNGMzcTB4dVZHQWxjdTJhWWZLZk02NGliVVBIVDg5MTJ1T2NzMkNFWjMwdmREZjZkQzRrcTNsV05oTnBkWmR0bElXY0hPVFE0ZVRZRVlHNm5CX0NQUnJleTFJNmJDVlE5Qy1MNzhpZWdUWS04c3Z0QzhBUzQ3OWFlMm1lS0Vh?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the AP News article and are accurate.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the AP News source and the explanation is a general, widely accepted effect of rate changes.
+  Groq Qwen: PASS - All factual claims regarding the entity, action, timing, and source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-328dbda48cb1
+done: 1 post(s) this run
 === run 2026-12-05T15:34:53Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1475,26 +1498,3 @@ daily cap: 12, room left in the last 24h: 6
 33/171 sources returned news, 194 recent items
 117 new trusted stories, posting up to 3 this run
 ---
-🌏 ASIAN MARKETS FALL AS TECH SHARES DROP
-
-📌 Asian tech stocks fell on AI fears, while GIFT Nifty hit 25,725.
-📊 GIFT Nifty: 25,725
-💡 Stock market movements can affect the value of personal investments.
-#Nifty
-
-📍 Asia · 📰 Markets · ✅ 2 sources
-https://www.ft.com/content/705eb84c-801d-4a96-b908-e366511e886a?syn-25a6b1a6=1
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the cited sources
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the provided sources.
-  Groq Qwen: PASS - All factual claims regarding the fall in Asian tech stocks due to AI fears and the specific GIFT Nifty value of 25,725 are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-1cfb81d0b80f
----
-🇺🇸 MARKETS AWAIT US DATA AS FED RATE BETS REACH 97%
-
-📌 The US dollar stayed steady as traders see a 97% chance of a Fed rate hike.
-📊 Fed rate hike chance: 97%
-
-📍 US · 📰 Economic Times
-https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-takes-breather-ahead-of-us-data-on-fed-path-aussie-jumps-on-cpi/articleshow/136145689.cms
