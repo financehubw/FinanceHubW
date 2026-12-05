@@ -1,25 +1,9 @@
 {
  "totals": {
-  "ig_views": 19880,
+  "ig_views": 19842,
   "fb_views": 0
  },
  "shorts": [
-  {
-   "file": "clip_reagan82_rates.mp4",
-   "title": "When US interest rates hit 21.5% (Reagan, 1982)",
-   "posted": "2026-11-06T11:32:02Z",
-   "ig": {
-    "views": 171,
-    "reach": 125,
-    "likes": 1,
-    "comments": 1,
-    "shares": 0,
-    "saved": 0
-   },
-   "fb": {
-    "views": 0
-   }
-  },
   {
    "file": "compound_1_snowball.mp4",
    "title": "Compound interest explained in 20 seconds | Compound Interest #1",
@@ -1881,8 +1865,8 @@
    "title": "Openai misses revenue goal, US stock futures drop (today's money news)",
    "posted": "2026-12-04T22:32:32Z",
    "ig": {
-    "views": 19,
-    "reach": 16,
+    "views": 20,
+    "reach": 17,
     "likes": 1,
     "comments": 1,
     "shares": 0,
@@ -1912,6 +1896,22 @@
    "file": "clip_jfk_tax_cut_1962_1.mp4",
    "title": "President Kennedy: Across-the-board cut in corporate and personal taxes",
    "posted": "2026-12-05T15:02:54Z",
+   "ig": {
+    "views": 132,
+    "reach": 107,
+    "likes": 2,
+    "comments": 1,
+    "shares": 0,
+    "saved": 0
+   },
+   "fb": {
+    "views": 0
+   }
+  },
+  {
+   "file": "whatif_nvda_2010.mp4",
+   "title": "$1,000 in Nvidia in 2010 is now worth this",
+   "posted": "2026-12-05T18:31:54Z",
    "ig": {
     "views": 3,
     "reach": 1,
