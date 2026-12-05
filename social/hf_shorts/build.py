@@ -45,6 +45,19 @@ def build(sid, mp3, out):
         subprocess.run(["npx", "-y", "hyperframes@latest", "init", str(work), "--non-interactive", "--skip-skills"], check=True)
     shutil.copy(mp3, work / "voice.mp3")
     for f in (ROOT / "motion" / "fonts").glob("*.ttf"): shutil.copy(f, work / f.name)
+    # 3D story shots (longform/blender/hero.py renders, `broll3d` release) behind each beat, cropped to 9:16
+    import os
+    tok = os.environ.get("GH_TOKEN") or subprocess.check_output(["git", "-C", str(ROOT), "config", "--get", "remote.origin.url"], text=True).split(":")[2].split("@")[0]
+    rel = json.loads(subprocess.check_output(["curl", "-s", "-H", f"Authorization: Bearer {tok}",
+                                              "https://api.github.com/repos/financehubw/FinanceHubW/releases/tags/broll3d"]))
+    ids = {a["name"]: a["id"] for a in rel["assets"]}
+    for b in spec["beats"]:
+        if b.get("bg") and not (work / f"{b['bg']}.mp4").exists():
+            raw = work / f"raw_{b['bg']}.mp4"
+            subprocess.run(["curl", "-sL", "-H", f"Authorization: Bearer {tok}", "-H", "Accept: application/octet-stream", "-o", str(raw),
+                            f"https://api.github.com/repos/financehubw/FinanceHubW/releases/assets/{ids['hero_' + b['bg'] + '_0.mp4']}"], check=True)
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(raw), "-vf", "scale=-2:1920,crop=1080:1920,eq=brightness=0.04:saturation=1.15",
+                            "-an", "-c:v", "libx264", "-crf", "18", str(work / f"{b['bg']}.mp4")], check=True)
     caps, js = [], []
     for g in range(0, len(wt), 3):
         grp = wt[g:g + 3]; t0 = grp[0][1]; t1 = (wt[g + 3][1] if g + 3 < len(wt) else dur) - 0.02
@@ -59,6 +72,9 @@ def build(sid, mp3, out):
         t0 = wt[idx][1]
         nxt = spec["beats"][k + 1]["cue"].lower() if k + 1 < len(spec["beats"]) else None
         t1 = next((tw for i, (w, tw, _) in enumerate(wt) if i > idx and nxt and nxt in w.lower()), dur)
+        if b.get("bg"):
+            beats.append(f'<video id="v{k}" class="bgv clip" src="{b["bg"]}.mp4" muted data-start="{t0:.2f}" data-duration="{max(0.4, t1 - t0):.2f}" data-track-index="2"></video>')
+            js.append(f'tl.fromTo("#v{k}",{{opacity:0,scale:1.12}},{{opacity:1,scale:1,duration:.35,ease:"power2.out"}},{t0:.2f});')
         beats.append(f'<div id="b{k}" class="beat clip {b.get("style", "")}" data-start="{t0:.2f}" data-duration="{max(0.4, t1 - t0):.2f}" data-track-index="4">'
                      f'<div class="big">{b["big"]}</div><div class="sub">{b.get("sub", "")}</div></div>')
         js.append(f'tl.fromTo("#b{k} .big",{{opacity:0,scale:1.5,filter:"blur(14px)"}},{{opacity:1,scale:1,filter:"blur(0px)",duration:.3,ease:"power4.out"}},{t0:.2f})'
@@ -73,6 +89,8 @@ def build(sid, mp3, out):
 *{{margin:0;padding:0;box-sizing:border-box}}html,body{{width:1080px;height:1920px;overflow:hidden;background:#0b0907}}
 #root{{position:relative;width:100%;height:100%;color:#fff;font-family:Ar}}
 .bg{{position:absolute;inset:-200px;background:radial-gradient(circle at 30% 30%,{spec.get("glow", "#5a1610")} 0%,#140c08 35%,#070605 70%)}}
+.bgv{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}}
+.shade{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,.45) 25%,rgba(0,0,0,.45) 55%,rgba(0,0,0,.88) 78%)}}
 .grid{{position:absolute;inset:0;opacity:.08;background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:90px 90px}}
 .tag{{position:absolute;left:60px;top:80px;font-weight:800;font-size:30px;letter-spacing:.16em;color:#E9E1D2}}
 .topic{{position:absolute;right:60px;top:74px;background:#F2B233;color:#181614;font-weight:800;font-size:28px;letter-spacing:.12em;padding:8px 18px}}
@@ -88,7 +106,8 @@ def build(sid, mp3, out):
 <div id="root" data-composition-id="main" data-start="0" data-duration="{dur:.2f}" data-width="1080" data-height="1920">
 <div class="bg clip" data-start="0" data-duration="{dur:.2f}" data-track-index="0"></div>
 <div class="grid clip" data-start="0" data-duration="{dur:.2f}" data-track-index="1"></div>
-<audio class="clip" src="voice.mp3" data-start="0" data-duration="{dur:.2f}" data-track-index="2"></audio>
+<div class="shade clip" data-start="0" data-duration="{dur:.2f}" data-track-index="3"></div>
+<audio class="clip" src="voice.mp3" data-start="0" data-duration="{dur:.2f}" data-track-index="9"></audio>
 <div class="tag clip" data-start="0" data-duration="{dur:.2f}" data-track-index="3">FINANCEHUBW</div>
 <div class="topic clip" data-start="0" data-duration="{dur:.2f}" data-track-index="3">{spec["topic"]}</div>
 {"".join(beats)}{"".join(caps)}
