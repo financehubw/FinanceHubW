@@ -1,3 +1,67 @@
+=== run 2026-12-05T19:29:04Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 3
+74/171 sources returned news, 544 recent items
+121 new trusted stories, posting up to 2 this run
+---
+🌐 GOLD AND SILVER RECOVER FROM 15-MONTH LOWS
+
+📌 Gold rose to near $3,793 an ounce and silver reached $46.24 on weak US jobs data.
+📊 Gold: $3,793/oz
+💡 Weak job market data often drives investors toward gold as a safer investment.
+
+📍 Global · 📰 Mint
+https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the Mint article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source.
+  Groq Qwen: PASS - All factual claims regarding prices, drivers, and source attribution are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-6f2de1b95a47
+---
+🇺🇸 S&P 500 ENDS WEEK FLAT AT 7,297 AS NVIDIA DELAYS FILING
+
+📌 The S&P 500 index closed flat at 7,297 after $NVDA delayed its quarterly report.
+📊 S&P 500: 7,297
+
+📍 US · 📰 The Eastern Herald · ✅ 2 sources
+https://news.google.com/rss/articles/CBMib0FVX3lxTFBDMWR3ajdzRXQ2UmtaYnIwMFBaY3daUHNjQTVyY1VYVlhHVUtZT3pTc3lYZ2llRUFiaGV1S1ZBY1ZpbU1WS0lwVlVrQmgxb0JMSElEcEF2NGtKUGx6dFJGWlhmOFQtSzcyT3JFRFVYcw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (S&P 500 level, flat close, Nvidia filing delay, source and location) are directly supported by the cited articles.
+  Groq GPT-OSS 20B: FAIL - Unsupported claim about S&P 500 closing flat at 7,297 and Nvidia delay.
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN COURT CONVICTS FOUR SEASON FARMS IN SEBI CASE
+
+📌 A special court convicted Four Season Farms Ltd in a SEBI legal case.
+💡 Legal actions against fraud help protect investor money.
+#SEBI
+
+📍 India · 📰 SEBI · 🏛️ Official
+https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/conviction-by-the-special-court-in-the-prosecution-case-sebi-vs-four-season-farms-ltd-and-others-sebi-spl-case-no-428-2014-_106061.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly confirmed by the SEBI press release.
+  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
+  Groq Qwen: FAIL - The post claims the court convicted 'four' farms, whereas the source only confirms the conviction of 'Four Season Farms Ltd' and does not specify the number of other entities convicted.
+  -> blocked by fact-check
+---
+🇮🇳 INDIA REGULATOR ORDERS ACCOUNT ATTACHMENT
+
+📌 India's market regulator attached accounts to recover funds from Money Secure Investor.
+💡 Regulatory actions aim to protect investors by enforcing compliance.
+#SEBI
+
+📍 India · 📰 SEBI · 🏛️ Official
+https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-notice-of-demat-account-and-mutual-fund-folio-s-for-recovery-certificate-no-8615-of-2025-against-money-secure-investor-proprietor-ms-alka-shrivastava-in-the-matter-o-_106040.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the SEBI order notice
+  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
+  Groq Qwen: PASS - The post accurately reflects the source documents regarding SEBI's order to attach accounts (including bank/post office and demat/mutual fund folios) for recovery against Money Secure Investor.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-1b873c31a556
+done: 2 post(s) this run
 === run 2026-12-05T17:30:01Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1434,67 +1498,3 @@ https://news.google.com/rss/articles/CBMirwJBVV95cUxNMzFGWHF5OVhuNTdCU2FNeHdKNXd
 https://www.theglobeandmail.com/business/article-us-inflation-rises-further-in-october-bolstering-odds-of-successive/
   written by Gemini
   Groq GPT-OSS: PASS - All numerical and factual statements are directly confirmed by the cited sources.
-  Groq GPT-OSS 20B: FAIL - The claim that the post cites 21 sources is unsupported by the listed references.
-  -> blocked by fact-check
----
-🇺🇸 NASDAQ FUTURES PLUNGE 3% AS TECH STOCKS FALL
-
-📌 Nasdaq futures fell 3% as tech stocks faced renewed selling pressure.
-📊 Nasdaq futures: -3%
-
-📍 US · 📰 Yahoo Finance · ✅ 4 sources
-https://news.google.com/rss/articles/CBMinAFBVV95cUxOeExwZzNGV3QzT3NIZ1lUOThVQ2xzaHMwOTJfcUprNVRCRjdYNzFVY1V1QmZpQ2F3S09kV2tfTXdiVl9SeDlEby1QUVFlbU42V1E2S0hkMlRDLUc3WmpBbmd1N0NnQU4xNUZvdzdaclgtQldjbG81akhEYTQ5Q2ZxZ19mX2QyeGN6UTFDWlZUaVBrVVF6VlNIRlYxV1g?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All numbers, percentages, and descriptions are directly confirmed by the cited Yahoo Finance and other listed sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the 3% drop in Nasdaq futures and the cause (tech stock selling pressure) are directly supported by the provided sources, and the location and source attribution are corre
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-20b5cafd30dc
----
-🇺🇸 US INFLATION REMAINS HIGH DESPITE LOWER GAS PRICES
-
-📌 US inflation (rising prices) stayed high even though gas prices dropped.
-💡 High inflation usually makes everyday goods more expensive.
-#Inflation
-
-📍 US · 📰 Yahoo Finance · ✅ 8 sources
-https://news.google.com/rss/articles/CBMipgFBVV95cUxORmkwaFhkVV9rWTd5SnVMWHR1Y25mUkFGVWdNZU4zWDIwSDFJbTRzd0g3enl0T3VteEFvc1dxT3cxeXdycS1ISnJPUVV3TmVtY2pSR1JEWUxVd1BscVpIUmFadGRtZ3pzSUZMZEdhVzdxVkl4SkdaMTFoWkU1emdpWlRzMUpVZXl1eHlSMUJadV9lNjdPVkpjUjJDbUFvTEdFUDE0QzJn?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Yahoo Finance source and the explanation is a widely accepted general fact.
-  Groq Qwen: PASS - All factual claims regarding US inflation remaining high despite lower gas prices are directly supported by the provided sources, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-67e66ce6b3df
----
-🇮🇳 FED NEWS WEAKENS RUPEE AND RAISES YIELDS, RBI SAYS
-
-📌 An RBI study shows US Fed signals lead to a weaker Indian rupee and higher yields.
-💡 A weaker currency usually makes imported goods more expensive.
-
-📍 India · 📰 Moneycontrol.com · ✅ 2 sources
-https://news.google.com/rss/articles/CBMi9gFBVV95cUxOc2Z5Vi1hSW5pLVhaXy1FVE1PMFN6T3BMcEpkUkdJekd5ZUJKbUZNSlFJSHQta1hTTEJiVVJUdW5uYkhsQzBNVmJQTTFMSVNSbi1UVGFWWkhvY1lfcmNnMk5zZFJfdzN5R0NMcjhPRW9CYi0yV1NzLWpMcHRDREp1X2hlV1VFM0RGaFpPWktEQmhMSGJablJtU0E4LWplT2hnZE0yOXlXX2R1VFg4eEVnX0NQU194WXd1SDVIWUdSWGozYXAzVW16MFVzWnRCU3NXbFpscnVkeDE3SHFxdzZFTmNfRnAyVlg4ZVppaDE1QzhVZ3ZOWEHSAfsBQVVfeXFMUEdsTXgxdHZTRE1mdS1lZk04R2NkWUFxTlRvTHR2N25GbzdMQk44TDRzWWk5TVVCdDdtal9ncE10empHLWlRNTdtel8ydkROMHgzZ3Vld2NBRlJ3TG5ON2p2OVlkUnV6UFhIdVhIRmYtMXlfX0M0RTZONFFzTUltMW1PMHZva0lOZnJPZFZndWh5Z3JTNHVnUlBkWkozbXVheHlsalZlQnA1UHk3N3J1MExucFlNQ3RQcU5ZTHZpdEdMVWJwV2JHNThXOFNSREE0Z2lRYWNlVDhLVFpzRVVtN080aVFxTkdxRGRWcGc3OG9VWV9acEVmeVd3UFE?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly backed by the Moneycontrol and Business Standard articles citing the RBI study.
-  Groq GPT-OSS 20B: FAIL - The claim that there are only 2 sources is incorrect; the article list shows multiple sources.
-  -> blocked by fact-check
----
-🇺🇸 US Q3 GDP GROWTH REVISED UP TO 4.3%
-
-📌 The US economy grew at a 4.3% annual rate in Q3, up from an earlier 3.4% estimate.
-📊 US Q3 GDP: 4.3% (was 3.4%)
-
-📍 US · 📰 The Globe and Mail · ✅ 5 sources
-https://www.theglobeandmail.com/business/article-us-gdp-growth-third-quarter-2026/
-  written by Gemini
-  Groq GPT-OSS: PASS - All numeric and revision claims are directly confirmed by the cited sources.
-  Groq GPT-OSS 20B: PASS - All stated figures and revisions are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the GDP revision from 3.4% to 4.3% are directly supported by the provided sources, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-595766a5b502
-done: 4 post(s) this run
-=== run 2026-11-25T02:49:07Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 6
-33/171 sources returned news, 194 recent items
-117 new trusted stories, posting up to 3 this run
----
