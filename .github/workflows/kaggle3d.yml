@@ -13,6 +13,9 @@ on:
       variants:
         description: "JSON list of camera variants"
         default: "[0]"
+      collect_only:
+        description: "true = don't start a new render, just wait for the running one and collect its shots"
+        default: "false"
 
 permissions:
   contents: write
@@ -31,6 +34,7 @@ jobs:
             !/site/media/
       - run: pip install -q -U "kaggle>=1.8"
       - name: Push the notebook
+        if: inputs.collect_only != 'true'
         env:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME || 'financehubw' }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
