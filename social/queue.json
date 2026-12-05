@@ -5579,6 +5579,58 @@
    "series": "Money in Congress",
    "ig_trial": true,
    "polish": true
+  },
+  {
+   "file": "clip_auto_senator_vance_rebukes_fdic_chair_gruenberg_1.mp4",
+   "title": "FDIC Chair Gruenberg: Evaluating First Republic bank loss estimates",
+   "caption": "Senator Vance questioned FDIC Chair Martin Gruenberg regarding single-family residential portfolio loss estimates for First Republic Bank. Gruenberg stated that differing loss estimates could impact the least-cost evaluation test.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#FDIC",
+    "#FirstRepublic",
+    "#Banking",
+    "#Congress",
+    "#Finance"
+   ],
+   "comment": "Should the FDIC provide full public accounting of bank resolution estimates?",
+   "thumb": "*First Republic* bank estimate",
+   "thumb_photo": "",
+   "thumb_tag": "BANKS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-05",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true,
+   "polish": false
+  },
+  {
+   "file": "clip_auto_senator_vance_rebukes_fdic_chair_gruenberg_2.mp4",
+   "title": "FDIC Chair Gruenberg: FDIC offers to engage further with Senate staff",
+   "caption": "Senator Vance pressed FDIC Chair Martin Gruenberg over delays in answering congressional inquiries about First Republic Bank. Gruenberg apologized for any unsatisfactory responses and offered further staff engagement.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#FDIC",
+    "#Banking",
+    "#Congress",
+    "#Senate",
+    "#Finance"
+   ],
+   "comment": "Is congressional oversight of financial regulators transparent enough?",
+   "thumb": "FDIC *inquiry* response",
+   "thumb_photo": "",
+   "thumb_tag": "BANKS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-05",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true,
+   "polish": true
   }
  ]
 }
