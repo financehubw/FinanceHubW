@@ -978,7 +978,8 @@ def main(name):
                     "[m][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[md];"
                     "[2:a]aformat=channel_layouts=stereo,volume=0.9[fx];[3:a]aformat=channel_layouts=stereo,volume=0.6[amb];"
                     "[4:a]aformat=channel_layouts=stereo,lowpass=f=4000[eer];"
-                    "[v][md][fx][amb][eer]amix=inputs=5:duration=first:normalize=0[a]",
+                    "[v][md][fx][amb][eer]amix=inputs=5:duration=first:normalize=0,"
+                    "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]"   # style bible §4: -14 LUFS, true peak -1.5 dB,
                     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
                     "-movflags", "+faststart", str(final)], check=True)
     # Translated subtitles: longform/<name>/subs_<lang>.json holds one translated narration per scene; each is cut
