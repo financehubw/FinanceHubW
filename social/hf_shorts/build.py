@@ -100,7 +100,7 @@ def build(sid, mp3, out):
 .beat{{position:absolute;left:60px;right:60px;top:560px;text-align:center}}
 .big{{font-family:Fr;font-size:200px;line-height:1;text-shadow:0 14px 60px rgba(0,0,0,.6)}}
 .sub{{margin-top:34px;font-weight:600;font-size:52px;color:#F2B233}}
-.alert .big{{color:#ff4b3e}} .gold .big{{color:#F2B233}} .small .big{{font-size:130px}}
+.quote .big{{font-size:96px;line-height:1.1;font-style:italic}} .quote .sub{{font-size:38px;color:#E9E1D2}} .alert .big{{color:#ff4b3e}} .gold .big{{color:#F2B233}} .small .big{{font-size:130px}}
 .cap{{position:absolute;left:50px;right:50px;top:1300px;text-align:center;font-weight:800;font-size:92px;line-height:1.08;text-shadow:0 6px 30px rgba(0,0,0,.9)}}
 .cap .w{{display:inline-block}} .cap .k{{color:#F2B233}}
 .bar{{position:absolute;left:0;bottom:0;height:12px;width:100%;background:#F2B233;transform-origin:left}}

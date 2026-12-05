@@ -2,7 +2,7 @@
  "bank_freeze": {
   "topic": "YOUR MONEY",
   "glow": "#5a1610",
-  "source": "RBI order on Yes Bank, 5 March 2020",
+  "source": "RBI order on Yes Bank, 5 Mar 2020; Business Standard, 16 Mar 2020",
   "say": "Your bank can freeze your money. Overnight. March 2020. Yes Bank, one of India's biggest private banks. The RBI steps in, and suddenly you can take out just fifty thousand rupees. Your salary. Your savings. Your rent. Fifty thousand. So is your money really safe? Because one morning, your bank can freeze your money.",
   "gold": [
    "freeze",
@@ -46,9 +46,9 @@
    },
    {
     "cue": "safe?",
-    "big": "Safe?",
-    "sub": "",
-    "style": "alert",
+    "big": "“Depositors' money is absolutely safe.”",
+    "sub": "Shaktikanta Das, RBI Governor · 16 Mar 2020",
+    "style": "quote",
     "bg": "vault_door"
    }
   ]
