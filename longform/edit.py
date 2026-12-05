@@ -720,7 +720,7 @@ def render_scene(job):
         layers = headline_layers(args[0], args[1:])
     else:
         mode = kind
-        dim = (0.42 * vign).astype(np.float32)
+        dim = (0.55 * vign).astype(np.float32)          # brighter: the 3D/photo behind the text has to read
         layers = []
     if doc is not None:
         dimg, boxes, stamp = paper_doc(args[0], list(args[1:]) if kind == "card" else [args[0]] + list(args[1:]), doc, i,
@@ -784,6 +784,7 @@ def render_scene(job):
                              "-c:a", "aac", "-b:a", "160k", out], stdin=subprocess.PIPE)
     for fno in range(frames):
         t = fno / FPS
+        sfade = 0.0
         if is_map:
             frame = map_frame(is_map[0], is_map[1], job["places"], t, dur)
         else:
@@ -794,7 +795,10 @@ def render_scene(job):
                     zz = 1.14
                     fr = cv2.resize(fr, None, fx=zz, fy=zz)[int(H * (zz - 1) / 2):int(H * (zz - 1) / 2) + H,
                                                              int(W * (zz - 1) / 2):int(W * (zz - 1) / 2) + W]
-            frame = fr * dim
+            # a big number lands, then gets out of the way: after ~4.5 s it fades and the picture comes up to full
+            # brightness while the narration carries on (no 12-second static number on screen)
+            sfade = ease((t - 4.5) / 0.6) if kind == "stat" and not split and dur > 7 else 0.0
+            frame = fr * (dim * (1 - sfade) + (0.95 * vign) * sfade) if sfade else fr * dim
         if mode == "lower":
             for k, (style, L, *_r) in enumerate(layers):
                 e = ease((t - starts[k]) / 0.55)
@@ -838,6 +842,7 @@ def render_scene(job):
             if key not in stat_cache:
                 stat_cache[key] = stat_img(shown, args[1] if len(args) > 1 else "", args[2] if len(args) > 2 else "", args[0])
             so = 1 - ease((t - split + 0.35) / 0.35) if split else 1.0
+            so *= 1 - sfade
             if so > 0:
                 frame = comp(frame, stat_cache[key], ease(t / 0.3) * so, dy=(1 - ease(t / 0.5)) * 30)
         if kind == "chart":
