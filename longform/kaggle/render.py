@@ -18,3 +18,5 @@ for shot in cfg["shots"]:
         r = subprocess.run([BL, "-b", "--python", f"{W}/repo/longform/blender/hero.py", "--", shot, fr, str(cfg["frames"]), str(cfg["samples"]), str(v)], env=env)
         if r.returncode: print("FAILED", shot, v); continue
         subprocess.run(f"mv {fr}/hero_{shot}_{v}.mp4 {W}/ && rm -rf {fr}", shell=True); print("DONE", shot, v, flush=True)
+# Leave only the finished mp4s in the output, so collecting them is fast (not the whole Blender install).
+subprocess.run(f"rm -rf {W}/blender-4.2.3-linux-x64 {W}/repo {W}/f_*", shell=True)

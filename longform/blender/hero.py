@@ -852,7 +852,7 @@ def main(argv):
                 prefs.compute_device_type = kind; prefs.get_devices()
                 for d in prefs.devices: d.use = d.type != "CPU"
                 sc.cycles.device = "GPU"
-                if kind == "OPTIX": sc.cycles.denoiser = "OPTIX"
+                sc.cycles.denoiser = "OPENIMAGEDENOISE"   # OptiX denoiser fails on Kaggle drivers; OIDN works on every machine
                 print("GPU:", kind, [d.name for d in prefs.devices if d.use]); break
             except Exception as e:
                 print("no", kind, e)
