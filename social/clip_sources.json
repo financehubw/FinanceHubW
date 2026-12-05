@@ -463,5 +463,53 @@
   "moments": 2,
   "discovered": "Federal Deposit Insurance Corporation",
   "pick_hint": "Prefer short, surprising, self-contained statements about money, prices, banks, debt or markets. Name the real speaker in the title."
+ },
+ "auto_senator_vance_questions_efficacy_of_housing_first_policy_at": {
+  "kind": "commons",
+  "title": "Senator Vance Questions Efficacy of 'Housing First' Policy at Senate Banking Hearing.webm",
+  "date": "2023-04-26",
+  "credit": "Public domain, via Wikimedia Commons",
+  "speaker": "a senator or witness",
+  "tag": "IN CONGRESS",
+  "series": "Money in Congress",
+  "moments": 2,
+  "discovered": "Senate Banking Committee hearing",
+  "pick_hint": "Prefer short, surprising, self-contained statements about money, prices, banks, debt or markets. Name the real speaker in the title."
+ },
+ "auto_the_section_8_voucher_reform_act": {
+  "kind": "commons",
+  "title": "The Section 8 Voucher Reform Act.webm",
+  "date": "2016-07-18",
+  "credit": "Public domain, via Wikimedia Commons",
+  "speaker": "a member of Congress or witness",
+  "tag": "IN CONGRESS",
+  "series": "Money in Congress",
+  "moments": 2,
+  "discovered": "House Financial Services Committee hearing",
+  "pick_hint": "Prefer short, surprising, self-contained statements about money, prices, banks, debt or markets. Name the real speaker in the title."
+ },
+ "auto_senator_elizabeth_warren_s_first_banking_committee_hearing": {
+  "kind": "commons",
+  "title": "Senator Elizabeth Warren's First Banking Committee Hearing.webm",
+  "date": "2013-02-14",
+  "credit": "Public domain, via Wikimedia Commons",
+  "speaker": "the FDIC",
+  "tag": "BANKS",
+  "series": "Fed Watch",
+  "moments": 2,
+  "discovered": "Federal Deposit Insurance Corporation",
+  "pick_hint": "Prefer short, surprising, self-contained statements about money, prices, banks, debt or markets. Name the real speaker in the title."
+ },
+ "auto_2016_07_23_president_obama_s_weekly_address": {
+  "kind": "commons",
+  "title": "2016-07-23 President Obama's Weekly Address.webm",
+  "date": "2016-07-23",
+  "credit": "Public domain, via Wikimedia Commons",
+  "speaker": "the CFPB",
+  "tag": "YOUR MONEY",
+  "series": "Fed Watch",
+  "moments": 2,
+  "discovered": "Consumer Financial Protection Bureau",
+  "pick_hint": "Prefer short, surprising, self-contained statements about money, prices, banks, debt or markets. Name the real speaker in the title."
  }
 }
