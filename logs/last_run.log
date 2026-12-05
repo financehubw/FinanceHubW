@@ -1,3 +1,78 @@
+=== run 2026-12-05T15:34:53Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 6
+79/171 sources returned news, 682 recent items
+162 new trusted stories, posting up to 2 this run
+---
+🇺🇸 S&P 500 DROPS 1.47% ON FRIDAY
+
+📌 The US S&P 500 index fell 1.47% on Friday.
+📊 S&P 500: -1.47%
+💡 Market drops can reduce the value of investment funds.
+#SP500
+
+📍 US · 📰 JournalArta · ✅ 2 sources
+https://news.google.com/rss/articles/CBMirAFBVV95cUxOQkJFd09uNnljNnZFZFgwWHUyVjNCWDJvb2N6UHNWWXVNcXI4ZE9QazRfamhUaVBSSU1HWnY1Wm9xaFF1MlZwbWE1MTFwWl95M2dFMzUyMXNWR3VPT3RfRmxuaE4zWHpQT2lmd0FIZnFpYjJjbGxkNDFSUllzcGV0SWxDRlNpd0RBQmpJc3Bqa2gzTmpDbjZFb2phcnJOOFl3N3ZPblZhbkJBQUJI?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (1.47% drop on Friday, US market) are directly supported by the JournalArta source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the JournalArta source.
+  Groq Qwen: PASS - The specific percentage drop (-1.47%) and the day (Friday) are directly supported by the JournalArta source title, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-71119eadfd3b
+---
+🇺🇸 MARKETS PRICE IN 94.6% CHANCE OF FED RATE HIKE
+
+📌 Futures show a 94.6% chance of a quarter-point Fed rate hike amid Bitcoin ETF outflows.
+📊 Rate hike odds: 94.6%
+
+📍 US · 📰 CryptoSlate · ✅ 2 sources
+https://cryptoslate.com/bitcoin-heads-into-fed-week-with-a-quarter-point-hike-nearly-priced-in/
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post lists only CryptoSlate as the source but cites two sources, causing a mismatch
+  -> blocked by fact-check
+---
+🇮🇳 SEBI FILES CRIMINAL CASE AGAINST AVADHUT SATHE ACADEMY
+
+📌 India's market watchdog SEBI started criminal action against Avadhut Sathe Academy.
+
+📍 India · 📰 SEBI · 🏛️ Official
+https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post misnames the entity as 'Avadhut Sathe Academy' while the source specifies 'Avadhut Sathe Trading Academy Pvt Ltd'
+  -> blocked by fact-check
+---
+🇺🇸 US DELAYS BAN ON CRYPTO EXCHANGE MEXC
+
+📌 The US delayed a transfer ban on crypto exchange MEXC by 30 days to Jan. 9.
+📊 Delay: 30 days
+
+📍 US · 📰 CoinDesk: Bitcoin, Ethereum, Crypto News · ✅ 3 sources
+https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (30‑day delay to Jan 9, US jurisdiction) are confirmed by the CoinDesk article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the 30-day delay, the new date of Jan. 9, the entity MEXC, and the source attribution are directly supported by the provided sources.
+  -> HOLD by risk gate: crypto: CRYPTO
+---
+🇮🇳 INDIAN STOCKS REBOUND TO POST WEEKLY GAINS
+
+📌 Indian stock markets ended the week higher despite investors booking profits.
+💡 Weekly gains can boost investment portfolios and retirement funds.
+#Nifty
+
+📍 India · 📰 Social News XYZ · ✅ 2 sources
+https://news.google.com/rss/articles/CBMirgFBVV95cUxOLWVPZ2tMZmJCdVZoXzNoR2dJbVo4cFlVMzJTM3ZSallTWlFPaUJ4YXpLNWFGUGdXSVZVY2RTT2xvVkR1TGhSMV9udmJNSlZMZUlSTEQwYnRZZUQzMzk3WWhfMHlqTGhhMU1iaHhSY0VFQWd4OFd5eHV6dVZqZ0U3MzlBTTAzcXVTdU9sdnUzdktjN1JfRDZGbWVqQVZzeFltZlluMFVNeEFyYm9zSnfSAa4BQVVfeXFMTi1lT2drTGZiQnVWaF8zaEdnSW1aOHBZVTMyUzN2UmpZU1pRT2lCeGF6SzVhRlBnV0lWVWNkU09sb1ZEdUxoUjFfbnZiTUpWTGVJUkxEMGJ0WWVEMzM5N1loXzB5akxoYTFNYmh4UmNFRUFneDhXeXh1enVWamdFNzM5QU0wM3F1U3VPbHZ1M3ZLYzdSX0Q2Rm1lakFWc3hZbWZZbjBVTXhBcmJvc0p3?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - The post accurately reflects the source headlines regarding Indian stocks (Nifty/Sensex) posting weekly gains despite profit booking, and the general explanation is valid.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-b03bfa1ddfd2
+done: 2 post(s) this run
 === run 2026-12-05T13:53:49Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1423,78 +1498,3 @@ published to: website, Instagram Story
 
 📍 US · 📰 Economic Times
 https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-takes-breather-ahead-of-us-data-on-fed-path-aussie-jumps-on-cpi/articleshow/136145689.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about the dollar staying steady and a 97% Fed hike probability are directly supported by the Economic Times article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source.
-  Groq Qwen: PASS - All factual claims regarding the dollar's stability, the 97% probability of a Fed rate hike, the location, and the source are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-338a018a1646
----
-🇮🇳 INDIAN SHARES SET TO OPEN HIGHER
-
-📌 Indian stock markets are set for a higher start as oil prices drop.
-📊 GIFT Nifty: 25,738
-💡 Lower oil prices usually help reduce costs for companies and consumers.
-#Nifty
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/market/stock-market-news/indian-shares-may-open-higher-as-foreign-inflows-lower-oil-prices-aid-sentiment-11795573521883.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims (higher start, oil price drop, GIFT Nifty 25,738) are directly supported by the Mint article, and the general explanation about lower oil prices is accurate.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited Mint article.
-  Groq Qwen: PASS - All factual claims including the GIFT Nifty value, market direction, and source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-dec6dd29deca
-done: 3 post(s) this run
-=== run 2026-11-24T18:13:17Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 8
-100/171 sources returned news, 977 recent items
-229 new trusted stories, posting up to 3 this run
----
-🇺🇸 GOLD AND SILVER DROP AHEAD OF US INFLATION DATA
-
-📌 Gold fell 2% and silver dropped 5.3% ahead of key US inflation data.
-📊 Gold: -2%
-💡 Higher interest rate expectations can reduce demand for precious metals.
-
-📍 US · 📰 Around Prague · ✅ 6 sources
-https://news.google.com/rss/articles/CBMitAFBVV95cUxNeTJ2djRDVUgzck5kdU1UOXVTQThfeUtmUkE3WkR6RFBYR1dxVXRqSGdWWFNXUzM1blhWY0d3emE2WElxZmdpYmlxZEd1bW5mdm1sVDdkSzJIbHVhdVlpNmItMWl4U0lMc3RWSUlwSHd1QnF3WW1qU21Xcml2eGNHRlpka3dkYlhidFloN1BPY2c0Nk8tTGVnZDBRUUxvMWowQ3ByNXozSWJjc0hfenJ5cnFwYkk?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - Gold 2% drop and silver 5.3% drop ahead of US inflation data are confirmed by the cited sources
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the listed sources.
-  Groq Qwen: PASS - All factual claims regarding the percentage drops in gold and silver, the context of US inflation data, and the source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-48b28698b33d
----
-🇺🇸 ANTHROPIC SHARES FALL BELOW $83 IPO PRICE
-
-📌 Anthropic shares fell 13%, dropping below their $83 initial public price.
-📊 $ANT: Below $83 (-13%)
-
-📍 US · 📰 Economic Times · ✅ 5 sources
-https://news.google.com/rss/articles/CBMivgJBVV95cUxPRkVBdzFfaUI2dk9PSnhoWTJhcEs2N3hDeXRmdzZpV3RxeWFQRFJTcTRmNXBUbnc5aG12d0RFTGhPOUVyUG1ubE5pcHN5UFJuandXOVhiSGpiS3FVaDktQjlfQlpzSFJIMC1kTHBiWFVyWHN4RmQ1TWc5UlpZV09ILUR3ZW94dUpkeTZvRUVLWHlaNHpkdVRvSS1YbWFMRHVEbDFTUUt2VGVMRmkxZWdZSEROSkotM3FCaW90UjA3STZfZzh0S2EzMTJSOTVBYnRsZGRpRnEzblRlZjQyMDl3eGNrN2NMX1MwbE5TcG04TnA0OXV2ODkyZTdWR1N0T2RJQnQ0N1FkcURkb0RwRjBSQWN3N21GUzJYaEo3OUZMUVpOLV9fVmhTaE5GMVpmY1l2WlZvcFBFSmlmSC1UMkHSAbcCQVVfeXFMTnVCaE1oaWliRVRXSkg3Y3dHV1FHOC1EdVN0U3pBZWRUamxuUW5LenUwVFNRbXBSMkFXd25HQnVuV21vMGw2QzdzbkNUWTVxZHB1WUswOGpzQVQ2bEJTdXBWTTJTX3R4S25aT2NRVjhGNENiTGprbEZJQk9LMEFaZk96d0xVUnN1cDE3OXdONzMyamVfQjBmTGZlQm1BOUVpLVJzU1dDeWVMOExKYjFBcWtrNVBvYW5RNkdja2lpckZDWFIxQ25VUVJJNkxFeXAwQW1mYTB5WFNpTjZJTV9Cdnc1djhFLXhiaWhYcksyTnEyM2RFQ042djZ6SWNxOGtGN0ZKQmc2TXl5VU8wb3cxMXdXZ2Jnb0UyelhDd3YySUpQcnNJci1RLTdiQk45cWhGRHRjTThfR28?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims (13% drop, below $83 IPO price) are directly supported by the Economic Times source
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited source.
-  Groq Qwen: PASS - All factual claims regarding the stock symbol, percentage drop, price level, and source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-47b81cef59b2
----
-🇺🇸 NASDAQ AND SP 500 FALL AS NVIDIA AI RALLY FIZZLES
-
-📌 Nasdaq and S&P 500 fell as the Nvidia-led AI stock rally lost momentum.
-💡 When major stock indexes drop, investment accounts can lose value.
-#USMarkets
-
-📍 US · 📰 Reuters · ✅ 3 sources
-https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSTdTSVk1YVg0WC1SRVJKVW1XYTZJbjRhRVctYkNzZHZRcW5TaVE3MVdSd2JfYUNaV3otX1FzR1lxYkwyWWZtbS1ONDdiem9UVUI0ckV6c2tiOEt0TGViNlUxZFdSeDV0aVJ4cjZkSkE5Nk9veE1UTmxad0xxaXhScndGMV9IdWVrNUpOQnY0Y0hXVmpZVFgwbTFQMDZiX0NqdExaejlYMzJnbjg?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the Reuters source and the general explanation is accurate.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the market movements and the cause (Nvidia AI rally) are directly supported by the provided sources, and the location and source attribution are correct.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: PASS - All claims (Nasdaq/S&P 500 fell, Nvidia-led AI rally fizzled, US location, Reuters source, 3 sources) are directly supported, and the 💡 line is a general non-predictive explanation.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-8fb53f89bba0
-done: 3 post(s) this run
