@@ -7,20 +7,20 @@
  },
  "analytics": "ok",
  "traffic_sources": {
-  "SHORTS": 55232,
-  "YT_SEARCH": 1851,
-  "YT_OTHER_PAGE": 1052,
+  "SHORTS": 55608,
+  "YT_SEARCH": 1868,
+  "YT_OTHER_PAGE": 1058,
   "YT_CHANNEL": 185,
   "SUBSCRIBER": 29,
   "EXT_URL": 14,
+  "HASHTAGS": 5,
   "SOUND_PAGE": 4,
   "RELATED_VIDEO": 2,
-  "HASHTAGS": 2,
   "NO_LINK_OTHER": 1,
   "PLAYLIST": 1
  },
  "countries": {
-  "US": 40110,
+  "US": 40458,
   "CA": 2662,
   "GB": 2166,
   "AU": 1146,
@@ -606,7 +606,7 @@
    "views": 2309,
    "likes": 27,
    "comments": 3,
-   "avg_view_pct": 82.0,
+   "avg_view_pct": 81.9,
    "avg_view_sec": 12,
    "subs_gained": 1,
    "shares": 0
@@ -718,7 +718,7 @@
    "views": 1252,
    "likes": 17,
    "comments": 1,
-   "avg_view_pct": 88.2,
+   "avg_view_pct": 88.1,
    "avg_view_sec": 17,
    "subs_gained": 1,
    "shares": 0
@@ -942,7 +942,7 @@
    "views": 1407,
    "likes": 13,
    "comments": 1,
-   "avg_view_pct": 86.7,
+   "avg_view_pct": 86.6,
    "avg_view_sec": 23,
    "subs_gained": 1,
    "shares": 0
@@ -1684,7 +1684,7 @@
    "views": 229,
    "likes": 2,
    "comments": 4,
-   "avg_view_pct": 81.7,
+   "avg_view_pct": 82,
    "avg_view_sec": 28,
    "subs_gained": 0,
    "shares": 0
@@ -2048,7 +2048,7 @@
    "views": 467,
    "likes": 9,
    "comments": 1,
-   "avg_view_pct": 77.4,
+   "avg_view_pct": 77.3,
    "avg_view_sec": 23,
    "subs_gained": 0,
    "shares": 0
@@ -2062,8 +2062,8 @@
    "views": 71,
    "likes": 0,
    "comments": 1,
-   "avg_view_pct": 63.0,
-   "avg_view_sec": 13,
+   "avg_view_pct": 59.0,
+   "avg_view_sec": 12,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2090,8 +2090,8 @@
    "views": 711,
    "likes": 6,
    "comments": 1,
-   "avg_view_pct": 66.0,
-   "avg_view_sec": 15,
+   "avg_view_pct": 64.9,
+   "avg_view_sec": 14,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2101,8 +2101,8 @@
    "posted": "2026-12-03T05:32:27Z",
    "title": "President Reagan: Fed cuts key interest rate below double digits #Shorts",
    "duration": "PT27S",
-   "views": 606,
-   "likes": 5,
+   "views": 611,
+   "likes": 6,
    "comments": 1,
    "avg_view_pct": 58.2,
    "avg_view_sec": 15,
@@ -2117,7 +2117,11 @@
    "duration": "PT16S",
    "views": 19,
    "likes": 0,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 71.3,
+   "avg_view_sec": 11,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "UIYOkRSNRkg",
@@ -2127,7 +2131,11 @@
    "duration": "PT29S",
    "views": 161,
    "likes": 5,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 46.0,
+   "avg_view_sec": 13,
+   "subs_gained": 1,
+   "shares": 0
   },
   {
    "id": "z8QILxx17S0",
@@ -2135,9 +2143,13 @@
    "posted": "2026-12-03T22:02:35Z",
    "title": "President Roosevelt: Crisis requires wartime executive power #Shorts",
    "duration": "PT38S",
-   "views": 122,
+   "views": 123,
    "likes": 3,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 52.8,
+   "avg_view_sec": 20,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "J1yOYOOllko",
@@ -2146,8 +2158,12 @@
    "title": "Tesla vs Toyota: $1,000 in 2015, who wins? #Shorts",
    "duration": "PT20S",
    "views": 60,
-   "likes": 1,
-   "comments": 1
+   "likes": 2,
+   "comments": 1,
+   "avg_view_pct": 94.7,
+   "avg_view_sec": 18,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "n8odbMFlmUk",
@@ -2175,7 +2191,7 @@
    "posted": "2026-12-04T22:32:32Z",
    "title": "Openai misses revenue goal, US stock futures drop (today's money news) #Shorts",
    "duration": "PT16S",
-   "views": 17,
+   "views": 18,
    "likes": 0,
    "comments": 1
   },
@@ -2205,7 +2221,7 @@
    "posted": "2026-12-05T18:31:54Z",
    "title": "$1,000 in Nvidia in 2010 is now worth this #Shorts",
    "duration": "PT12S",
-   "views": 21,
+   "views": 23,
    "likes": 0,
    "comments": 1
   }
