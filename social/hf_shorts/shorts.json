@@ -56,7 +56,7 @@
  "pmc_1000": {
   "topic": "BANK COLLAPSE",
   "glow": "#4a0f2a",
-  "source": "RBI directions on PMC Bank, 24 Sept 2019",
+  "source": "RBI directions on PMC Bank, 24 Sept 2019; The Week, 4 Oct 2019",
   "say": "One thousand rupees. That's all you could take out of your own bank account. September 2019. PMC Bank, Mumbai. The RBI caps withdrawals at one thousand rupees per account. Families queue outside, locked out of their own savings. The reason? Huge loans to one real estate company, HDIL. Your money is only as safe as the loans your bank makes. One thousand rupees.",
   "gold": [
    "thousand",
@@ -81,9 +81,9 @@
    },
    {
     "cue": "Families",
-    "big": "Locked out",
-    "sub": "of their own savings",
-    "style": "small",
+    "big": "“The Indian banking sector remains sound and stable.”",
+    "sub": "Shaktikanta Das, RBI Governor · 4 Oct 2019",
+    "style": "quote",
     "bg": "shutter"
    },
    {
