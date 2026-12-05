@@ -704,6 +704,16 @@ def render_scene(job):
     sig = hashlib.sha1((sig + str(Path(c).stat().st_size if c and Path(c).exists() else 0)).encode()).hexdigest()
     if Path(out).exists() and keyf.exists() and keyf.read_text() == sig:
         return out  # already rendered by an earlier (interrupted) run
+    if job.get("plate"):
+        # A HyperFrames plate (longform/hyperframes/build.py: HTML + GSAP, rendered in headless Chrome) replaces this
+        # scene's drawing. Its last frame is held if the narration runs longer than the plate.
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", job["plate"], "-i", job["mp3"], "-filter_complex",
+                        f"[0:v]fps={FPS},scale={W}:{H},tpad=stop_mode=clone:stop_duration=600,trim=0:{dur:.3f},setpts=PTS-STARTPTS[v];"
+                        f"[1:a]apad=pad_dur=3,atrim=0:{dur:.3f},aresample=48000[a]", "-map", "[v]", "-map", "[a]",
+                        "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", out],
+                       check=True)
+        keyf.write_text(sig)
+        return out
     rng = np.random.default_rng(i)
     grain = [cv2.resize(rng.normal(0, 6, (H // 2, W // 2)).astype(np.float32), (W, H))[..., None] for _ in range(5)]
     x = np.linspace(-1, 1, W)[None, :]; y = np.linspace(-1, 1, H)[:, None]
@@ -924,6 +934,7 @@ def main(name):
         jobs.append({"i": i, "kind": kind, "args": args, "chapter": "" if kind == "title" else chapter, "dur": dur,
                      "mp3": str(mp3), "out": str(work / f"{i:03}.mp4"), "doc": mod.DOCS.get(i), "news": getattr(mod, "NEWS", {}).get(i),
                      "map": mod.MAPS.get(i), "places": mod.PLACES,
+                     "plate": str(HERE / name / "hf" / f"scene_{i:02d}.mp4") if (HERE / name / "hf" / f"scene_{i:02d}.mp4").exists() else None,
                      "archive": mod.BROLL[i].startswith("archive:") or i in getattr(mod, "PHOTOS", {})})
         if words:
             spans.append((t0 + words[0]["t"], t0 + words[-1]["t"] + words[-1]["d"]))
