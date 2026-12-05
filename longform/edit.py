@@ -1043,6 +1043,15 @@ def main(name):
 TRACKS = ["Long Note Two", "Lightless Dawn", "Ossuary 1 - A Beginning", "Long Note Four", "Ossuary 6 - Air", "Dark Fog",
           "Long Note Three", "Ossuary 5 - Rest", "Darkness Speaks", "Long Note One"]
 MUSIC_CREDITS: list = []
+# The score builds with the story instead of one flat mood: per segment (cold open, then each chapter) a level 0..1
+# that sets loudness and how open/bright the music is. Quiet 1911 origins, rising through the bad-loan years and the
+# cage, peaking at the cases, and a release when the bank crawls back.
+ARC = [0.85, 0.35, 0.45, 0.6, 0.8, 0.9, 1.0, 1.0, 0.7, 0.8, 0.5, 0.4]
+
+
+def arc(k):
+    x = ARC[min(k, len(ARC) - 1)]
+    return f"lowpass=f={int(1200 + 3800 * x)},volume={0.55 + 0.6 * x:.2f},"
 
 
 def soundtrack(work, chapters, total):
@@ -1077,7 +1086,7 @@ def soundtrack(work, chapters, total):
         seg = work / f"music_seg{k:02}.wav"
         d = bounds[k + 1] - bounds[k] + 2
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-stream_loop", "-1", "-i", str(f), "-t", f"{d:.2f}", "-af",
-                        f"afade=t=in:d=2,afade=t=out:st={max(0, d - 2.5):.2f}:d=2.5,aresample=48000",
+                        f"afade=t=in:d=2,afade=t=out:st={max(0, d - 2.5):.2f}:d=2.5,{arc(k)}aresample=48000",
                         "-ac", "2", str(seg)], check=True)
         parts.append((bounds[k], seg))
     inputs, filt = [], []

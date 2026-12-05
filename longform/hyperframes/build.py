@@ -42,7 +42,7 @@ def page(dur, css, body, js):
             .replace("@@BODY@@", body).replace("@@JS@@", js))
 
 
-def title(kicker, name, dur=7):
+def title(kicker, name, dur=7, cage=0.0):
     css = """#k{position:absolute;left:0;right:0;top:360px;text-align:center;font-family:Oswald;font-weight:500;font-size:34px;letter-spacing:.5em;color:var(--muted)}
 #r{position:absolute;left:50%;top:430px;width:120px;margin-left:-60px;height:5px;background:var(--red);transform-origin:center}
 #t{position:absolute;left:120px;right:120px;top:470px;text-align:center;font-family:Oswald;font-weight:700;font-size:118px;line-height:1.05;text-transform:uppercase}
@@ -51,11 +51,44 @@ def title(kicker, name, dur=7):
     body = (f'<div id="k" class="clip" data-start="0" data-duration="{dur}" data-track-index="2">{kicker.upper()}</div>'
             f'<div id="r" class="clip" data-start="0" data-duration="{dur}" data-track-index="3"></div>'
             f'<div id="t" class="clip" data-start="0" data-duration="{dur}" data-track-index="4">{words}</div>')
+    if cage:   # recurring motif: the cage behind the chapter card, brighter as the bank gets closer to release
+        body = (f'<video id="cg" class="clip" src="cage.mp4" muted data-start="0" data-duration="{dur}" data-track-index="1" '
+                f'style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:{cage:.2f}"></video>' + body)
     js = """tl.fromTo("#k",{opacity:0,letterSpacing:"1.1em"},{opacity:1,letterSpacing:".5em",duration:1.1,ease:"power3.out"},0.1)
 .fromTo("#r",{scaleX:0},{scaleX:1,duration:.5,ease:"power4.out"},0.45)
 .fromTo("#t .w",{opacity:0,y:50,filter:"blur(12px)"},{opacity:1,y:0,filter:"blur(0px)",duration:.6,stagger:.09,ease:"power3.out"},0.6)
 .to("#t",{scale:1.03,duration:6,ease:"none"},0.6);"""
+    if cage:
+        js += 'tl.fromTo("#cg",{scale:1.0},{scale:1.1,duration:%d,ease:"none"},0);' % dur
     return page(dur, css, body, js)
+
+
+def exits(dur=24):
+    """Who got out of the RBI's cage, and when: other weak banks leave, Central Bank of India is last (scene 42)."""
+    css = """#h{position:absolute;left:140px;top:110px;font-family:Oswald;font-weight:700;font-size:56px}
+#ln{position:absolute;left:180px;right:180px;top:560px;height:4px;background:#5a544c;transform-origin:left}
+.yr{position:absolute;top:590px;font-family:Oswald;font-size:30px;color:#9c958a;width:120px;margin-left:-60px;text-align:center}
+.ev{position:absolute;width:420px;margin-left:-210px;text-align:center;font-family:Oswald;font-size:34px}
+.dot{position:absolute;top:548px;width:28px;height:28px;margin-left:-14px;border-radius:50%}
+#n{position:absolute;left:140px;bottom:70px;font-size:22px;color:#9c958a}"""
+    x = lambda yr: 180 + (yr - 2017) / 5.6 * 1560
+    ev = [(2017.45, "June 2017: into the cage", "#C8102E", 380), (2021.7, "Sept 2021: Indian Overseas Bank and UCO Bank let out", "#b8aa96", 380),
+          (2022.72, "Sept 2022: Central Bank of India, last one out", "#2f9e6b", 660)]
+    parts = [f'<div id="h" class="clip" data-start="0" data-duration="{dur}" data-track-index="2">Getting out of the cage</div>',
+             f'<div id="ln" class="clip" data-start="0" data-duration="{dur}" data-track-index="3"></div>',
+             f'<div id="n" class="clip" data-start="0" data-duration="{dur}" data-track-index="2">RBI Prompt Corrective Action. Source: RBI press releases</div>']
+    js = ['tl.fromTo("#h",{opacity:0,x:-30},{opacity:1,x:0,duration:.7,ease:"power3.out"},0.1)'
+          '.fromTo("#ln",{scaleX:0},{scaleX:1,duration:1.4,ease:"power2.out"},0.4);']
+    for k, yr in enumerate(range(2017, 2023)):
+        parts.append(f'<div id="y{k}" class="yr clip" data-start="0" data-duration="{dur}" data-track-index="4" style="left:{x(yr):.0f}px">{yr}</div>')
+        js.append(f'tl.fromTo("#y{k}",{{opacity:0}},{{opacity:1,duration:.3}},{0.5 + k * 0.2:.2f});')
+    for k, (yr, txt, col, top) in enumerate(ev):
+        t0 = 1.8 + k * 1.6
+        parts.append(f'<div id="d{k}" class="dot clip" data-start="0" data-duration="{dur}" data-track-index="5" style="left:{x(yr):.0f}px;background:{col}"></div>')
+        parts.append(f'<div id="e{k}" class="ev clip" data-start="0" data-duration="{dur}" data-track-index="6" style="left:{min(1560, max(360, x(yr))):.0f}px;top:{top}px;color:{col}">{txt}</div>')
+        js.append(f'tl.fromTo("#d{k}",{{scale:0}},{{scale:1,duration:.4,ease:"back.out(2)"}},{t0:.2f})'
+                  f'.fromTo("#e{k}",{{opacity:0,y:15}},{{opacity:1,y:0,duration:.5}},{t0 + 0.2:.2f});')
+    return page(dur, css, "\n".join(parts), "\n".join(js))
 
 
 def chart(head, labels, values, unit, note, dur=26, horizontal=False):
@@ -104,12 +137,15 @@ def jobs():
         a = spec.split("|")
         if a[0] == "title":
             if a[1].lower().startswith("chapter"):
-                yield i, title(a[1], a[2])
+                ch = int(a[1].split()[1])
+                yield i, title(a[1], a[2], cage={5: .35, 6: .3, 7: .3, 8: .3, 9: .35, 10: .6}.get(ch, 0.0))
             else:
                 yield i, title("A FinanceHubW documentary", a[1] + " — " + a[2] if len(a) > 2 else a[1])
         elif a[0] == "chart":
             yield i, chart(a[1], a[2].split(","), a[3].split(","), a[4] if len(a) > 4 else "", a[5] if len(a) > 5 else "",
                            horizontal=i == 48)
+        elif i == 42:
+            yield i, exits()
 
 
 def main(only=None):
@@ -117,6 +153,9 @@ def main(only=None):
     proj = WORK / "proj"
     if not proj.exists():
         subprocess.run(["npx", "-y", "hyperframes@latest", "init", str(proj), "--non-interactive", "--skip-skills"], check=True)
+    cage = os.environ.get("CAGE_CLIP")
+    if cage:
+        shutil.copy(cage, proj / "cage.mp4")
     for i, html in jobs():
         if only and i not in only:
             continue

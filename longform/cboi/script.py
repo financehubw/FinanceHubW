@@ -615,3 +615,105 @@ _STORY3 = {
 }
 for _i, _t in _STORY3.items():
     SCENES[_i] = (SCENES[_i][0], _t)
+
+# Tightening pass: 25 -> ~18 minutes. Same facts and caveats, fewer words (style: Fern-tight, one idea per line).
+_TIGHT = {
+    14: "And it didn't just exist. It led. A savings scheme for ordinary families in 1921. A department just for women "
+        "customers in 1924, when that was almost unheard of. Safe deposit lockers and rupee travellers' cheques by 1926.",
+    15: "It grew fast. In 1923 it took over the Tata Industrial Bank. In 1936 it helped create the first Indian exchange "
+        "bank abroad, in London. It even reached Rangoon, in Burma.",
+    16: "Pochkhanawala was knighted in 1934 and died in 1937. He left behind exactly what he wanted: a large, Indian-run "
+        "bank. Within thirty years, it would no longer belong to the people who built it.",
+    18: "The first warning came from Burma. In 1963, its military government seized the bank's Burmese business. "
+        "Overnight, it was renamed People's Bank Number One.",
+    19: "Six years later, it happened at home. On the nineteenth of July, 1969, Indira Gandhi's government nationalised "
+        "fourteen of India's biggest banks. The Central Bank of India was one of them. A bank built so Indians could control "
+        "their own money was now controlled by the government.",
+    20: "The goal was to get credit to farmers, small businesses and villages, and in many ways it worked. Branches spread "
+        "across rural India.",
+    21: "But it also planted the problem that runs through the rest of this story. When the government owns a bank, it "
+        "picks the bosses, it can lean on who gets loans, and the taxpayer covers the losses.",
+    22: "For a while, the bank still innovated. In 1980 it was one of the first in India to issue a credit card, with Visa. "
+        "But in London, a young trader was about to drag three Indian banks into one of the strangest cases of the decade.",
+    31: "The government had to put fresh capital into the bank as early as 2009. The real storm was still coming.",
+    47: "So where did the money go? By 2026, according to The Pioneer, the bank was chasing about one point four four lakh "
+        "crore rupees in defaults, through nearly five thousand recovery cases.",
+    55: "Case two. Electrotherm India. In 2010 and 2011, the bank lent it money for a steel plant in Tanzania. The CBI "
+        "alleged that about two hundred and forty seven crore rupees meant for raw materials was moved to other accounts "
+        "and to builders. The total alleged scam: about four hundred and thirty seven crore.",
+    57: "The courts disagreed. The Gujarat High Court discharged him, and in October 2024 the Supreme Court upheld that. "
+        "Fast processing alone is not a crime, the judges said, and suspicion is not enough. The former chairman is cleared. "
+        "Where that money went is a separate question.",
+    58: "Case three. In 2022, the CBI booked the textile company S Kumars Nationwide and fourteen others over an alleged "
+        "fraud of about twelve hundred and forty five crore rupees on a group of banks that included the Central Bank of "
+        "India. This one is about the borrower, not bank staff.",
+    59: "Case four. HDIL, the real estate company of the Wadhawan family, the same family behind the PMC Bank collapse. "
+        "It borrowed three hundred and forty six crore rupees from the bank.",
+    60: "In September 2026, the CBI told a court it found no evidence that any bank official was involved. The cheating "
+        "case against HDIL and the Wadhawans continues.",
+    61: "So, the pattern. Bank staff were convicted in one old case. In the others, the bank's people were cleared, and the "
+        "borrowers stand accused. Which leaves a harder question: how did so many bad borrowers get so much money? "
+        "And while the courts moved slowly, the regulator kept finding problems of its own.",
+    62: "Chapter eight. What the regulator found. These are not allegations. They are official RBI penalties.",
+    63: "Five fines between 2020 and 2026. Housing loans paid out in a way that left home buyers exposed to builders.",
+    64: "Fraud victims who were not refunded within the ten days the rules require.",
+    65: "Fraud accounts not reported to the RBI on time. Customers charged flat fees for SMS alerts.",
+    66: "The biggest, in June 2024: one crore, forty five and a half lakh rupees. A loan secured only against government "
+        "subsidies, which the rules restrict. And, once again, fraud victims not refunded on time.",
+    67: "And in March 2026: customers' KYC records not uploaded on time, and duplicate basic accounts opened.",
+    68: "About three point eight crore rupees in total. Small money for a bank this size. But the same failure, not refunding "
+        "fraud victims on time, shows up twice, two years apart. Then the government made an announcement that put the "
+        "bank's very future in doubt.",
+    70: "February 2021. The Finance Minister announces that two public sector banks will be privatised. By June, reports say "
+        "the government's think tank has picked the Central Bank of India as one of them. The bank Pochkhanawala built for "
+        "Indians is now a candidate for sale.",
+    72: "In May 2022, Reuters reports a plan to shut or merge about six hundred loss-making branches. The bank says no such "
+        "decision has been made. The unions don't believe it.",
+    73: "Around the same time, about three thousand three hundred clerical staff are transferred, many far from home. The "
+        "employees' union calls it a breach of a signed settlement. Staff go on strike, twice.",
+    74: "Nine hundred and seventy two employees appeal, about two hundred and fifty of them women. Management's side was "
+        "never reported in detail. But a bank fighting its own staff while trying to escape the cage is not a healthy one. "
+        "So, did it actually recover?",
+    77: "But look closer. The share price is around thirty four rupees, below the bank's book value. Investors still don't "
+        "fully trust it. And taxpayers still own most of it.",
+    78: "So, is the Central Bank of India shady? Here's the record. Bank managers convicted in at least one case. Enormous "
+        "sums lent to borrowers who defaulted, some accused of diverting the money. Bad loans under-reported two years "
+        "running. And repeated fines, including for failing fraud victims.",
+    79: "And the other side. Its former chairman, cleared by the Supreme Court. No role found for bank officials in the "
+        "HDIL case. The man at the centre of the London scandal, acquitted. And a bank that crawled back from six straight "
+        "years of losses.",
+    80: "Maybe the biggest problem isn't one villain. It's a system. Loans that should never have been given. Cases that "
+        "take thirty years. A bank run by government appointees and rescued with public money whenever it fails. Sorabji "
+        "Pochkhanawala built this bank because a failing bank wiped out his family's savings. A century later, the people "
+        "paying for this bank's failures were, once again, ordinary Indians. So the question is simple. Who is this bank "
+        "really protecting?",
+}
+for _i, _t in _TIGHT.items():
+    SCENES[_i] = (SCENES[_i][0], _t)
+_TIGHT2 = {
+    3: "And this was no shady lender in a back room. This was the Central Bank of India, founded in 1911 by a young clerk "
+       "who believed Indians should run their own money. So how did a bank born out of the freedom movement end up here? "
+       "Hold on to one detail: why its founder wanted it in the first place. At the very end, that reason comes back.",
+    28: "Here's the twist. The case dragged on for thirty four years. In August 2019, a Delhi court acquitted Sethia of all "
+        "charges: in all that time, the CBI had not produced a single witness. An Indian bank lost its London presence, and "
+        "the case behind it went nowhere. But London was a warm-up. The real damage was twenty years away.",
+    33: "Watch the profits. Six hundred crore rupees in 2015. Then a loss of fourteen hundred crore. Then twenty four "
+        "hundred. Then fifty one hundred. Then fifty six hundred. Six years of losses in a row.",
+    34: "At the worst point, in March 2018, more than twenty one percent of everything the bank had lent had gone bad. "
+        "A healthy bank keeps that in the low single digits.",
+    48: "The list reads like a who's who of Indian corporate collapses. Videocon, about twenty five thousand crore. "
+        "Reliance Communications group companies, about four thousand four hundred crore. Punj Lloyd. Lanco. Rolta. "
+        "Being on this list means a company defaulted. It does not, by itself, mean fraud.",
+    50: "In December 2025, the bank classified the loans of Reliance Telecom, an RCom subsidiary, as fraud. RCom says those "
+        "transactions date from before its insolvency. Defaults are one thing. But some of these loans ended up in front of "
+        "judges, and one put the bank's own former chairman in a CBI charge-sheet.",
+    54: "Not an allegation. A conviction. Bank managers helped cause a loss to their own bank. But twenty nine years from "
+        "complaint to verdict, and four of the accused never faced judgement at all.",
+    76: "Here's the part most angry videos leave out. On paper, the bank looks far healthier today. A profit every year "
+        "since 2022: four thousand three hundred and sixty nine crore rupees in 2026. Bad loans down to about two point "
+        "four percent.",
+    81: "Every source is in the description. If we got something wrong, tell us in the comments and we'll correct it. "
+        "For more stories about how money really works in India, subscribe to FinanceHubW.",
+}
+for _i, _t in _TIGHT2.items():
+    SCENES[_i] = (SCENES[_i][0], _t)
