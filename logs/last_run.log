@@ -1,3 +1,11 @@
+=== run 2026-12-05T21:59:44Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+73/171 sources returned news, 502 recent items
+108 new trusted stories, posting up to 0 this run
+done: 0 post(s) this run
 === run 2026-12-05T20:23:02Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1490,11 +1498,3 @@ published to: website, Instagram Story
 💡 Falling stock markets can lower the value of investment funds.
 #Fed
 
-📍 US · 📰 Benzinga · ✅ 3 sources
-https://news.google.com/rss/articles/CBMirwJBVV95cUxNMzFGWHF5OVhuNTdCU2FNeHdKNXdGWklxaXpGMVlDNUp0TVJLbHM4RGZ0aElBbnF6dVJRTVZ5cnFDZ3FRZWg1b3Y4cGNRcWM5MnBROFFkWjBfRThmSmtad0JjcW5HNFRLLXhRLUdCWlRNQ2Q2bU16QjB0Rmg5ejBFSjd5MW04S3M2a00zQzhYbGI0Tkd4Vk9wTXJTUGc5bUZnOHdxNjU3TUJmTnR6NURUbElnZF9pbVduYmNWdFZac0wyTnRVWmVWX2t2ZUVUYVQwWUpuTkdPMEprZ2dEWkxXQ0VCbUdVOEhHNm05bTJaQzRUYzBwWElDbDJocVRrU0czUTVSd1FhQk5sWDZhdkJIZWdtQV90Y0VUU29EZzJsOU9rZGdaQTVnVUFxZ05vdkk?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about US index declines and tech sell‑off are confirmed by the cited Benzinga and related articles, and the general explanation is accurate.
-  Groq GPT-OSS 20B: FAIL - The post claims it has 3 sources and cites only Benzinga, yet the listed sources include Benzinga twice, JournalArta, and theopenpress.in, creating a factual inconsistency.
-  -> blocked by fact-check
----
-🇺🇸 US INFLATION RISES TO 3.8% IN OCTOBER
