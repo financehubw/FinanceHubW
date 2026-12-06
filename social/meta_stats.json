@@ -1,25 +1,9 @@
 {
  "totals": {
-  "ig_views": 19895,
+  "ig_views": 19289,
   "fb_views": 0
  },
  "shorts": [
-  {
-   "file": "clip_gold33.mp4",
-   "title": "Gold was $33 an ounce in 1933 (real newsreel)",
-   "posted": "2026-11-07T15:14:51Z",
-   "ig": {
-    "views": 612,
-    "reach": 486,
-    "likes": 3,
-    "comments": 1,
-    "shares": 1,
-    "saved": 0
-   },
-   "fb": {
-    "views": 0
-   }
-  },
   {
    "file": "secretary_millionaire.mp4",
    "title": "A secretary secretly built $9 million | Money Stories #8",
@@ -1913,8 +1897,24 @@
    "title": "1947 educational film: Why modern society cannot run on barter",
    "posted": "2026-12-06T05:32:38Z",
    "ig": {
-    "views": 135,
-    "reach": 110,
+    "views": 137,
+    "reach": 111,
+    "likes": 1,
+    "comments": 1,
+    "shares": 0,
+    "saved": 0
+   },
+   "fb": {
+    "views": 0
+   }
+  },
+  {
+   "file": "hf_bank_freeze.mp4",
+   "title": "Your bank can freeze your money overnight",
+   "posted": "2026-12-06T13:52:23Z",
+   "ig": {
+    "views": 4,
+    "reach": 2,
     "likes": 1,
     "comments": 1,
     "shares": 0,

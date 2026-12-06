@@ -1,9 +1,9 @@
 {
  "channel": {
   "viewCount": "60356",
-  "subscriberCount": "32",
+  "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "165"
+  "videoCount": "166"
  },
  "analytics": "ok",
  "traffic_sources": {
@@ -659,7 +659,7 @@
    "posted": "2026-11-08T14:03:04Z",
    "title": "Reagan warned about a $1 trillion US debt in 1982 #Shorts",
    "duration": "PT17S",
-   "views": 9724,
+   "views": 9725,
    "likes": 63,
    "comments": 20,
    "avg_view_pct": 110.4,
@@ -898,7 +898,7 @@
    "title": "Reagan on the night his father lost his job (Great Depression) #Shorts",
    "duration": "PT19S",
    "views": 1364,
-   "likes": 16,
+   "likes": 17,
    "comments": 2,
    "avg_view_pct": 84.7,
    "avg_view_sec": 16,
@@ -1947,7 +1947,7 @@
    "posted": "2026-11-30T15:02:54Z",
    "title": "Fed Chair Bernanke: Mortgage standards collapsed leading into 2008 #Shorts",
    "duration": "PT34S",
-   "views": 124,
+   "views": 125,
    "likes": 3,
    "comments": 1,
    "avg_view_pct": 68.8,
@@ -2171,7 +2171,7 @@
    "posted": "2026-12-04T15:03:04Z",
    "title": "1941 Narrator: The United States is the best investment in the world #Shorts",
    "duration": "PT31S",
-   "views": 909,
+   "views": 1007,
    "likes": 10,
    "comments": 2
   },
@@ -2181,8 +2181,8 @@
    "posted": "2026-12-04T18:32:05Z",
    "title": "President Truman: Removing all price controls on livestock and food #Shorts",
    "duration": "PT23S",
-   "views": 56,
-   "likes": 0,
+   "views": 57,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -2211,7 +2211,7 @@
    "posted": "2026-12-05T15:02:54Z",
    "title": "President Kennedy: Across-the-board cut in corporate and personal taxes #Shorts",
    "duration": "PT23S",
-   "views": 415,
+   "views": 432,
    "likes": 11,
    "comments": 2
   },
@@ -2221,7 +2221,7 @@
    "posted": "2026-12-05T18:31:54Z",
    "title": "$1,000 in Nvidia in 2010 is now worth this #Shorts",
    "duration": "PT12S",
-   "views": 72,
+   "views": 73,
    "likes": 2,
    "comments": 1
   },
@@ -2231,8 +2231,8 @@
    "posted": "2026-12-05T22:33:46Z",
    "title": "President Kennedy: Tax cuts will benefit consumers and businessmen #Shorts",
    "duration": "PT23S",
-   "views": 2081,
-   "likes": 46,
+   "views": 2265,
+   "likes": 49,
    "comments": 3
   },
   {
@@ -2241,9 +2241,19 @@
    "posted": "2026-12-06T05:32:38Z",
    "title": "1947 educational film: Why modern society cannot run on barter #Shorts",
    "duration": "PT43S",
-   "views": 966,
-   "likes": 9,
-   "comments": 6
+   "views": 975,
+   "likes": 10,
+   "comments": 7
+  },
+  {
+   "id": "jqct6C6yfWY",
+   "file": "hf_bank_freeze.mp4",
+   "posted": "2026-12-06T13:52:23Z",
+   "title": "Your bank can freeze your money overnight #Shorts",
+   "duration": "PT28S",
+   "views": 2,
+   "likes": 0,
+   "comments": 1
   }
  ]
 }
