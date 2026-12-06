@@ -869,3 +869,15 @@ for _k, (_s, _t) in enumerate(SCENES):
         SCENES[_k] = ("card|Central Bank of India|Founded 1911 with Indian capital, run by Indians", _t)
     if _s.startswith("quote|Bank officials 'abused"):
         SCENES[_k] = (_s, "Not an allegation. A conviction. Bank managers helped cause a loss to their own bank.")
+
+# 10/10 pass: public trust as the spine; 2015 hinge; no overbroad "you".
+HINGE = next(k for k, (s, _) in enumerate(SCENES) if s.startswith("card|The Asset Quality Review"))
+SCENES[0] = (SCENES[0][0], "In one year, a government bank in India lost six thousand, four hundred and thirty crore "
+             "rupees. The regulator locked it in a cage for five years. And the bill went to the public.")
+for _k, (_s, _t) in enumerate(SCENES):
+    if _s.startswith("stat|₹1.44 lakh crore"):
+        SCENES[_k] = (_s, "For millions, a bank is where trust becomes tangible. So where did the money go? By 2026, "
+                      "according to The Pioneer, the bank was chasing about one point four four lakh crore rupees in "
+                      "defaults, through nearly five thousand recovery cases.")
+    if _s.startswith("card|The real story"):
+        SCENES[_k] = (_s, _t.replace("Balance sheets can recover. But can trust?", "Recovery can be measured. Trust can't."))

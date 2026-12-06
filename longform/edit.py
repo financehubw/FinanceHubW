@@ -337,6 +337,10 @@ GRADE = ("format=gbrp,curves=r='0/0.012 0.25/0.235 0.5/0.51 0.75/0.775 1/0.985':
          "vignette=angle=PI/6:mode=forward,"
          "noise=c0s=6:c0f=t+u:c1s=6:c1f=t+u:c2s=6:c2f=t+u,unsharp=5:5:0.3,format=yuv420p")
 
+# The 2015 hinge (script.HINGE): before it the bank is a story (warm brass), after it a case file (grey-green).
+WARM = "colorbalance=rs=.04:gs=.01:bs=-.05:rh=.05:bh=-.04,eq=saturation=1.05,"
+COLD = "colorbalance=rs=-.03:gs=.02:bs=.03:rh=-.03:gh=.02,eq=saturation=0.8,"
+
 
 def photo_slug(query: str) -> str:
     return re.sub(r"[^a-z0-9]+", "_", query.lower()).strip("_")[:60]
@@ -708,7 +712,7 @@ def render_scene(job):
         # A HyperFrames plate (longform/hyperframes/build.py: HTML + GSAP, rendered in headless Chrome) replaces this
         # scene's drawing. Its last frame is held if the narration runs longer than the plate.
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", job["plate"], "-i", job["mp3"], "-filter_complex",
-                        f"[0:v]fps={FPS},scale={W}:{H},tpad=stop_mode=clone:stop_duration=600,trim=0:{dur:.3f},setpts=PTS-STARTPTS[v];"
+                        f"[0:v]{job.get('tint','')}fps={FPS},scale={W}:{H},tpad=stop_mode=clone:stop_duration=600,trim=0:{dur:.3f},setpts=PTS-STARTPTS[v];"
                         f"[1:a]apad,atrim=0:{dur:.3f},aresample=48000[a]", "-map", "[v]", "-map", "[a]",
                         "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", out],
                        check=True)
@@ -788,7 +792,7 @@ def render_scene(job):
         dim = (0.22 * vign).astype(np.float32)
     proc = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                              "-r", str(FPS), "-i", "-", "-i", job["mp3"], "-filter_complex",
-                             f"[0:v]{GRADE}[v];[1:a]apad=pad_dur=3,atrim=0:{dur:.3f},aresample=48000[a]", "-map", "[v]", "-map", "[a]",
+                             f"[0:v]{job.get('tint','')}{GRADE}[v];[1:a]apad=pad_dur=3,atrim=0:{dur:.3f},aresample=48000[a]", "-map", "[v]", "-map", "[a]",
                              "-threads", "2", "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-profile:v", "high",
                              "-tune", "film", "-g", "50", "-bf", "3", "-pix_fmt", "yuv420p",
                              "-c:a", "aac", "-b:a", "160k", out], stdin=subprocess.PIPE)
@@ -941,7 +945,9 @@ def main(name):
         # pacing: 1.6 s on chapter cards (music swells), ~1 s after big reveals, 0.4 s between ordinary beats
         dur = R.dur(mp3) + (1.6 if kind == "title" else 1.0 if kind in ("stat", "chart") or i in mod.DOCS else 0.4)
         dur = max(dur, getattr(mod, "HOLD", {}).get(i, 0))   # e.g. the 20 s end screen YouTube needs for end-screen elements
-        jobs.append({"i": i, "kind": kind, "args": args, "chapter": "" if kind == "title" else chapter, "dur": dur,
+        _h = getattr(mod, "HINGE", None)
+        tint = "" if _h is None else (WARM if i < _h else COLD)
+        jobs.append({"tint": tint, "i": i, "kind": kind, "args": args, "chapter": "" if kind == "title" else chapter, "dur": dur,
                      "mp3": str(mp3), "out": str(work / f"{i:03}.mp4"), "doc": mod.DOCS.get(i), "news": getattr(mod, "NEWS", {}).get(i),
                      "map": mod.MAPS.get(i), "places": mod.PLACES, "label": getattr(mod, "LABELS", {}).get(i),
                      "plate": str(HERE / name / "hf" / f"scene_{i:02d}.mp4") if (HERE / name / "hf" / f"scene_{i:02d}.mp4").exists() else None,
