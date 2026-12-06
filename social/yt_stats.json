@@ -7,28 +7,29 @@
  },
  "analytics": "ok",
  "traffic_sources": {
-  "SHORTS": 55549,
-  "YT_SEARCH": 1870,
-  "YT_OTHER_PAGE": 1052,
-  "YT_CHANNEL": 185,
+  "SHORTS": 56632,
+  "YT_SEARCH": 1905,
+  "YT_OTHER_PAGE": 1075,
+  "YT_CHANNEL": 187,
   "SUBSCRIBER": 29,
   "EXT_URL": 14,
   "HASHTAGS": 5,
   "SOUND_PAGE": 4,
   "RELATED_VIDEO": 2,
   "NO_LINK_OTHER": 1,
-  "PLAYLIST": 1
+  "PLAYLIST": 1,
+  "NOTIFICATION": 1
  },
  "countries": {
-  "US": 40458,
-  "CA": 2662,
+  "US": 41313,
+  "CA": 2705,
   "GB": 2166,
   "AU": 1146,
-  "DE": 837,
+  "DE": 861,
   "IN": 802,
   "NL": 422,
   "IE": 305,
-  "SE": 127,
+  "SE": 142,
   "ZA": 113,
   "BE": 99,
   "FR": 93,
@@ -1614,7 +1615,7 @@
    "views": 231,
    "likes": 1,
    "comments": 3,
-   "avg_view_pct": 56.9,
+   "avg_view_pct": 57.2,
    "avg_view_sec": 21,
    "subs_gained": 0,
    "shares": 0
@@ -1880,8 +1881,8 @@
    "views": 42,
    "likes": 1,
    "comments": 1,
-   "avg_view_pct": 48.6,
-   "avg_view_sec": 9,
+   "avg_view_pct": 45.3,
+   "avg_view_sec": 8,
    "subs_gained": 0,
    "shares": 0
   },
@@ -1964,8 +1965,8 @@
    "views": 22,
    "likes": 1,
    "comments": 1,
-   "avg_view_pct": 21.7,
-   "avg_view_sec": 3,
+   "avg_view_pct": 17.4,
+   "avg_view_sec": 2,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2006,7 +2007,7 @@
    "views": 49,
    "likes": 0,
    "comments": 1,
-   "avg_view_pct": 20.6,
+   "avg_view_pct": 18.6,
    "avg_view_sec": 5,
    "subs_gained": 0,
    "shares": 0
@@ -2020,7 +2021,7 @@
    "views": 386,
    "likes": 5,
    "comments": 1,
-   "avg_view_pct": 47.5,
+   "avg_view_pct": 47.2,
    "avg_view_sec": 16,
    "subs_gained": 0,
    "shares": 0
@@ -2048,7 +2049,7 @@
    "views": 467,
    "likes": 10,
    "comments": 1,
-   "avg_view_pct": 76.8,
+   "avg_view_pct": 77.0,
    "avg_view_sec": 23,
    "subs_gained": 0,
    "shares": 0
@@ -2062,8 +2063,8 @@
    "views": 72,
    "likes": 0,
    "comments": 1,
-   "avg_view_pct": 59.0,
-   "avg_view_sec": 12,
+   "avg_view_pct": 62.8,
+   "avg_view_sec": 13,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2090,8 +2091,8 @@
    "views": 714,
    "likes": 7,
    "comments": 1,
-   "avg_view_pct": 65.2,
-   "avg_view_sec": 14,
+   "avg_view_pct": 66.2,
+   "avg_view_sec": 15,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2104,7 +2105,7 @@
    "views": 587,
    "likes": 6,
    "comments": 1,
-   "avg_view_pct": 58.2,
+   "avg_view_pct": 58.0,
    "avg_view_sec": 15,
    "subs_gained": 0,
    "shares": 0
@@ -2132,7 +2133,7 @@
    "views": 163,
    "likes": 5,
    "comments": 1,
-   "avg_view_pct": 46.0,
+   "avg_view_pct": 45.7,
    "avg_view_sec": 13,
    "subs_gained": 1,
    "shares": 0
@@ -2146,8 +2147,8 @@
    "views": 124,
    "likes": 3,
    "comments": 1,
-   "avg_view_pct": 52.8,
-   "avg_view_sec": 20,
+   "avg_view_pct": 52.1,
+   "avg_view_sec": 19,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2160,8 +2161,8 @@
    "views": 77,
    "likes": 1,
    "comments": 1,
-   "avg_view_pct": 94.7,
-   "avg_view_sec": 18,
+   "avg_view_pct": 43.9,
+   "avg_view_sec": 8,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2173,7 +2174,11 @@
    "duration": "PT31S",
    "views": 1007,
    "likes": 10,
-   "comments": 2
+   "comments": 2,
+   "avg_view_pct": 35.3,
+   "avg_view_sec": 10,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "WJn3NzGVCj0",
@@ -2183,7 +2188,11 @@
    "duration": "PT23S",
    "views": 65,
    "likes": 1,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 54.3,
+   "avg_view_sec": 12,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "P3opjQfBBmQ",
@@ -2193,7 +2202,11 @@
    "duration": "PT16S",
    "views": 18,
    "likes": 0,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 27.2,
+   "avg_view_sec": 4,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "rkb61y-ObuU",
@@ -2203,7 +2216,11 @@
    "duration": "PT37S",
    "views": 76,
    "likes": 0,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 21.8,
+   "avg_view_sec": 8,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "JXjP26PPYzw",
@@ -2211,8 +2228,8 @@
    "posted": "2026-12-05T15:02:54Z",
    "title": "President Kennedy: Across-the-board cut in corporate and personal taxes #Shorts",
    "duration": "PT23S",
-   "views": 452,
-   "likes": 12,
+   "views": 461,
+   "likes": 13,
    "comments": 3
   },
   {
@@ -2231,8 +2248,8 @@
    "posted": "2026-12-05T22:33:46Z",
    "title": "President Kennedy: Tax cuts will benefit consumers and businessmen #Shorts",
    "duration": "PT23S",
-   "views": 2405,
-   "likes": 53,
+   "views": 2448,
+   "likes": 55,
    "comments": 3
   },
   {
@@ -2241,9 +2258,9 @@
    "posted": "2026-12-06T05:32:38Z",
    "title": "1947 educational film: Why modern society cannot run on barter #Shorts",
    "duration": "PT43S",
-   "views": 993,
+   "views": 1001,
    "likes": 10,
-   "comments": 7
+   "comments": 9
   },
   {
    "id": "jqct6C6yfWY",
@@ -2251,7 +2268,7 @@
    "posted": "2026-12-06T13:52:23Z",
    "title": "Your bank can freeze your money overnight #Shorts",
    "duration": "PT28S",
-   "views": 7,
+   "views": 4,
    "likes": 0,
    "comments": 1
   },
@@ -2261,8 +2278,8 @@
    "posted": "2026-12-06T17:20:34Z",
    "title": "1947 educational film: What gives paper currency its value? #Shorts",
    "duration": "PT34S",
-   "views": 16,
-   "likes": 0,
+   "views": 92,
+   "likes": 1,
    "comments": 1
   }
  ]
