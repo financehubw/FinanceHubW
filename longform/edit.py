@@ -995,13 +995,14 @@ def main(name):
     swells = "+".join(f"between(t,{a + 0.15:.2f},{a + 2.2:.2f})*(1-(t-{a + 0.15:.2f})/2.05)" for a in starts if a > 2) or "0"
     shape = f"volume='max(0.08,1-0.92*min(1,{dips}))*(1+0.35*min(1,{swells}))':eval=frame"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(joined), "-i", str(music), "-i", str(fx), "-i", str(amb), "-i", str(eer), "-filter_complex",
-                    f"[0:a]asplit=2[v][sc];[1:a]aformat=channel_layouts=stereo,lowpass=f=3000,{shape},volume=0.24[m];"
+                    f"[0:a]aformat=channel_layouts=mono,asplit=2[vm][sc];[vm]pan=stereo|c0=c0|c1=c0[v];[1:a]aformat=channel_layouts=stereo,lowpass=f=3000,{shape},volume=0.24[m];"
                     "[m][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[md];"
-                    "[2:a]aformat=channel_layouts=stereo,volume=0.9[fx];[3:a]aformat=channel_layouts=stereo,volume=0.6[amb];"
-                    "[4:a]aformat=channel_layouts=stereo,lowpass=f=4000[eer];"
-                    "[v][md][fx][amb][eer]amix=inputs=5:duration=first:normalize=0,"
+                    "[2:a]aformat=channel_layouts=stereo,volume=0.9[fx];[3:a]aformat=channel_layouts=stereo,extrastereo=m=2.2,volume=0.6[amb];"
+                    "[4:a]aformat=channel_layouts=stereo,lowpass=f=4000,extrastereo=m=1.6[eer];"
+                    f"anoisesrc=c=brown:a=0.004:d={t0:.2f}:r=48000,lowpass=f=900,aformat=channel_layouts=mono,asplit=2[rl][rr0];[rr0]adelay=11[rr];[rl][rr]join=inputs=2:channel_layout=stereo[room];"
+                    "[v][md][fx][amb][eer][room]amix=inputs=6:duration=first:normalize=0,aformat=channel_layouts=stereo,"
                     "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]",   # style bible §4: -14 LUFS, true peak -1.5 dB,
-                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ac", "2",
                     "-movflags", "+faststart", str(final)], check=True)
     # Translated subtitles: longform/<name>/subs_<lang>.json holds one translated narration per scene; each is cut
     # into short lines and spread over that scene's speech by length, so it stays in step with the voice.
