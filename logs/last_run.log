@@ -1,3 +1,88 @@
+=== run 2026-12-06T13:40:15Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+--- special
+🧾 OUR WEEK, IN THE OPEN
+
+🔎 Stories scanned: 10,175
+✅ Confirmed by 2+ sources or official: 2,106
+🛑 Blocked by our fact-check: 27
+📢 Posted: 30
+⚠️ Corrections issued: 0
+
+We'd rather be right than first. Every correction is public.
+published to: website, Instagram Story
+87/171 sources returned news, 660 recent items
+146 new trusted stories, posting up to 1 this run
+---
+🇺🇸 US DOLLAR HITS HIGHEST LEVEL SINCE MARCH 2025
+
+📌 The US dollar reached its highest level since March 2025 ahead of Fed decisions.
+💡 A stronger dollar usually makes foreign goods cheaper for US consumers.
+
+📍 US · 📰 MarketWatch.com · ✅ 2 sources
+https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the MarketWatch article.
+  Groq GPT-OSS 20B: FAIL - The article does not state that the dollar is at its highest level since March 2025; the date is unsupported.
+  -> blocked by fact-check
+---
+🇮🇳 NO REASON TO WORRY ABOUT GOLD LOANS, SAYS INDIA FM
+
+📌 India's finance minister said falling gold prices should not cause worry over gold loans.
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/money/personal-finance/gold-price-crash-no-reason-to-worry-about-gold-loan-market-says-nirmala-sitharaman-borrowers-should-get-time-to-recla-11796558283233.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the Livemint article.
+  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
+  Groq Qwen: PASS - All factual claims regarding the Finance Minister's statement, the context of falling gold prices, and the source attribution are directly supported by the provided text.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (HTTP 400: {"error":{"message":"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice","code":400,"metadata":{")
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇵🇭 PHILIPPINE BOND YIELDS RISE AS INFLATION RISKS GROW
+
+📌 Philippine bond yields (returns on government debt) rose due to inflation fears.
+
+📍 Philippines · 📰 BusinessWorld · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVkE1cE9QSElTb1Y1bHd6TzhqMW1vdEl5R3FhSXdFNTN0QVhrSzR3WnUtMUFNYjFpYUo0Ykxhdy1zakcxMktRSWdyMzVRVGNwZEc5N2xyMnlSOTJCYjFkNFplMGhvR01NQWoxeWhjSEtwV2I3TXZRdkx1MDJyUG9zamtyWjBSbnladlM1Vkx0cnZ1aUpmWmFfdTdkemxJdXhXMXR1ZllwcGItQU0?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim that "inflation risks grow" is not directly stated in the cited sources
+  -> blocked by fact-check
+---
+🇺🇸 AUTHENTIC BRANDS PREPARES FOR $30B NEW YORK IPO
+
+📌 Authentic Brands lined up banks for a $30 billion IPO (first stock sale).
+📊 Valuation: $30B
+💡 An IPO lets everyday people buy stock in a company.
+#IPO
+
+📍 US · 📰 Reuters · ✅ 5 sources
+https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVUhfblpfZF8tSVVaYjBlNzgtNndKN3ctakNGRTJ6VkxmUGFHMW1XMGMzTDZ6TzRScFlNV2hsd1M5UXhzMVBjODg2Umc0NUN4U0RidUFONEI0WWZtMW0xNFlDTXJ4VnpKek0wVlBTMDl6dVg4RkFOV1RxV0NrejlhdWVqa2dPa2F5ZHo0WEJURmFfSktPTFNwNlFIci1lTTJNWDJ0V29uQVVFZTFTeE5VWTdXcWtXUlpq?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The source mentions banks lining up for a $30 billion valuation IPO, but does not state it is a $30 billion raise, nor that it is the company's first stock sale.
+  -> blocked by fact-check
+---
+🇺🇸 MARKETS EXPECT US FED TO RAISE RATES IN DEC 2026
+
+📌 Investors expect the US central bank to raise interest rates in December 2026.
+💡 Higher interest rates usually make borrowing money more expensive.
+#Fed
+
+📍 US · 📰 Mint
+https://www.livemint.com/market/stock-market-news/how-fed-rate-hike-will-affect-indian-stock-market-impact-on-sensex-nifty-decoded-here-11796547579214.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the Mint article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Mint article.
+  Groq Qwen: PASS - The post accurately reflects the source's claim that markets anticipate a US Fed rate hike in December 2026, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-c335b55fbf6a
+done: 2 post(s) this run
 === run 2026-12-06T11:19:42Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1413,88 +1498,3 @@ https://www.straitstimes.com/business/airline-norse-atlantics-norwegian-operatin
 #Gold
 
 📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/money/personal-finance/bought-gold-or-silver-at-peak-etfs-plunge-up-to-62-as-late-investors-bear-the-brunt-of-sharp-correction-11795782657816.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about a up‑to‑62% drop in Indian gold and silver ETFs are supported by the Mint article, and the general advice is accurate.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint article.
-  Groq Qwen: PASS - All factual claims regarding the 62% drop in gold and silver ETFs, the location (India), and the source (Mint) are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-d9c925d63108
-done: 3 post(s) this run
-=== run 2026-11-27T03:12:50Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 9
-93/171 sources returned news, 870 recent items
-198 new trusted stories, posting up to 3 this run
----
-🇯🇵 TOKYO INFLATION HITS 16-MONTH HIGH
-
-📌 Prices in Tokyo rose 2.9% year-on-year, reaching a 16-month high.
-📊 Tokyo Core CPI: 2.9%
-💡 Higher inflation usually reduces everyday buying power.
-#Japan
-
-📍 Japan · 📰 The Japan Times · ✅ 3 sources
-https://news.google.com/rss/articles/CBMiigFBVV95cUxOV0lkVUpsYTVua3ZCNTRjQm5mTjh0ZEhtSmNIMHVHMy1UalVQUWgwUGk3eDFSaklHY2hZWUdNTjdRN2ZhbTRrSTA2aXBfbWF5QjFPWmx6WXdQSXQzMW1zV2xSVnR6cUJBUHdlS3hPbndFZlVET1U4TVk3X0xFQWplZ2tQa0pYbm81TEE?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims (2.9% YoY, 16‑month high, Tokyo Core CPI) are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the listed sources.
-  Groq Qwen: PASS - All factual claims regarding the 2.9% inflation rate, 16-month high, and location are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-1ce0724ca786
----
-🇺🇸 US DOLLAR HOLDS NEAR 22-MONTH HIGH
-
-📌 The US dollar stayed near its highest level in 22 months as market worries continue.
-📊 US Dollar: Near 22-month high
-
-📍 US · 📰 Mint · ✅ 7 sources
-https://www.livemint.com/market/dollar-lingers-near-22-month-peak-as-ai-worries-simmer-11795741427005.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (22‑month high, market worries, source and location) are directly confirmed by the Mint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the LiveMint source.
-  Groq Qwen: PASS - All factual claims regarding the US dollar's 22-month high, the source attribution to Mint, and the location are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-a5daf735eaf0
----
-🇺🇸 GOLD FALLS AS FED RATE HIKE EXPECTATIONS GROW
-
-📌 Gold dropped while the US dollar stayed in the lower 159 yen range.
-📊 Dollar-Yen: Lower 159 range
-
-📍 US · 📰 Business Recorder · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tZ1NTXzYxMkdRaDFOaVdSbjFkdmhpd1MyLWt5TkxXUFo1ZHowVGtQdlVqaU9ucHB2R1BiWWU4YzZtLUpaa0xrUmxHb1FTVjRpQ2w0T0dn0gFWQVVfeXFMTm1nU1NfNjEyR1FoMU5pV1JuMWR2aGl3UzIta3lOTFdQWjVkejBUa1B2VWppT25wcHZHUGJZZThjNm0tSlprTGtSbEdvUVNWNGlDbDRPR2c?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about gold falling, Fed expectations, and USD/JPY lower 159 range are directly supported by the cited Business Recorder and BigGo Finance sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
-  Groq Qwen: PASS - All factual claims regarding gold's decline, the dollar-yen range, and the attribution to the US and Business Recorder are directly supported by the provided sources.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: PASS - Gold falling on Fed rate-hike expectations (Business Recorder) and dollar-yen in the lower 159 range (BigGo Finance) are both directly supported, with matching location, source, and 2-source count.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-43fdabd9f02b
-done: 3 post(s) this run
-=== run 2026-11-26T19:47:04Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 7
-94/171 sources returned news, 863 recent items
-201 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-11-26T08:56:36Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 6
-106/171 sources returned news, 1233 recent items
-re-check of earlier post: 0 fail / 5 pass
-269 new trusted stories, posting up to 3 this run
----
-🇮🇳 RUPEE FALLS TO 92.40 PER US DOLLAR
-
-📌 The Indian rupee dropped 20 paise against the US dollar in early trade.
-📊 USD/INR: 92.40
-💡 A weaker local currency makes imported goods and fuel more expensive.
-
-📍 India · 📰 Economic Times · ✅ 6 sources
-https://economictimes.indiatimes.com/markets/forex/rupee-falls-20-paise-to-92-40-against-us-dollar-in-early-trade/articleshow/136179591.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the Economic Times article and listed sources.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
-  Groq Qwen: PASS - All factual claims regarding the rupee's fall to 92.40, the 20 paise drop, and the source attribution are directly supported by the provided sources.
