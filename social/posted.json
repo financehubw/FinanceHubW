@@ -2056,6 +2056,19 @@
     "Instagram": "Instagram could not process the video: Error: Media upload has failed with error code 2207052"
    },
    "format": "hf_short"
+  },
+  {
+   "file": "clip_what_is_money_1947_2.mp4",
+   "title": "1947 educational film: What gives paper currency its value?",
+   "date": "2026-12-06T17:20:34Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/gHukrmdPyi8",
+    "Instagram": "18089920688706927",
+    "Facebook": "2255012095045292"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
   }
  ]
 }
