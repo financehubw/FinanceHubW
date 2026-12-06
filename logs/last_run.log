@@ -1,3 +1,61 @@
+=== run 2026-12-06T02:21:54Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+75/171 sources returned news, 515 recent items
+147 new trusted stories, posting up to 1 this run
+---
+🇺🇸 MARKETS AWAIT UPCOMING FED RATE DECISION AND CPI DATA
+
+📌 Investors await the Fed rate decision, CPI inflation data, and Ethereum upgrades.
+
+📍 US · 📰 Vietnam.vn · ✅ 2 sources
+https://news.google.com/rss/articles/CBMirwFBVV95cUxOM2dGRkdKazRsY0N5S2pGeUJZbXd5dk9IUVczNms3Vmg2UWI5VFAxcFVla2UtWk1KbkpNdVI4N1Z3bU1yREFRTmx2MHFCdU5zUXhHOXRTYlBtZnY5RE56V1g1V3UyanoteGlBenk4Y1N6RDF1R29mSjFRaW1LRUJZeE9OV2JVLVpKQkg0MHU2c0pHdTNnTHROVVdWZHdncGFvU1V6QUNKbkp0SmtsSEJv?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - Location/source tags and claims (CPI data, Ethereum upgrades) are not fully supported by the Vietnam.vn article and source mismatches.
+  -> blocked by fact-check
+---
+🇮🇳 RBI CONSIDERS 25 OR 50 BPS INTEREST RATE HIKE
+
+📌 India's central bank may raise rates by 25-50 bps (0.25-0.50%) to fight inflation.
+📊 Rate hike option: 25 bps
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/economy/rbi-mpc-repo-rate-hike-interest-rate-hike-inflation-india-gdp-growth-11796196893134.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about RBI considering a 25‑ or 50‑bps hike are directly confirmed by the Mint article
+  Groq GPT-OSS 20B: FAIL - The post claims there are 2 sources, but lists 3, which is unsupported.
+  -> blocked by fact-check
+---
+🇮🇳 INDIA GOLD AT RS 1,30,159 PER 10 GRAMS
+
+📌 Gold in India is at Rs 1,30,159 per 10 grams, Rs 11,000 above its 15-month low.
+📊 Gold (10g): ₹1,30,159
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/market/commodities/gold-silver-rates-today-6-december-will-mcx-price-rally-in-india-continue-after-us-fed-meeting-experts-views-target-11796491462827.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about price and comparison are directly supported by the Livemint source.
+  Groq GPT-OSS 20B: FAIL - The claim that there are 2 sources is unsupported; only one unique source is provided.
+  -> blocked by fact-check
+---
+🇮🇳 INDIA ECONOMY GROWS 7.9% IN SEPTEMBER QUARTER
+
+📌 India's economy grew 7.9% year-on-year in the September quarter, beating forecasts.
+📊 India GDP growth: 7.9%
+💡 Higher interest rates usually make loans more expensive.
+#India
+
+📍 India · 📰 Mint
+https://www.livemint.com/economy/india-q2-gdp-growth-faster-than-expected-11796017280075.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the Mint article.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
+  Groq Qwen: PASS - All factual claims regarding the 7.9% GDP growth, the September quarter, and the source attribution are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-f6b23f6544dd
+done: 1 post(s) this run
 === run 2026-12-06T00:21:31Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1440,61 +1498,3 @@ https://www.straitstimes.com/business/south-korea-hikes-interest-rates-again-to-
 📍 Europe · 📰 Reuters · ✅ 5 sources
 https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDAyOS03ZTA0ZzRTRmR6d2diZDJ5X0V0ejhjSlg1MzhMaTlCNU1LNTBCYVlJS2VhVV9USmNxYnNGYk9CaTdYckN1NVBZLWNKQm9BYXB5SEpNYVMyN3hzbFRjaExPY3piakNDakM1Qm1NSDJ1MFJLZzF3NGN5TFVCYThrYmNzZFhyVzN1bVBhaXh6a2t4cUxNQzBGUnpWVVFxb1l2cFR5WE1UZ0tvUEpDcw?oc=5
   written by Gemini
-  Groq GPT-OSS: PASS - All statements about European stocks rallying, tech and banking rebounds, and easing tariff fears are directly supported by the Reuters source.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the rally in European stocks, the specific sectors (tech and banking), and the cause (easing tariff fears) are directly supported by the provided sources, and the location
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: PASS - The rise in European stocks driven by tech and bank rebounds with easing tariff fears matches the Reuters headlines, and Europe/Reuters attribution is correct with no advice or prediction.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-3344812bc488
-done: 3 post(s) this run
-=== run 2026-11-26T00:43:41Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 5
-94/171 sources returned news, 774 recent items
-177 new trusted stories, posting up to 2 this run
----
-🇺🇸 DOW JONES HITS NEW RECORD
-
-📌 The Dow Jones index rose to 50,173.90 as some stock prices climbed.
-📊 Dow Jones: 50,173.90 (+0.31%)
-
-📍 US · 📰 The Straits Times World News · ✅ 2 sources
-https://www.straitstimes.com/business/companies-markets/nasdaq-sp-500-end-down-but-well-off-lows-as-investors-buy-bargains
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim that the Dow Jones "hits new record" is not directly supported by the source
-  -> blocked by fact-check
-skip (off-topic or nothing new): Inflation report to provide Fed’s preferred gauge of prices ahead of possible rate hike
----
-🇦🇺 AUSTRALIAN DOLLAR FALLS
-
-📌 The Australian dollar dropped after inflation came in high.
-💡 Higher inflation makes things cost more for everyone.
-#AUD
-
-📍 Australia · 📰 FXStreet · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1ZybHlZOVFKb09vOHZqdkFsaTY4OV9wRmotUmpUSmVsNUduSHhFeDQ2a1dLQ1otdXlwWk1MWVJuYmFud3lFbFMzNmtITGNCLVBSUW9LVEVjcG9GdTNYRGpnellXaXpucm1xMTdHb0o5LTdNUWg5WTJVOUg1VlN3aW5jcC1aVHVvVk0tU1k2dWlaMEdLNGQwTDQ4VXVwRi1kSW9nN05uNlZiVUU?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about the AUD drop and high inflation are confirmed by the FXStreet source, and the general explanation is correct.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the FXStreet source and the explanation is a general, widely accepted fact.
-  Groq Qwen: PASS - The post accurately reflects the source headlines regarding the AUD falling due to high inflation (hot CPI), and the general explanation is correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-dbf03fa75a77
----
-🇺🇸 GOLD PRICES FALL ON US INFLATION DATA
-
-📌 Gold prices dropped as new US inflation (rising prices) data came out.
-💡 Higher inflation can lead to higher interest rates (the cost of borrowing money).
-#Gold
-
-📍 US · 📰 Bloomberg
-https://news.google.com/rss/articles/CBMitAFBVV95cUxNWk5iY21FejJMUDVfS2h4ekdoUnQ1RndSalFWS2pkZzJZY1AwSXRnY1otVEdsMUdRVWZJV0NKSUxEM3Boc2VlQXNMMWkweGxJSWVGaFJHcC1qWTk0WTdIbXR0Z3VNQ2N2R054YXZMa1I2eVk4RjU5T09FelF5ZC1KdGJRYnV5bFdvMjJoRzBpMjNoUDkzMDJiTmdvejdOMF85Vy1JZU16eEI1M3VzVlBNa0RyMjk?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the Bloomberg source and the general explanation is correct.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Bloomberg article.
-  Groq Qwen: PASS - The post accurately reflects the source headline regarding gold prices falling due to US inflation data and rate hike bets, with correct location and source attribution.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-6c196f4b1609
-done: 2 post(s) this run
-=== run 2026-11-25T14:53:34Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
