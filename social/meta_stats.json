@@ -1,25 +1,9 @@
 {
  "totals": {
-  "ig_views": 19853,
+  "ig_views": 19862,
   "fb_views": 0
  },
  "shorts": [
-  {
-   "file": "compound_1_snowball.mp4",
-   "title": "Compound interest explained in 20 seconds | Compound Interest #1",
-   "posted": "2026-11-06T15:28:01Z",
-   "ig": {
-    "views": 115,
-    "reach": 103,
-    "likes": 1,
-    "comments": 1,
-    "shares": 0,
-    "saved": 0
-   },
-   "fb": {
-    "views": 0
-   }
-  },
   {
    "file": "loop_7_dollars_a_day.mp4",
    "title": "$7 a day could become $661,889",
@@ -1865,8 +1849,8 @@
    "title": "Openai misses revenue goal, US stock futures drop (today's money news)",
    "posted": "2026-12-04T22:32:32Z",
    "ig": {
-    "views": 20,
-    "reach": 17,
+    "views": 23,
+    "reach": 20,
     "likes": 1,
     "comments": 1,
     "shares": 0,
@@ -1913,8 +1897,24 @@
    "title": "$1,000 in Nvidia in 2010 is now worth this",
    "posted": "2026-12-05T18:31:54Z",
    "ig": {
-    "views": 12,
-    "reach": 4,
+    "views": 18,
+    "reach": 11,
+    "likes": 1,
+    "comments": 1,
+    "shares": 0,
+    "saved": 0
+   },
+   "fb": {
+    "views": 0
+   }
+  },
+  {
+   "file": "clip_jfk_tax_cut_1962_2.mp4",
+   "title": "President Kennedy: Tax cuts will benefit consumers and businessmen",
+   "posted": "2026-12-05T22:33:46Z",
+   "ig": {
+    "views": 115,
+    "reach": 107,
     "likes": 0,
     "comments": 1,
     "shares": 0,
