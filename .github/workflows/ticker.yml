@@ -29,6 +29,7 @@ jobs:
         run: |
           for i in 1 2; do
             gh workflow run post.yml -R "$R" && echo "$(date -u) started post.yml"
+            gh workflow run social.yml -R "$R" -f from_clock=true && echo "$(date -u) started social.yml (Shorts slot check)" || true
             [ $i = 1 ] && gh workflow run stats.yml -R "$R" || true
             sleep 7140
           done
