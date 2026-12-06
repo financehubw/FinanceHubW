@@ -1,3 +1,40 @@
+=== run 2026-12-06T14:02:04Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: b3adcc3908
+daily cap: 12, room left in the last 24h: 2
+82/171 sources returned news, 637 recent items
+136 new trusted stories, posting up to 1 this run
+---
+🌐 BITCOIN AND ETHEREUM SURGE OVER 10 PERCENT
+
+📌 Bitcoin climbed 10.44% and Ethereum jumped 11.35% during a strong crypto rally.
+📊 $BTC: +10.44%
+
+📍 Global · 📰 Investing.com UK · ✅ 4 sources
+https://news.google.com/rss/articles/CBMimgFBVV95cUxQaU9GcEFMaGlUeUtmVnhkRi1NMXVoXzUybENxcFN0Z2twTHI1WXloY21oc1JKVkJxUG1WRE5ha3FPQWRnRWFBSVlYYWViSnFmODFadmJqbHk1WmRrdk10Vm04Nm5hZzFuWkdrVnhPQXpzenQwaFRBN3JNWUVLc3BsSWQ3TmxzSTFPU3V3QWJSZzVSUkhyVk9jV2JB?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims 4 sources but lists 5, and the 📍 location (Global) does not match the Investing.com UK source region
+  -> blocked by fact-check
+---
+🇺🇸 FED DECEMBER RATE HIKE LIKELY DESPITE WEAK JOBS
+
+📌 The Fed may raise interest rates in December despite weak jobs data.
+💡 Higher rates usually make loans and borrowing more expensive.
+#Fed
+
+📍 US · 📰 FXEmpire · ✅ 2 sources
+https://news.google.com/rss/articles/CBMitwFBVV95cUxPdWdYTHdSenlmUVhiRmhtTFFCajR2MGN4ZmdoM09kTXBpZUtHN0wyelFNMzZCVHgyWW1rZmJpSXRSM0R1NVp0TWxWN1Zid2RRN2FWVXVsdkRjQlctRWhFdnVia3RWVXdwM3hZcDJRZVlQREdmZUFJTERaUDFkTXV3S3FEU2xMQnNOYUNiMkFyX2ItLXJzbnhQWFpmX0hUX1dHbmJXUkczemdSMTRyeEYtWWlyaDJtMVk?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the FXEmpire article.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - The post accurately reflects the headline and source attribution, and the general explanation of interest rates is correct.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: PASS - All factual claims and sources are directly supported by the provided headlines.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-8f8e4f9e9279
+done: 1 post(s) this run
 === run 2026-12-06T13:40:15Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1461,40 +1498,3 @@ published to: website, Instagram Story
 📌 Euro zone inflation stays above 3%, so the ECB may raise rates.
 📊 Inflation: Above 3%
 
-📍 Europe · 📰 Yahoo Finance · ✅ 4 sources
-https://news.google.com/rss/articles/CBMilwFBVV95cUxPdFVCSThtYUtNS1lVNlNPcEpUOG00eEpIQnNsWjBCVFlLTjFaOTByeWs4VUMyUkF1dWVwNmp0THI4QjV2ams3RXBHck1IallDQVhkQUVLZWoydFNCSEE2VGV5cTRDTmpoeW9zcmFRQkV4eVNwSkJlbVU5eXJPSk5qamlOQ0dQQlFZM3VzTWRDSkplSmgwcFJr?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim of "✅ 4 sources" is not supported; the listed sources amount to 3 distinct outlets
-  -> blocked by fact-check
----
-🇮🇳 SVATANTRA MICROFIN GETS OK FOR RS 3,000 CRORE IPO
-
-📌 Svatantra Microfin got approval for a Rs 3,000 crore IPO (first public share sale).
-📊 IPO size: Rs 3,000 crore
-
-📍 India · 📰 Economic Times · ✅ 3 sources
-https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbDlqenlDS1hFai00YjNqVlRWYmhtOThDT0VZa2huNDZVcW9VQmZtaVhzUmtldU5OVU1Wb21JbEpOd0xwWkJxYzYxZ1Q0X0xvZ2stMmxKM3I3dm8wQTE0N1hlZVJSVzY5SjN4RmpmNVhSMVNPNnY1VDhQVnRveUxzeG5PN0VRSURfT2ExNG1kMDNLc2kxSE5JV1J1dWxCR2Zia0pCQ2FEVU5OQVF0UG04bkphMF9MVmxadVJQV0FYMzdtMU83X3FhTWRnWHlNQXkwRWdKWVBMOHpQeUHSAeABQVVfeXFMTjNKcFZTWS1ILXF1YV94TGtuVEVEODJsWi1MWmZNeU5mUFk1ZndFZEFsVHZmV0FaSk5jazFGLVVsSENXbFBSQU0xMTNrT2RWOWZUeHcySjIwX0NfdjRGbDE5STVweElxdUg1VzkwT2d6WV9JVDR0YV9KaW1kSHhYU1dHeTVrVlNnUGtrRjJGa2pETFllZkZWMTRZTGVsUlVmOFFqbTZKVnpzWUJ0NTNFbHpYcFkxNlZQYkNibFZOWFJ6VFdTRFVGT0hSZ3lFcTRXdzBuVkJnT1dGSjNnTVFjeUo?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim that it is the company's first public share sale is not directly supported by the sources
-  -> blocked by fact-check
----
-🇪🇺 NORSE ATLANTIC UNIT FILES FOR BANKRUPTCY
-
-📌 Norse Atlantic's Norwegian unit filed for bankruptcy after running out of cash.
-
-📍 Europe · 📰 The Straits Times World News · ✅ 5 sources
-https://www.straitstimes.com/business/airline-norse-atlantics-norwegian-operating-unit-declares-bankruptcy
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited Straits Times article and listed sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: FAIL - The post claims the 'Norwegian unit' filed for bankruptcy, but the sources state that 'Norse Atlantic' (the parent company) filed for bankruptcy, with the Norwegian unit being the operating entity inv
-  -> blocked by fact-check
----
-🇮🇳 GOLD AND SILVER ETFS DROP BY UP TO 62%
-
-📌 Gold and silver ETFs (funds that track prices) fell by up to 62%.
-📊 ETF drop: Up to 62%
-💡 Buying assets after a sharp price rise can increase the risk of losses.
-#Gold
-
-📍 India · 📰 Mint · ✅ 2 sources
