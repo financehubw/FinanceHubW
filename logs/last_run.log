@@ -1,3 +1,70 @@
+=== run 2026-12-06T15:23:02Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 3
+79/171 sources returned news, 610 recent items
+re-check of earlier post: 1 fail / 2 pass
+148 new trusted stories, posting up to 3 this run
+---
+🇮🇳 MARKETS LOOK AHEAD TO FED MEETING AND BUDGET
+
+📌 Investors are watching the US Fed meeting, oil prices, and the budget next week.
+💡 Big policy announcements can cause changes in stock prices.
+#Nifty
+
+📍 India · 📰 TKer by Sam Ro · ✅ 2 sources
+https://news.google.com/rss/articles/CBMia0FVX3lxTE5FTk5sWGJXenJIZHFQVHV6TTRwejFCZTZEcVZjeGtmYUY3M2tRaEllMHJwSUc1cWVZb1F2YjUtbExRN3FHQTlyYklHbnZXRzlLdkxYSkRHeDhleDJLZXJNZExFSHpHM2I3dEMw?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The factual claim about investors watching the Fed meeting, oil prices, and the budget next week is sourced from theopenpress.in, not the cited TKer by Sam Ro article.
+  -> blocked by fact-check
+---
+🇮🇳 GOLD PRICE CROSSES ₹1.30 LAKH AGAIN
+
+📌 Gold prices in India crossed ₹1.30 lakh per 10 grams.
+📊 Gold: ₹1.30 lakh / 10g
+📊 RBI Rate Hike: 50 bps
+💡 Gold jewelry becomes more expensive to buy.
+#Gold
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/money/personal-finance/gold-price-crosses-1-30-lakh-again-despite-rbi-rate-hike-why-bullion-prices-are-rising-and-what-investors-should-know-11796564366770.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about price, rate hike, location, and source are directly supported by the Livemint article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint source.
+  Groq Qwen: PASS - All factual claims regarding the gold price (₹1.30 lakh/10g), RBI rate hike (50 bps), location, and source are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-6dd014702e35
+---
+🇮🇳 RBI RAISES KEY INTEREST RATE BY 0.50%
+
+📌 India's central bank raised its repo rate (rate banks borrow at) by 0.50%.
+📊 Repo rate hike: +0.50%
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/money/personal-finance/rbi-rate-hike-why-home-loan-borrowers-may-face-higher-emis-before-fd-investors-benefit-from-higher-interest-rates-11796566451762.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about a 0.50% RBI repo rate increase are directly supported by the Mint article.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited Livemint article.
+  Groq Qwen: PASS - All factual claims regarding the 0.50% (50 bps) repo rate hike, the entity (RBI), and the source attribution are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-cd0bc4d1e2b2
+---
+🇺🇸 US MARKETS FACE FED MEETING AND INFLATION DATA
+
+📌 Investors await inflation data, a Fed meeting, and major earnings reports.
+💡 Fed interest rate decisions can change borrowing costs for consumers.
+#Fed
+
+📍 US · 📰 Yahoo Finance
+https://news.google.com/rss/articles/CBMimAFBVV95cUxPOXJMUmFCdFJLQi1HZTFjbTYxdDV1UEpHa0F0NUN1S0FEaFdZTlR4NlJZTTJPZ2xUbTc2MGI2Y2c5WjN2WmNUYXhNVlA4WW4xc2JISHZjdkdtSWxkRHhKLXVrSkFUR2VuVHdrdHE5YnFfUHF6VnJiRnBpSFlOQlNJaW5UX1RQMktIellzR1FvcGN3Ry1Lb0lZRw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims are directly supported by the Yahoo Finance source and the general explanation is accurate.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
+  Groq Qwen: PASS - The post accurately summarizes the key market events (Fed meeting, inflation data, earnings) mentioned in the source title, and the general explanation of interest rates is correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-3c464d8d64ce
+done: 3 post(s) this run
 === run 2026-12-06T14:02:04Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1431,70 +1498,3 @@ daily cap: 12, room left in the last 24h: 9
 📍 Global · 📰 PUKmedia · ✅ 4 sources
 https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tNjFiS29udmxUb0tOUWNMaUE4N3ROZUItZjE4QnV1UGxidVoySW9rMTRXaEt1bkU3elg0RXlhaDhxVUd6SG04eGdudWdCSUNzWVJV?oc=5
   written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the cited PUKmedia source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the weekly gain, timing (November), and cause (Middle East supply concerns) are directly supported by the provided sources, and the location and source attribution match.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-f7bb973381ee
-done: 1 post(s) this run
-=== run 2026-11-27T22:53:49Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 6
-78/171 sources returned news, 667 recent items
-125 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-11-27T14:19:55Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 9
-102/171 sources returned news, 1125 recent items
-267 new trusted stories, posting up to 3 this run
----
-🇮🇳 INDIA BOND YIELDS REACH 7.265% AS OIL PRICES RISE
-
-📌 Indian bond yield (interest rate) rose to a 1-week high of 7.265%.
-📊 India bond yield: 7.265%
-💡 Higher inflation often leads central banks to raise interest rates.
-
-📍 India · 📰 Economic Times
-https://economictimes.indiatimes.com/markets/bonds/india-bonds-slump-as-oil-spike-adds-to-rbi-hike-bets/articleshow/136221243.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the Economic Times article
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the source.
-  Groq Qwen: PASS - All factual claims regarding the bond yield (7.265%), the 1-week high, the source, and the context of rising oil prices and RBI hike bets are directly supported by the provided source text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-789b7c196dee
----
-🇺🇸 US STOCK FUTURES JUMP AHEAD OF BLACK FRIDAY
-
-📌 US stock futures rose before a shortened Black Friday trading session.
-💡 Higher futures usually signal a strong start for stock markets.
-#Stocks
-
-📍 US · 📰 Upstox · ✅ 5 sources
-https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVEJjank5M2F1S0RJMDJSb2VIb3NZSDVVQk9oLVlta2VBOWI1ZnVqWUF6YTMwRVZ4c1VqcVdQZVlqZU5ISTJUYkdCM3F0Zzg3ZmlUN0F6dHo4bXRSaWdLZFdUYVhrT2VZcERsU3lueFlkTFdINFBUYndZb3pBQzZUT0pBX2N0RmNQeUtvMEpnZXE3U1hkM2VZSU45WFVwUGxLS1NoNEQwMnVvSlhBV0pPdGI3c3dSaVZLaDZKaGRZaVhHODFBOFVxVHdZTHdpT21ZMzJMbnJHQW5SY0x4UUtlc1ctc2dKZTE2WGZKbkFadUYwX1BDS0JfVEZBZEs?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly backed by the cited sources
-  Groq GPT-OSS 20B: FAIL - The post claims 5 sources, but 6 are listed.
-  -> blocked by fact-check
----
-🇪🇺 ECB SAYS TWO RATE HIKES ARE NOT ENOUGH
-
-📌 An official says two rate hikes are not enough to bring inflation down to 2%.
-📊 Inflation target: 2%
-
-📍 Europe · 📰 Bloomberg.com · ✅ 3 sources
-https://news.google.com/rss/articles/CBMisAFBVV95cUxNTnRLWU5fSDVMeUxHSmY5azROXzVqQkRlc05ZYnY2bEwyMU4zNVdTamhKSUtLY3REbmZGUW43T2lnZUtLZEpUYng3Vkk0VlFZRzRlcnBVNU9IcVE1cmhCZ3BGS1Rtb3Q4bWZmTkIwZUVNbnFaakNlaXFpeGNFNGtxNnRHRUpSbXlydXJQRXNOd09CS1gzb1czbGVaeVZzRl8taXUyaGpkblRiUnh2TEo1Uw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about the ECB official's statement and the 2% inflation target are directly supported by the cited Bloomberg and related sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
-  Groq Qwen: PASS - All factual claims regarding the ECB official's statement, the inflation target, and the source attribution are directly supported by the provided sources.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: PASS - All factual claims match the sources, including the ECB official, two rate hikes, 2% inflation target, Europe, Bloomberg, and three unique sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-437543ec0acb
----
-🇪🇺 ECB MAY RAISE RATES AGAIN AS INFLATION STAYS ABOVE 3%
-
-📌 Euro zone inflation stays above 3%, so the ECB may raise rates.
-📊 Inflation: Above 3%
-
