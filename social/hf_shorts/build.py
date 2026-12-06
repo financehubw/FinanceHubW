@@ -131,7 +131,7 @@ window.__timelines["main"]=tl;tl.seek(0);</script></body></html>"""
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(raw), "-i", str(work / "bed.wav"), "-filter_complex",
                     "[1:a]volume=0.32[b];[b][0:a]sidechaincompress=threshold=0.05:ratio=6:attack=20:release=350[bd];"
                     "[0:a][bd]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5[a]",
-                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", str(Path(out).resolve())], check=True)
+                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", str(Path(out).resolve())], check=True)
 
 
 if __name__ == "__main__":

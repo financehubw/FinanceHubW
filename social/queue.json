@@ -5787,6 +5787,35 @@
    "series": "Fed Watch",
    "ig_trial": true,
    "polish": false
+  },
+  {
+   "file": "hf_bank_freeze_ig.mp4",
+   "title": "Your bank can freeze your money overnight",
+   "caption": "March 2020: the RBI capped Yes Bank withdrawals at ₹50,000. Salary, savings, rent: capped.\n\nSources: RBI order on Yes Bank (5 Mar 2020); Business Standard (16 Mar 2020).\nVoice: ElevenLabs.",
+   "tags": [
+    "#yesbank",
+    "#banking",
+    "#money",
+    "#india",
+    "#rbi"
+   ],
+   "comment": "Would you keep all your money in one bank? 👇",
+   "thumb": "",
+   "thumb_photo": "",
+   "thumb_tag": "MONEY TRUTH",
+   "ai_voice": true,
+   "voice": "elevenlabs-rudra",
+   "made": "2026-12-06",
+   "sources": [
+    "s: RBI order on Yes Bank (5 Mar 2020); Business Standard (16 Mar 2020)."
+   ],
+   "format": "hf_short",
+   "series": "Money Truth, India",
+   "not_before": "2026-12-06T14:00",
+   "priority": true,
+   "only": [
+    "Instagram"
+   ]
   }
  ]
 }

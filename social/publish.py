@@ -412,6 +412,8 @@ def main() -> None:
         ("Facebook", "FB_PAGE_ID", lambda: post_facebook(item, url)),
     ]
     active = [(n, f) for n, env, f in jobs if os.environ.get(env)]
+    if item.get("only"):   # a re-post to the platforms that failed the first time
+        active = [(n, f) for n, f in active if n in item["only"]]
     print("platforms with secrets set:", ", ".join(n for n, _ in active) or "none")
     if os.environ.get("DRY_RUN"):
         print("DRY_RUN: nothing posted")
