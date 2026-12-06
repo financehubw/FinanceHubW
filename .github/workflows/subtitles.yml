@@ -10,7 +10,7 @@ on:
         required: true
       langs:
         description: "Languages (JSON list)"
-        default: '["bn","gu","kn","ml","mr","pa","ta","te","ur","or","es","ar","fr","pt","id","de","ru","ja"]'
+        default: '["hi","bn","gu","kn","ml","mr","pa","ta","te","ur","or","es","ar","fr","pt","id","de","ru","ja"]'
 
 permissions:
   contents: write

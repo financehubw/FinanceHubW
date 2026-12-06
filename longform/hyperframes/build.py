@@ -175,13 +175,13 @@ def jobs():
         if a[0] == "title":
             if a[1].lower().startswith("chapter"):
                 ch = int(a[1].split()[1])
-                yield i, title(a[1], a[2], cage={5: .35, 6: .3, 7: .3, 8: .3, 9: .35, 10: .6}.get(ch, 0.0))
+                yield i, title(a[1], a[2], cage={5: .35, 6: .4, 7: .6}.get(ch, 0.0))
             else:
                 yield i, intro(a[1], a[2] if len(a) > 2 else "")
         elif a[0] == "chart":
             yield i, chart(a[1], a[2].split(","), a[3].split(","), a[4] if len(a) > 4 else "", a[5] if len(a) > 5 else "",
-                           horizontal=i == 48)
-        elif i == 42:
+                           horizontal="Largest dues" in spec)
+        elif spec.startswith("card|Other banks escape"):
             yield i, exits()
         elif i == len(SCENES) - 1:
             yield i, outro()

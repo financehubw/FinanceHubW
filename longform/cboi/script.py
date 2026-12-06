@@ -745,3 +745,127 @@ for _i, _t in _HEART.items():
 
 # Branded intro (HyperFrames plate on the title scene) and a 22 s end screen for YouTube end-screen elements.
 HOLD = {5: 7.0, len(SCENES) - 1: 22.0}
+
+# ---------------------------------------------------------------------------------------------------------------
+# The 14-minute cut: three acts, seven chapters, the bank as the protagonist. Bridges rewritten where scenes were cut,
+# then every per-scene table is re-indexed to the kept scenes (ORIG maps new index -> old index).
+_BRIDGE = {
+    21: "The goal was to get credit to farmers, small businesses and villages, and branches spread across rural India. "
+        "But it also planted the problem that runs through the rest of this story. When the government owns a bank, it "
+        "picks the bosses, it can lean on who gets loans, and the taxpayer covers the losses. The first test came in London.",
+    24: "London. The early 1980s. A young Indian trader named Rajendra Sethia is being called a billionaire. His company, "
+        "ESAL Commodities, runs on credit, and much of it comes from the London branches of three Indian public sector "
+        "banks: Punjab National Bank, Union Bank of India, and the Central Bank of India.",
+    49: "Some names carry a darker history. Gitanjali Gems, linked to Mehul Choksi, the fugitive at the centre of the "
+        "Punjab National Bank scam: about two thousand eight hundred crore. Winsome Diamonds, linked to the diamond trader "
+        "Jatin Mehta: about fourteen hundred crore. In both cases, the promoters left India. And in a few cases, the trail "
+        "led inside the bank itself.",
+    55: "Case two. Electrotherm India. In 2010 and 2011, the bank lent it money for a steel plant in Tanzania. The CBI "
+        "alleged that about two hundred and forty seven crore rupees was moved to other accounts and to builders, and in "
+        "2014 it charge-sheeted seven people, including the bank's own former chairman, Srinivas Sridhar.",
+    64: "Then the regulator's own findings. Between 2020 and 2026, the RBI fined the bank five times. Picture it. Money "
+        "vanishes from your account, in a fraud you had nothing to do with. The rules say the bank must put it back, at "
+        "least temporarily, within ten days. At the Central Bank of India, the RBI found, that did not happen.",
+    73: "Around the same time, about three thousand three hundred clerical staff are transferred, many far from home. "
+        "The union's general secretary, C.H. Venkatachalam, put it bluntly: management, he said, wants freedom to "
+        "transfer employees from one station to another. Staff go on strike, twice. So, did the bank actually recover?",
+    75: "Chapter seven. The comeback?",
+}
+for _i, _t in _BRIDGE.items():
+    SCENES[_i] = (SCENES[_i][0], _t)
+SCENES[75] = ("title|Chapter 7|The Comeback?", SCENES[75][1])
+SCENES[45] = ("title|Chapter 6|The Money and the Cases", "Chapter six. The money, and the cases.")
+
+_CUT = {2, 4, 15, 20, 22, 25, 31, 41, 50, 51, 56, 58, 62, 63, 65, 67, 69, 71, 72, 74}
+ORIG = [i for i in range(len(SCENES)) if i not in _CUT]
+_new = {o: n for n, o in enumerate(ORIG)}
+SCENES = [SCENES[o] for o in ORIG]
+BROLL = [BROLL[o] for o in ORIG]
+ART = [ART[o] for o in ORIG]
+for _name in ("DOCS", "MAPS", "PHOTOS", "NEWS", "HERO3D"):
+    globals()[_name] = {_new[k]: v for k, v in globals()[_name].items() if k in _new}
+HOLD = {_new[5]: 7.0, len(SCENES) - 1: 22.0}
+
+# Final tightening to ~14 minutes (keyed by the ORIGINAL scene numbers).
+_T14 = {
+    3: "And this was no shady lender. This was the Central Bank of India, founded in 1911 by a young clerk who believed "
+       "Indians should run their own money. Hold on to that. At the very end, it comes back.",
+    9: "He fails his first university exams and becomes a clerk at a British bank, on twenty rupees a month. On his own, "
+       "he studies banking and becomes the first Indian to qualify as a Certificated Associate of the Institute of Bankers.",
+    12: "So he builds one. He brings Hindu, Muslim and Parsi merchants onto one board, and convinces Sir Pherozeshah Mehta, "
+        "one of the most famous men in Bombay, to be its chairman. In December 1911, the doors open. The Central Bank of India.",
+    28: "Here's the twist. The case dragged on for thirty four years. In August 2019, a Delhi court acquitted Sethia: in "
+        "all that time, the CBI had not produced a single witness. But London was a warm-up. The real damage was twenty years away.",
+    35: "And this is where it gets uncomfortable. For 2019, the bank told the public its net bad loans were about eleven "
+        "thousand three hundred crore rupees. The RBI's own inspectors found about thirteen thousand nine hundred. Bankers "
+        "have a polite word for that gap. Divergence.",
+    36: "Put the RBI's numbers in, and that year's loss jumps from five thousand six hundred and forty one crore to six "
+        "thousand four hundred and thirty crore. And it happened the year before too. Under-reporting is not automatically "
+        "fraud. But two years running, people are entitled to ask how much they were being told.",
+    40: "And someone has to keep it alive. That someone is you. Thousands of crores of taxpayer money, in 2018 and again in "
+        "2021. Split that one year's loss across the country, and it's more than forty rupees for every person in India. "
+        "Your parents. Your grandparents. You.",
+    43: "Then, in September 2022, five years and three months after the brake was pulled, the RBI lets it go. The bank "
+        "survived. But one question is still hanging in the air. Who borrowed all that money, and why didn't they pay it back?",
+    46: "Start with the bank's own confession. Its annual report for 2019-20 lists frauds of three thousand nine hundred and "
+        "ninety four crore rupees, across nine hundred cases. Nearly all of it sits in just one hundred and one loan accounts. "
+        "Not cash stolen from a counter. Big loans, declared as fraud.",
+    53: "Then everyone waits. Twenty nine years. In August 2025, two former branch managers are each sentenced to nine years "
+        "of rigorous imprisonment. Four of the accused, including three bank officials, never hear the verdict. They died first.",
+    59: "Case three. HDIL. In 2019, HDIL's collapse helped bring down PMC Bank, and the RBI capped what its depositors could "
+        "withdraw from their own accounts at one thousand rupees. Families stood outside, locked out of their own savings. "
+        "HDIL had also borrowed three hundred and forty six crore rupees from the Central Bank of India.",
+    80: "Maybe the biggest problem isn't one villain. It's a system. Loans that should never have been given. Cases that take "
+        "thirty years. A bank rescued with public money whenever it fails. Sorabji Pochkhanawala built this bank because a "
+        "failing bank wiped out his family's savings. A century later, ordinary Indians were paying for its failures again. "
+        "Balance sheets can recover. But can trust?",
+}
+for _o, _t in _T14.items():
+    SCENES[ORIG.index(_o)] = (SCENES[ORIG.index(_o)][0], _t)
+_T14b = {
+    10: "It changes nothing. Inside the British bank, he is still a clerk. In 1905, he walks out.",
+    14: "And it led. A savings scheme for ordinary families in 1921. A department just for women customers in 1924, "
+        "when that was almost unheard of.",
+    16: "Pochkhanawala died in 1937, leaving exactly what he wanted: a large, Indian-run bank. Within thirty years, it "
+        "would no longer belong to the people who built it.",
+    26: "Then it all falls apart. Coups in Nigeria and Sudan wreck his trade. In 1984, ESAL collapses, owing huge sums, "
+        "and regulators order all three banks to shut their London branches.",
+    27: "March 1985. The CBI arrests Sethia in India for cheating the banks. He is sent to Tihar Jail.",
+    30: "Now jump to 2008. India is booming, and public sector banks are lending to power plants, steel mills and highways "
+        "in enormous amounts. Then the projects stall. Some borrowers are honestly stuck. Others, investigators will later "
+        "allege, have moved the money somewhere else.",
+    32: "2015. The RBI tells every bank: stop dressing up failing loans. Call them what they are. The hidden damage comes "
+        "pouring out.",
+    38: "June 2017. Net bad loans above ten percent, and losses. The RBI puts the Central Bank of India under Prompt "
+        "Corrective Action.",
+    42: "One by one, the other weak banks leave. Some are quietly merged away. In 2021, Indian Overseas Bank and UCO Bank "
+        "are let out. The Central Bank of India is left in the cage alone. The last one.",
+    52: "Case one. Chennai, 1996. More than ten crore rupees in loans go to two film companies, on forged documents. And "
+        "some of the people accused work at the bank.",
+    57: "In October 2024, the Supreme Court upheld his discharge. Suspicion, the judges said, is not enough. The former "
+        "chairman is cleared.",
+    61: "So, the pattern. Bank staff convicted in one old case. In the others, the bank's people cleared, and borrowers "
+        "accused. Which leaves the harder question: how did so many bad borrowers get so much money?",
+    66: "And again in June 2024, the biggest fine: people who had been robbed were left waiting for their money.",
+    68: "About three point eight crore rupees in fines. Small money for a bank this size. Then the government made an "
+        "announcement that put its very future in doubt.",
+    70: "February 2021. The government announces two public sector banks will be privatised, and reports say the Central "
+        "Bank of India is one of them. The bank built for Indians is now a candidate for sale.",
+    76: "Here's the part most angry videos leave out. On paper, the bank looks far healthier today. A profit every year "
+        "since 2022. Bad loans down to about two point four percent.",
+    78: "So, is the Central Bank of India shady? Managers convicted in at least one case. Huge sums lent to borrowers who "
+        "defaulted. Bad loans under-reported two years running. Repeated fines.",
+    79: "And the other side. Its former chairman, cleared by the Supreme Court. The man at the centre of the London scandal, "
+        "acquitted. And a bank that crawled back from six straight years of losses.",
+    81: "Every source is in the description. If we got something wrong, tell us, and we'll correct it.",
+}
+for _o, _t in _T14b.items():
+    SCENES[ORIG.index(_o)] = (SCENES[ORIG.index(_o)][0], _t)
+# Labels that the new order made wrong, and the safer founding phrasing.
+for _k, (_s, _t) in enumerate(SCENES):
+    if _s.startswith("card|Case 4: HDIL"):
+        SCENES[_k] = (_s.replace("Case 4: HDIL", "Case 3: HDIL"), _t)
+    if _s.startswith("card|Central Bank of India|Founded 1911 as India's first"):
+        SCENES[_k] = ("card|Central Bank of India|Founded 1911 with Indian capital, run by Indians", _t)
+    if _s.startswith("quote|Bank officials 'abused"):
+        SCENES[_k] = (_s, "Not an allegation. A conviction. Bank managers helped cause a loss to their own bank.")

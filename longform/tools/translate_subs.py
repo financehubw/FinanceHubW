@@ -12,7 +12,7 @@ from pathlib import Path
 
 import torch
 
-INDIC = {"bn": "ben_Beng", "gu": "guj_Gujr", "kn": "kan_Knda", "ml": "mal_Mlym", "mr": "mar_Deva",
+INDIC = {"hi": "hin_Deva", "bn": "ben_Beng", "gu": "guj_Gujr", "kn": "kan_Knda", "ml": "mal_Mlym", "mr": "mar_Deva",
          "pa": "pan_Guru", "ta": "tam_Taml", "te": "tel_Telu", "ur": "urd_Arab", "or": "ory_Orya"}
 GLOBAL = ["es", "ar", "fr", "pt", "id", "de", "ru", "ja"]
 
@@ -62,8 +62,6 @@ def main(name, langs):
     spec.loader.exec_module(mod)
     texts = [say for _, say in mod.SCENES]
     for lang in langs:
-        if lang == "hi":
-            continue
         try:
             tr = indic(texts, INDIC[lang]) if lang in INDIC else m2m(texts, lang)
         except Exception as e:
