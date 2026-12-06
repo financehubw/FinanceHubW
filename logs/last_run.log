@@ -1,3 +1,45 @@
+=== run 2026-12-06T17:26:03Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 7964b242eb
+daily cap: 12, room left in the last 24h: 2
+88/171 sources returned news, 634 recent items
+re-check of earlier post: 5 fail / 0 pass
+152 new trusted stories, posting up to 2 this run
+---
+🇮🇳 RBI MAY NEED MORE RATE HIKES AS INFLATION RISKS PERSIST
+
+📌 India's central bank may raise rates further as inflation risks remain elevated.
+💡 Higher interest rates usually make bank loans more expensive.
+#RBI
+
+📍 India · 📰 Business Standard
+https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWklMbWxnOTdJRHZ5YmZuaUNvSEJHZzBUQWU5eTNfUUpGZWdGRURNYWNLZ1JFSFNBTE85bXRmZnhhYmdhaUJ3RDNyeXRNYmN6dlFTaVpyYVZGRFVIQ0RxN2Q0ZUxiOTVMVG1lR0ZPLVR6UDVjN09vZ0NfZG53UVJsR3czb0NkSnpfUzl4SFkwdWpqZjZVV05QWFNuTXQydEl4bkRJTTBqRHhDTTNuYk5Va2FKd21KMnpMQkNxamxTX0xtbld1Qi1Mcjh4UVdTYTB6NXVrQtIB2gFBVV95cUxOb1pIaVRGdThIVUVBVEtLU1FZc1lPQlJCUUVNa0N4eUsyaFVqdTlxVFVUX2lnZ1kyR3BzRFF6b2Z4WURJcFNfaUg5T2FhVi1KMzhfQTBkUHJnNHdUNE1fMmxndXUxM0NhLUEyWms0QmZnYVl4Vm81SktybnljY3BXclNkYzVQeVY2TjlkbUxkZHduUkF0d1p3d2llQnRYOHJjUUFya1pBcDJRYi1RQ2FiUWY0MEhQdGtKUWdoODFpU1ZOMmo1OTJTcnVKbUlTSE5DOVYwd1pET2h4dw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the Business Standard article and the general explanation is accurate.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
+  Groq Qwen: PASS - The post accurately reflects the source headline regarding RBI rate hikes and inflation risks, with correct location and source attribution.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-466272b50bb1
+---
+🇺🇸 TRUMP CALLS ON FED TO MAKE GIANT RATE CUT
+
+📌 Reports state Trump called on the US Fed to make steep interest rate cuts.
+💡 Lower interest rates typically make borrowing cheaper for loans.
+#Fed
+
+📍 US · 📰 Bloomberg.com · ✅ 9 sources
+https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmxMaGNtWTMyVnNKamluNVRSd3JrSl9SOUtJSmVid2w3QXR0QmJXeDFKQVVnOWtkUnRpRktpWXdxWXBQRU1nUnBfSjMzMHJWVlZ2cDlUVElmQmVNT0gwajk4OElXeVBfd09Yb2FoMHBabHlNYm9XSXkxeU4yUzMzR1o4ZGxPSDZUcnMwdm13RWU5ZWdfajFfQV9BZWkzRlNqRWg5RnhKbjJhbFRsUlVvVQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims are directly supported by the Bloomberg article and other listed sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
+  Groq Qwen: PASS - All factual claims regarding Trump's demand for rate cuts are supported by the sources, and the general explanation of interest rates is accurate.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: PASS - All factual claims are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-ac6b607cff02
+done: 2 post(s) this run
 === run 2026-12-06T15:23:02Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1456,45 +1498,3 @@ https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS3Jnd0txakpnS2drcHhlaFdWazR
   Groq Qwen: FAIL - The source from Rediff.com contradicts the claim that both indices snapped the streak, stating that Nifty gained while Sensex slipped.
   -> blocked by fact-check
 ---
-🇮🇷 IRAN RIAL FALLS TO RECORD LOW
-
-📌 The Iranian currency dropped to nearly 3 million rials for one US dollar.
-📊 1 USD: ~3,000,000 rials
-
-📍 Iran · 📰 marketscreener.com · ✅ 2 sources
-https://news.google.com/rss/articles/CBMixgFBVV95cUxOSktQVDNyTW8tbVRYZUxMc0xTYjk1MDlvcGoxYlB3Z3JaSUZtOElQUjdxNmgyMVdvMFBfbEhxOFZsOUszcGFZekdvbjhFLVBXOHVyQzAxRV9mUERwbWhTRnczeXc0VTQtQ2VobU54dzVsMHRJX2dLVW9tN3VYYUpteTVDUlRHTC1zY1lGckM0MzlKVnBCU1EydnRjMzdMZ2hjcXpLMks4Sms1VENQNjc1OFU5OFJiOS15ajRhOXdqbmp0TmpLMEE?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The source mentions the rial near 3 million per USD but does not explicitly state it is a record low
-  -> blocked by fact-check
----
-🇮🇳 INDIA WEIGHS PRE-IPO SHARE TRADING PLATFORM
-
-📌 The market regulator is considering a new platform to trade shares before they go public.
-💡 New trading rules can change how easily investors buy and sell shares.
-
-📍 India · 📰 Reuters · ✅ 4 sources
-https://news.google.com/rss/articles/CBMivAFBVV95cUxOZFlEaUhickZwaDlUMWVJTjI0X3JBdTRhNmwyUTl5LWZOcUN0ZFo3VnZQYl9KRUFEcWRQTjVqSG1KMllFdGRwLUFCM095QVg4MjVHU2QzX3A3cWFaZC1jOWJ1aGFNS2Jrb3BFUGVTWENMT1BPajJGMm1YNG5kNnRIUXdaNzVqRjZaeWJrRzI1dTM0WjJFVkV2SHRwUUI2MXRWeU5lQkNHZG1wWHBQN2JtTzF5MXRER3pGdm9PZg?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the Reuters source and the general explanation is accurate
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the regulator considering a pre-IPO trading platform in India are supported by the provided sources, and the metadata matches.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: PASS - All factual claims, location, and source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-acf1b2f83144
-done: 2 post(s) this run
-=== run 2026-11-28T08:22:53Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 9
-87/171 sources returned news, 721 recent items
-166 new trusted stories, posting up to 1 this run
----
-🌐 OIL PRICES RECORD FIRST WEEKLY GAIN IN NOVEMBER
-
-📌 Oil prices rose this week due to fears over Middle East supply.
-💡 Higher oil prices usually make fuel and transport more expensive.
-#Oil
-
-📍 Global · 📰 PUKmedia · ✅ 4 sources
-https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tNjFiS29udmxUb0tOUWNMaUE4N3ROZUItZjE4QnV1UGxidVoySW9rMTRXaEt1bkU3elg0RXlhaDhxVUd6SG04eGdudWdCSUNzWVJV?oc=5
-  written by Gemini
