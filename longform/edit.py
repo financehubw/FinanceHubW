@@ -985,11 +985,17 @@ def main(name):
     joined, final = work / "joined.mp4", out / f"{name}.mp4"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(joined)],
                    check=True, cwd=work)
-    music = soundtrack(work, chapters, t0)
     import sfx
-    fx = sfx.build(sfx.place(jobs), t0, work / "sfx.wav", str(work / "sfxlib"))
-    amb = sfx.ambience(chapters, t0, work / "amb.wav", str(work / "sfxlib"))
-    eer = sfx.eerie_bed(t0, chapters, work / "eerie.wav")
+    if getattr(mod, "SOUND2", False):
+        # 10/10 sound (sound.py): act score + room beds (ducked under the voice) and stamps/subs (never ducked).
+        import sound
+        music, fx = sound.design(jobs, t0, work / "design.wav", work / "hits.wav")
+        amb = eer = music
+    else:
+        music = soundtrack(work, chapters, t0)
+        fx = sfx.build(sfx.place(jobs), t0, work / "sfx.wav", str(work / "sfxlib"))
+        amb = sfx.ambience(chapters, t0, work / "amb.wav", str(work / "sfxlib"))
+        eer = sfx.eerie_bed(t0, chapters, work / "eerie.wav")
     # Film-scoring trick: the music drops out for a breath right before every big reveal, so the hit lands in silence,
     # then swells back in underneath it.
     starts, t = [], 0.0
@@ -1001,10 +1007,14 @@ def main(name):
     swells = "+".join(f"between(t,{a + 0.15:.2f},{a + 2.2:.2f})*(1-(t-{a + 0.15:.2f})/2.05)" for a in starts if a > 2) or "0"
     shape = f"volume='max(0.08,1-0.92*min(1,{dips}))*(1+0.35*min(1,{swells}))':eval=frame"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(joined), "-i", str(music), "-i", str(fx), "-i", str(amb), "-i", str(eer), "-filter_complex",
-                    f"[0:a]aformat=channel_layouts=mono,asplit=2[vm][sc];[vm]pan=stereo|c0=c0|c1=c0[v];[1:a]aformat=channel_layouts=stereo,lowpass=f=3000,{shape},volume=0.24[m];"
-                    "[m][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[md];"
-                    "[2:a]aformat=channel_layouts=stereo,volume=0.9[fx];[3:a]aformat=channel_layouts=stereo,extrastereo=m=2.2,volume=0.6[amb];"
-                    "[4:a]aformat=channel_layouts=stereo,lowpass=f=4000,extrastereo=m=1.6[eer];"
+                    (f"[0:a]aformat=channel_layouts=mono,asplit=2[vm][sc];[vm]pan=stereo|c0=c0|c1=c0[v];[1:a]aformat=channel_layouts=stereo,volume=0.55[m];"
+                     "[m][sc]sidechaincompress=threshold=0.05:ratio=2.5:attack=30:release=500[md];"   # ~3-4 dB under the voice
+                     "[2:a]aformat=channel_layouts=stereo,volume=1.0[fx];[3:a]volume=0[amb];[4:a]volume=0[eer];"
+                     if getattr(mod, "SOUND2", False) else
+                     f"[0:a]aformat=channel_layouts=mono,asplit=2[vm][sc];[vm]pan=stereo|c0=c0|c1=c0[v];[1:a]aformat=channel_layouts=stereo,lowpass=f=3000,{shape},volume=0.24[m];"
+                     "[m][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[md];"
+                     "[2:a]aformat=channel_layouts=stereo,volume=0.9[fx];[3:a]aformat=channel_layouts=stereo,extrastereo=m=2.2,volume=0.6[amb];"
+                     "[4:a]aformat=channel_layouts=stereo,lowpass=f=4000,extrastereo=m=1.6[eer];") +
                     f"anoisesrc=c=brown:a=0.004:d={t0:.2f}:r=48000,lowpass=f=900,aformat=channel_layouts=mono,asplit=2[rl][rr0];[rr0]adelay=11[rr];[rl][rr]join=inputs=2:channel_layout=stereo[room];"
                     "[v][md][fx][amb][eer][room]amix=inputs=6:duration=first:normalize=0,aformat=channel_layouts=stereo,"
                     "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]",   # style bible §4: -14 LUFS, true peak -1.5 dB,

@@ -881,3 +881,4 @@ for _k, (_s, _t) in enumerate(SCENES):
                       "defaults, through nearly five thousand recovery cases.")
     if _s.startswith("card|The real story"):
         SCENES[_k] = (_s, _t.replace("Balance sheets can recover. But can trust?", "Recovery can be measured. Trust can't."))
+SOUND2 = True
