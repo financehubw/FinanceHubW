@@ -1,3 +1,9 @@
+=== run 2026-12-07T19:50:42Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-07T17:55:43Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://news.google.com/rss/articles/CBMifEFVX3lxTE1aWFRsaUptZWxuaDJweEo2cGJrVTZ
 https://economictimes.indiatimes.com/markets/forex/forex-news/outsized-rbi-rate-hike-helps-indian-rupee-hold-ground-in-face-of-firmer-dollar/articleshow/136449679.cms
   written by Gemini
   Groq GPT-OSS: PASS - All rate figures, percentage increase, and source attribution are directly confirmed by the Economic Times article.
-  Groq GPT-OSS 20B: FAIL - The post claims 5 sources but lists 6, which is unsupported.
-  -> blocked by fact-check
----
-🇮🇳 SENSEX GAINS 429 POINTS AS RBI RAISES INTEREST RATES
-
-📌 India's Sensex index rose 429 points to 83,796 after a central bank rate hike.
