@@ -1,3 +1,69 @@
+=== run 2026-12-07T15:57:10Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 4
+103/171 sources returned news, 1184 recent items
+re-check of earlier post: 2 fail / 1 pass
+282 new trusted stories, posting up to 3 this run
+---
+🇺🇸 NASDAQ FALLS 1.5% AS TESLA AND NVIDIA DROP
+
+📌 The Nasdaq fell 1.5% as Tesla and Nvidia dragged down US stock futures ahead of the Fed.
+📊 Nasdaq: -1.5%
+
+📍 US · 📰 Yahoo Finance · ✅ 2 sources
+https://news.google.com/rss/articles/CBMingFBVV95cUxQdjN5MWhaeVJ0cDg1N2xlWkJOUThvTHZYbWVGSUE3REpTN2ZCUnE3Rm9weG9Hd3ltcG9rdGNpQmxpZWZ6QnRXNXFPTXgzMGQwemhFd3pqNXhUOHlLY2QyVzczTHY2ejFsZDNwVHhkLURQOEtWY05QWHZNeUdZMG13bEhmWGlkYjZQcTJ2UnMyeVotM3A0cGpwWDA1X2Nsdw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (1.5% Nasdaq drop, Tesla and Nvidia decline, Fed timing) are directly supported by the Yahoo Finance and Invezz sources
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: FAIL - The post claims the Nasdaq index fell 1.5%, but the sources report that Wall Street *futures* (specifically Nasdaq futures) fell, which is a distinct financial instrument from the index itself.
+  -> blocked by fact-check
+---
+🇪🇺 FUTURE ECB CHIEF BACKS MEASURED RATE TIGHTENING
+
+📌 The next ECB (Europe central bank) chief supports gradual rate tightening.
+💡 Higher central bank rates usually make loans more expensive.
+#ECB
+
+📍 Europe · 📰 Reuters · ✅ 4 sources
+https://news.google.com/rss/articles/CBMiogFBVV95cUxOVUYtYlFVNFJFSFJHamoyUVVWZVRKUXRoaDBLRGxyRmsxMGFBMUxnOGVuM3RWQTdJWTJLWV9nSkFYdlNXaXRYZWpqbDFMRjFMU3M1cFlsU2NIMU1pRWVXS1VDTTFBa3J2Um02WllWeVdDRmVNZlo4TGlyXzJzc09uTGVYZ3A0Z1Q2aWZxZDdqQ25TRXVUMkI2aGllZlJabXlPd1E?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the Reuters article and general knowledge
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Reuters source and the explanation is accurate.
+  Groq Qwen: PASS - The post accurately reflects the source headlines regarding the next ECB chief supporting measured tightening, and the general explanation of rate impacts is correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-0275e888a9d6
+---
+🇬🇧 UK SETS PLAN TO DIGITISE FINANCIAL MARKETS
+
+📌 The UK unveiled an 18-step plan to digitise markets to add up to £33B a year to GDP.
+📊 Potential UK GDP boost: £33 billion/year
+
+📍 UK · 📰 FCA · 🏛️ Official
+https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the FCA source.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
+  Groq Qwen: PASS - All factual claims regarding the 18-step plan, £33B GDP boost, and the entities involved (FCA/Bank of England) are directly supported by the source text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-648599b10643
+---
+🇮🇳 INDIAN BANKS RAISE LENDING RATES AFTER RBI HIKE
+
+📌 Major Indian banks raised lending rates following the RBI repo rate hike.
+💡 Higher lending rates usually increase monthly loan payments for home borrowers.
+#RBI
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/money/personal-finance/bank-lending-rates-rise-after-rbi-repo-rate-hike-check-revised-rates-of-bank-of-baroda-icici-bank-and-others-11796656729996.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about banks raising rates after the RBI hike and the effect on loan payments are directly confirmed by the Mint article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Mint article.
+  Groq Qwen: PASS - All factual claims regarding the rate hike, affected banks, and the general impact on borrowers are directly supported by the source text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-ddfade8e4447
+done: 3 post(s) this run
 === run 2026-12-07T13:56:06Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1432,69 +1498,3 @@ daily cap: 12, room left in the last 24h: 9
 91/171 sources returned news, 875 recent items
 212 new trusted stories, posting up to 3 this run
 ---
-🌏 ASIAN STOCKS MIXED AS INVESTORS WATCH TECH AND RATES
-
-📌 South Korea and Taiwan stocks rose, while Japan's Nikkei index fell.
-
-📍 Asia · 📰 The Straits Times World News · ✅ 9 sources
-https://www.straitstimes.com/business/asia-stocks-pause-dollar-supported-as-ai-fed-risks-in-focus
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about South Korea, Taiwan, and Japan stock movements are directly confirmed by the cited Straits Times article.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the movement of South Korean, Taiwanese, and Japanese stocks are directly supported by the source text, and the location and source attribution are correct.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: FAIL - The post claims '✅ 9 sources' but only six are listed (five unique).
-  -> blocked by fact-check
----
-🇮🇳 INDIAN STOCKS HIT 11-MONTH HIGH
-
-📌 India's main stock market indexes climbed to an 11-month high.
-📊 Nifty record high: 26,373
-💡 Higher stock markets often reflect rising investor confidence.
-#Nifty
-
-📍 India · 📰 Mint · ✅ 3 sources
-https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-1-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796085221564.html
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims Nifty hit a record high of 26,373, but the source only says it could move toward that level, not that it reached it.
-  -> blocked by fact-check
----
-🇺🇸 US DOLLAR STAYS NEAR 20-MONTH HIGH
-
-📌 The US dollar sits near a 20-month high ahead of key US job reports.
-📊 $USD: Near 20-month high
-
-📍 US · 📰 Economic Times · ✅ 6 sources
-https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-hovers-near-20-month-high-ahead-of-us-labour-data/articleshow/136311305.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited Economic Times article.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: SKIP - unavailable (HTTP 404: {"error":{"message":"The model `qwen/qwen3-32b` does not exist or you do not have access to it.","type":"invalid_request_error","code":"mode)
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: PASS - Every claim (dollar near a 20-month high ahead of US labour data) matches the Economic Times source, and the US location tag is correct with no added numbers, advice, or predictions.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-dfec07a7d0ad
----
-🌐 GOLD PRICES DROP AS US DOLLAR STRENGTHENS
-
-📌 Spot gold fell 0.4% as a strong dollar and US rate hike bets weighed.
-📊 Spot gold: -0.4%
-
-📍 Global · 📰 Economic Times · ✅ 2 sources
-https://economictimes.indiatimes.com/markets/commodities/news/gold-eases-as-firm-dollar-fed-hike-bets-weigh/articleshow/136311265.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about spot gold falling 0.4% due to a strong dollar and Fed‑hike bets are directly supported by the Economic Times article.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
-  Groq Qwen: PASS - All factual claims regarding the 0.4% drop in spot gold, the strengthening dollar, and Fed hike bets are directly supported by the sources, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-96389ae53942
----
-🇮🇳 INDIAN SHARES SET FOR QUIET START AFTER RALLY
-
-📌 Indian shares are expected to open steady. GIFT Nifty futures were at 26,094.
-📊 GIFT Nifty: 26,094
-
-📍 India · 📰 Mint · ✅ 3 sources
-https://www.livemint.com/market/stock-market-news/indian-shares-to-open-muted-after-november-rally-strong-gdp-growth-supports-sentiment-11796093478615.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (quiet start, GIFT Nifty at 26,094) are directly supported by the Mint article.
