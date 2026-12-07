@@ -2124,6 +2124,19 @@
     "Instagram": "Instagram could not process the video: Error: Media upload has failed with error code 2207052"
    },
    "format": "hf_short"
+  },
+  {
+   "file": "clip_energy_crisis_1975_1.mp4",
+   "title": "1975 Documentary: Oil prices jumped fourfold after 1973 embargo",
+   "date": "2026-12-07T21:53:00Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/IH2UqAejxW4",
+    "Instagram": "18126143593964577",
+    "Facebook": "1603238038188485"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
   }
  ]
 }
