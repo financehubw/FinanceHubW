@@ -1,25 +1,9 @@
 {
  "totals": {
-  "ig_views": 19312,
+  "ig_views": 18154,
   "fb_views": 0
  },
  "shorts": [
-  {
-   "file": "clip_reagan82_debt.mp4",
-   "title": "Reagan warned about a $1 trillion US debt in 1982",
-   "posted": "2026-11-08T14:03:04Z",
-   "ig": {
-    "views": 1305,
-    "reach": 898,
-    "likes": 5,
-    "comments": 1,
-    "shares": 2,
-    "saved": 1
-   },
-   "fb": {
-    "views": 0
-   }
-  },
   {
    "file": "sp500_beginners.mp4",
    "title": "How to invest in the S&P 500 (beginner, 30 seconds)",
@@ -1195,7 +1179,7 @@
    "ig": {
     "views": 121,
     "reach": 111,
-    "likes": 1,
+    "likes": 0,
     "comments": 1,
     "shares": 0,
     "saved": 1
@@ -1865,8 +1849,8 @@
    "title": "Your bank can freeze your money overnight",
    "posted": "2026-12-06T13:52:23Z",
    "ig": {
-    "views": 32,
-    "reach": 23,
+    "views": 38,
+    "reach": 30,
     "likes": 1,
     "comments": 1,
     "shares": 0,
@@ -1913,9 +1897,25 @@
    "title": "$100 a month into McDonald's since 1990 is now worth this",
    "posted": "2026-12-06T22:31:58Z",
    "ig": {
-    "views": 133,
-    "reach": 109,
+    "views": 134,
+    "reach": 110,
     "likes": 2,
+    "comments": 1,
+    "shares": 0,
+    "saved": 0
+   },
+   "fb": {
+    "views": 0
+   }
+  },
+  {
+   "file": "clip_using_bank_1947_2.mp4",
+   "title": "1947 Film: How entrepreneurs secured business loans in 1947",
+   "posted": "2026-12-07T06:23:41Z",
+   "ig": {
+    "views": 140,
+    "reach": 107,
+    "likes": 3,
     "comments": 1,
     "shares": 0,
     "saved": 0
