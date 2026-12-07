@@ -1,3 +1,110 @@
+=== run 2026-12-07T16:14:43Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+103/171 sources returned news, 1127 recent items
+re-check of earlier post: 2 fail / 2 pass
+278 new trusted stories, posting up to 1 this run
+---
+🇯🇵 JAPAN CENTRAL BANK PLANS 1.5% INTEREST RATE
+
+📌 Japan's central bank plans to set its main interest rate to 1.5%.
+📊 BoJ Rate Plan: 1.5%
+💡 Higher interest rates usually make loans costlier for people and businesses.
+
+📍 Japan · 📰 CNBC · ✅ 3 sources
+https://news.google.com/rss/articles/CBMicEFVX3lxTE5JV05UbmlIelh6ZW5HYWFqdnN1RTlIbHVUNEcxMjVEWHVjU1M2eHZ2S3l2a2VKYTAtUmI3Q3Q0ZVBWbGJkZFVkLWtHMGRaQzZ6Mm9NR1N3dTVKOGhoZFk2WFRDcGtxMkxFRy1SbzZGUlrSAXZBVV95cUxQUEVlOWV3cDhySHEycjFDWThvM0lVUEVaN0JQSHo4dzNaRVdRdnk5WVozTDlXMnM5Y0NXOGZPaXMtTTdMcUJ6eTNMNVJTNk9hM2JRYzhXREZYSGgtOUJLM25naWVhb0lVa0JabVVjcHJXZFdndTd3?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post attributes the rate plan to CNBC and claims three sources, but the supporting articles are from tmgm.com, not CNBC, and there are more than three sources listed.
+  -> blocked by fact-check
+---
+🇺🇸 TESLA DROPS 12% AS NASDAQ SLIDES 1.3%
+
+📌 Tech stocks fell as Tesla dropped 12% and the Nasdaq lost 1.3%.
+📊 $TSLA: -12%
+💡 Stock market drops can lower the value of investment funds.
+#Nasdaq
+
+📍 US · 📰 San Francisco Chronicle · ✅ 7 sources
+https://news.google.com/rss/articles/CBMirAFBVV95cUxQOG4zUU80angyNFVaVFhjczZKbFRuR3ZtNk9raEFtWEVzam9HQndfUnRyQldiNVBNSnNRZjk4Nk5xVk1KNjZnYThpU2JiYmkxdl9kc2tDTzI0N01lbkZNakV4MXRvZ1VpMlZ3SFNXdDZveERqT2pjOW14cXlzc1pvLU9PeTR0UzE5Y1lSRm94MVJuSHZLUk1XeHZ4ODhOUC1iWG50ZnhDQlNFSVh4?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All numerical and factual claims are directly supported by the cited San Francisco Chronicle source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited San Francisco Chronicle article.
+  Groq Qwen: PASS - All factual claims regarding the percentage drops for Tesla and the Nasdaq are directly supported by the source headlines, and the location and source attribution are correct.
+  -> HOLD by risk gate: single stock: $TSLA
+---
+🌐 BITCOIN DROPS OVER 22%
+
+📌 Bitcoin fell over 22% as 10-year yields topped 5%.
+📊 $BTC: Down over 22%
+📊 10-Yr Yield: Above 5%
+#Crypto
+
+📍 Global · 📰 Investorideas.com · ✅ 2 sources
+https://news.google.com/rss/articles/CBMi-wFBVV95cUxOU3ZMYnVCVE1DakN0YXRSQkQ0czFkbnFnUmZSemFxNld3UUUyaF9CU3VueXBuSjV5dWJ3YS1iYjhkR0lJMGlTa2UxSGJqVFI1SVNpeWZsbkRLcllSTmIyUFRqWklCdlBIc2xHaW1BRXdhVUhyMkRhd2trdll3Q25GZGlON0tZTF85b3pwU0RBcGlvRUNhMDNPdHVvRi10Z0FaNlk3YVNPR1kzeDRvYkNsUmIyNVdOSEYyZG9rWHgwaWY0dmZtRkd4MlhaTFFMdXRScW54cFIxX3BDZjEyQWtzZXBQdHdtVVo5dGtIeDJKNFUzQktNUjVSQlI1RQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (Bitcoin down >22% and 10‑yr yield >5%) are directly confirmed by the cited article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the listed sources.
+  Groq Qwen: FAIL - The post claims the 10-year yield is 'Above 5%', but the provided sources only state that yields are 'Steady' and do not confirm the specific level of 5%.
+  -> blocked by fact-check
+---
+🇺🇸 TESLA AND SPACEX CALL OFF MERGER TALKS
+
+📌 Tesla and SpaceX ended talks to merge into one business over valuation issues.
+💡 Mergers combine two separate companies into one single firm.
+#Tesla
+
+📍 US · 📰 The Straits Times World News · ✅ 14 sources
+https://www.straitstimes.com/business/companies-markets/tesla-spacex-call-off-merger-talks-after-valuation-deadlock
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the cited Straits Times article and are factually accurate.
+  Groq GPT-OSS 20B: FAIL - The claim that the article cites 14 sources is not verified by the provided sources.
+  -> blocked by fact-check
+---
+🇺🇸 TESLA AND SPACEX SCRAP MERGER TALKS
+
+📌 Tesla shares fell 13% after the company ended merger talks with SpaceX.
+📊 $TSLA: -13%
+#Tesla
+
+📍 US · 📰 Mint · ✅ 4 sources
+https://www.livemint.com/market/stock-market-news/tesla-shares-crash-spacex-jump-after-merger-talks-collapse-what-does-it-mean-for-musks-business-empire-and-investors-11796650746429.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (13% Tesla drop, merger talks ending) are directly supported by the Mint source.
+  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
+  Groq Qwen: PASS - The claim that Tesla shares fell 13% after merger talks with SpaceX ended is directly supported by the Mint source, and the location and source attribution are correct.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (HTTP 400: {"error":{"message":"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice","code":400,"metadata":{")
+  -> HOLD by risk gate: single stock: $TSLA; fact-check only just passed (2 checkers)
+---
+🇺🇸 US DIESEL PRICES DROP BELOW $5.50 A GALLON
+
+📌 Average US retail diesel dropped to $5.46 a gallon, the lowest since August.
+📊 US Diesel: $5.46/gal
+
+📍 US · 📰 Oilprice.com · ✅ 3 sources
+https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Falls-Below-80-for-First-Time-Since-October.html
+  written by Gemini
+  Groq GPT-OSS: FAIL - The provided link points to a European gas article, not the US diesel price article supporting the claims
+  -> blocked by fact-check
+---
+🇺🇸 NASDAQ 100 FUTURES DROP 2.4% AHEAD OF FED MEETING
+
+📌 Nasdaq 100 futures (contracts on stock prices) fell 2.4% as tech shares dropped.
+📊 Nasdaq 100 Futures: -2.4%
+
+📍 US · 📰 Yahoo Finance UK
+https://news.google.com/rss/articles/CBMif0FVX3lxTFAtUDMxMlowRjh5d3RmQWhxQzFrcmdha3dueGhuSWNiOTJIT1E4dDQyYWR2YlpEa0d2Ync0eS1fdUpOSmRmQmdDRjNoYldhR3N5N1k2OHNtb29UbVJNWE4yOEc1MzBUeXVfMXNoX29TcUszNEhDanpZdnQwa2lSU28?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (2.4% drop, tech share decline, Fed meeting context, source and location) are directly supported by the Yahoo Finance UK article.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
+  Groq Qwen: PASS - The post accurately reflects the source headline regarding the 2.4% drop in Nasdaq 100 futures ahead of the Fed meeting, with correct location and source attribution.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-4f6789b3d71d
+done: 1 post(s) this run
 === run 2026-12-07T15:57:10Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1391,110 +1498,3 @@ https://www.livemint.com/market/stock-market-news/city-union-bank-shares-crash-6
 💡 Higher rates usually make loans and borrowing more expensive.
 #RBI
 
-📍 India · 📰 Cnbc Tv18 · ✅ 3 sources
-https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSDRtdVBFQ3JDOEVfRFgyZHBHeWg5M2pfX0hBRkh3SnNMZmJRNDJlblpRa1NTQ2JXWFI4a2xXb24zMzlQVU1FYmtnNUxla2V2VEl2X2lHcFZvWEFyS1ZJR0oxd3RTRFozN0w3NER0NGd3WVlPbk5pQUR0NHRsSE0yXy1TWXI4RG1Ec2xmLWlRbjdyczQ3ZHR4RjQwZXdFQTVLb096WnRTejFpWFRvSFlSMm1LaUdSak1tQXF4Z2sxNndXVGlmWUFFVTNJb0dOSUhRcDFWbkc3V2J3aFRTRm84MlRn0gHnAUFVX3lxTE9TdVhCcGpsd0dXQUw0ZVI0Y1ZUUVNLZjJmWFI3WG9tNVRiMmdUNGR1Ymcxd2t2anhKX21aRjFPOXVIMG55RWdYMFF6MmdST1JmUDZYWVg5aGc2aWFzcjF3ZW9LaGY3QWRWUnE5cGNfSTZYa2tObnhRUXJqRTJYWnJPUFlQTTZLRkd2UDV6Y1psb1NvQUpOTUJlNDNxWThOMVhNWVVubVkxaEZxZXJtVV9KMDZWX0xPRGRDY0RUS1kwbzM3TE5ZMUVDV2R3c0NQdExVYTRTTmR5Y2JpZU1BNjZpNHhWLThvdw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about the RBI repo rate increase to 6% by 0.5% are supported by the cited sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
-  Groq Qwen: PASS - All factual claims regarding the RBI's 0.50% rate hike to 6% are directly supported by the provided sources, and the location and source attribution are correct.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: PASS - All factual claims regarding the rate hike, percentage, and source details are directly supported by the provided sources.
-  -> HOLD by risk gate: breaking/unconfirmed: BREAKING
----
-🇮🇳 INDIA CENTRAL BANK RAISES KEY INTEREST RATE TO 6%
-
-📌 India's central bank raised the repo rate (key rate) by 0.50% to 6%.
-📊 Repo rate: 6%
-💡 Higher interest rates usually make loans costlier for borrowers.
-#RBI
-
-📍 India · 📰 Mint · ✅ 5 sources
-https://www.livemint.com/market/stock-market-news/rbis-50-bps-rate-hike-impact-will-fintech-lenders-face-higher-funding-costs-what-it-means-for-loan-platforms-brokers-11796373225842.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about the RBI's 0.5% rate hike to 6% are supported by the cited sources, and the general explanation is correct.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
-  Groq Qwen: PASS - All factual claims regarding the 50 bps hike to 6%, the entity (RBI), and the location (India) are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-b65d1dd672b9
----
-🇮🇳 SENSEX GAINS 430 POINTS, ENDS 3-DAY LOSING STREAK
-
-📌 India's Sensex rose 430 points today, ending a three-day losing streak.
-📊 Sensex: +430 pts
-
-📍 India · 📰 Times Now · ✅ 3 sources
-https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUUREd3BCZE5EMFFBU1dhWUF1cElCUERiSWltOFgteUwtOUJ4eV9Za19MZFEtUnktMzlsZW9DQkNpbF9ZMVZSd1lDS1plX3FsU21sU29RNnJmblR3TjdIbEZUYlM2Q2ZhdUZNTENPdjhObHd4Qy16ZkpKb0U2dFA3QXBlRlRSMmxaREpOSURlLWJ5aE5KXzI5OFNscTV2WWpMMkVxanI0d1hneTV6RGVtV1JuSzRwQ3RLQnNHRmdocjFCVmR6U2pwUU9pX3lVVkh4NFlCeTRzSkU5VW1fZnFaNGtNbWxhR0VVVC1BTXItbFZvMzjSAfgBQVVfeXFMT3IwY3Nldi1TbmF0Z0h5bG9IMWVtaGVfT3FPQXF4aWJhcldvNkxrZFNEUURiVkNrM1BSZFNpZ3NhUTBqR19xZHJWQmQxVjl2bDg0TG15NVk5eW5kSWZTejJCOWN0V2JMTHhGVmRZNW1YalJ5Z3hWQ2JyUDU3ZU9fbG1xQUMyWmg5QVEyRXZLMzhKMnk4WndSbjhVNlF5eloxRzhhdkU2WlF3amM4NlhZOE82Uy0xNEFxTkNzSnNEMU9WbTJSZVBHTDg5MjhGM0piZlREUFA2d2pZZjN3WVFNN25TVHg4TDNETEo5a0pwWTByck8zZWMxbU8?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (Sensex +430 points, ending three‑day losing streak, India source Times Now) are directly supported by the cited article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the Sensex gain of 430 points, the end of the 3-day losing streak, and the source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-f61f7254bfaf
----
-🇬🇧 OECD RAISES UK ECONOMIC GROWTH FORECAST
-
-📌 The OECD raised UK growth forecasts, but sees inflation (price rises) at 4.5%.
-📊 UK Inflation Forecast: 4.5%
-
-📍 UK · 📰 BBC News · ✅ 6 sources
-https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about the OECD raising UK growth forecasts and forecasting 4.5% inflation are directly supported by the BBC source.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the OECD raising UK growth forecasts and the 4.5% inflation prediction are directly supported by the provided sources, and the location and source attribution are correct.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (HTTP 400: {"error":{"message":"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice","code":400,"metadata":{")
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🇮🇳 RBI RAISES INTEREST RATES BY 0.50%
-
-📌 India's central bank raised rates by 0.50%, and stock markets jumped.
-📊 Sensex: +430 pts
-💡 Higher interest rates usually make loans more expensive for borrowers.
-
-📍 India · 📰 Moneycontrol.com · ✅ 2 sources
-https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWnVGc1daRWhEbHBUWnk4TEcyeVFVcUpqbnFTNnVndnFkbFZMUHV3X2tyWnFZRkhhYXVMNWEwSjJPcXFCWkJzLWQ5a2E0Z2I3eHF4N21fN1FaemVWLWNIckxnTnRRYkhXYkJ4b1QyZ3V6Y0drdXk3cDdlOHUtdHVOME84c0dwU2YyWk1mRThOWUFDM2doeHpXdEFIeWdfOXprdWJJY0s0R3B5TnpqWUdQNHMwNlhCYXZCUFk0TV9YWFlHWTROeXN3Y3phblYybTJwQ1JFbmRJZGRNTllNaDhoeXc3UGQzVFg5cjVlcURPTHLSAfYBQVVfeXFMT3U4WHhLTi02NVZ3QkQybGs4Q3Y1LVZKQzhtZ2d0SEZyUnVqMFpXOUxfQ19nTFRqY21RMURhLTZQOEZ4anc2OW1BcEFscHE3VGUzcXd5Z2J2VF9PYWNDbURRNU9nNEFxblJjUlVaUE94dGJiSmJITk8yMXpSTTk0Nk41Zi1rcFJKcl9paHdGOVRPMGhJa09PVG9nR0xUS0JKVmRRU0ZPS3YzZmJsUGszcjhPM05qVE1CVWIyYWVHYkJYRFhhWVVjaWx2N0RqWnlBY0xXQ3FHdjl2TzcxUmpROHJTWmF4Smxxb1NBSHhPcDFkaDhfbHp3?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (rate hike size, market jump, Sensex gain, and general effect of higher rates) are directly supported by the cited sources.
-  Groq GPT-OSS 20B: FAIL - The post claims there are 2 sources, but three sources are listed.
-  -> blocked by fact-check
----
-🇮🇳 INDIAN STOCKS RISE AFTER RBI RAISES RATES
-
-📌 Indian stocks ended higher after India's central bank raised interest rates.
-💡 Higher interest rates usually make loans and borrowing more expensive.
-#Sensex
-
-📍 India · 📰 Cnbc Tv18 · ✅ 2 sources
-https://news.google.com/rss/articles/CBMizwFBVV95cUxNS2pJRGQweVBBWEJyRGstTEd2N0Jydl9ZNG5kbUJuMTR3NTc2UFlvRjVCUTFVMU1oY2pJb0ItNVdlQ1NpUV9CV3YwQTNPWU9QWDhDSkdoU3pkRTRtdFlENF92NExPVVV6cV9GVlFrLXdvbkZRWXlQOGhSSENQOFVpUDlXNVF4dzRvVFpmOFh4NTdremhPcXFvakduSHFVR3h6ZXZTbkVXWmw1SXU0LVR6UHBROUpwME54QmVHX09RSDZzdGpXa1dqRmJhTjFZYzDSAdQBQVVfeXFMUEwwUjZHUmNOLXpwVlQwV2p4Vms1d29HdDR0bFRqeGRqZkJqNzlZenRyVU9NZFdVRFlMS3NKaGNZNVRzbnBSUlphaGxOV18zdUpfNlVrV19LZEctajdQbGhuMFRjMkhCNHFnTW1uaENnZXk0ZzBMMGVOZlZDODFEMHlRcXBTcFVDYXdjVzRWUlJaQ294VlJNNUQ1OGR1WVJMc1NxQ3Ftdlh0VS01U3FrLTdUNHJMbFpRVWx0VDk1OG5GZFdCMVpmS3RTQ0ZJcFlTX1VRUEw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about Indian stocks rising after RBI's rate hike are confirmed by the CNBC TV18 article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited CNBC TV18 article.
-  Groq Qwen: PASS - The post accurately reflects the source headlines stating that Indian stocks (Sensex, Nifty) ended higher (in green) following an RBI rate hike, and the general explanation of interest rates is correc
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-70d7a7b297e2
-done: 3 post(s) this run
-=== run 2026-12-03T21:45:33Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 12
-95/171 sources returned news, 850 recent items
-201 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-02T21:58:12Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 12
-90/171 sources returned news, 840 recent items
-207 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-01T23:01:02Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 9
-92/171 sources returned news, 891 recent items
-207 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-01T03:07:57Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 9
-91/171 sources returned news, 875 recent items
-212 new trusted stories, posting up to 3 this run
----
