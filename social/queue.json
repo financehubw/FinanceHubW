@@ -5787,6 +5787,58 @@
    "series": "Fed Watch",
    "ig_trial": true,
    "polish": false
+  },
+  {
+   "file": "clip_auto_senator_vance_questions_banking_officials_at_committee_heari_1.mp4",
+   "title": "Sen. JD Vance: Silicon Valley Bank rescue was effectively a bailout",
+   "caption": "Regulators protected all deposits at Silicon Valley Bank following its March 2023 collapse under systemic risk exceptions. Senator JD Vance argued that rescuing multi-million-dollar uninsured accounts amounted to an unfair bailout.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#Banking",
+    "#SVB",
+    "#Finance",
+    "#Economy",
+    "#Congress"
+   ],
+   "comment": "Should the government insure all deposits regardless of size during bank failures?",
+   "thumb": "SVB rescue was a *bailout*",
+   "thumb_photo": "",
+   "thumb_tag": "IN CONGRESS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-07",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Money in Congress",
+   "ig_trial": true,
+   "polish": false
+  },
+  {
+   "file": "clip_auto_senator_vance_questions_banking_officials_at_committee_heari_2.mp4",
+   "title": "Sen. JD Vance: Rescuing big banks creates unfair uncertainty",
+   "caption": "Federal banking regulators stepped in to cover uninsured deposits at Silicon Valley Bank to prevent wider contagion. Senator JD Vance questioned whether smaller regional lenders would receive the same level of government protection.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#Banking",
+    "#Economy",
+    "#Congress",
+    "#Finance",
+    "#Fed"
+   ],
+   "comment": "Do federal backstops favor large institutions over smaller community banks?",
+   "thumb": "*Unfair* rules for regional banks",
+   "thumb_photo": "",
+   "thumb_tag": "IN CONGRESS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-07",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Money in Congress",
+   "ig_trial": true,
+   "polish": true
   }
  ]
 }
