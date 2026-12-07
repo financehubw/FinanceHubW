@@ -1,3 +1,77 @@
+=== run 2026-12-07T13:56:06Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 43c855480c
+daily cap: 12, room left in the last 24h: 2
+100/171 sources returned news, 1219 recent items
+272 new trusted stories, posting up to 2 this run
+---
+🇮🇳 RUPEE RISES 31 PAISE AGAINST US DOLLAR
+
+📌 The Indian rupee gained 31 paise to reach 92.72 against the US dollar.
+📊 Rupee: 92.72 (+31 paise)
+📊 Sensex: +681 points
+#Rupee
+
+📍 India · 📰 Economic Times · ✅ 4 sources
+https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-31-paise-to-92-72-against-us-dollar-amid-stocks-rally/articleshow/136526125.cms
+  written by Gemini
+  Groq GPT-OSS: FAIL - Sensex +681 points and "4 sources" are not directly supported by the cited sources
+  -> blocked by fact-check
+---
+🇺🇸 GOLD AND SILVER PRICES FACE CRUCIAL TEST
+
+📌 Precious metals face a key test ahead of US inflation data and Fed rate decisions.
+#Gold
+
+📍 US · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/money/personal-finance/gold-silver-price-outlook-can-the-recent-rebound-continue-key-levels-to-watch-as-fed-decision-us-inflation-data-loom-11796649870202.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the Livemint article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Livemint article.
+  Groq Qwen: PASS - All factual claims regarding the upcoming test for gold and silver prices due to Fed decisions and US inflation data are directly supported by the source, and the location and source attribution are c
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-c19316e42e12
+---
+🇺🇸 GOLD FALLS FROM TWO-WEEK HIGH
+
+📌 Gold prices dropped as the dollar strengthened while investors awaited a US Federal Reserve meeting.
+#Gold
+
+📍 US · 📰 Mint · ✅ 4 sources
+https://www.livemint.com/market/commodities/gold-slips-from-2-week-high-as-dollar-strengthens-ahead-of-us-fed-meet-should-investors-book-profits-or-stay-invested-11796647974290.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about gold falling from a two‑week high, dollar strength, and Fed meeting are directly supported by the cited sources.
+  Groq GPT-OSS 20B: FAIL - The post incorrectly states there are 4 sources, while the article lists 5.
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN BONDS RISE ON RATE CUT BETS
+
+📌 Indian government bonds gained value as investors expect the central bank to add cash.
+💡 Higher bond prices usually mean lower borrowing costs for the government.
+
+📍 India · 📰 Economic Times · ✅ 2 sources
+https://economictimes.indiatimes.com/markets/bonds/india-bonds-track-treasuries-higher-rbi-cash-infusion-bets-rise/articleshow/136529800.cms
+  written by Gemini
+  Groq GPT-OSS: FAIL - The source mentions RBI cash‑infusion bets but does not support the claim that bonds rose on expectations of a rate cut.
+  -> blocked by fact-check
+---
+🌍 OIL PRICES RISE AFTER FIVE TANKER ATTACKS
+
+📌 Oil prices went up after five tankers were attacked near the UAE.
+💡 Higher oil prices usually make fuel and transport costlier.
+#Oil
+
+📍 Middle East · 📰 Reuters · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about five tanker attacks near the UAE and oil price rise are supported by the cited Reuters and CryptoSlate sources, and the general explanation is correct.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the Reuters source.
+  Groq Qwen: PASS - All factual claims regarding the rise in oil prices, the number of tanker attacks (five), and the location (near UAE) are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-11e3acbbdc22
+done: 2 post(s) this run
 === run 2026-12-07T11:53:47Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1424,77 +1498,3 @@ published to: website, Instagram Story
 https://www.livemint.com/market/stock-market-news/indian-shares-to-open-muted-after-november-rally-strong-gdp-growth-supports-sentiment-11796093478615.html
   written by Gemini
   Groq GPT-OSS: PASS - All factual statements (quiet start, GIFT Nifty at 26,094) are directly supported by the Mint article.
-  Groq GPT-OSS 20B: FAIL - The post claims Indian shares will open steady and cites 3 sources, but the Mint article states the shares will open muted and the source count is inaccurate; the claim about 'steady' is not directly 
-  -> blocked by fact-check
----
-🇮🇳 INDIAN STOCKS SEE BIGGEST MONTHLY GAIN IN OVER 6 YEARS
-
-📌 Sensex and Nifty 50 had their biggest monthly jump in over 6 years.
-📊 Power Grid borrowing: ₹45,000 crore
-
-📍 India · 📰 Mint · ✅ 3 sources
-https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-hdfc-bank-tata-group-cos-tech-mahindra-power-grid-ncc-dr-reddy-s-in-focus-on-1-december-11796090198753.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about the Sensex/Nifty monthly gain and Power Grid borrowing are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint source.
-  Groq Qwen: PASS - All factual claims regarding the market gains and Power Grid borrowing are directly supported by the Mint source, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-4d8e8e790026
-done: 3 post(s) this run
-=== run 2026-11-30T12:23:55Z
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 6
-112/171 sources returned news, 1184 recent items
-274 new trusted stories, posting up to 3 this run
----
-🇺🇸 US STOCK FUTURES RISE AS AI STOCKS RECOVER
-
-📌 US stock futures rose up to 1.1% as AI-linked tech shares gained value.
-📊 Nasdaq Futures: +1.1%
-
-📍 US · 📰 Yahoo Finance · ✅ 6 sources
-https://news.google.com/rss/articles/CBMikwFBVV95cUxQTkM3cC1adnBaWnU5NjRONTRSdU9mdDIxalcxVGhEdURWSTdnNzlhMnkyQlhDV0tjLWhLU3p4ZHFDa1E2ckRiUWZfbmtSSnpGZ0g4bEdXN1FIdmRSSjY0MVE5YmxYSzh5ekJKdnBOTzBaTWlvQ2tkSUlkRlZFUFZUOWI3WG9DODlhX1dtY1lRZ0dxNG8?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about futures rising up to 1.1% and Nasdaq futures +1.1% are directly supported by the Yahoo Finance source.
-  Groq GPT-OSS 20B: FAIL - Number of sources claim unsupported
-  -> blocked by fact-check
----
-🇮🇳 INDIAN MARKETS LOG BEST NOVEMBER IN 21 YEARS
-
-📌 India's main stock market indexes jumped 12% in November.
-📊 Sensex & Nifty: +12% in Nov
-
-📍 India · 📰 Fortune India · ✅ 5 sources
-https://news.google.com/rss/articles/CBMizgFBVV95cUxPTk9NbnZHZl8tend2OFIwOWFHSDJIcjEtcndyOVpudkRpUGNxUzJTamdtWXhpbWI5clNmdExjT3RiX0FvNlBJQjd0dm1CMVRfUHQxekxnUlVmeFBqaW5nRDBiek92ZDNSdk1vdWdWaTZ3N0lnajdfRzRieVdjSlZ1NktYLXptWHZMMmhxOFF6UFVTTU5jSFgyUkpFaTBBeHF1QjNPSWs2WmUzN3FoN2F5NUFPSUNhcS1vTDMxenBRSjdWckRJUzBlZzI5VlMwQdIB2wFBVV95cUxPeW43QXBxZW96cThRWGZ1ZEtKSXU0SVpCVjcxX0daamIydE5DMWQ2bE8yVDdERlhkeWRoYlJ1aENTeUV0RkxTZEhSQ3BkbEtPM2ZjOGNaWEJlZ0RydXVMZUdTSjdwbXVyWi1hdmZZcDFsZy1yNzg4QlBLYmdaZlVLaWlFOWpZNFFSWVZsTTRUUkdxM05vVkJzRHVYdU9RdTZXMjVaV3hVYUVkVlA4ZkV3Y2pXNkt2UTlGRUlPRmxOZGZDY3FwRUFoMWs0Q0xrN0E1WFdRUDFuVmFRa2s?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about a 12% rise and best November in 21 years are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the listed sources.
-  Groq Qwen: PASS - All factual claims regarding the 12% gain, the 21-year record, and the specific indices are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-2f2b83f42b00
----
-🌐 GLOBAL MARKETS RALLY AS TECH STOCKS REBOUND
-
-📌 Tech stocks rebounded, helping the S&P 500 rise 1.6% as global markets rallied.
-📊 S&P 500: +1.6%
-
-📍 Global · 📰 Bloomberg.com · ✅ 4 sources
-https://news.google.com/rss/articles/CBMiswFBVV95cUxPSkxNVkZxVEFNQktONWwzRWc1bjhZQVR4RTUxNDNlaElRNXFja2hSekpuLTdYY3VJbzJKZHF5UEtyMlNlejVxSVhBWWstY3UyUmpkQzZPTEdTdEFiZFlpVnVDd2xUY0pQQXdDOC10ajJEUmgwZnI0WlRpNEQwOW9Bb1JaR0pmdTU1RENsdC1QVnNPenpnQ1NsNEV5T0FtVU4xV2d0NWlYY29qYkFob1pwVTRBdw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about tech rebound and S&P 500 +1.6% are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the listed sources.
-  Groq Qwen: PASS - The S&P 500 gain of 1.6% and the tech stock rebound are directly supported by the sources, and the global context is consistent with the provided headlines.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-89acb736d2c0
----
-🇮🇳 RBI LIKELY TO RAISE INTEREST RATES IN DECEMBER
-
-📌 Economists expect RBI to raise interest rates by 0.25% to 0.50% in December.
-📊 Forecast hike: 25 to 50 bps
-
-📍 India · 📰 Fortune India · ✅ 5 sources
-https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmtmZ0c3RFpZdXhMMHJLSE5LVzVYSFMzdGZIaE1lcmxNUE5RVkpEeXF2TS1pUU0teVpCUlllTnVReTYtN0FmcjZ2bFZWMTN2V0VuMGloUUZvdEZYY0NqU2ZpNXI4ZUVJSnk5X1BfLWF2al9uODdhS1ZROERTZzVkYk1QVmpwbUVqb0ptU2E0TEZhaWNlYnRYMDdzY05uQVBXODE4aWpIV0R4T2VNcXdmQk5DZElFQkhZeEg4NVF30gHLAUFVX3lxTFBWT3hoNDZLb1hsM0RpTGVsdi12RTNDZlpEUVRraXM4N1dEWUF1ejVKYkEtM1BRckhVNjB0VEtQb1N3TlR1MUNONUJKeXdGX3A1RkNUYkYxZ0R0S1JQc1FvTXNYNVVyYmFEWkpQSU5aX3BqaVNWX0ZhdUZKWE5YWWRkRTl0UEQtdXoxeTVNUTkyOVJqTjljUGx3bFVOUWRTa2I2cEhickR2NHhJNXhfejZuUHR3emliOEU0T2V5S1J4RGhEZXg3V0hjZjgw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about a likely RBI rate hike of 25‑50 bps in December are directly supported by the cited Fortune India and other sources.
-  Groq GPT-OSS 20B: FAIL - Contains a prediction that RBI will raise rates, which is not a factual claim supported by the sources.
-  -> blocked by fact-check
