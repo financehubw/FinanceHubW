@@ -1,3 +1,40 @@
+=== run 2026-12-07T17:55:43Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+96/171 sources returned news, 1046 recent items
+255 new trusted stories, posting up to 2 this run
+---
+🇮🇳 INDIAN STOCKS SURGE AS SENSEX JUMPS 681 POINTS
+
+📌 India's Sensex rose 681 points as technology shares led a market recovery.
+📊 Sensex: +681 pts
+
+📍 India · 📰 The Indian Awaaz · ✅ 6 sources
+https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3A5MDZjUDd1eENaQldyUXBBRF9heWxucVRVMDRSR1h0QVNWa3d2MlU3NENTSTZHV042UVQ3R2Z3YlhORnZtVC05VkZST3BXcmljbDlTdU93TnlGbXhQUXlud1AyUkRFVDBOWXE4S1FSNnRtWGVDRkpYaG5fXzFCNVVCb19RZmlEYTI2QUFBcGUxcjF0Q0ZXdWY3TnkzRFNJTEVhODYxUnhGSnRDbWZhcWhn?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (Sensex +681 points, IT/technology stocks leading, Nifty 25,900) are directly supported by the cited source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the Sensex rise of 681 points, the leading sector (IT/technology), and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-50fa0df8007e
+---
+🇺🇸 TRUMP DEMANDS GIANT FED INTEREST RATE CUT
+
+📌 Trump asked the Fed (US central bank) for a giant rate cut.
+💡 Lower interest rates usually make loans cheaper for people.
+#Fed
+
+📍 US · 📰 The Oakland Press · ✅ 4 sources
+https://news.google.com/rss/articles/CBMitwFBVV95cUxPbHBZSXhVVno5UDdpMGhKOUJXWEFrM3htQUd1X1VFY01faFp0WTRvV0hnWjBaNHZvYkNsR0JubWItaVU3SHBFOXlBZGRDVVFKcFhDNGtsVk5nX0ZMMU9JLVRmMFAybEl4OEVQODVCR29PUEJ1bHA0NWo2djBqU2pPb1ZrYXdkMXZreGYwY0tyb3oyZTA3S0ZDb192cXEzRl9COGRfU0RsUXpSUnJHbWsxbFBrVFdadTg?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims (Trump demanding a giant Fed rate cut and the general effect of lower rates) are directly supported by the listed sources.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources.
+  Groq Qwen: PASS - The post accurately reflects the sources' reporting that Trump demanded a 'giant' rate cut from the Fed, and the general explanation of interest rates is correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-1f30ff17c28a
+done: 2 post(s) this run
 === run 2026-12-07T16:14:43Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1461,40 +1498,3 @@ https://economictimes.indiatimes.com/markets/forex/forex-news/outsized-rbi-rate-
 🇮🇳 SENSEX GAINS 429 POINTS AS RBI RAISES INTEREST RATES
 
 📌 India's Sensex index rose 429 points to 83,796 after a central bank rate hike.
-📊 Sensex: 83,796 (+429 pts)
-
-📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 2 sources
-https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-4th-december-2026/article71773937.ece
-  written by Gemini
-  Groq GPT-OSS: PASS - All figures, RBI rate hike, and Sensex movement are directly confirmed by the cited article.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the Sensex gain (429 points), closing level (83,796), and the cause (RBI rate hike) are directly supported by the provided source text.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: FAIL - The post attributes the Sensex gain to the RBI rate hike, but the source states the index ended a 3-day losing run as bank stocks led the rally following the hike, without explicitly stating the hike 
-  -> blocked by fact-check
----
-🇮🇳 CITY UNION BANK SHARES FALL 6%
-
-📌 City Union Bank shares fell 6.15% on higher deposit costs.
-📊 City Union Bank: -6.15%
-📊 Two-day decline: ~11%
-💡 Higher deposit costs can reduce a bank's profit margins.
-#Banking
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/market/stock-market-news/city-union-bank-shares-crash-6-despite-bank-niftys-big-fly-after-rbi-repo-rate-hike-what-went-wrong-for-the-psu-bank-11796375008503.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All numerical and factual claims are directly supported by the Mint article.
-  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
-  Groq Qwen: PASS - All factual claims regarding the stock decline percentage, two-day loss, date, and reasons are directly supported by the source text.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (HTTP 400: {"error":{"message":"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice","code":400,"metadata":{")
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🇮🇳 BREAKING: RBI HIKES REPO RATE TO 6%
-
-📌 India's central bank raised the repo rate (key interest rate) by 0.50% to 6%.
-📊 Repo Rate: 6%
-💡 Higher rates usually make loans and borrowing more expensive.
-#RBI
-
