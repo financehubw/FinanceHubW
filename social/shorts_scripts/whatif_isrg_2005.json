@@ -1,0 +1,51 @@
+{
+ "id": "whatif_isrg_2005",
+ "title": "$1,000 in Intuitive Surgical in 2005 is now worth this",
+ "thumb": "$1,000 in Intuitive Surgical 2005 = *{growth:ISRG:2005-01-03}*",
+ "thumb_photo": "surgery robot",
+ "thumb_tag": "WHAT IF",
+ "caption": "In 2005, Intuitive Surgical was making surgical robots.\n$1,000 in it then would be worth about {growth:ISRG:2005-01-03} today (price growth only, no dividends).",
+ "comment": "What would you have done with Intuitive Surgical in 2005? 👇",
+ "tags": [
+  "#investing",
+  "#stocks",
+  "#money",
+  "#whatif",
+  "#finance",
+  "#compounding"
+ ],
+ "sources": [
+  "Intuitive Surgical price history, Yahoo Finance (split-adjusted), at render time"
+ ],
+ "scenes": [
+  {
+   "say": "In 2005, Intuitive Surgical was making surgical robots.",
+   "photo": "surgery robot",
+   "clip": {
+    "kicker": "Sunnyvale",
+    "year": "2005",
+    "text": "Intuitive Surgical: making surgical robots"
+   }
+  },
+  {
+   "say": "Say you put in one thousand dollars.",
+   "photo": "dollar bills",
+   "big": "$1,000",
+   "sub": "2005"
+  },
+  {
+   "say": "Watch what it turns into. Today, it would be worth about {growth:ISRG:2005-01-03}.",
+   "growth": {
+    "tick": "ISRG",
+    "name": "Intuitive Surgical",
+    "start": "2005-01-03"
+   }
+  },
+  {
+   "say": "Time in the market does the heavy lifting.",
+   "photo": "hourglass",
+   "big": "Time",
+   "sub": "the real ingredient"
+  }
+ ]
+}

@@ -5839,6 +5839,75 @@
    "series": "Money in Congress",
    "ig_trial": true,
    "polish": true
+  },
+  {
+   "file": "monthly_bkng_2003.mp4",
+   "title": "$100 a month into Booking.com since 2003 is now worth this",
+   "caption": "$100 every month into Booking.com since 2003.\nToday that would be worth about $1.1 million (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in Booking.com since 2003 = *$1.1 million*",
+   "thumb_photo": "hotel travel",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-07",
+   "sources": [
+    "Booking.com price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_isrg_2005.mp4",
+   "title": "$1,000 in Intuitive Surgical in 2005 is now worth this",
+   "caption": "In 2005, Intuitive Surgical was making surgical robots.\n$1,000 in it then would be worth about $99,479 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Intuitive Surgical in 2005? 👇",
+   "thumb": "$1,000 in Intuitive Surgical 2005 = *$99,479*",
+   "thumb_photo": "surgery robot",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-07",
+   "sources": [
+    "Intuitive Surgical price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_mnst_2003.mp4",
+   "title": "$1,000 in Monster Beverage in 2003 is now worth this",
+   "caption": "In 2003, Monster Beverage was a small drink company.\n$1,000 in it then would be worth about $2.1 million today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Monster Beverage in 2003? 👇",
+   "thumb": "$1,000 in Monster Beverage 2003 = *$2.1 million*",
+   "thumb_photo": "energy drink",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-07",
+   "sources": [
+    "Monster Beverage price history, Yahoo Finance (split-adjusted), at render time"
+   ]
   }
  ]
 }
