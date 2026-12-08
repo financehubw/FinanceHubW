@@ -2149,6 +2149,22 @@
    },
    "failed": [],
    "errors": {}
+  },
+  {
+   "file": "hf_five_lakh.mp4",
+   "title": "Your ₹10 lakh FD is only half safe",
+   "date": "2026-12-08T15:01:25Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/GW62hZs24Tc",
+    "Facebook": "1142684432005097"
+   },
+   "failed": [
+    "Instagram"
+   ],
+   "errors": {
+    "Instagram": "Instagram could not process the video: Error: Media upload has failed with error code 2207052"
+   },
+   "format": "hf_short"
   }
  ]
 }
