@@ -1,25 +1,9 @@
 {
  "totals": {
-  "ig_views": 18099,
+  "ig_views": 17943,
   "fb_views": 0
  },
  "shorts": [
-  {
-   "file": "clip_oil73.mp4",
-   "title": "When oil prices quadrupled in 1973 (real 1975 film)",
-   "posted": "2026-11-09T09:32:50Z",
-   "ig": {
-    "views": 161,
-    "reach": 120,
-    "likes": 2,
-    "comments": 1,
-    "shares": 0,
-    "saved": 0
-   },
-   "fb": {
-    "views": 0
-   }
-  },
   {
    "file": "pets_com_crash.mp4",
    "title": "This company went from IPO to closed in 268 days | Money Stories #9",
@@ -1913,13 +1897,21 @@
    "title": "Future ECB chief backs measured rate tightening (today's money news)",
    "posted": "2026-12-08T07:53:27Z",
    "ig": {
-    "views": 19,
-    "reach": 15,
+    "views": 24,
+    "reach": 22,
     "likes": 0,
     "comments": 1,
     "shares": 0,
     "saved": 0
    },
+   "fb": {
+    "views": 0
+   }
+  },
+  {
+   "file": "hf_five_lakh.mp4",
+   "title": "Your ₹10 lakh FD is only half safe",
+   "posted": "2026-12-08T15:01:25Z",
    "fb": {
     "views": 0
    }
