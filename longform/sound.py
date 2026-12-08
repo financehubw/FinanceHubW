@@ -174,8 +174,8 @@ STAMPS = [(r"Verdict|convicted|imprisonment", "convicted"), (r"Acquitted|acquits
           (r"lifts PCA", "lifted"), (r"penalt|\bfine[sd]?\b|in RBI fines", "penalty"), (r"liquidation|collapse", "liquidated"),
           (r"Prompt Corrective Action|What PCA means", "restricted")]
 
-BEDS = {1: bed_hall, 2: bed_counting, 3: bed_rain, 4: bed_office, 5: bed_cage, 6: bed_recovery, 7: bed_street}
-SCORE = {0: score_act3, 1: score_act1, 2: score_act1, 3: score_act2, 4: score_act2, 5: score_act3, 6: score_clock, 7: score_piano}
+BEDS = {1: bed_hall, 2: bed_counting, 3: bed_rain, 4: bed_office, 5: bed_cage, 6: bed_recovery, 7: bed_street, 8: bed_street}
+SCORE = {0: score_act3, 1: score_act1, 2: score_act1, 3: score_act2, 4: score_act2, 5: score_act3, 6: score_clock, 7: score_piano, 8: score_piano}
 
 
 def design(jobs, total, path, hits_path):

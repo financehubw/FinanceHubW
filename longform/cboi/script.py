@@ -927,3 +927,11 @@ for _name in ("DOCS", "MAPS", "PHOTOS", "NEWS", "HERO3D"):
 HOLD = {3: 7.0, len(SCENES) - 1: 22.0}
 HINGE = next(k for k, (s, _) in enumerate(SCENES) if s.startswith("card|The Asset Quality Review"))
 STAT_FROM = {0: 5641.0}
+
+# One ending (locked 8 Dec): the film's last spoken line is "The profit came back. The loss did not."
+for _k, (_s, _t) in enumerate(SCENES):
+    if _s.startswith("card|Who is still holding the loss?"):
+        SCENES[_k] = (_s, _t.replace(" The profit came back. The loss did not.", ""))
+    if _s.startswith("card|The real story"):
+        SCENES[_k] = (_s, _t.replace("Recovery can be measured. Trust can't.", "Recovery can be measured. Trust can't. "
+                                     "The profit came back. The loss did not."))
