@@ -1,3 +1,11 @@
+=== run 2026-12-08T22:08:02Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+84/171 sources returned news, 854 recent items
+196 new trusted stories, posting up to 0 this run
+done: 0 post(s) this run
 === run 2026-12-08T20:08:48Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1490,11 +1498,3 @@ https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-c
 #Nifty
 
 📍 India · 📰 Social News XYZ · ✅ 2 sources
-https://news.google.com/rss/articles/CBMirgFBVV95cUxOLWVPZ2tMZmJCdVZoXzNoR2dJbVo4cFlVMzJTM3ZSallTWlFPaUJ4YXpLNWFGUGdXSVZVY2RTT2xvVkR1TGhSMV9udmJNSlZMZUlSTEQwYnRZZUQzMzk3WWhfMHlqTGhhMU1iaHhSY0VFQWd4OFd5eHV6dVZqZ0U3MzlBTTAzcXVTdU9sdnUzdktjN1JfRDZGbWVqQVZzeFltZlluMFVNeEFyYm9zSnfSAa4BQVVfeXFMTi1lT2drTGZiQnVWaF8zaEdnSW1aOHBZVTMyUzN2UmpZU1pRT2lCeGF6SzVhRlBnV0lWVWNkU09sb1ZEdUxoUjFfbnZiTUpWTGVJUkxEMGJ0WWVEMzM5N1loXzB5akxoYTFNYmh4UmNFRUFneDhXeXh1enVWamdFNzM5QU0wM3F1U3VPbHZ1M3ZLYzdSX0Q2Rm1lakFWc3hZbWZZbjBVTXhBcmJvc0p3?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - The post accurately reflects the source headlines regarding Indian stocks (Nifty/Sensex) posting weekly gains despite profit booking, and the general explanation is valid.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-b03bfa1ddfd2
-done: 2 post(s) this run
