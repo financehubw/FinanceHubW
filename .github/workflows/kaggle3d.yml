@@ -8,6 +8,9 @@ on:
       shots:
         description: "JSON list of shots (empty = all)"
         default: ""
+      gpu:
+        description: 'false = CPU (when the weekly Kaggle GPU quota is used up)'
+        default: 'true'
       samples:
         default: "256"
       variants:
@@ -46,9 +49,9 @@ jobs:
           echo "{\"repo\":\"${{ github.repository }}\",\"shots\":$SHOTS,\"variants\":${{ inputs.variants }},\"frames\":250,\"samples\":${{ inputs.samples }}}" > k/job.json
           echo "username length: ${#KAGGLE_USERNAME}, key length: ${#KAGGLE_KEY}"
           python -c "import json;c=json.load(open('k/job.json'));s=open('k/render.py').read();open('k/render.py','w').write('CFG = '+repr(c)+chr(10)+s)"
-          python -c "import json,os;json.dump({'id':os.environ['KAGGLE_USERNAME'].strip()+'/financehubw-3d','title':'financehubw-3d','code_file':'render.py','language':'python','kernel_type':'script','is_private':True,'enable_gpu':True,'enable_internet':True,'machine_shape':'NvidiaTeslaT4'},open('k/kernel-metadata.json','w'))"
+          python -c "import json,os;json.dump({'id':os.environ['KAGGLE_USERNAME'].strip()+'/financehubw-3d','title':'financehubw-3d','code_file':'render.py','language':'python','kernel_type':'script','is_private':True,'enable_gpu':'${{ inputs.gpu }}'!='false','enable_internet':True,**({} if '${{ inputs.gpu }}'=='false' else {'machine_shape':'NvidiaTeslaT4'})},open('k/kernel-metadata.json','w'))"
           cat k/kernel-metadata.json
-          kaggle kernels push -p k
+          out=$(kaggle kernels push -p k 2>&1); echo "$out"; echo "$out" | grep -qi "error" && exit 1 || true
       - name: Wait for it
         env:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME || 'financehubw' }}
