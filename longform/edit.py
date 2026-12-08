@@ -857,7 +857,8 @@ def render_scene(job):
             if mb:
                 pre, num, suf = mb.groups(); val = float(num.replace(",", ""))
                 dec = len(num.split(".")[1]) if "." in num else 0
-                cur = val * ease(t / 1.6)
+                a0 = job.get("sfrom") or 0.0
+                cur = a0 + (val - a0) * ease(t / 1.6)   # counters start from a sourced figure, never invent steps
                 shown = (f"{pre}{cur:,.{dec}f}{suf}" if "," in num else f"{pre}{cur:.{dec}f}{suf}")
             else:
                 shown = args[0]
@@ -947,7 +948,7 @@ def main(name):
         dur = max(dur, getattr(mod, "HOLD", {}).get(i, 0))   # e.g. the 20 s end screen YouTube needs for end-screen elements
         _h = getattr(mod, "HINGE", None)
         tint = "" if _h is None else (WARM if i < _h else COLD)
-        jobs.append({"tint": tint, "i": i, "kind": kind, "args": args, "chapter": "" if kind == "title" else chapter, "dur": dur,
+        jobs.append({"sfrom": getattr(mod, "STAT_FROM", {}).get(i), "tint": tint, "i": i, "kind": kind, "args": args, "chapter": "" if kind == "title" else chapter, "dur": dur,
                      "mp3": str(mp3), "out": str(work / f"{i:03}.mp4"), "doc": mod.DOCS.get(i), "news": getattr(mod, "NEWS", {}).get(i),
                      "map": mod.MAPS.get(i), "places": mod.PLACES, "label": getattr(mod, "LABELS", {}).get(i),
                      "plate": str(HERE / name / "hf" / f"scene_{i:02d}.mp4") if (HERE / name / "hf" / f"scene_{i:02d}.mp4").exists() else None,

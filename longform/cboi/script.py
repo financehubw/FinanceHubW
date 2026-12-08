@@ -882,3 +882,48 @@ for _k, (_s, _t) in enumerate(SCENES):
     if _s.startswith("card|The real story"):
         SCENES[_k] = (_s, _t.replace("Balance sheets can recover. But can trust?", "Recovery can be measured. Trust can't."))
 SOUND2 = True
+
+# 100-plan pass (Dec 2026): sourced counter, divergence explained, Ch5 chronology, Sethia told once, The Verdict act.
+_old = SCENES
+_ed = {
+    21: (None, _old[21][1] + " The case would drag on for decades. But London was a warm-up. The real damage was twenty years away."),
+    27: ("stat|21.48%|gross bad loans, March 2018|Then 19.29% (March 2019) and 18.92% (March 2020)", None),
+    29: ("stat|₹5,641 cr → ₹6,430 cr|FY19 loss, before and after the RBI's review|+₹789 cr = bigger provisions, not new bad loans · disclosed Nov 2019",
+         "Put the RBI's numbers in, and that year's loss jumps from five thousand six hundred and forty one crore to six thousand "
+         "four hundred and thirty crore. The extra seven hundred and eighty nine crore is money the bank should have set aside "
+         "for loans already gone bad. Under-reporting is not automatically fraud. But it happened two years running."),
+    52: (None, "About three point eight crore rupees in fines. Small money for a bank this size. So, did the bank ever recover?"),
+    54: (None, _old[54][1].replace("So, did the bank actually recover?", "And through all of it, the bank stayed in the cage.")),
+}
+_NEW = {
+    "VT": ("title|Chapter 8|The Verdict", "Chapter eight. The verdict."),
+    "V1": ("card|Three cases, three outcomes|Chennai: bank managers convicted, 9 years (Aug 2025)|Electrotherm: ex-chairman discharged, Supreme Court agrees (Oct 2024)|HDIL: CBI finds no evidence against bank officials (2026)",
+           "So, is the Central Bank of India shady? Look at the three cases again. In Chennai, bank managers were convicted. In "
+           "Electrotherm, the former chairman was discharged, and the Supreme Court agreed. In HDIL, investigators found no evidence "
+           "against bank staff. Three cases. Three different answers. The fraud was systemic. The accountability was not."),
+    "V2": ("card|August 2019: Acquitted|Rajendra Sethia, after 34 years|The CBI produced no witness and no incriminating evidence",
+           "And London? After thirty four years, in August 2019, a Delhi court acquitted Rajendra Sethia. In all that time, the "
+           "case never produced a single witness against him."),
+    "V3": ("card|Who is still holding the loss?|₹1.44 lakh crore in defaults still being chased|4,903 recovery cases (Jan 2026)|Taxpayers still own about 81%",
+           "Which leaves the last question. Who is still holding the loss? About one point four four lakh crore rupees in defaults, "
+           "still being chased through nearly five thousand cases. And a bank that still mostly belongs to the taxpayer. "
+           "The profit came back. The loss did not."),
+}
+_ORDER = (list(range(0, 22)) + list(range(23, 34)) + [53, 34, 54, 35, 36] + list(range(37, 53)) + [55, 56, 57]
+          + ["VT", "V1", "V2", "V3", 60, 61])
+_src = {"VT": 55, "V1": 58, "V2": 22, "V3": 39}  # which old scene's visuals a new one borrows
+SCENES, _B, _A = [], [], []
+for _o in _ORDER:
+    if isinstance(_o, str):
+        SCENES.append(_NEW[_o]); _b = _src[_o]
+    else:
+        _s, _t = _old[_o]; _e = _ed.get(_o, (None, None))
+        SCENES.append((_e[0] or _s, _e[1] or _t)); _b = _o
+    _B.append(BROLL[_b]); _A.append(ART[_b])
+BROLL, ART = _B, _A
+for _name in ("DOCS", "MAPS", "PHOTOS", "NEWS", "HERO3D"):
+    _d = globals()[_name]
+    globals()[_name] = {n: _d[_src.get(o, o)] for n, o in enumerate(_ORDER) if _src.get(o, o) in _d and not (o == "VT")}
+HOLD = {3: 7.0, len(SCENES) - 1: 22.0}
+HINGE = next(k for k, (s, _) in enumerate(SCENES) if s.startswith("card|The Asset Quality Review"))
+STAT_FROM = {0: 5641.0}

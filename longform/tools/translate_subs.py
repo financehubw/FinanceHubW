@@ -26,6 +26,12 @@ def indic(texts_by_scene, tgt):
     from transformers import AutoModelForSeq2SeqLM, AutoTokenizer
     name = "ai4bharat/indictrans2-en-indic-dist-200M"
     if not hasattr(indic, "m"):
+        import time
+        for _try in range(5):   # the Hub sometimes answers 401/429 to anonymous runners; wait and retry
+            try:
+                AutoTokenizer.from_pretrained(name, trust_remote_code=True); break
+            except Exception as e:
+                print("hub retry", _try, e, flush=True); time.sleep(30 * (_try + 1))
         indic.tok = AutoTokenizer.from_pretrained(name, trust_remote_code=True)
         indic.m = AutoModelForSeq2SeqLM.from_pretrained(name, trust_remote_code=True).eval()
         indic.ip = IndicProcessor(inference=True)
@@ -35,7 +41,8 @@ def indic(texts_by_scene, tgt):
         b = indic.ip.preprocess_batch(ss, src_lang="eng_Latn", tgt_lang=tgt)
         enc = indic.tok(b, truncation=True, padding="longest", return_tensors="pt")
         with torch.no_grad():
-            g = indic.m.generate(**enc, max_length=256, num_beams=4)
+            g = indic.m.generate(**enc, max_length=min(256, int(enc['input_ids'].shape[1] * 2.5) + 16), num_beams=4,
+                                 no_repeat_ngram_size=4, repetition_penalty=1.15)  # stops the looping seen in gu/kn
         dec = indic.tok.batch_decode(g, skip_special_tokens=True, clean_up_tokenization_spaces=True)
         out.append(" ".join(indic.ip.postprocess_batch(dec, lang=tgt)))
     return out
@@ -51,7 +58,8 @@ def m2m(texts_by_scene, tgt):
         ss = sentences(text)
         enc = m2m.tok(ss, return_tensors="pt", padding=True, truncation=True)
         with torch.no_grad():
-            g = m2m.m.generate(**enc, forced_bos_token_id=m2m.tok.get_lang_id(tgt), num_beams=4, max_length=256)
+            g = m2m.m.generate(**enc, forced_bos_token_id=m2m.tok.get_lang_id(tgt), num_beams=4, max_length=min(256, int(enc['input_ids'].shape[1] * 2.5) + 16),
+                               no_repeat_ngram_size=4, repetition_penalty=1.15)
         out.append(" ".join(m2m.tok.batch_decode(g, skip_special_tokens=True)))
     return out
 

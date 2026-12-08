@@ -169,6 +169,17 @@ def outro(dur=22):
     return page(dur, css, body, js)
 
 
+HERE_CHARTS = Path(__file__).resolve().parents[1] / "cboi" / "charts"
+
+
+def still(img, dur=14):
+    """A finished still (e.g. the sourced profit chart) with a slow push-in, so it never sits static."""
+    css = "#s{position:absolute;inset:0;width:1920px;height:1080px;object-fit:contain;background:#EFE7D4}"
+    body = f'<img id="s" class="clip" src="{img}" data-start="0" data-duration="{dur}" data-track-index="2"/>'
+    js = 'tl.fromTo("#s",{opacity:0,scale:1.0},{opacity:1,duration:.6},0).to("#s",{scale:1.06,duration:%d,ease:"none"},0);' % dur
+    return page(dur, css, body, js)
+
+
 def jobs():
     for i, (spec, _n) in enumerate(SCENES):
         a = spec.split("|")
@@ -178,6 +189,8 @@ def jobs():
                 yield i, title(a[1], a[2], cage={5: .35, 6: .4, 7: .6}.get(ch, 0.0))
             else:
                 yield i, intro(a[1], a[2] if len(a) > 2 else "")
+        elif a[0] == "chart" and "net profit" in a[1] and (HERE_CHARTS / "profit.png").exists():
+            yield i, still("profit.png")
         elif a[0] == "chart":
             yield i, chart(a[1], a[2].split(","), a[3].split(","), a[4] if len(a) > 4 else "", a[5] if len(a) > 5 else "",
                            horizontal="Largest dues" in spec)
@@ -195,6 +208,8 @@ def main(only=None):
     cage = os.environ.get("CAGE_CLIP")
     if cage:
         shutil.copy(cage, proj / "cage.mp4")
+    for png in HERE_CHARTS.glob("*.png"):
+        shutil.copy(png, proj / png.name)
     for i, html in jobs():
         if only and i not in only:
             continue
