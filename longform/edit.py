@@ -856,7 +856,7 @@ def render_scene(job):
         if kind == "stat" and t < (job.get("sdelay") or 0):
             pass   # cold open: room tone and picture first, the number lands after the delay
         elif kind == "stat":
-            ts = ts - (job.get("sdelay") or 0)
+            ts = t - (job.get("sdelay") or 0)
             if mb:
                 pre, num, suf = mb.groups(); val = float(num.replace(",", ""))
                 dec = len(num.split(".")[1]) if "." in num else 0
