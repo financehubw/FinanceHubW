@@ -202,7 +202,8 @@ def design(jobs, total, path, hits_path):
     # cold open: room tone only, one sub drop when the number lands
     co = spans[0][2]; gate[:int(min(co, 999) * SR)] *= 0.0 if co else 1
     sub = np.sin(2 * np.pi * np.cumsum(np.geomspace(70, 28, int(2.5 * SR))) / SR) * np.exp(-t_(2.5) * 1.5) * 0.9
-    fx[int(.4 * SR):int(.4 * SR) + len(sub)] += pan(sub, 0)
+    _d0 = getattr(jobs[0], 'get', lambda *_: 0)('sdelay') or 0; k0 = int((_d0 + .2) * SR)
+    fx[k0:k0 + len(sub)] += pan(sub, 0)
     for t0, j, a in marks:
         d = j["dur"]
         if j["kind"] == "card" or j["kind"] == "quote":

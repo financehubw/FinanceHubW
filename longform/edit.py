@@ -798,7 +798,7 @@ def render_scene(job):
                              "-c:a", "aac", "-b:a", "160k", out], stdin=subprocess.PIPE)
     lab = None
     if job.get("label"):   # honest tag on illustrative pictures, e.g. "FILE PHOTO: a 2020 nationwide strike"
-        im_, d_ = rgba(); f_ = font("body_b", 26)
+        im_, d_ = rgba(); f_ = font("body_b", 22 if job["label"].upper().startswith("SOURCE") else 26)
         tw = d_.textlength(job["label"].upper(), font=f_)
         d_.rectangle((40, H - 78, 40 + tw + 28, H - 36), fill=(0, 0, 0, 170))
         d_.text((54, H - 74), job["label"].upper(), font=f_, fill=(230, 226, 218, 255))
@@ -853,22 +853,25 @@ def render_scene(job):
                         frame = comp(frame, S)
                     if ts < 0.12:
                         frame = frame * (1 + 0.25 * (1 - ts / 0.12))   # impact flash
-        if kind == "stat":
+        if kind == "stat" and t < (job.get("sdelay") or 0):
+            pass   # cold open: room tone and picture first, the number lands after the delay
+        elif kind == "stat":
+            ts = ts - (job.get("sdelay") or 0)
             if mb:
                 pre, num, suf = mb.groups(); val = float(num.replace(",", ""))
                 dec = len(num.split(".")[1]) if "." in num else 0
                 a0 = job.get("sfrom") or 0.0
-                cur = a0 + (val - a0) * ease(t / 1.6)   # counters start from a sourced figure, never invent steps
+                cur = a0 + (val - a0) * ease(ts / 1.6)   # counters start from a sourced figure, never invent steps
                 shown = (f"{pre}{cur:,.{dec}f}{suf}" if "," in num else f"{pre}{cur:.{dec}f}{suf}")
             else:
                 shown = args[0]
             key = shown
             if key not in stat_cache:
                 stat_cache[key] = stat_img(shown, args[1] if len(args) > 1 else "", args[2] if len(args) > 2 else "", args[0])
-            so = 1 - ease((t - split + 0.35) / 0.35) if split else 1.0
+            so = 1 - ease((ts - split + 0.35) / 0.35) if split else 1.0
             so *= 1 - sfade
             if so > 0:
-                frame = comp(frame, stat_cache[key], ease(t / 0.3) * so, dy=(1 - ease(t / 0.5)) * 30)
+                frame = comp(frame, stat_cache[key], ease(ts / 0.3) * so, dy=(1 - ease(ts / 0.5)) * 30)
         if kind == "chart":
             q = round(ease(t / 2.6) * 30) / 30
             if q not in chart_cache:
@@ -948,7 +951,7 @@ def main(name):
         dur = max(dur, getattr(mod, "HOLD", {}).get(i, 0))   # e.g. the 20 s end screen YouTube needs for end-screen elements
         _h = getattr(mod, "HINGE", None)
         tint = "" if _h is None else (WARM if i < _h else COLD)
-        jobs.append({"sfrom": getattr(mod, "STAT_FROM", {}).get(i), "tint": tint, "i": i, "kind": kind, "args": args, "chapter": "" if kind == "title" else chapter, "dur": dur,
+        jobs.append({"sdelay": getattr(mod, "STAT_DELAY", {}).get(i), "sfrom": getattr(mod, "STAT_FROM", {}).get(i), "tint": tint, "i": i, "kind": kind, "args": args, "chapter": "" if kind == "title" else chapter, "dur": dur,
                      "mp3": str(mp3), "out": str(work / f"{i:03}.mp4"), "doc": mod.DOCS.get(i), "news": getattr(mod, "NEWS", {}).get(i),
                      "map": mod.MAPS.get(i), "places": mod.PLACES, "label": getattr(mod, "LABELS", {}).get(i),
                      "plate": str(HERE / name / "hf" / f"scene_{i:02d}.mp4") if (HERE / name / "hf" / f"scene_{i:02d}.mp4").exists() else None,

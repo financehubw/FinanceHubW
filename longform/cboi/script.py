@@ -935,3 +935,42 @@ for _k, (_s, _t) in enumerate(SCENES):
     if _s.startswith("card|The real story"):
         SCENES[_k] = (_s, _t.replace("Recovery can be measured. Trust can't.", "Recovery can be measured. Trust can't. "
                                      "The profit came back. The loss did not."))
+
+# Source footers (ledger rule: every fact card shows its source within 2 s) + cold-open hold.
+_SRC = {
+    "stat|₹6,430 crore": "Business Standard/PTI, 19 Nov 2019",
+    "card|June 2017|The Reserve": "RBI, PCA press releases 2017-2022",
+    "card|Central Bank of India|Founded": "Central Bank of India, bank history",
+    "card|Sorabji Pochkhanawala": "Wikipedia: Sorabji Pochkhanawala",
+    "card|A clerk on": "Wikipedia: Sorabji Pochkhanawala",
+    "card|Seeing the ceiling": "Wikipedia: Sorabji Pochkhanawala",
+    "card|December 1911": "Central Bank of India, bank history",
+    "stat|70+ accounts": "Central Bank of India, bank history",
+    "timeline|1921": "Central Bank of India, bank history",
+    "card|Sir Sorabji": "Wikipedia: Sorabji Pochkhanawala",
+    "card|1963: Burma": "Wikipedia: Central Bank of India",
+    "card|19 July 1969": "Wikipedia: Central Bank of India",
+    "card|Rajendra Sethia": "Newslaundry, 1 Oct 2019",
+    "card|February 2021": "Business Today, June 2021",
+    "card|Other banks escape": "Business Standard, Sept 2022",
+    "card|The transfer fight": "The Statesman / National Herald, 2022",
+    "card|In the bank's own words": "Central Bank of India, Annual Report 2019-20, Sch. 18",
+    "stat|₹1.44 lakh crore": "The Pioneer via Kotak Neo, Aug 2026",
+    "card|The diamond connection": "The Pioneer via Kotak Neo, Aug 2026",
+    "stat|≈ ₹3.8 crore": "RBI penalty orders: 2020, 2022, 2023, 2024, 2026",
+    "card|The numbers look better": "Company results via Screener",
+    "card|But look closer": "Screener, 7 Dec 2026",
+    "card|Three cases": "IANS 2025 · ETV Bharat 2024 · Free Press Journal 2026",
+    "card|Who is still holding": "The Pioneer via Kotak Neo · Screener",
+}
+LABELS = {}
+for _k, (_s, _t) in enumerate(SCENES):
+    for _p, _v in _SRC.items():
+        if _s.startswith(_p) and _k not in DOCS and _k not in NEWS:
+            LABELS[_k] = "Source: " + _v
+STAT_DELAY = {0: 4.0}
+
+# Human-thread default: the ₹1.44 lakh crore file stack, same shot at three placements.
+for _k, (_s, _t) in enumerate(SCENES):
+    if _s.startswith(("stat|₹1.44 lakh crore", "card|Who is still holding", "card|The real story")):
+        HERO3D[_k] = "file_stack_0"

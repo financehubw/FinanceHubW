@@ -760,6 +760,31 @@ def pca_cage(n):
     cam([(1, (-3.0, -8.5, 3.6)), (n, (-1.4, -7.0, 2.6))], (0, 0, 1.1), 38, 5)
 
 
+def file_stack(n):
+    """The film's signature: one tower of red-tied recovery files on a ledger desk in an empty hall. The camera
+    starts at desk level on the top file sliding into place, then pulls back until the tower stands alone."""
+    haze(0.03, (0.8, 0.8, 0.85))
+    floor((0.018, 0.018, 0.02, 1), 0.5)
+    desk = add("cube", (0, 0, 0.38), (1.1, 0.7, 0.04), m=wood())
+    tones = [(0.58, 0.47, 0.31, 1), (0.62, 0.53, 0.37, 1), (0.5, 0.41, 0.28, 1)]
+    mats = [noise_mat(f"fs{k}", c, 30, 0.9) for k, c in enumerate(tones)]
+    red = mat("tie", (0.55, 0.03, 0.03, 1), rough=0.55)
+    rnd = random.Random(11); z = 0.44
+    for k in range(64):
+        f = add("cube", (rnd.uniform(-.02, .02), rnd.uniform(-.015, .015), z), (0.34, 0.24, 0.02),
+                (0, 0, rnd.uniform(-.05, .05)), m=mats[rnd.randrange(3)])
+        add("cube", (f.location.x, f.location.y, z), (0.012, 0.245, 0.022), m=red)
+        z += 0.042
+    top = add("cube", (0.9, 0.0, z), (0.34, 0.24, 0.02), (0, 0, 0.3), m=mats[0])
+    top.keyframe_insert("location", frame=1); top.keyframe_insert("rotation_euler", frame=1)
+    top.location = (0, 0, z); top.rotation_euler = (0, 0, 0.02)
+    top.keyframe_insert("location", frame=40); top.keyframe_insert("rotation_euler", frame=40)
+    key = spot((-1.6, -1.4, 4.2), (0, 0, z * 0.6), 700, (1, 0.86, 0.66), 28, 0.5, 0.05)
+    rim = light("AREA", (1.4, 2.2, 2.5), 500, (1, 0.12, 0.08), 3); aim(rim, (0, 0, z * 0.7))
+    prac = light("POINT", (-3, 4, 1.8), 40, (0.6, 0.75, 1.0)); 
+    cam([(1, (0.0, -1.0, z + 0.05)), (n * 0.45, (0.4, -2.6, z * 0.8)), (n, (1.2, -7.5, z * 0.7))], (0, 0, z * 0.62), 35, 2.8)
+
+
 def evidence_board(n):
     """Cork board of the cases, joined by red string, the camera pushing in."""
     haze(0.02, (0.85, 0.85, 0.9))
@@ -830,7 +855,7 @@ def photo_shot(n):
         cam([(1, (0.9, -2.2, 2.6)), (n, (0.2, -1.4, 2.4))], (0.1, -0.05, 0.75), 38, 3.5)
 
 
-SHOTS = {f.__name__: f for f in (letter_desk, notes_stack, ledger_red, bank_facade, counter_grille, loan_files,
+SHOTS = {f.__name__: f for f in (file_stack, letter_desk, notes_stack, ledger_red, bank_facade, counter_grille, loan_files,
                                  passport, stamp, courtroom, globe, chart_crash, vault_door, boardroom, shutter,
                                  timeline_rail, divergence, newspapers, pca_cage, evidence_board, photo_shot)}
 
