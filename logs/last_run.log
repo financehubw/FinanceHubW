@@ -1,3 +1,9 @@
+=== run 2026-12-08T05:51:43Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-08T05:22:01Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html
   Groq GPT-OSS 20B: FAIL - Source name does not match the actual source (CNBC)
   -> blocked by fact-check
 ---
-🇮🇳 INDIA'S CENTRAL BANK HIKES INTEREST RATE
-
-📌 India hiked the repo rate (rate banks borrow at), leading to higher loan rates.
-💡 Higher rates usually make loans like home and car loans costlier.
-#RBI
-
