@@ -1,25 +1,9 @@
 {
  "totals": {
-  "ig_views": 18206,
+  "ig_views": 18080,
   "fb_views": 0
  },
  "shorts": [
-  {
-   "file": "loop_rule_of_72.mp4",
-   "title": "The Rule of 72 in 10 seconds",
-   "posted": "2026-11-08T22:32:14Z",
-   "ig": {
-    "views": 128,
-    "reach": 101,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "saved": 0
-   },
-   "fb": {
-    "views": 0
-   }
-  },
   {
    "file": "clip_oil73.mp4",
    "title": "When oil prices quadrupled in 1973 (real 1975 film)",
@@ -1897,7 +1881,7 @@
    "title": "₹1,000. That's all you could withdraw.",
    "posted": "2026-12-07T15:01:23Z",
    "ig": {
-    "views": 125,
+    "views": 126,
     "reach": 106,
     "likes": 2,
     "comments": 1,
@@ -1915,6 +1899,22 @@
    "ig": {
     "views": 147,
     "reach": 119,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saved": 0
+   },
+   "fb": {
+    "views": 0
+   }
+  },
+  {
+   "file": "news_20261208.mp4",
+   "title": "Future ECB chief backs measured rate tightening (today's money news)",
+   "posted": "2026-12-08T07:53:27Z",
+   "ig": {
+    "views": 1,
+    "reach": 0,
     "likes": 0,
     "comments": 1,
     "shares": 0,
