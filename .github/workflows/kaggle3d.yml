@@ -58,7 +58,7 @@ jobs:
         run: |
           # Right after a push, status still reports the previous run: wait for the new one to start.
           [ "${{ inputs.collect_only }}" = "true" ] || sleep 180
-          for i $(seq 1 340); do
+          for i in $(seq 1 340); do
             s=$(kaggle kernels status $KAGGLE_USERNAME/financehubw-3d 2>&1); echo "$s"
             echo "$s" | grep -qiE "complete|error|cancel" && break; sleep 60
           done
