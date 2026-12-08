@@ -189,6 +189,8 @@ def jobs():
                 yield i, title(a[1], a[2], cage={5: .35, 6: .4, 7: .6}.get(ch, 0.0))
             else:
                 yield i, intro(a[1], a[2] if len(a) > 2 else "")
+        elif a[0] == "chart" and "waterfall" in a[1] and (HERE_CHARTS / "waterfall.png").exists():
+            yield i, still("waterfall.png", 16)
         elif a[0] == "chart" and "net profit" in a[1] and (HERE_CHARTS / "profit.png").exists():
             yield i, still("profit.png")
         elif a[0] == "chart":

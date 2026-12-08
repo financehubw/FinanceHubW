@@ -974,3 +974,14 @@ STAT_DELAY = {0: 4.0}
 for _k, (_s, _t) in enumerate(SCENES):
     if _s.startswith(("stat|₹1.44 lakh crore", "card|Who is still holding", "card|The real story")):
         HERO3D[_k] = "file_stack_0"
+
+# Waterfall proof for the ending (9 Dec): inserted right before "The real story".
+_wi = next(k for k, (s, _) in enumerate(SCENES) if s.startswith("card|The real story"))
+_W = ("chart|Running total since FY15 (waterfall)",
+      "Add it all up. Six years of losses, then five years of profits. Since 2015, the bank's results still sit about "
+      "two thousand six hundred and seventy six crore rupees below zero. And that's before counting the public money "
+      "that kept it alive.")
+def _shift(d): return {(k + 1 if k >= _wi else k): v for k, v in d.items()}
+SCENES.insert(_wi, _W); BROLL.insert(_wi, BROLL[_wi - 1]); ART.insert(_wi, ART[_wi - 1])
+for _name in ("DOCS", "MAPS", "PHOTOS", "NEWS", "HERO3D", "LABELS", "HOLD", "STAT_FROM", "STAT_DELAY"):
+    globals()[_name] = _shift(globals()[_name])
