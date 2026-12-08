@@ -1,3 +1,130 @@
+=== run 2026-12-08T04:01:18Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: a36cb610c2
+daily cap: 12, room left in the last 24h: 4
+--- special
+📺 Markets moving fast? Get the full breakdown in minutes on our YouTube.
+
+Daily Shorts + deep dives on stocks, crypto and policy 👇
+https://www.youtube.com/@FinanceHubW
+published to: website, Instagram Story
+97/171 sources returned news, 969 recent items
+216 new trusted stories, posting up to 3 this run
+---
+🌏 ASIAN STOCKS FALL AS TECH WORRIES GROW
+
+📌 Asian shares fell as tech sector worries drove a global market selloff.
+💡 Market drops can lower the value of retirement and investment funds.
+#Asia
+
+📍 Asia · 📰 The Straits Times World News · ✅ 7 sources
+https://www.straitstimes.com/business/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post attributes the sell‑off to a collapse of Tesla‑SpaceX merger talks, which is not supported by the cited Straits Times article.
+  -> blocked by fact-check
+---
+🌐 GOLD HOLDS STEADY AHEAD OF FED RATE DECISION
+
+📌 Gold prices stayed flat as investors wait for the US Fed rate decision.
+💡 Interest rate decisions often influence gold prices and borrowing costs.
+#Gold
+
+📍 Global · 📰 Economic Times · ✅ 4 sources
+https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-investors-await-fed-decision/articleshow/136545638.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about gold staying flat and investors awaiting the Fed decision are confirmed by the cited sources, and the general explanation is accurate.
+  Groq GPT-OSS 20B: FAIL - Number of sources claim is incorrect
+  -> blocked by fact-check
+---
+🇦🇺 BREAKING: AUSTRALIA KEEPS RATES STEADY
+
+📌 The central bank kept the cash rate (the rate banks borrow at) at 4.85%.
+📊 Cash rate: 4.85%
+
+📍 Australia · 📰 The Guardian · ✅ 17 sources
+https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVkVZc0wtNkloWWJPS2RqN3Y2QzhKaGF0MEhYMFhaUWJyS1BoQmwzb3ZQVUpLdW1ua19pbjlxU0pIVzc1S3pXY1FRSGVvVXhCT2pwVVdMLVJSZXlfUldDMmQ1N05KUzFBYzBYNnEtZjludkNmMmVnTWQ1Wnk1RUpOQnA5aktMOVh3bnJGTHlkYThuSGx3QllCMUlLZjM2Zk1VZ2t6ZzFhVlcwRmJxYXJWbEpCbWNpR0h1dlcw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about the RBA holding the cash rate at 4.85% are confirmed by the cited Guardian article and other sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the rate (4.85%), the action (held steady), the entity (RBA/Australia), and the source attribution are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (HTTP 400: {"error":{"message":"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice","code":400,"metadata":{")
+  -> HOLD by risk gate: breaking/unconfirmed: BREAKING; fact-check only just passed (2 checkers)
+---
+🌐 SILVER NEARS $46
+
+📌 Silver prices climbed close to $46.00 per ounce.
+📊 Silver: $46.00
+#Silver
+
+📍 Global · 📰 FXStreet · ✅ 4 sources
+https://news.google.com/rss/articles/CBMixAFBVV95cUxPNGo3MnlwNkE2dXAwbzlKUnotQjYxaFBNazlNOXdtQVhYa0pBc1RDbGN4bU5yMUlLU1VydDluaWZZVGZISXhUTlQ0ZHNXZ3RlQ3Exb1JmWmxFbGpvdUFmTWU2Mi1yRGcwV3pWUEx2d3Bud0NzcWxMWms5LVRMVU5JenFpNG5DemlYZ3dLczdtMG5rOEp0SmlzRzFHbjE2OUtQMUpYbENlT1dINHNLREFXdGRUUzlLWDB1SVNXV0pSSzFMTWRV?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All price and location claims are directly supported by the FXStreet source.
+  Groq GPT-OSS 20B: FAIL - The post claims "Silver: $46.00" and "✅ 4 sources" which are not directly supported by the cited FXStreet article or the listed sources.
+  -> blocked by fact-check
+---
+🇺🇸 TRUMP WARNS FED AGAINST RAISING RATES
+
+📌 US President Trump said he would be unhappy if the central bank raises interest rates.
+💡 Higher rates usually make loans costlier
+#Fed
+
+📍 US · 📰 Economic Times · ✅ 7 sources
+https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaDBjMjBoN05nOXQ0ekE5TTJYdWVzRFhIQ0dmR1VaR0dKZG8wRnZnQURIbzBIdjJRcGlUYk9SeGd2UUdJczRoNXM1aVF0eXFUMnFRQ3BiU0FjdnpVek15LUJkVEtvZENtaWg5V0EtZnFXLTdHUldhQ25wRWdremxGSWp1dGNaS3dUYjM4dTZLVU9VdFhjRXplSU5sMnRMem9FZDg1Q3h3UjVDMEdCVEM0MnhZbTJKN29nS1VGanVoQ29hdkZBV1Q2ZHFva08zUk96dnRXc1RwUVhuZDhIQ2FPWtIB5gFBVV95cUxPWUxXdGo4T0s0cHQ5bzVabTJKaC0tLWZTODQybGEzZExTdVdnRGlJS3FqSTZrbjV5MW9SUlY4V25HdWpaZnd3VXJSbWJfY2EtR2RIRklBQXM3TXRMZXZTQWk3dG93eUdBTmczNWJZaDlkOXZ4c3hZd0FWVGZ2M1JTWTVQMms4Z3N3SG42SC1va1hLMzBMczE4S1BxYWV3d0lYdzlQQTRZRGJickZ6WFlZamFhZy1UMmJKcVdhUHlkUDdWLU1SellBVW5VSWJ1bFFvQmZSYkhpczNTXzFOczRwR1hIcEloQQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the cited Economic Times article and related sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - The post accurately reflects the sources regarding Trump's statement about being unhappy if the Fed raises rates, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-597c981217db
+---
+🇨🇭 SWISS FRANC FALLS AGAINST US DOLLAR
+
+📌 The Swiss Franc dropped versus the US Dollar before upcoming central bank decisions.
+#Forex
+
+📍 Switzerland · 📰 FXStreet · ✅ 3 sources
+https://news.google.com/rss/articles/CBMirgFBVV95cUxNa2hRZ1owWllZaDFMRWpDMnRneTY1UWM5MnlBWDJuTnA0YWt1dEVESWx4MF81b1hidV91R0tXRWJQQTN4Sk13aUVlMk9GeWd6bzk4RmpFenF1OUx6bWhKdUNFekRzeFVxOWJBOVpJTkM0LXNWdE9sQ1R3TTVEdDc3Y2U1MU1OcjJHX2JwdTJsY3U0cWs4ck00YjE5Um5MeHVmZW9JMkdHT051RmpuLXc?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the cited sources.
+  Groq GPT-OSS 20B: FAIL - The post claims there are 3 sources, but six are listed, which is unsupported.
+  -> blocked by fact-check
+---
+🇮🇳 INDIA INFLATION SEEN RISING TO 6.33%
+
+📌 India's retail inflation (cost of living increase) is estimated to rise to 6.33% in November.
+📊 November inflation: 6.33%
+
+📍 India · 📰 Economic Times · ✅ 3 sources
+https://economictimes.indiatimes.com/news/economy/indicators/india-retail-inflation-seen-rising-to-6-33-in-november-as-food-prices-harden-ubi/articleshow/136545740.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about India's November retail inflation of 6.33% are directly supported by the Economic Times source.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the inflation rate (6.33%), month (November), country (India), and source attribution (Economic Times/UBI) are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-68128fd723cb
+skip (off-topic or nothing new): Statement by the Monetary Policy Board: Monetary Policy Decision
+---
+🇦🇺 AUSTRALIA KEEPS RATES AT 18-YEAR HIGH
+
+📌 Australia held its main interest rate steady as economic growth slows down.
+💡 Higher rates usually make loans costlier.
+#Australia
+
+📍 Australia · 📰 CNBC · ✅ 3 sources
+https://news.google.com/rss/articles/CBMif0FVX3lxTE5xdGxTQ3d6TzdCaEF4c3huWXJDZWoxcGd0MDhXdTRhSDZ0a1hFVzNhZ09HVjVtM0dMQXVFanZsZ0hzNExEQ2dZTTVuMWl0ZWc1djRSa2RIN3lwV1hPeWR6akxtNS10T3k1RjJWdnpjeHpJOHhxbGU0M1pYRzRtNG_SAYQBQVVfeXFMUGd2ZUh4bVprRWVOXzBXVnZGd0RmazJQVThqR2paZENIelkydV9Wc2hWcFZWT3dwc1J4Y3lOZFNXY2k2U1MwbGZYVlp3U0x2TzlsS3ZaaThUTGlPOXN4RHYtU0o5UmhqRE1UdDA5S3JRbEI1MXpKVDd5MEM4X0dsa1NWVTBH?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the CNBC article.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited CNBC article.
+  Groq Qwen: PASS - All factual claims regarding the rate decision, the 18-year high status, and the economic context are directly supported by the sources, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-2b60d5b106c4
+done: 4 post(s) this run
 === run 2026-12-08T01:53:12Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1371,130 +1498,3 @@ https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaE5acFRsbVUyWmp5OG84c3BXeUk
   Groq GPT-OSS: PASS - All factual statements are directly backed by the BusinessLine and Rediff sources
   Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
   Groq Qwen: FAIL - The sources contradict each other on the magnitude of the rate hike (75 bps vs 50 bps), making the specific factual claim unsupported by a consistent source.
-  -> blocked by fact-check
----
-🇺🇸 US ECONOMY UNEXPECTEDLY LOST 6,000 JOBS IN NOVEMBER
-
-📌 The US lost 6,000 jobs in November, but the unemployment rate dropped to 4%.
-📊 US Jobs Lost: 6,000
-
-📍 US · 📰 The Straits Times World News · ✅ 19 sources
-https://www.straitstimes.com/business/economy/us-economy-unexpectedly-shed-jobs-in-november-unemployment-rate-falls-to-4-0
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (6,000 jobs lost in November and unemployment rate at 4%) are directly supported by the cited sources
-  Groq GPT-OSS 20B: PASS - All numerical and factual claims are directly supported by the cited Straits Times article.
-  Groq Qwen: PASS - All factual claims regarding the job loss figure, unemployment rate, and source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-2ce31e241944
----
-🇪🇺 ECB OFFICIAL WANTS MORE RATE HIKES
-
-📌 A top European central bank official called for more rate hikes because inflation is too high.
-💡 Higher interest rates usually make borrowing money costlier.
-#ECB
-
-📍 Europe · 📰 FXStreet · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWDhodDAtVHBzNXYySmxndWU3aHNZMm0zbEVjRWRVQXNEY2N3cV9mZkJrNVBTTm41cVllOVhZRW0zY2VjeGdjbFlvTGlqRnlRRUtQWk1hRVFWMHdkY3E1T2N4TEhjR0JRWEQ4d190N2ctcEhyMXJ0aVpjWU02dXRIdWpFdTlKS1JUQjhPcFp1eV9yb25UcFhwSzV0djRmbmtqNlFtMVRSNFlvWGs?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited FXStreet and tmgm.com articles
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - The post accurately reflects the sources regarding ECB official Nagel's call for rate hikes due to high inflation, and the general explanation of interest rates is correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-fc072f5fc4ff
-done: 3 post(s) this run
-=== run 2026-12-04T13:26:28Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 6
-107/171 sources returned news, 1212 recent items
-re-check of earlier post: 4 fail / 0 pass
-258 new trusted stories, posting up to 3 this run
----
-🇺🇸 US FUTURES MIXED AHEAD OF NOVEMBER JOBS REPORT
-
-📌 US stock futures were mixed and crypto fell ahead of the monthly jobs report.
-💡 Jobs data shows economic health and can influence interest rate decisions.
-
-📍 US · 📰 BNN Bloomberg · ✅ 6 sources
-https://news.google.com/rss/articles/CBMixwFBVV95cUxOUWg1ckZhd0xDRlc3TUxrR0lnV2JiMGNOUEVFRG9TWDZDMDlNMVpjdm51NVY3bE9wMEpOeVgyejl3SWUxSjRpNmpyRjhJWXc0MUluS09pRGc1Y3d0OTRVYVFIRFFGeG5NYWhncThMUjN5ODZoQVJadlVxUlBoaUQ3WTlVdkJyTTB3R0JmUjFLcXVROGtEY1RnanB2UjI0amZ0d3hfcC1iQUVVMkNLcW5wRGJncFlfVnl4Z211aEQ3SXhoVi05Mmpz?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the listed sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the listed sources.
-  Groq Qwen: PASS - All factual claims regarding mixed US futures, falling crypto, and the upcoming November jobs report are directly supported by the provided sources, and the location and source attribution are correct
-  -> HOLD by risk gate: crypto: crypto
----
-🇮🇳 RBI RAISES KEY INTEREST RATE TO 6%
-
-📌 India's central bank raised its repo rate (bank loan rate) by 50 bps to 6%.
-📊 Repo rate: 6% (+50 bps)
-💡 Higher interest rates usually make bank loans and EMIs more expensive.
-
-📍 India · 📰 Mint · ✅ 9 sources
-https://www.livemint.com/money/personal-finance/rbi-raises-repo-rate-by-50-bps-to-6-will-your-mutual-fund-portfolio-gain-or-lose-experts-decode-the-likely-impact-11796371919412.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (50 bps hike to 6% and location) are confirmed by the Mint article, and the general explanation is correct.
-  Groq GPT-OSS 20B: FAIL - The claim that there are 9 sources is not supported by the provided list, which contains only 6 items.
-  -> blocked by fact-check
----
-🇮🇳 🔄 UPDATE: RBI INTEREST RATE HIKE DRIVES STOCK RALLY
-
-📌 India's central bank raised interest rates by 0.50%, boosting stock markets.
-📊 Nifty 50: 25,699
-
-📍 India · 📰 HDFC Sky · ✅ 6 sources
-https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSTFvTWV0VEtrUksxNW1uZjlVQjBWTXpoMWRrYm1Kd2oyNXNEcHctVkVEY0JxZU5VNEQyQ2xzUWhQb0w1Vkg2MHBrM3FhSTVQc0ROSjZ1ZzN4WDQxdmQtalVQT285endPeWt4MDl4cWpRc1Zpb0l1T0FMT3g4M1hPQkZzTEEwSFUydER5ZHZ1TEMzWGN5Y2hUZFQ0TDZyYXBBRkNpakUxaC1RV0lxdUM3QXlTY1JWT3c4bXNJ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (0.5% rate hike, Nifty 25,699, rally attribution) are directly supported by the listed sources
-  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
-  Groq Qwen: FAIL - The claim that the interest rate hike 'boosted' the stock markets is contradicted by the sources, which report that the market rally occurred *despite* the hike (or as a rebound/snap of losing run), a
-  -> blocked by fact-check
----
-🇮🇳 INDIA RAISES KEY INTEREST RATE TO 6%
-
-📌 India raised its repo rate (the rate banks borrow at) by 0.50% to 6%.
-📊 Repo Rate: 6%
-💡 Higher rates usually make loans costlier for everyday borrowers.
-#RBI
-
-📍 India · 📰 Economic Times
-https://economictimes.indiatimes.com/markets/stocks/news/rbi-hikes-rates-opens-corporate-debt-market-to-fpis-7-big-takeaways-from-mpc/slideshow/136452982.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about the 0.50% repo rate hike to 6% and related details are directly supported by the Economic Times source.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
-  Groq Qwen: PASS - All factual claims regarding the 50 basis point hike to 6% and the source attribution are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-289aaeb9e251
----
-🇬🇧 FTSE 100 HITS 11,000 FOR THE FIRST TIME
-
-📌 The UK's main stock index passed 11,000 points for the first time ever.
-📊 FTSE 100: 11,000 points
-
-📍 UK · 📰 The Guardian · ✅ 10 sources
-https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU0xYmlKNFRnb0loYjJYRVJnZExPREM4MVh5VjRZSWE2VUMwVHphQmRKODBVZEhVd1hfbXFkR2RFaUZLTDFTSld1UFJzcDVXd21McEdid04yWm00V0JWTTg2WFlFb1JnWWw5blFkczJPUFZ0a0JwdDZfaU41bVhoWEtQcnBMSDlFanBNVHAwcVJ6bUdtYWxWODlXVFdOaTJoUThCaQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (FTSE 100 reaching 11,000 for the first time) are directly supported by the cited Guardian article and other sources
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the FTSE 100 hitting 11,000 points for the first time are directly supported by the provided sources, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-05bed6ef8bf2
----
-🇮🇳 RBI MAY RAISE INTEREST RATES BY 0.25% IN FEBRUARY
-
-📌 CareEdge expects RBI to raise its key interest rate by 0.25% in February.
-📊 Rate Hike Forecast: 0.25%
-💡 Higher interest rates usually make bank loans more expensive.
-
-📍 India · 📰 Economic Times
-https://news.google.com/rss/articles/CBMihwJBVV95cUxNSGc2YmstMVBCS0liSGlPVUZKQUh3MFVNUF9zUERWRDV5YURHdkpQakVpT0h3WVhES2lNS0NrWHRSU21CSjRtQ3ZRQVhEMlpWMTBldnR0YTJueEl6MnptTm1kMGtsdUV1N285MUhqMzFCVTBTSF9DdkVzbkxld0FaNmNZZGluS0Z5TUR1WWd5YjVZUldxWTJXY2p1ZTFHTFZnTkoyMXQwdDAyNXg4RktiM09aeFhCQ0x4eTJ0QzFlM1hxNnhpZ0tPWDlVcjAxQ0k3YnpOVEdTOXFaVExNVnoyb3laMFlWRmxwZC1IdGc1MGFNWk1iWXBQUE5HV1ZjWnZFQ2FycmRGWdIBjAJBVV95cUxNU2tjdXFvdk51Z2xwREZtY2FRUzMycDNycE1yS2tTeVNjQV84c2ZrQXozVXlwRGhwTmpiQmM2TVFoNVU4QlhfenJEdGUyenExSm9jbElJUG5HYzRxSjg3Uk9mcTBYMEN0aWlWaDhvUTBCX1d2MHpQMElkNjJVd1VOZ0tocm8ycTZ3TGh2d0JCTVVxN01MZjNPZDdxSlNjTzJjS0N3TUNuT1JtQXQ5VVdDNF9sbVV5UVlyWm5kMlpfMm5md1V1VDNqSFFvU2dySTloUHByNzhEdGp1cUZtZXNadnBicl95WWFsOU9PblI1a205UjVEUUZVdTA3UTZZZzBlT2FycXBNaFpUME5a?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about a 0.25% RBI rate hike in February and CareEdge expectation are supported by the Economic Times source, and the general explanation is correct.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source.
-  Groq Qwen: PASS - All factual claims regarding the entity (CareEdge), the action (RBI rate hike), the magnitude (0.25%/25 bps), the timing (February), and the source (Economic Times) are directly supported by the provi
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-60d8a182e9e3
-done: 3 post(s) this run
-=== run 2026-12-04T11:33:32Z
