@@ -1,3 +1,115 @@
+=== run 2026-12-08T15:52:26Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+103/171 sources returned news, 1160 recent items
+272 new trusted stories, posting up to 2 this run
+---
+🇺🇸 US STOCKS EDGE HIGHER AS FED MEETING BEGINS
+
+📌 US stock indexes opened higher as the Federal Reserve started its policy meeting.
+💡 Interest rate decisions can change borrowing costs for people and businesses.
+
+📍 US · 📰 NDTV Profit · ✅ 9 sources
+https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZi04WjI3cmFxMDRQbms5ZkxWVDRmeHBHaHFkazJObVR0QzFpbVo1N29hc3FSNTJ1N04tN2RHNTZ0MDVwanZIM2xzZHoxMUhDSG5MVGowM1NDZm1wdTJsZVdSMnZXT081YnlkbXA3WHo2eW9mbGZDTUl5SnJ6VndfU1FsbU96SmxyUG41cUZrRzA5MVRXelVXU040SDFnaDdldUVRVWpjNVJsOFkxa2tqVzhJM3Y3T2hCYzRNNlc5N2gtUdIBygFBVV95cUxNbnR3STVmd25NaVduNk5ScGVNTjRHQmtjeFJyWGE5aHM3dlhNck5JdXZnTi1RSlhaWGw2dklLZks2Y3JOUHV3VE5BdndCYzFXbEpxWUI0N0M4a1YtUmdBeFJMYU10T0p4RS13czk2QjA3SjBXNzVBcGZLWjYwMEIzRkdubGlOLUxINDlXRjdjdU1WSEFmTG1NZ2hVcW5MRURSeTFsdGY0WW4xSVgwVC1QaTdhQUF1QWc3MVJYbVZRa2UtZk9ENjBGbUVB?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about US stocks opening higher and the Fed meeting are supported by the cited sources, and the general explanation about interest rates is accurate.
+  Groq GPT-OSS 20B: FAIL - The post claims it used 9 sources, but only six are listed, so the source count is unsupported.
+  -> blocked by fact-check
+---
+🇺🇸 TRADERS AWAIT FED DECISION AS BITCOIN AND GOLD HOLD HIGH
+
+📌 Bitcoin stays near $47K and gold holds near a 3-week high before the US Fed decision.
+📊 $BTC: Near $47K
+
+📍 US · 📰 The Crypto Times · ✅ 2 sources
+https://news.google.com/rss/articles/CBMirAFBVV95cUxPWU5ENVRtV3Q4UE1xVERLZ29sRWRxVTU2Nzl0VVY1R2JxLWJ3aFpQemR4N1NxUWJwQ2xTd29vRjBDbGpoenE2YW4zQTNockhZMFA4OTNmQUVCak04Mkc5c1RMUDdLMnpoOTRCS3J0cmk1S3JJRV9XY0JheWl3aWtxdEptV2dxcVYxdUFlUUk0R0hGOTNPOUwyQnVEc2VxUWpEc1lVeGRUTWw1RzNm?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (Bitcoin ~ $47K, gold near 3‑week high, traders awaiting Fed decision, US location, source attribution) are directly supported by the cited articles.
+  Groq GPT-OSS 20B: FAIL - The post lists only The Crypto Times as source, but also cites CoinCodex, so the source name does not match all cited sources.
+  -> blocked by fact-check
+---
+🌐 BITCOIN HOLDERS FACE RECORD $177 BILLION LOSSES
+
+📌 Bitcoin holders are sitting on a record $177 billion in paper losses.
+📊 $BTC Paper Losses: $177B
+
+📍 Global · 📰 The Block · ✅ 2 sources
+https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims “✅ 2 sources” but only lists one source (The Block), mismatching the source count.
+  -> blocked by fact-check
+---
+🇺🇸 BREAKING: US SEC PROPOSES NEW CRYPTO RULES FOR BROKERS
+
+📌 The US SEC proposed new rules for how brokers hold and manage crypto assets.
+💡 Clear rules aim to better protect customer assets at financial firms.
+
+📍 US · 📰 Press Releases · 🏛️ Official
+https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about the SEC proposing new broker crypto rules and their protective intent are directly supported by the official press release
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the SEC press release.
+  Groq Qwen: PASS - The post accurately reflects the source's announcement of proposed SEC amendments to broker-dealer rules regarding crypto assets, with correct attribution and location.
+  -> HOLD by risk gate: crypto: CRYPTO; breaking/unconfirmed: BREAKING
+---
+🇮🇳 INDIAN MARKETS END FLAT AHEAD OF US FED DECISION
+
+📌 Indian stocks ended flat as Nifty rose 0.05% to 25,935 ahead of US Fed news.
+📊 Sensex: 84,406.94 (-0.08%)
+
+📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 4 sources
+https://www.thehindubusinessline.com/markets/nifty-ends-flat-on-expiry-day-as-investors-await-fed-decision/article71791345.ece
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post says Indian markets ended flat, but the source shows Nifty up 0.05% and Sensex down 0.08%, not a flat close.
+  -> blocked by fact-check
+---
+🇮🇳 FEDERAL BANK RAISES DEPOSIT INTEREST RATES
+
+📌 Federal Bank raised deposit rates, offering up to 7.75% interest.
+📊 Senior citizens rate: Up to 7.75%
+💡 Savers can earn more interest on their bank deposits.
+#Banking
+
+📍 India · 📰 Mint · ✅ 3 sources
+https://www.livemint.com/money/personal-finance/federal-bank-revises-term-deposit-rates-after-rbi-repo-rate-hike-senior-citizens-can-earn-up-to-7-75-interest-11796738268629.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All stated rates and details are directly supported by the Mint article.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
+  Groq Qwen: FAIL - The post claims the general deposit rate is 'up to 7.75%', but the source states the rate for general customers is up to 7.15% (7.75% is exclusively for senior citizens).
+  -> blocked by fact-check
+---
+🇮🇳 RBI PROPOSES NEW LOAN RATE DISCLOSURE RULES
+
+📌 RBI proposes common rules for lenders to show loan interest rates.
+📊 Target date: April 2027
+
+📍 India · 📰 Economic Times · ✅ 5 sources
+https://news.google.com/rss/articles/CBMi_gFBVV95cUxQU21FWlpzWWYtdERVWlVOMGVGSTA2WmF1Y2NMamszdlU1X3RNb1Q4RU9YX29HbWk1Q2J1Uzd4UjRaNnJoLTRxSDZ6MFEyUXYteG1hUVJHS0JKWmVRTzZHSEtsbVl5c2FfajV0MzBxS0huaTB1WElfMjYzWThrdWhkNURuYy1NdjNZb1RlX2k5bFVuZFJia3pMWi1XUnc5Y0xpdlQtcTR4QktkMzNYNWlsRkFLZGI5eEdmOW1qWGRzRVZ1V3oyVHlMZGpLSjZxay13M2Y1a0hqcTlzenJxQ01Od3ZrYmxoRkJHQWpaVGVsVWZvb1VvTnlaTmFkbmRyQdIBgwJBVV95cUxQeFJNVC1YUWItWEVRNGNjSXRXYXF2Ym40M09KNl9VT0RxNWY2WTY4ZVZVbG1VdVNObjBGZXFWTmpvbWxSRlJlZkwxVTFXS20tX2liSV9FRUtmcV9sY3pUejd3ZE95YTRaYVJKdFpZTjUyMjlrVi1lWVd6UEhuWFZVaTk4VTNIejg0ekRZb0FpV201MF9tTFJLUm01b2pUa25UREtrQTZvclk4c0FYSUN5MjF1akQtZkZTSlBNR2N6NFJkYmI5SWN3MGctdXdsUmxKWDdYSEJxOEhzOTgtb2Z2YnhMYUtMSldMYmlreWFQZTlvRXUxM0YyVnh5ZDFOWnl5YUxz?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (RBI proposal, common disclosure rules, target date April 2027, India source) are supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the listed sources.
+  Groq Qwen: PASS - All factual claims regarding the RBI's proposal, the target date of April 2027, and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-cb71dff52408
+---
+🇨🇦 CANADA TRADE SURPLUS NARROWS TO $4.5 BILLION
+
+📌 Canada's trade surplus (extra goods sold) dropped to $4.5 billion in October.
+📊 Trade Surplus: $4.5 Billion
+
+📍 Canada · 📰 The Globe and Mail · ✅ 7 sources
+https://www.theglobeandmail.com/business/economy/article-canadas-trade-surplus-us-exports-october-2026/
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (amount, month, narrowing) are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the trade surplus amount ($4.5 billion), the direction (narrowed/dropped), the month (October), and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-4e79ab342a14
+done: 2 post(s) this run
 === run 2026-12-08T13:48:32Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1386,115 +1498,3 @@ daily cap: 12, room left in the last 24h: 0
 daily cap reached, nothing to do this run
 === run 2026-12-05T06:39:44Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-05T04:40:40Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-05T03:47:26Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-05T02:41:37Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-05T00:42:31Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-04T22:43:21Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-04T21:07:59Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-04T20:44:10Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-04T19:13:26Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-04T17:13:54Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-04T15:26:51Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 3
-97/171 sources returned news, 1122 recent items
-re-check of earlier post: 5 fail / 0 pass
-253 new trusted stories, posting up to 3 this run
----
-🇺🇸 NASDAQ FINED $8 MILLION BY SEC OVER LISTING RULES
-
-📌 Nasdaq will pay $8 million to settle US SEC charges over small company listing reviews.
-📊 Fine: $8 million
-#Nasdaq
-
-📍 US · 📰 Press Releases · 🏛️ Official
-https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims (fine amount, SEC settlement, Nasdaq, US location) are directly supported by the SEC press release.
-  Groq GPT-OSS 20B: FAIL - The post’s description of “small company listing reviews” is not directly supported by the source, which specifies “microcap IPO applications.”
-  -> blocked by fact-check
----
-🇮🇳 INDIAN RUPEE FALLS AGAINST US DOLLAR
-
-📌 The Indian rupee fell against the US dollar after the RBI policy decision.
-💡 A weaker currency usually makes imported goods more expensive.
-#Rupee
-
-📍 India · 📰 Cnbc Tv18 · ✅ 4 sources
-https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeElkd0Mxak1zY2taeU5UcGotb1A3Zm9Qb3Z5dURmSEt4dHF6d241eWZ4V0VabHJBOGt5QWh2cV9XYmlXZGlkNVA1THZmOHJYblQwa2dVa0VPSzJvNUx0UHkwNk9XOUdCc0lzdk5Ra3REWkctQXRDaDdaaWpna0pkalNQelJ2NGJUUEFZYlkxNV91b014ekdYclQtQ3ZnRjVmSEhfX3dSSDB2b3pkd0lpejNtRTU5a20wckdYN2RHTnrSAcYBQVVfeXFMUFVxdWhSVnhOV3hxTER0QTNldEFuSk5SM0JaSjRBZmRXdzBiSlNyTFBPMnpiMGk5aWNBc3JfbHhlZXFfa2xTV1QwRnVMNldjMnVXaWJmVVlJRkxRRmNFNmlLLW8tdV91S2YxU1U1cndQZjJ4UW5WVnVZejI5VndWRmk1U0R4a0lFQ0NidHU0QU5fWjlFZWFGQnNXZDUwbTNmcVhkMlZZdVRkbWJTSnIwZWIybl9DSXR1Z2drY0ZuS05XMzBZcEd3?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about the rupee falling after the RBI decision are confirmed by the CNBC TV18 sources, and the general explanation is accurate.
-  Groq GPT-OSS 20B: FAIL - Number of sources claimed (4) does not match the actual sources listed (5).
-  -> blocked by fact-check
----
-🇮🇳 RBI RAISES REPO RATE BY 50 BPS
-
-📌 India's central bank raised the repo rate (the rate banks borrow at) by 50 bps.
-📊 Repo Rate Hike: +50 bps
-💡 Higher rates usually make loans costlier for borrowers.
-#RBI
-
-📍 India · 📰 FCA · 🏛️ Official
-https://www.fca.org.uk/news/blogs/how-should-investors-evaluate-performance
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post cites the FCA source, which does not mention the RBI repo rate hike; the claim is unsupported by the listed source.
-  -> blocked by fact-check
----
-🇮🇳 INDIA CENTRAL BANK RAISES INTEREST RATE BY 0.50%
-
-📌 India raised its repo rate (the rate banks borrow at) by 0.50%.
-📊 RBI Rate Hike: +0.50%
-💡 Higher interest rates usually make loans more expensive for borrowers.
-#RBI
