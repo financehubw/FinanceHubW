@@ -54,12 +54,20 @@ jobs:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME || 'financehubw' }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_KEY }}
+          SHOTS_IN: ${{ inputs.shots }}
         run: |
-          for i in $(seq 1 340); do
+          # Right after a push, status still reports the previous run: wait for the new one to start.
+          [ "${{ inputs.collect_only }}" = "true" ] || sleep 180
+          for i $(seq 1 340); do
             s=$(kaggle kernels status $KAGGLE_USERNAME/financehubw-3d 2>&1); echo "$s"
             echo "$s" | grep -qiE "complete|error|cancel" && break; sleep 60
           done
           mkdir out && kaggle kernels output $KAGGLE_USERNAME/financehubw-3d -p out
+          # Keep only the shots this run asked for, so stale output never overwrites the release.
+          if [ -n "$SHOTS_IN" ]; then
+            python3 -c "import json,os,glob;k=json.loads(os.environ['SHOTS_IN']);[os.remove(f) for f in glob.glob('out/*.mp4') if not any(os.path.basename(f).startswith('hero_'+s+'_') for s in k)]"
+            ls out/*.mp4 || { echo "requested shots missing from kernel output (stale or failed run)"; tail -40 out/*.log; exit 1; }
+          fi
       - name: Attach to broll3d
         env:
           GH_TOKEN: ${{ github.token }}
