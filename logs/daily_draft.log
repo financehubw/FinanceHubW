@@ -1,38 +1,39 @@
 /home/runner/work/FinanceHubW/FinanceHubW/magazine/daily_free.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   d = dt.datetime.utcnow().date()          # today's edition (published the same evening, Mon-Fri)
-105/171 sources returned news, 1203 recent items
-  big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  big: story #1 failed in 6s
-  big #6 draft 1: Groq GPT-OSS: PASS - All numbers, dates, and statements (6,000 jobs cut, 90,000 expected gain, 4.0% unemployment) are directly confirmed by the cited sources. | Groq GPT-OSS 20B: PASS - All numerical and factual claims are directly supported by the cited sources. | Groq Qwen: PASS - All factual claims regarding the job cut of 6,000, the expected increase of 90,000, and the 4.0% unemployment rate are supported by the provided sources.
-  big: story #6 ok in 5s
-  pol: rejected: this repeats the big story (000, economists, expected, had); it must be a different story
-  pol: rejected: this repeats the big story (000, jobs, november, unexpected); it must be a different story
-  pol: rejected: this repeats the big story (000, but, economists, expected); it must be a different story
-  pol: story #3 failed in 9s
-  pol #1 draft 1: Groq GPT-OSS: FAIL - Liquidations figure not supported by sources.
-  pol #1 draft 2: Groq GPT-OSS: FAIL - The claim that Bitcoin fell below $49,000 for the first time since February 2024 is contradicted by the Bitcoin Magazine source, which states the first fall below $50,000 occurred only since August 20
-  pol #1 draft 3: Groq GPT-OSS: PASS - All factual claims are supported by the cited sources. | Groq GPT-OSS 20B: PASS - All factual claims are supported by the cited sources. | Groq Qwen: FAIL - The slide claims liquidations reached $1 billion, but the source specifies $970 million, which is a factual discrepancy.
-  pol: story #1 ok in 12s
-  biz: rejected: biz_stats needs exactly two figures; biz_stats value must be 1-7 characters
+108/171 sources returned news, 1204 recent items
+  big #7 draft 1: Groq GPT-OSS: PASS - All factual statements about the merger ending, valuation disagreement, and the 13% drop in Tesla shares are confirmed by the cited sources. | Groq GPT-OSS 20B: PASS - All claims are supported by the sources. | Groq Qwen: PASS - All factual claims regarding the end of merger talks, the valuation deadlock, and the 13% drop in Tesla shares are supported by the provided sources.
+  big: story #7 ok in 9s
+  pol: rejected: pol_stat must be 1-7 characters (it is 0); pol_stat_l1 must be 1-26 characters (it is 0); pol_stat_l2 must be 1-30 characters (it is 0); pol_stat must be a meaningful figure with a unit, like $100+, 5
+  pol: rejected: these numbers are not in the source: 0
+  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  pol: story #20 failed in 50s
+  pol #17 draft 1: Groq GPT-OSS: PASS - All numeric and factual statements are directly supported by the cited sources. | Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources. | Groq Qwen: PASS - All factual claims regarding the amounts moved by Binance and the early miner, the percentage drop in quantum-exposed supply, and the context of quantum-computing concerns are directly supported by th
+  pol: story #17 ok in 33s
+  biz: rejected: biz_stats needs exactly two figures; each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
   biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
-  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
-  biz: story #30 failed in 5s
-  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); this repeats the big story (000, fell, market, total); it must be a different story
-  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); this repeats the big story (000, fell, market, total); it must be a different story; these numbers are not in
-  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); this repeats the big story (fell, market, total); it must be a different story; these numbers are not in the 
-  biz: story #2 failed in 27s
-  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
-  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
-  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
-  biz: story #12 failed in 7s
-  biz: rejected: these numbers are not in the source: 49000
   biz: rejected: biz_stats needs exactly two figures
-  biz: rejected: these numbers are not in the source: 49000
-  biz: story #31 failed in 6s
-  biz: rejected: biz_headline must be 1-34 characters (it is 36); biz_stats needs exactly two figures; each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
+  biz: story #31 failed in 85s
+  biz: rejected: biz_stats needs exactly two figures; each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
   biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
   biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
-  biz: story #7 failed in 7s
-no story passed the checks for the biz slide; nothing published
+  biz: story #10 failed in 5s
+  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); these numbers are not in the source: 6.0
+  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); these numbers are not in the source: 6.0
+  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); these numbers are not in the source: 6.0
+  biz: story #14 failed in 4s
+  biz: rejected: biz_headline must be 1-34 characters (it is 35); biz_stats needs exactly two figures
+  biz: rejected: biz_body must be 1-130 characters (it is 132)
+  biz: rejected: biz_body must be 1-130 characters (it is 132)
+  biz: story #2 failed in 5s
+  biz: rejected: biz_stats needs exactly two figures; these numbers are not in the source: 5.0
+  biz #5 draft 2: Groq GPT-OSS: PASS - All statements about the rally, tax‑free dividend hopes, and Woori’s 5% rise are confirmed by the cited articles. | Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources. | Groq Qwen: PASS - All factual claims regarding the rally in Korean financial holding stocks, the driver (tax-free dividend hopes), and the specific 5% rise for Woori Financial are supported by the provided sources.
+  biz: story #5 ok in 7s
+  up #29 draft 1: Groq GPT-OSS: PASS - All factual statements are confirmed by the BBC source (date, number of services, and platforms). | Groq GPT-OSS 20B: PASS - All claims are supported by the BBC source. | Groq Qwen: PASS - All factual claims regarding the date, number of services, and specific platforms are supported by the BBC News source.
+  up: story #29 ok in 3s
+  r1 #6 draft 1: Groq GPT-OSS: PASS - Both sources state Japan's Q3 GDP was revised to a -0.8% annualised contraction. | Groq GPT-OSS 20B: PASS - The slide’s claim that Japan’s Q3 GDP was revised to a contraction of -0.8% on an annualised basis is supported by the cited sources. | Groq Qwen: PASS - The slide's claim that Japan's Q3 GDP was revised to a contraction of -0.8% on an annualised basis is directly supported by both sources.
+  r1: story #6 ok in 2s
+  r2 #30 draft 1: Groq GPT-OSS: PASS - All claims about the expected 2.75% rate rise and inflation concerns are directly supported by the source. | Groq GPT-OSS 20B: PASS - The source explicitly states expectations of raising Canada’s interest rate to 2.75% amid rising inflation concerns, matching the slide’s claim. | Groq Qwen: PASS - The slide accurately reflects the source's claim that Canada's interest rate is expected to rise to 2.75% due to inflation concerns.
+  r2: story #30 ok in 90s
+  r3 #11 draft 1: Groq GPT-OSS: PASS - The source explicitly states an estimate of up to £33 billion per year added to UK GDP by 2035. | Groq GPT-OSS 20B: PASS - The slide’s claim that tokenisation could add up to £33 billion a year to UK GDP by 2035 is directly supported by the FCA source. | Groq Qwen: PASS - The slide's claim that tokenisation could add up to £33 billion a year to UK GDP by 2035 is directly supported by the source text.
+  r3: story #11 ok in 50s
+Draft ready for review: magazine/daily/2026-12-08/edition.json (not published)
