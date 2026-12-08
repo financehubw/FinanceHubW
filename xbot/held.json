@@ -32,5 +32,26 @@
   "quote_tweet_id": null,
   "held_at": "2026-12-08T17:57:42Z",
   "approved": false
+ },
+ {
+  "id": "5724fab3e3",
+  "text": "🇺🇸 SEC PROPOSES CRYPTO CUSTODY RULES FOR BROKERS\n\n📌 The SEC proposed rules for brokers to hold crypto with a 20% haircut (capital buffer).\n📊 Crypto haircut: 20%\n\n📍 US · 📰 The Block · ✅ 14 sources\nhttps://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
+  "why": [
+   "crypto: CRYPTO"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-08T18:14:14Z",
+  "approved": false
+ },
+ {
+  "id": "f12378b656",
+  "text": "🇺🇸 US ALLOWS CRYPTO IN 401(K) RETIREMENT PLANS\n\n📌 The US Labor Department finalized a rule allowing crypto and private assets in 401(k) plans (retirement savings accounts).\n📊 $BTC\n\n📍 US · 📰 Bitcoin Magazine · ✅ 5 sources\nhttps://bitcoinmagazine.com/news/labor-department-finalizes-rule-crypto",
+  "why": [
+   "crypto: CRYPTO",
+   "single stock: $BTC"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-08T18:18:57Z",
+  "approved": false
  }
 ]

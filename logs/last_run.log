@@ -1,3 +1,99 @@
+=== run 2026-12-08T18:22:25Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 4
+97/171 sources returned news, 1104 recent items
+re-check of earlier post: 0 fail / 4 pass
+219 new trusted stories, posting up to 2 this run
+---
+🇺🇸 SEC PROPOSES CRYPTO CUSTODY RULES FOR BROKERS
+
+📌 The SEC proposed rules for brokers to hold crypto with a 20% haircut (capital buffer).
+📊 Crypto haircut: 20%
+
+📍 US · 📰 The Block · ✅ 14 sources
+https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (20% haircut, SEC proposal, US context) are directly supported by The Block source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source.
+  Groq Qwen: PASS - All factual claims regarding the SEC's proposal, the 20% haircut, and the source attribution are directly supported by the provided sources.
+  -> HOLD by risk gate: crypto: CRYPTO
+---
+🇺🇸 FED INTEREST RATE HIKE EXPECTED AS INFLATION STAYS HIGH
+
+📌 Markets expect the US central bank to raise rates due to high inflation.
+💡 Higher interest rates usually make loans and borrowing more expensive.
+#Fed
+
+📍 US · 📰 ABC Columbia · ✅ 3 sources
+https://news.google.com/rss/articles/CBMivgFBVV95cUxPNVItMldOWWhBbXppQXMwMng5bkdzNlE3Nmw0Ykx4cEpMRmtFa1JXY3RtcllvRU1MeTdhSjcwcUV6bzh5X2QyLU9JcUVDVEhPWGpvcWtacnA5WWUtLU1pZjg2WHlKaU5SRWt5Y2dIaDNQREV1QUR3MGtyYkR0WC0zWnBVUy1QN3NZS0VDSVhmcXJUTjV3dERsTjhKaWRwSmdTMWE4aS0teUFlZVR5MlhIZ19xUjA5NjB3ZExxOTF3?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim that "Markets expect" a rate hike is not directly supported by the listed sources
+  -> blocked by fact-check
+---
+🇺🇸 US ALLOWS CRYPTO IN 401(K) RETIREMENT PLANS
+
+📌 The US Labor Department finalized a rule allowing crypto and private assets in 401(k) plans (retirement savings accounts).
+📊 $BTC
+
+📍 US · 📰 Bitcoin Magazine · ✅ 5 sources
+https://bitcoinmagazine.com/news/labor-department-finalizes-rule-crypto
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the Bitcoin Magazine article about the DOL rule.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source.
+  Groq Qwen: PASS - All factual claims regarding the US Labor Department finalizing a rule to allow crypto in 401(k) plans are directly supported by the provided sources, and the location and source attribution are corre
+  -> HOLD by risk gate: crypto: CRYPTO; single stock: $BTC
+skip (off-topic or nothing new): US Bond Yields Return Above 5%: Stocks, Bitcoin & Gold Await Fed Decision
+---
+🇺🇸 STOCKS EDGE HIGHER AHEAD OF FED MEETING
+
+📌 US stock indexes rose slightly as big tech companies led a market recovery.
+📊 $SPX
+💡 Central bank meetings often sway borrowing costs and overall market direction.
+#Fed
+
+📍 US · 📰 Reuters · ✅ 2 sources
+https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post says big‑tech companies led a market recovery, but the Reuters article reports a tech rebound faltering and indexes merely treading water.
+  -> blocked by fact-check
+---
+🇬🇧 FTSE 100 SLIPS FROM RECORD HIGH
+
+📌 The UK stock market dropped 0.23% as shop shares fell.
+📊 FTSE 100: -0.23%
+💡 Lower stock prices usually mean less value for retirement funds.
+#FTSE
+
+📍 UK · 📰 Yahoo Finance UK · ✅ 3 sources
+https://news.google.com/rss/articles/CBMiggFBVV95cUxPT0RFeXBUTzItVjR1czhSbjZaQ0dUR2g4TXI1X0FIMDU1S1VJVW9IRm93Slo0ZUZCWnA1RlJ5N3BzdmlFZVN4amtuZ0FEd2NaTnNXY2ZWMFdyVzdnenl6M3Voa25MNzFpaElUMGFDazJvYzJBN3ZCbVE5UG9MdGxndGRR?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about the FTSE 100 drop, percentage, record high, and retailer impact are confirmed by the cited sources, and the general explanation is accurate.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the FTSE 100's 0.23% drop, the impact of retailer shares, and the source attribution are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: PASS - All factual claims, including the percentage drop and the reason for the decline, are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-25f6948d9b3a
+---
+🇺🇸 FED RATE HIKE EXPECTED THIS WEEK
+
+📌 Markets await another interest rate hike (the cost of borrowing money) by the Fed.
+💡 Higher rates usually make loans costlier.
+#Fed
+
+📍 US · 📰 BigGo Finance · ✅ 3 sources
+https://news.google.com/rss/articles/CBMidkFVX3lxTE9rTjA0WllaVGlDQ05UNWZqNm56WVVrSWc1NmlGbmxMUEYtZTMxOGdiRFRyWW5wbkNtd29iWDExWnFkYWZkVFhEX2F4bllsSzB6bnUtVlBUb0QzT1pUMmFVcUlpcGpFZXhOZHlUZDRIYjVPNXFWVmc?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about an expected Fed rate hike this week and the general effect of higher rates are supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source.
+  Groq Qwen: PASS - The post accurately reflects the sources' reporting that the Fed is expected to hike rates this week, and the general explanation of higher rates is correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-ae25edd6e991
+done: 2 post(s) this run
 === run 2026-12-08T18:00:46Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1402,99 +1498,3 @@ re-check of earlier post: 2 fail / 2 pass
 
 📍 Global · 📰 Gulf News · ✅ 5 sources
 https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLUw2UTJSa2VrUjh5dTJEcU5STkdDcnpDMHlwUFBkZDBMVkhBVDdXV2tfSlBreTJqTldRcURRMHNfbGhKaWtJTWRZR05JZXZZRl9VSkJia3J3N24yOXBOSFRxd3VNVXE1WExvc2h4bGtFZFdHc3VJWktyZkNhdTZGVl9LWWFOMEhDajRvVnd4dkFpT1ZRdUljM3BNSGhtVnV3ak5CaWxXU3UtMUZGMko3elhlY1NRZDlBVWlOem1zTEN5LUXSAdYBQVVfeXFMTkFObDBaekcxZ0xLMWpvNXF5ZEpUTzkzMDFFQnlRUEUwaEdtWkNscDNoMWVJWEtLS1BkZUU1QmVNaUVGNU9PYTYyMlUtWEl3WTRZdnpoeGlXbUMtN0Q2M1lPWDQ0NlhWSnoxMi1QSFEycEVVZVphZDgxMkJGamJEVl9Lbi1Jb3RwX0FOR19qa3NpVktzYTNTcmtEM3ZNb2taSHVFWGFBdlVTekUwY2w0NV9FX1BJS2xUUmRrS1hxYnc5TlVnWllIeGtET0pwdkloanJXXzV3QQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The location tag 'Global' does not match the Gulf News source, which is region-specific
-  -> blocked by fact-check
-skip (off-topic or nothing new): Global brokerages see further RBI repo rate hikes to contain inflation
----
-🌐 BITCOIN FALLS BELOW $41,000
-
-📌 Bitcoin dropped below $41,000 as over $7 billion in crypto bets were wiped out.
-📊 $BTC: Below $41,000
-💡 Big market drops can quickly wipe out traders who use borrowed money.
-
-📍 Global · 📰 CryptoSlate · ✅ 3 sources
-https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/
-  written by Gemini
-  Groq GPT-OSS: FAIL - CryptoSlate source reports Bitcoin fell below $42,000, not $41,000, so the price claim isn’t supported.
-  -> blocked by fact-check
----
-🇬🇧 BANK SEPAH TO ENTER ADMINISTRATION
-
-📌 Bank Sepah plans to enter administration after the UK reintroduced sanctions on it.
-💡 Sanctions can stop a bank from carrying out normal business activities.
-#Banking
-
-📍 UK · 📰 FCA · 🏛️ Official
-https://www.fca.org.uk/news/statements/bank-sepah-international-plc-intention-enter-administration
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about the bank's intention, sanction reintroduction, and general sanction effect are directly supported by the FCA source.
-  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
-  Groq Qwen: PASS - All factual claims regarding the bank's intention to enter administration, the reintroduction of UK sanctions on 1 October 2025, and the source attribution are directly supported by the provided text.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: PASS - All factual claims, including the intention to enter administration and the reintroduction of UK sanctions, are supported by the source.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-332e7d85ff64
----
-🌐 WORLD BANK TARGETS RECORD $100B FOR POOREST NATIONS
-
-📌 The World Bank aims to raise $100B to help the world's poorest countries.
-📊 Funding target: $100 billion
-
-📍 Global · 📰 Reuters · ✅ 4 sources
-https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3JBckZRbEZZbmxQNHZPaU9uQ1dRUTBicXNJTVdIZzNKRXgwZjgzTXpCemRubWFZaXR3N1NHcWlXMy1PWDNHMEhnSGJGek9zNTFmc1l4SjlHak5XXzh5bE50SlNJdVhadWlaTkY0YTF0X001VnJlV1ExSXFqRjBhNm0zbXo0QzBzVU0tenBkeFJNRW4yUzZrcllsdnpidjhDRVFZOS1LVHgxTnJ1YnEtamdkc2xwanRXVE0tRllpRXc?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about the World Bank's $100 billion target for poorest nations are directly supported by the Reuters source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Reuters source.
-  Groq Qwen: PASS - All factual claims regarding the $100 billion target, the entity (World Bank), and the beneficiaries (poorest nations) are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-c51f3e1d00a7
----
-🇮🇳 INDIA BUDGET 2027 TO FOCUS ON GROWTH AND REFORMS
-
-📌 India's next budget will focus on economic growth while watching inflation.
-💡 Inflation (rising prices) usually increases everyday living costs for families.
-#India
-
-📍 India · 📰 NDTV Profit
-https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWlBhdVpObVplRUZlS3o3aVRWQjhGZU5VTzk4SzdOcFdwTkh2WWNkSWZlQkdMV19WN2pmSktRNkdZZjRzZzBYWmNPNFBncm1hUXNqVlU1Q3o4MGdxMEowa01ucWRnUC1weUYwM0lLYVZHNFBfNWdZU2JtMEZyWEw2U0Q1U0NENUYyYjNzUEtxVHotLWg2TUtEaTZaMVFBcF9DSUU0V2dIQ2NnM2dtU2xYc296aGtJeVZkdGNpQjVKWkVWSHRvMHVnT0c3VzJYMVZyLTVnNnRR0gHeAUFVX3lxTE5fZG81TVFBTW5YbkdHaWhsaDFjWGE3a0Q1enU0dVIzLVVXaTFwbUNhMnZ1eHFRVUxENm5LRzF4T2VwYnU1SW1sTFNXTThOUGtoNXd2R2k4alRqZ1N0RlIzcFRYa2ZwRmJCb2pLdU9ENkliMUg2SGdMQTd1SlVZdm84eU9RUnpOUWRaMTVaRnd2UXI2T1I3MTdUTW5YaFo5X2FERUZHRTZfeFFOeFZ1RlhGYUY1NXVCdU00dGJqNEJkR2FHQU5pRWZmdkFLOUhrMG1VQkF0bklka1VMaW42dw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about the budget focus and inflation are directly supported by the NDTV Profit source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the NDTV Profit source and the general explanation is accurate.
-  Groq Qwen: PASS - The post accurately reflects the source headline regarding the focus on growth and reforms and the attention to inflation, with correct location and source attribution.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-32dbf0d6fa7a
-done: 3 post(s) this run
-=== run 2026-12-05T13:38:02Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 163ec527f9
-held post expired: ff38e612a5
-daily cap: 12, room left in the last 24h: 7
-81/171 sources returned news, 751 recent items
-184 new trusted stories, posting up to 1 this run
----
-🇮🇳 GLOBAL BROKERAGES EXPECT MORE RBI RATE HIKES
-
-📌 Global brokerages expect India's central bank to raise interest rates further.
-💡 Higher rates usually make loans costlier.
-#RBI
-
-📍 India · 📰 Mathrubhumi English · ✅ 2 sources
-https://news.google.com/rss/articles/CBMivAFBVV95cUxOZDFKZ3YyaXhuTjZlaDQxOFV3RktWdThlNU9sYmFoRG1yc1czNTJRazdZWWpDNzRER3J1eHBFdENlYUFqazlJOTQyOE5vMDVHWUp6T2Njdm85dkV0MDJDeTlTQlNUTEtxVWNOVTRVNnJYcktrZldDSTdUT1VsemI5Q3NDa3huQ2RVU2VyVkNYdFFrQ0FSX2J5em5hcUZSTXhEOS1LQ1ozQnFjWnhlNFZSVDRKazV1dHVOY1dWRdIBwgFBVV95cUxQY1YwRFdCQnkwQ2dtUS1UTXNIX2I2SGgzNWxJbmNEWFBnUDRjTFpDQi1mWFNjamhFZzhCMGFiYnQ5M09CZUpiX0FJaDI0YmVQbFprSktTb1EwellVREtwdVJ6d3N1RkJXSm9ya1k1X29KYUhnd3lCeWQ1QVhxMkZrNm5hdHlYWEFNQk13cXNvakEzRnhGRGZ4ek9ZZXpqMzhKUjd1Z2UxaEJUaFpSTkc0RWdRaGNfWGF5NWNWR2hWeFJoZw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the cited sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - The post accurately reflects the source headlines regarding global brokerages expecting further RBI rate hikes, and the general explanation of higher rates is correct.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (HTTP 400: {"error":{"message":"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice","code":400,"metadata":{")
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🇮🇳 INDIA FM SPEAKS ON GDP GROWTH AND ECONOMY
-
-📌 India's Finance Minister spoke about economic growth, the rupee, and the Union Budget.
-#India
-
