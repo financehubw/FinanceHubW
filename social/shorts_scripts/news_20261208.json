@@ -1,0 +1,47 @@
+{
+ "id": "news_20261208",
+ "title": "Future ECB chief backs measured rate tightening (today's money news)",
+ "thumb": "*TODAY:* Future ECB chief backs measured rate tig",
+ "thumb_photo": "euro banknotes",
+ "thumb_tag": "NEWS",
+ "caption": "The next ECB (Europe central bank) chief supports gradual rate tightening.\n\nHigher central bank rates usually make loans more expensive.",
+ "comment": "Good news or bad news for your money? 👇",
+ "tags": [
+  "#news",
+  "#finance",
+  "#stockmarket",
+  "#money",
+  "#economy",
+  "#breaking"
+ ],
+ "sources": [
+  "Europe,  Reuters,  4 sources"
+ ],
+ "scenes": [
+  {
+   "say": "Today in money. Future ECB chief backs measured rate tightening.",
+   "chat": "Future ECB chief backs measured rate tightening."
+  },
+  {
+   "say": "The next ECB (Europe central bank) chief supports gradual rate tightening.",
+   "photo": "euro banknotes",
+   "clip": {
+    "kicker": "Europe",
+    "year": "8 Dec",
+    "text": "Future ECB chief backs measured rate tightening"
+   }
+  },
+  {
+   "say": "Why it matters. Higher central bank rates usually make loans more expensive.",
+   "slide": [
+    "Higher central bank rates usually make loans more expensive."
+   ]
+  },
+  {
+   "say": "Follow for the day's money news in under a minute.",
+   "photo": "newspaper",
+   "big": "Follow",
+   "sub": "daily money news"
+  }
+ ]
+}

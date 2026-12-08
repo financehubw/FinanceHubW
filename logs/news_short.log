@@ -1,19 +1,12 @@
 /home/runner/work/FinanceHubW/FinanceHubW/social/news_short.py:27: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now = dt.datetime.utcnow()
-news short: Openai misses revenue goal, US stock futures drop (today's money news)
-rendering news_20261204
-  -> news_20261204.mp4 | Openai misses revenue goal, US stock futures drop (today's money news)
-[vost#0:0/rawvideo @ 0x60292499ae40] [vost#0:0/rawvideo @ 0x601e7a884f00] Error submitting a packet to the muxer: Broken pipe
-Error submitting a packet to the muxer: Broken pipe
+news short: Future ECB chief backs measured rate tightening (today's money news)
+rendering news_20261208
+  -> news_20261208.mp4 | Future ECB chief backs measured rate tightening (today's money news)
+[vost#0:0/rawvideo @ 0x5aeeb93fc440] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x602924974bc0] Error muxing a packet
-[out#0/rawvideo @ 0x601e7a8ec040] Error muxing a packet
-[out#0/rawvideo @ 0x602924974bc0] [out#0/rawvideo @ 0x601e7a8ec040] Task finished with error code: -32 (Broken pipe)
-Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x602924974bc0] [out#0/rawvideo @ 0x601e7a8ec040] Terminating thread with return code -32 (Broken pipe)
-Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x601e7a8ec040] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x602924974bc0] [out#0/rawvideo @ 0x601e7a8ec040] Error closing file: Broken pipe
-Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x602924974bc0] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5aeeb93fc0c0] Error muxing a packet
+[out#0/rawvideo @ 0x5aeeb93fc0c0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5aeeb93fc0c0] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5aeeb93fc0c0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5aeeb93fc0c0] Error closing file: Broken pipe
