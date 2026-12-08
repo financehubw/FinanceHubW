@@ -53,7 +53,9 @@ def title(kicker, name, dur=7, cage=0.0):
             f'<div id="t" class="clip" data-start="0" data-duration="{dur}" data-track-index="4">{words}</div>')
     if cage:   # recurring motif: the cage behind the chapter card, brighter as the bank gets closer to release
         body = (f'<video id="cg" class="clip" src="cage.mp4" muted data-start="0" data-duration="{dur}" data-track-index="1" '
-                f'style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:{cage:.2f}"></video>' + body)
+                f'style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:{cage:.2f}"></video>'
+                f'<div id="sc" class="clip" data-start="0" data-duration="{dur}" data-track-index="7" style="position:absolute;inset:0;'
+                f'background:radial-gradient(ellipse 1000px 400px at 50% 47%,rgba(5,5,5,.96) 0 60%,transparent 100%)"></div>' + body)
     js = """tl.fromTo("#k",{opacity:0,letterSpacing:"1.1em"},{opacity:1,letterSpacing:".5em",duration:1.1,ease:"power3.out"},0.1)
 .fromTo("#r",{scaleX:0},{scaleX:1,duration:.5,ease:"power4.out"},0.45)
 .fromTo("#t .w",{opacity:0,y:50,filter:"blur(12px)"},{opacity:1,y:0,filter:"blur(0px)",duration:.6,stagger:.09,ease:"power3.out"},0.6)
@@ -174,9 +176,9 @@ HERE_CHARTS = Path(__file__).resolve().parents[1] / "cboi" / "charts"
 
 def still(img, dur=14):
     """A finished still (e.g. the sourced profit chart) with a slow push-in, so it never sits static."""
-    css = "#s{position:absolute;inset:0;width:1920px;height:1080px;object-fit:contain;background:#EFE7D4}"
+    css = "#s{position:absolute;inset:0;width:1920px;height:1080px;object-fit:contain;background:#EFE7D4}.bg{background:#EFE7D4}.grain{display:none}"
     body = f'<img id="s" class="clip" src="{img}" data-start="0" data-duration="{dur}" data-track-index="2"/>'
-    js = 'tl.fromTo("#s",{opacity:0,scale:1.0},{opacity:1,duration:.6},0).to("#s",{scale:1.06,duration:%d,ease:"none"},0);' % dur
+    js = 'tl.fromTo("#s",{opacity:0},{opacity:1,duration:.6},0).fromTo("#s",{scale:0.95},{scale:1.0,duration:%d,ease:"none"},0);' % dur
     return page(dur, css, body, js)
 
 
