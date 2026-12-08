@@ -1,3 +1,9 @@
+=== run 2026-12-08T05:22:01Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-08T04:01:18Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html
 💡 Higher rates usually make loans like home and car loans costlier.
 #RBI
 
-📍 India · 📰 BusinessLine · ✅ 2 sources
-https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaE5acFRsbVUyWmp5OG84c3BXeUk1dW1rclA4M0Fac0NqVjNDa3BoOFFhZnQyVWlDWVFMZ3p6ZU50UHZOTnRBZ2xCRGtseGd1LVJXdTRhRlk3UDJDT19FcEtwX0x5QzBFNmpORlRpLWhmc1IwdUhzREpnMDhRWlpXVkJaQ2hPeDh4Sk1LN3pfbXZvS1MtNzJfaFZsYURtVC16cTFTVnpNVkIzQW0tMmk3NlVkNU1xM2lDREtBZ2JBM2VvNlR5YldobVNfNGpXRVBVQVNldWxPQkF6LVlJUmZpbjRn0gHoAUFVX3lxTE5lSzhUNFpEVjBfNVZwSUk4Y0Z2bk8weEZfUC1HdWI2NmYzSnRYTVJOVXBVMzE1MlhHcnNlVDNsbkFIU0w4RlVILXZUWU9Sa3FCcGZyVXJfSjMwYjg3VWhrMUNNNERyZTM5S1pDNm84c3hjRG4tMzJSR3FwTDZZX2hQUThTZEFVeXAtMHpXV2FrWFJENzNPd2JSUTU1UWpDZkdta0NCazFEb1AwVElqdEpScUZKcmFWeHZaSHhmQWZXZHZwNjZjblIzNDd1Q3B6WHNpcTJXVVN5Q3l6RHlkRnN3VWZFaUowU1E?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly backed by the BusinessLine and Rediff sources
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: FAIL - The sources contradict each other on the magnitude of the rate hike (75 bps vs 50 bps), making the specific factual claim unsupported by a consistent source.
