@@ -1,26 +1,5 @@
 [
  {
-  "id": "7d97be61fe",
-  "text": "🇺🇸 TESLA DROPS 12% AS NASDAQ SLIDES 1.3%\n\n📌 Tech stocks fell as Tesla dropped 12% and the Nasdaq lost 1.3%.\n📊 $TSLA: -12%\n💡 Stock market drops can lower the value of investment funds.\n#Nasdaq\n\n📍 US · 📰 San Francisco Chronicle · ✅ 7 sources\nhttps://news.google.com/rss/articles/CBMirAFBVV95cUxQOG4zUU80angyNFVaVFhjczZKbFRuR3ZtNk9raEFtWEVzam9HQndfUnRyQldiNVBNSnNRZjk4Nk5xVk1KNjZnYThpU2JiYmkxdl9kc2tDTzI0N01lbkZNakV4MXRvZ1VpMlZ3SFNXdDZveERqT2pjOW14cXlzc1pvLU9PeTR0UzE5Y1lSRm94MVJuSHZLUk1XeHZ4ODhOUC1iWG50ZnhDQlNFSVh4?oc=5",
-  "why": [
-   "single stock: $TSLA"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-07T16:07:18Z",
-  "approved": false
- },
- {
-  "id": "22ed3ff3ce",
-  "text": "🇺🇸 TESLA AND SPACEX SCRAP MERGER TALKS\n\n📌 Tesla shares fell 13% after the company ended merger talks with SpaceX.\n📊 $TSLA: -13%\n#Tesla\n\n📍 US · 📰 Mint · ✅ 4 sources\nhttps://www.livemint.com/market/stock-market-news/tesla-shares-crash-spacex-jump-after-merger-talks-collapse-what-does-it-mean-for-musks-business-empire-and-investors-11796650746429.html",
-  "why": [
-   "single stock: $TSLA",
-   "fact-check only just passed (2 checkers)"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-07T16:14:19Z",
-  "approved": false
- },
- {
   "id": "8f8a9e3009",
   "text": "🇦🇺 BREAKING: AUSTRALIA KEEPS RATES STEADY\n\n📌 The central bank kept the cash rate (the rate banks borrow at) at 4.85%.\n📊 Cash rate: 4.85%\n\n📍 Australia · 📰 The Guardian · ✅ 17 sources\nhttps://news.google.com/rss/articles/CBMiuwFBVV95cUxOVkVZc0wtNkloWWJPS2RqN3Y2QzhKaGF0MEhYMFhaUWJyS1BoQmwzb3ZQVUpLdW1ua19pbjlxU0pIVzc1S3pXY1FRSGVvVXhCT2pwVVdMLVJSZXlfUldDMmQ1N05KUzFBYzBYNnEtZjludkNmMmVnTWQ1Wnk1RUpOQnA5aktMOVh3bnJGTHlkYThuSGx3QllCMUlLZjM2Zk1VZ2t6ZzFhVlcwRmJxYXJWbEpCbWNpR0h1dlcw?oc=5",
   "why": [
@@ -40,6 +19,18 @@
   ],
   "quote_tweet_id": null,
   "held_at": "2026-12-08T15:51:37Z",
+  "approved": false
+ },
+ {
+  "id": "cb3dfb1379",
+  "text": "🌐 BITCOIN STAYS NEAR $47K AHEAD OF FED DECISION\n\n📌 Bitcoin stays near $47,000 as traders wait for the US Fed rate decision.\n📊 $BTC: $47,000\n\n📍 Global · 📰 Cointelegraph.com News · ✅ 2 sources\nhttps://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "why": [
+   "crypto: BITCOIN",
+   "single stock: $BTC",
+   "fact-check only just passed (2 checkers)"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-08T17:57:42Z",
   "approved": false
  }
 ]
