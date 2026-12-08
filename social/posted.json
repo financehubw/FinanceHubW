@@ -2166,6 +2166,19 @@
     "Instagram": "Instagram could not process the video: Error: Media upload has failed with error code 2207052"
    },
    "format": "hf_short"
+  },
+  {
+   "file": "clip_energy_crisis_1975_2.mp4",
+   "title": "1975 Documentary: Oil shortage forced half a million out of work",
+   "date": "2026-12-08T20:11:27Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/G28VL2hmelg",
+    "Instagram": "18290757532290383",
+    "Facebook": "4800113120267579"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
   }
  ]
 }
