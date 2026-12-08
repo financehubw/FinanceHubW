@@ -1,25 +1,9 @@
 {
  "totals": {
-  "ig_views": 17945,
+  "ig_views": 17900,
   "fb_views": 0
  },
  "shorts": [
-  {
-   "file": "pets_com_crash.mp4",
-   "title": "This company went from IPO to closed in 268 days | Money Stories #9",
-   "posted": "2026-11-09T14:02:30Z",
-   "ig": {
-    "views": 101,
-    "reach": 93,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "saved": 0
-   },
-   "fb": {
-    "views": 0
-   }
-  },
   {
    "file": "clip_fdr33_action.mp4",
    "title": "FDR's first speech as president, during the 1933 bank panic",
@@ -1881,9 +1865,9 @@
    "title": "1975 Documentary: Oil prices jumped fourfold after 1973 embargo",
    "posted": "2026-12-07T21:53:00Z",
    "ig": {
-    "views": 148,
-    "reach": 121,
-    "likes": 0,
+    "views": 149,
+    "reach": 122,
+    "likes": 1,
     "comments": 1,
     "shares": 0,
     "saved": 0
@@ -1897,9 +1881,9 @@
    "title": "Future ECB chief backs measured rate tightening (today's money news)",
    "posted": "2026-12-08T07:53:27Z",
    "ig": {
-    "views": 24,
-    "reach": 22,
-    "likes": 0,
+    "views": 26,
+    "reach": 24,
+    "likes": 1,
     "comments": 1,
     "shares": 0,
     "saved": 0
@@ -1913,8 +1897,24 @@
    "title": "Your ₹10 lakh FD is only half safe",
    "posted": "2026-12-08T15:01:25Z",
    "ig": {
-    "views": 2,
-    "reach": 0,
+    "views": 41,
+    "reach": 33,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saved": 0
+   },
+   "fb": {
+    "views": 0
+   }
+  },
+  {
+   "file": "clip_energy_crisis_1975_2.mp4",
+   "title": "1975 Documentary: Oil shortage forced half a million out of work",
+   "posted": "2026-12-08T20:11:27Z",
+   "ig": {
+    "views": 14,
+    "reach": 9,
     "likes": 0,
     "comments": 1,
     "shares": 0,

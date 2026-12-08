@@ -1,34 +1,34 @@
 {
  "channel": {
-  "viewCount": "67555",
+  "viewCount": "68962",
   "subscriberCount": "36",
   "hiddenSubscriberCount": false,
-  "videoCount": "175"
+  "videoCount": "176"
  },
  "analytics": "ok",
  "traffic_sources": {
-  "SHORTS": 59373,
-  "YT_SEARCH": 1955,
-  "YT_OTHER_PAGE": 1126,
-  "YT_CHANNEL": 197,
+  "SHORTS": 62741,
+  "YT_SEARCH": 2023,
+  "YT_OTHER_PAGE": 1219,
+  "YT_CHANNEL": 203,
   "SUBSCRIBER": 29,
-  "EXT_URL": 15,
-  "HASHTAGS": 5,
+  "EXT_URL": 21,
+  "HASHTAGS": 7,
   "SOUND_PAGE": 4,
+  "NO_LINK_OTHER": 2,
   "RELATED_VIDEO": 2,
-  "NO_LINK_OTHER": 1,
-  "PLAYLIST": 1,
+  "PLAYLIST": 2,
   "NOTIFICATION": 1
  },
  "countries": {
-  "US": 43921,
-  "CA": 2780,
-  "GB": 2166,
-  "AU": 1165,
-  "DE": 861,
-  "IN": 802,
+  "US": 46722,
+  "CA": 2892,
+  "GB": 2272,
+  "AU": 1247,
+  "DE": 904,
+  "IN": 825,
   "NL": 422,
-  "IE": 305,
+  "IE": 339,
   "SE": 142,
   "ZA": 113,
   "BE": 99,
@@ -47,7 +47,7 @@
    "views": 475,
    "likes": 4,
    "comments": 0,
-   "avg_view_pct": 52.1,
+   "avg_view_pct": 52.3,
    "avg_view_sec": 10,
    "subs_gained": 0,
    "shares": 0
@@ -775,7 +775,7 @@
    "views": 1128,
    "likes": 9,
    "comments": 2,
-   "avg_view_pct": 87.1,
+   "avg_view_pct": 87.2,
    "avg_view_sec": 13,
    "subs_gained": 0,
    "shares": 0
@@ -803,7 +803,7 @@
    "views": 1080,
    "likes": 14,
    "comments": 2,
-   "avg_view_pct": 80.4,
+   "avg_view_pct": 80.1,
    "avg_view_sec": 22,
    "subs_gained": 1,
    "shares": 3
@@ -901,10 +901,10 @@
    "views": 1368,
    "likes": 17,
    "comments": 2,
-   "avg_view_pct": 84.7,
+   "avg_view_pct": 84.8,
    "avg_view_sec": 16,
    "subs_gained": 0,
-   "shares": 1
+   "shares": 2
   },
   {
    "id": "xwAo9DVueJw",
@@ -1654,7 +1654,7 @@
    "posted": "2026-11-24T18:32:41Z",
    "title": "President Roosevelt: Relief rolls are declining in 1935 #Shorts",
    "duration": "PT36S",
-   "views": 418,
+   "views": 419,
    "likes": 5,
    "comments": 5,
    "avg_view_pct": 56.9,
@@ -2105,7 +2105,7 @@
    "views": 590,
    "likes": 6,
    "comments": 1,
-   "avg_view_pct": 57.7,
+   "avg_view_pct": 57.5,
    "avg_view_sec": 15,
    "subs_gained": 0,
    "shares": 0
@@ -2133,7 +2133,7 @@
    "views": 163,
    "likes": 5,
    "comments": 1,
-   "avg_view_pct": 47.7,
+   "avg_view_pct": 45.9,
    "avg_view_sec": 13,
    "subs_gained": 1,
    "shares": 0
@@ -2175,7 +2175,7 @@
    "views": 1008,
    "likes": 10,
    "comments": 2,
-   "avg_view_pct": 35.2,
+   "avg_view_pct": 35.1,
    "avg_view_sec": 10,
    "subs_gained": 0,
    "shares": 0
@@ -2189,8 +2189,8 @@
    "views": 67,
    "likes": 1,
    "comments": 1,
-   "avg_view_pct": 66.5,
-   "avg_view_sec": 15,
+   "avg_view_pct": 70.8,
+   "avg_view_sec": 16,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2217,7 +2217,7 @@
    "views": 79,
    "likes": 0,
    "comments": 1,
-   "avg_view_pct": 21.9,
+   "avg_view_pct": 21.7,
    "avg_view_sec": 8,
    "subs_gained": 0,
    "shares": 0
@@ -2228,11 +2228,11 @@
    "posted": "2026-12-05T15:02:54Z",
    "title": "President Kennedy: Across-the-board cut in corporate and personal taxes #Shorts",
    "duration": "PT23S",
-   "views": 758,
+   "views": 764,
    "likes": 19,
    "comments": 3,
-   "avg_view_pct": 66.3,
-   "avg_view_sec": 15,
+   "avg_view_pct": 72.3,
+   "avg_view_sec": 16,
    "subs_gained": 0,
    "shares": 1
   },
@@ -2256,13 +2256,13 @@
    "posted": "2026-12-05T22:33:46Z",
    "title": "President Kennedy: Tax cuts will benefit consumers and businessmen #Shorts",
    "duration": "PT23S",
-   "views": 3134,
+   "views": 3143,
    "likes": 66,
    "comments": 3,
-   "avg_view_pct": 63.0,
-   "avg_view_sec": 14,
-   "subs_gained": 3,
-   "shares": 12
+   "avg_view_pct": 78.0,
+   "avg_view_sec": 17,
+   "subs_gained": 4,
+   "shares": 18
   },
   {
    "id": "g6Ktj44YCKs",
@@ -2270,11 +2270,11 @@
    "posted": "2026-12-06T05:32:38Z",
    "title": "1947 educational film: Why modern society cannot run on barter #Shorts",
    "duration": "PT43S",
-   "views": 1039,
+   "views": 1044,
    "likes": 12,
    "comments": 9,
-   "avg_view_pct": 45.8,
-   "avg_view_sec": 19,
+   "avg_view_pct": 59.7,
+   "avg_view_sec": 25,
    "subs_gained": 0,
    "shares": 1
   },
@@ -2286,7 +2286,11 @@
    "duration": "PT28S",
    "views": 20,
    "likes": 0,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 80.4,
+   "avg_view_sec": 22,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "gHukrmdPyi8",
@@ -2294,9 +2298,13 @@
    "posted": "2026-12-06T17:20:34Z",
    "title": "1947 educational film: What gives paper currency its value? #Shorts",
    "duration": "PT34S",
-   "views": 877,
-   "likes": 15,
-   "comments": 4
+   "views": 895,
+   "likes": 16,
+   "comments": 4,
+   "avg_view_pct": 48.8,
+   "avg_view_sec": 16,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "c_okPkPN7Nk",
@@ -2304,9 +2312,13 @@
    "posted": "2026-12-06T20:26:52Z",
    "title": "1947 Film: Where banks invest customer money to turn a profit #Shorts",
    "duration": "PT30S",
-   "views": 1054,
+   "views": 1056,
    "likes": 20,
-   "comments": 3
+   "comments": 3,
+   "avg_view_pct": 100.4,
+   "avg_view_sec": 30,
+   "subs_gained": 1,
+   "shares": 0
   },
   {
    "id": "nu9jtnA5ZMg",
@@ -2314,9 +2326,13 @@
    "posted": "2026-12-06T22:31:58Z",
    "title": "$100 a month into McDonald's since 1990 is now worth this #Shorts",
    "duration": "PT16S",
-   "views": 23,
+   "views": 25,
    "likes": 0,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 46.8,
+   "avg_view_sec": 7,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "lQTE6l_UtfU",
@@ -2324,9 +2340,13 @@
    "posted": "2026-12-07T06:23:41Z",
    "title": "1947 Film: How entrepreneurs secured business loans in 1947 #Shorts",
    "duration": "PT41S",
-   "views": 1967,
+   "views": 2071,
    "likes": 32,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 65.4,
+   "avg_view_sec": 26,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "dKd7VbH-wqU",
@@ -2344,7 +2364,7 @@
    "posted": "2026-12-07T21:53:00Z",
    "title": "1975 Documentary: Oil prices jumped fourfold after 1973 embargo #Shorts",
    "duration": "PT20S",
-   "views": 62,
+   "views": 78,
    "likes": 2,
    "comments": 1
   },
@@ -2354,7 +2374,7 @@
    "posted": "2026-12-08T07:53:27Z",
    "title": "Future ECB chief backs measured rate tightening (today's money news) #Shorts",
    "duration": "PT17S",
-   "views": 24,
+   "views": 25,
    "likes": 0,
    "comments": 1
   },
@@ -2365,6 +2385,16 @@
    "title": "Your \u20b910 lakh FD is only half safe #Shorts",
    "duration": "PT27S",
    "views": 14,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "G28VL2hmelg",
+   "file": "clip_energy_crisis_1975_2.mp4",
+   "posted": "2026-12-08T20:11:27Z",
+   "title": "1975 Documentary: Oil shortage forced half a million out of work #Shorts",
+   "duration": "PT31S",
+   "views": 45,
    "likes": 0,
    "comments": 1
   }
