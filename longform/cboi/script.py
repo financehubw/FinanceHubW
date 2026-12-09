@@ -985,3 +985,10 @@ def _shift(d): return {(k + 1 if k >= _wi else k): v for k, v in d.items()}
 SCENES.insert(_wi, _W); BROLL.insert(_wi, BROLL[_wi - 1]); ART.insert(_wi, ART[_wi - 1])
 for _name in ("DOCS", "MAPS", "PHOTOS", "NEWS", "HERO3D", "LABELS", "HOLD", "STAT_FROM", "STAT_DELAY"):
     globals()[_name] = _shift(globals()[_name])
+
+# 9 Dec fix: stray stock footage (boarding pass, Fourier machine) replaced by our own 3D shots until file_stack exists.
+for _k, (_s, _t) in enumerate(SCENES):
+    if _s.startswith("card|2008 to 2014"): HERO3D[_k] = "chart_crash_0"
+    if _s.startswith("stat|₹1.44 lakh crore"): HERO3D[_k] = "loan_files_1"
+    if _s.startswith("card|Who is still holding"): HERO3D[_k] = "notes_stack_0"
+    if _s.startswith("card|The real story"): HERO3D[_k] = "bank_facade_1"
