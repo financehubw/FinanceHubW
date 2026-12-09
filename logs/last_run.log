@@ -1,3 +1,51 @@
+=== run 2026-12-09T02:08:02Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+101/171 sources returned news, 954 recent items
+229 new trusted stories, posting up to 2 this run
+---
+🌏 ASIAN STOCKS FALL AHEAD OF FED RATE DECISION
+
+📌 Asian stocks fell as investors wait for the US Fed interest rate decision.
+💡 Interest rate changes can affect borrowing costs for people and businesses.
+#Fed
+
+📍 Asia · 📰 Economic Times · ✅ 9 sources
+https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-fall-ahead-of-fed-rate-decision-nvidia-woes-weigh-on-sentiment/articleshow/136576813.cms
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims "✅ 9 sources" but the listed sources total fewer than nine.
+  -> blocked by fact-check
+---
+🇺🇸 TRUMP DEMANDS LOWEST INTEREST RATES FOR THE US
+
+📌 Trump wants the lowest rates as the Fed plans a 0.25% hike to 4%-4.25%.
+📊 Expected Fed rate: 4%-4.25%
+
+📍 US · 📰 Moneycontrol.com · ✅ 7 sources
+https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVWlpelZJbHYzSXJ1blBfWWYtSVBjejBTSGpEdHBiYzNuY1Q2aDhMeUR5dUU3aGxydEFhemp5a2lSX1FvQlN2ZF9QSDNuZkp1ZXI2d2FvaFQ1MHVnTWgzaXVxLXA1cEJEdXVQWDFPcndjU0hhTE9ET1ZHQnpROHZBdzB5V3pfV0Q0YktFYUpROXJSd3BObU1Kcm1nMFR1d0k5cFYtbkFsMFpZQ3BCUW13Um5xWThqODB2d2JVRW9UVFBFbTdPNnBEQ2NYQWQ3WktnNUhwR2dPeXFZbTVPLUtpM1JDZGVJYzdXYzhkTktGNTE0VmxlV05mSg?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about Trump's demand and the Fed's expected 0.25% hike to 4%-4.25% are directly supported by the sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the listed sources.
+  Groq Qwen: PASS - All factual claims regarding Trump's demand for low rates, the expected 0.25% hike to 4%-4.25%, and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-d51a3db0cbd6
+---
+🇳🇿 NEW ZEALAND RAISES INTEREST RATE BY 0.25%
+
+📌 New Zealand's central bank raised its main interest rate by 0.25%.
+📊 RBNZ rate hike: 25 bps
+
+📍 New Zealand · 📰 FXStreet · ✅ 3 sources
+https://news.google.com/rss/articles/CBMiygFBVV95cUxNREhBSW1icjd6Si15M0FOblY0QzlMMzkweFNLTUJQd1dzVHJrWU5MSGsweEFfaG5reHBSWjVFR3pxQ25WRkRYdEVLQWk0cHpJR004cS1UeVlUSVRWRG5LcUViN2NqUWJObmxRcS15Tm50ZnVrSFhYVmtXZi16RjN4VEFxcjVFR2xNQjlJaGRXYXl0Nm9TUkJHaGVOLVl1V09DZFo3dzRwWWowYkExNUNYT3Z6RkN2QzktZ2MyNFhXRTBtd1dnLUxwYVNn?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (0.25% rate hike, 25 bps, source attribution) are directly supported by the listed FXStreet sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited FXStreet source.
+  Groq Qwen: PASS - All factual claims regarding the 0.25% (25 bps) rate hike by the RBNZ in New Zealand are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-3bbad3c795c9
+done: 2 post(s) this run
 === run 2026-12-09T00:07:11Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1450,51 +1498,3 @@ daily cap: 12, room left in the last 24h: 6
 162 new trusted stories, posting up to 2 this run
 ---
 🇺🇸 S&P 500 DROPS 1.47% ON FRIDAY
-
-📌 The US S&P 500 index fell 1.47% on Friday.
-📊 S&P 500: -1.47%
-💡 Market drops can reduce the value of investment funds.
-#SP500
-
-📍 US · 📰 JournalArta · ✅ 2 sources
-https://news.google.com/rss/articles/CBMirAFBVV95cUxOQkJFd09uNnljNnZFZFgwWHUyVjNCWDJvb2N6UHNWWXVNcXI4ZE9QazRfamhUaVBSSU1HWnY1Wm9xaFF1MlZwbWE1MTFwWl95M2dFMzUyMXNWR3VPT3RfRmxuaE4zWHpQT2lmd0FIZnFpYjJjbGxkNDFSUllzcGV0SWxDRlNpd0RBQmpJc3Bqa2gzTmpDbjZFb2phcnJOOFl3N3ZPblZhbkJBQUJI?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims (1.47% drop on Friday, US market) are directly supported by the JournalArta source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the JournalArta source.
-  Groq Qwen: PASS - The specific percentage drop (-1.47%) and the day (Friday) are directly supported by the JournalArta source title, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-71119eadfd3b
----
-🇺🇸 MARKETS PRICE IN 94.6% CHANCE OF FED RATE HIKE
-
-📌 Futures show a 94.6% chance of a quarter-point Fed rate hike amid Bitcoin ETF outflows.
-📊 Rate hike odds: 94.6%
-
-📍 US · 📰 CryptoSlate · ✅ 2 sources
-https://cryptoslate.com/bitcoin-heads-into-fed-week-with-a-quarter-point-hike-nearly-priced-in/
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post lists only CryptoSlate as the source but cites two sources, causing a mismatch
-  -> blocked by fact-check
----
-🇮🇳 SEBI FILES CRIMINAL CASE AGAINST AVADHUT SATHE ACADEMY
-
-📌 India's market watchdog SEBI started criminal action against Avadhut Sathe Academy.
-
-📍 India · 📰 SEBI · 🏛️ Official
-https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post misnames the entity as 'Avadhut Sathe Academy' while the source specifies 'Avadhut Sathe Trading Academy Pvt Ltd'
-  -> blocked by fact-check
----
-🇺🇸 US DELAYS BAN ON CRYPTO EXCHANGE MEXC
-
-📌 The US delayed a transfer ban on crypto exchange MEXC by 30 days to Jan. 9.
-📊 Delay: 30 days
-
-📍 US · 📰 CoinDesk: Bitcoin, Ethereum, Crypto News · ✅ 3 sources
-https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (30‑day delay to Jan 9, US jurisdiction) are confirmed by the CoinDesk article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the 30-day delay, the new date of Jan. 9, the entity MEXC, and the source attribution are directly supported by the provided sources.
-  -> HOLD by risk gate: crypto: CRYPTO
