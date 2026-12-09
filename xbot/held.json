@@ -1,16 +1,5 @@
 [
  {
-  "id": "33d3f001cf",
-  "text": "🇺🇸 BREAKING: US SEC PROPOSES NEW CRYPTO RULES FOR BROKERS\n\n📌 The US SEC proposed new rules for how brokers hold and manage crypto assets.\n💡 Clear rules aim to better protect customer assets at financial firms.\n\n📍 US · 📰 Press Releases · 🏛️ Official\nhttps://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
-  "why": [
-   "crypto: CRYPTO",
-   "breaking/unconfirmed: BREAKING"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-08T15:51:37Z",
-  "approved": false
- },
- {
   "id": "cb3dfb1379",
   "text": "🌐 BITCOIN STAYS NEAR $47K AHEAD OF FED DECISION\n\n📌 Bitcoin stays near $47,000 as traders wait for the US Fed rate decision.\n📊 $BTC: $47,000\n\n📍 Global · 📰 Cointelegraph.com News · ✅ 2 sources\nhttps://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "why": [
@@ -51,6 +40,17 @@
   ],
   "quote_tweet_id": null,
   "held_at": "2026-12-09T05:08:01Z",
+  "approved": false
+ },
+ {
+  "id": "d507dfa8d3",
+  "text": "🌐 BITCOIN RECLAIMS $50,000 AS QUANTUM FEARS FADE\n\n📌 Bitcoin rose over 6% to $50,135 as fears about quantum computing eased.\n📊 $BTC: $50,135 (+6%)\n#Crypto\n\n📍 Global · 📰 CryptoSlate · ✅ 4 sources\nhttps://cryptoslate.com/bitcoins-rebound-toward-50000-is-squeezing-short-sellers/",
+  "why": [
+   "crypto: BITCOIN",
+   "single stock: $BTC"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-09T17:43:23Z",
   "approved": false
  }
 ]

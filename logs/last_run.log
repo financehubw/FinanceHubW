@@ -1,3 +1,93 @@
+=== run 2026-12-09T17:43:51Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 33d3f001cf
+daily cap: 12, room left in the last 24h: 2
+95/171 sources returned news, 1016 recent items
+241 new trusted stories, posting up to 2 this run
+---
+🇺🇸 FED EXPECTED TO RAISE RATES DESPITE TRUMP PRESSURE
+
+📌 The US Fed is expected to hike interest rates despite pressure from Donald Trump.
+💡 Higher interest rates usually make loans and mortgages more expensive.
+#Fed
+
+📍 US · 📰 Mint · ✅ 9 sources
+https://www.livemint.com/market/stock-market-news/us-stocks-today-dow-jones-s-p-500-nasdaq-trade-higher-ahead-of-expected-fed-rate-hike-micron-broadcom-shares-ga-11796829261236.html
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim about Trump pressure is not supported by the cited Mint source, violating the required source attribution
+  -> blocked by fact-check
+---
+🇨🇦 BANK OF CANADA RAISES INTEREST RATE TO 2.75%
+
+📌 Canada's central bank raised its key interest rate to 2.75%.
+📊 Key Rate: 2.75%
+💡 Higher rates usually make loans and mortgages costlier.
+#Canada
+
+📍 Canada · 📰 The Globe and Mail · ✅ 20 sources
+https://www.theglobeandmail.com/business/article-bank-of-canada-interest-rate-decision-december-9/
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about the 2.75% rate hike are confirmed by the cited Globe and Mail article and other sources, and the general explanation is accurate.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Globe and Mail source and the explanation is a widely accepted general fact.
+  Groq Qwen: PASS - All factual claims regarding the Bank of Canada raising the rate to 2.75% are directly supported by the provided sources, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-9cb93204600c
+---
+🇺🇸 US STOCKS RISE AHEAD OF FED RATE DECISION
+
+📌 The S&P 500 and Nasdaq rose while investors waited for the Fed rate decision.
+📊 S&P 500: 7,266
+💡 Central bank rates usually affect borrowing costs for everyday loans.
+
+📍 US · 📰 Coinpaper · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiowFBVV95cUxNZXhzTTVUcjJONDQwWUhVY0JsTmMyT3hpdXlaQ0t6ZHVpYzEzcDNFQnlZMlBkallldXJLQlgzUnFBV0VpbGxQaFhwdFRXWVZzZ1llSEVwWEFUQ0tiZmFBcE1NSTBUZWtCSnBSWDh4dDJtQjhYbmNiczc3SzMzRVNReFNPSVd3VFBiaGI5Nnh2eDdqWnJVRWhNVXJEbWF5ZTk2dmhZ?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim that Nasdaq rose contradicts the TradingNEWS source showing a decline and the listed source name does not match all cited sources
+  -> blocked by fact-check
+---
+🌐 BITCOIN RECLAIMS $50,000 AS QUANTUM FEARS FADE
+
+📌 Bitcoin rose over 6% to $50,135 as fears about quantum computing eased.
+📊 $BTC: $50,135 (+6%)
+#Crypto
+
+📍 Global · 📰 CryptoSlate · ✅ 4 sources
+https://cryptoslate.com/bitcoins-rebound-toward-50000-is-squeezing-short-sellers/
+  written by Gemini
+  Groq GPT-OSS: PASS - All numbers, percentages, and quantum-fear context are directly confirmed by the cited CryptoSlate article and corroborating sources.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
+  Groq Qwen: PASS - All factual claims regarding the price ($50,135), percentage gain (>6%), and the cause (easing quantum fears) are directly supported by the provided sources.
+  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
+---
+🌐 STOCKS MIXED AND DOLLAR DIPS BEFORE FED DECISION
+
+📌 European stocks rose while the US dollar fell before the US Fed rate decision.
+
+📍 Global · 📰 KMVU FOX 26 Medford · ✅ 3 sources
+https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeVdQbHVjeGVRY2hrbG5LTGhlcVBMbk1sSWRhUTFIQm92STBBT0xyLTdjRGN1NGdnOHowUE5wQWhpajJ2aWVYWjRfYnVaNHM0S2xUMnRMa1dFeHp5NGlrSmNVT1B4VEJSWk81VE9GLThzZGNCZTkyWUl4b1VfTEJsYlo0d3h0NklkTmpnMjMyYlFXamFCMFdpdUNhTmdjRWFWZm56cTJjVE1OYkF0bTlFSmhtdWJNdWdBeHg3UjZiYU13Y3pEc3pRQXkzSFBYS19jUk5wME53MA?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The 📍 location 'Global' does not match the source KMVU FOX 26 Medford, which is a regional outlet.
+  -> blocked by fact-check
+---
+🇺🇸 US STOCKS DRIFT AHEAD OF FED INTEREST RATE DECISION
+
+📌 US stocks moved sideways as investors waited for the Fed rate decision.
+💡 Interest rate decisions can change how much people pay for loans.
+#Fed
+
+📍 US · 📰 BNN Bloomberg · ✅ 11 sources
+https://news.google.com/rss/articles/CBMiywFBVV95cUxNbzktZTBiSkw3QktVYXNHeEd5b1FNbHk3VlludlNtVWVmVDRUMk5qT2RRVmJKeUtoZkl5OWdmZXpCSUc5d0R3MThFZXNZWGJiNUZXeF9SUlJoeG03WEJIeFp4OXNHZHYwbmFMTkp0Y3NYd3RoSVhjNVF5akcyQXlTbzNDbEZ2NVdHbFk3Zm1XTmh3QWZYTmRUX0VQZzFUX2tMTnh0elhqY0RHbDhyYzd0RXJfTnVab1ZzWGNjZDBuSk5LOWdTYkFQUkhCRQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about US stocks drifting sideways ahead of the Fed decision are supported by the BNN Bloomberg source, and the general loan cost explanation is accurate.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited BNN Bloomberg article and the general explanation is accurate.
+  Groq Qwen: PASS - All factual claims regarding US stocks drifting ahead of the Fed decision are supported by the sources, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-ecfa263c5c09
+done: 2 post(s) this run
 === run 2026-12-09T15:37:56Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1408,93 +1498,3 @@ daily cap: 12, room left in the last 24h: 2
 🔎 Stories scanned: 10,175
 ✅ Confirmed by 2+ sources or official: 2,106
 🛑 Blocked by our fact-check: 27
-📢 Posted: 30
-⚠️ Corrections issued: 0
-
-We'd rather be right than first. Every correction is public.
-published to: website, Instagram Story
-87/171 sources returned news, 660 recent items
-146 new trusted stories, posting up to 1 this run
----
-🇺🇸 US DOLLAR HITS HIGHEST LEVEL SINCE MARCH 2025
-
-📌 The US dollar reached its highest level since March 2025 ahead of Fed decisions.
-💡 A stronger dollar usually makes foreign goods cheaper for US consumers.
-
-📍 US · 📰 MarketWatch.com · ✅ 2 sources
-https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the MarketWatch article.
-  Groq GPT-OSS 20B: FAIL - The article does not state that the dollar is at its highest level since March 2025; the date is unsupported.
-  -> blocked by fact-check
----
-🇮🇳 NO REASON TO WORRY ABOUT GOLD LOANS, SAYS INDIA FM
-
-📌 India's finance minister said falling gold prices should not cause worry over gold loans.
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/money/personal-finance/gold-price-crash-no-reason-to-worry-about-gold-loan-market-says-nirmala-sitharaman-borrowers-should-get-time-to-recla-11796558283233.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements are directly supported by the Livemint article.
-  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
-  Groq Qwen: PASS - All factual claims regarding the Finance Minister's statement, the context of falling gold prices, and the source attribution are directly supported by the provided text.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (HTTP 400: {"error":{"message":"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice","code":400,"metadata":{")
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🇵🇭 PHILIPPINE BOND YIELDS RISE AS INFLATION RISKS GROW
-
-📌 Philippine bond yields (returns on government debt) rose due to inflation fears.
-
-📍 Philippines · 📰 BusinessWorld · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVkE1cE9QSElTb1Y1bHd6TzhqMW1vdEl5R3FhSXdFNTN0QVhrSzR3WnUtMUFNYjFpYUo0Ykxhdy1zakcxMktRSWdyMzVRVGNwZEc5N2xyMnlSOTJCYjFkNFplMGhvR01NQWoxeWhjSEtwV2I3TXZRdkx1MDJyUG9zamtyWjBSbnladlM1Vkx0cnZ1aUpmWmFfdTdkemxJdXhXMXR1ZllwcGItQU0?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim that "inflation risks grow" is not directly stated in the cited sources
-  -> blocked by fact-check
----
-🇺🇸 AUTHENTIC BRANDS PREPARES FOR $30B NEW YORK IPO
-
-📌 Authentic Brands lined up banks for a $30 billion IPO (first stock sale).
-📊 Valuation: $30B
-💡 An IPO lets everyday people buy stock in a company.
-#IPO
-
-📍 US · 📰 Reuters · ✅ 5 sources
-https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVUhfblpfZF8tSVVaYjBlNzgtNndKN3ctakNGRTJ6VkxmUGFHMW1XMGMzTDZ6TzRScFlNV2hsd1M5UXhzMVBjODg2Umc0NUN4U0RidUFONEI0WWZtMW0xNFlDTXJ4VnpKek0wVlBTMDl6dVg4RkFOV1RxV0NrejlhdWVqa2dPa2F5ZHo0WEJURmFfSktPTFNwNlFIci1lTTJNWDJ0V29uQVVFZTFTeE5VWTdXcWtXUlpq?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The source mentions banks lining up for a $30 billion valuation IPO, but does not state it is a $30 billion raise, nor that it is the company's first stock sale.
-  -> blocked by fact-check
----
-🇺🇸 MARKETS EXPECT US FED TO RAISE RATES IN DEC 2026
-
-📌 Investors expect the US central bank to raise interest rates in December 2026.
-💡 Higher interest rates usually make borrowing money more expensive.
-#Fed
-
-📍 US · 📰 Mint
-https://www.livemint.com/market/stock-market-news/how-fed-rate-hike-will-affect-indian-stock-market-impact-on-sensex-nifty-decoded-here-11796547579214.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Mint article.
-  Groq Qwen: PASS - The post accurately reflects the source's claim that markets anticipate a US Fed rate hike in December 2026, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-c335b55fbf6a
-done: 2 post(s) this run
-=== run 2026-12-06T11:19:42Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-06T09:20:36Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-06T07:21:25Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
