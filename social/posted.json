@@ -2204,6 +2204,22 @@
    },
    "failed": [],
    "errors": {}
+  },
+  {
+   "file": "hf_harshad.mp4",
+   "title": "1992: India's banks were robbed with pieces of paper",
+   "date": "2026-12-09T15:01:14Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/RshfJjctArA",
+    "Facebook": "1140994695481065"
+   },
+   "failed": [
+    "Instagram"
+   ],
+   "errors": {
+    "Instagram": "Instagram could not process the video: Error: Media upload has failed with error code 2207052"
+   },
+   "format": "hf_short"
   }
  ]
 }
