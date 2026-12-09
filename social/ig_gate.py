@@ -1,4 +1,4 @@
-"""One Instagram feed post at most every 2 hours, whatever is waiting.
+"""One Instagram feed post at most every 10 hours (about 2 a day: fewer, stronger Reels), whatever is waiting.
 
 Asks Instagram itself when the last feed post (Reel, carousel, photo) went out, so the rule holds
 across every workflow. Stories are not counted. Used by Reels, briefings, Learn carousels and The Daily.
@@ -12,7 +12,7 @@ from pathlib import Path
 
 import requests
 
-GAP_HOURS = float(os.environ.get("IG_MIN_GAP_HOURS") or 2)
+GAP_HOURS = float(os.environ.get("IG_MIN_GAP_HOURS") or 10)
 
 
 def _last_logged() -> dt.datetime | None:

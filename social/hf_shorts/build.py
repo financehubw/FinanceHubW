@@ -70,7 +70,7 @@ def build(sid, mp3, out):
     for k, b in enumerate(spec["beats"]):   # big visual beat, triggered when its cue word is spoken
         norm = lambda x: re.sub(r"[^a-z0-9₹]", "", x.lower())
         idx = next((i for i, (w, _, _) in enumerate(wt) if norm(w) == norm(b["cue"])), 0)
-        t0 = wt[idx][1]
+        t0 = 0.0 if k == 0 else wt[idx][1]   # hook on frame 1
         nxt = spec["beats"][k + 1]["cue"].lower() if k + 1 < len(spec["beats"]) else None
         t1 = next((tw for i, (w, tw, _) in enumerate(wt) if i > idx and nxt and norm(w) == norm(nxt)), dur)
         if b.get("style") in ("alert", "gold"):

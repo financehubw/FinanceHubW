@@ -282,6 +282,8 @@ def post_comments(item: dict, results: dict) -> None:
         return
     text += COMMENT_TAIL
     for name, target in results.items():
+        if name in ("Instagram", "Facebook"):   # a self-comment on every Reel read as bot spam; replies only, by hand
+            continue
         try:
             if name == "YouTube":
                 from google.oauth2.credentials import Credentials

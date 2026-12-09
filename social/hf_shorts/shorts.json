@@ -3,7 +3,7 @@
   "topic": "YOUR MONEY",
   "glow": "#5a1610",
   "source": "RBI order on Yes Bank, 5 Mar 2020; Business Standard, 16 Mar 2020",
-  "say": "Your bank can freeze your money. Overnight. March 2020. Yes Bank, one of India's biggest private banks. The RBI steps in, and suddenly you can take out just fifty thousand rupees. Your salary. Your savings. Your rent. Fifty thousand. So is your money really safe? Because one morning, your bank can freeze your money.",
+  "say": "Your bank can freeze your money overnight. March 2020, Yes Bank. The RBI capped withdrawals at fifty thousand rupees. Your salary, your savings, your rent. Locked. Send this to someone who keeps everything in one bank.",
   "gold": [
    "freeze",
    "fifty",
@@ -12,44 +12,39 @@
   ],
   "beats": [
    {
-    "cue": "Your",
+    "bg": "vault_door",
     "big": "FROZEN",
-    "sub": "overnight",
+    "cue": "Your",
     "style": "alert",
-    "bg": "vault_door"
+    "sub": "your money, overnight"
    },
    {
+    "bg": "bank_facade",
+    "big": "Yes Bank",
     "cue": "March",
-    "big": "5 March 2020",
-    "sub": "Yes Bank",
     "style": "small",
-    "bg": "boardroom"
+    "sub": "5 March 2020"
    },
    {
-    "cue": "RBI",
+    "bg": "notes_stack",
     "big": "₹50,000",
-    "sub": "max withdrawal",
+    "cue": "RBI",
     "style": "gold",
-    "count": [
-     0,
-     50000
-    ],
-    "pre": "₹",
-    "bg": "notes_stack"
+    "sub": "the most you could withdraw"
    },
    {
-    "cue": "salary.",
+    "bg": "counter_grille",
     "big": "Salary. Savings. Rent.",
-    "sub": "all capped",
-    "style": "small",
-    "bg": "shutter"
+    "cue": "salary,",
+    "style": "alert",
+    "sub": "locked"
    },
    {
-    "cue": "safe?",
-    "big": "“Depositors' money is absolutely safe.”",
-    "sub": "Shaktikanta Das, RBI Governor · 16 Mar 2020",
-    "style": "quote",
-    "bg": "vault_door"
+    "bg": "globe",
+    "big": "Send this",
+    "cue": "Send",
+    "style": "small",
+    "sub": "to someone with one bank"
    }
   ]
  },
@@ -57,7 +52,7 @@
   "topic": "BANK COLLAPSE",
   "glow": "#4a0f2a",
   "source": "RBI directions on PMC Bank, 24 Sept 2019; The Week, 4 Oct 2019",
-  "say": "One thousand rupees. That's all you could take out of your own bank account. September 2019. PMC Bank, Mumbai. The RBI caps withdrawals at one thousand rupees per account. Families queue outside, locked out of their own savings. The reason? Huge loans to one real estate company, HDIL. Your money is only as safe as the loans your bank makes. One thousand rupees.",
+  "say": "One thousand rupees. That's all you could take out of your own account. September 2019, PMC Bank, Mumbai. The reason? Huge loans to one builder, HDIL. Your money is only as safe as your bank's loans. Share this.",
   "gold": [
    "thousand",
    "own",
@@ -66,39 +61,39 @@
   ],
   "beats": [
    {
-    "cue": "One",
+    "bg": "counter_grille",
     "big": "₹1,000",
-    "sub": "from your own account",
+    "cue": "One",
     "style": "alert",
-    "bg": "counter_grille"
+    "sub": "all you could withdraw"
    },
    {
-    "cue": "September",
+    "bg": "bank_facade",
     "big": "PMC Bank",
-    "sub": "Mumbai · Sept 2019",
+    "cue": "September",
     "style": "small",
-    "bg": "shutter"
+    "sub": "Mumbai, Sept 2019"
    },
    {
-    "cue": "Families",
-    "big": "“The Indian banking sector remains sound and stable.”",
-    "sub": "Shaktikanta Das, RBI Governor · 4 Oct 2019",
-    "style": "quote",
-    "bg": "shutter"
-   },
-   {
-    "cue": "reason?",
+    "bg": "loan_files",
     "big": "HDIL",
-    "sub": "one real estate borrower",
+    "cue": "reason?",
     "style": "gold",
-    "bg": "boardroom"
+    "sub": "huge loans to one builder"
    },
    {
-    "cue": "only",
+    "bg": "ledger_red",
     "big": "Your bank's loans",
-    "sub": "= your money's safety",
+    "cue": "only",
     "style": "small",
-    "bg": "notes_stack"
+    "sub": "decide how safe you are"
+   },
+   {
+    "bg": "globe",
+    "big": "Share this",
+    "cue": "Share",
+    "style": "small",
+    "sub": ""
    }
   ]
  },
@@ -106,63 +101,55 @@
   "topic": "MONEY RULE",
   "glow": "#10304a",
   "source": "RBI / DICGC press release, 4 Feb 2020",
-  "say": "Your ten lakh rupee FD? If your bank fails, only half of it is safe. Deposit insurance covers you up to five lakh rupees. Per bank. Not per account. Until February 2020, it was just one lakh. So ten lakh in one bank? Five lakh, at risk. The fix is simple. Spread it across banks. Because your ten lakh FD is only half safe.",
+  "say": "Your ten lakh FD? Only five lakh of it is safe. If your bank fails, deposit insurance covers five lakh rupees. Per bank, not per account. So split it across two banks. Send this to someone with an FD.",
   "gold": [
-   "half",
    "safe.",
    "five",
    "lakh",
    "per",
    "bank.",
-   "spread"
+   "split"
   ],
   "beats": [
    {
-    "cue": "Your",
+    "bg": "vault_door",
     "big": "₹10 lakh FD",
-    "sub": "only half is safe",
+    "cue": "Your",
     "style": "alert",
-    "bg": "vault_door"
+    "sub": "only ₹5 lakh is safe"
    },
    {
-    "cue": "insurance",
+    "bg": "notes_stack",
     "big": "₹5,00,000",
-    "sub": "insured, if the bank fails",
-    "style": "gold",
     "count": [
      0,
      500000
     ],
     "pre": "₹",
-    "bg": "notes_stack"
-   },
-   {
-    "cue": "Per",
-    "big": "Per BANK",
-    "sub": "not per account",
-    "style": "small",
-    "bg": "counter_grille"
-   },
-   {
-    "cue": "Until",
-    "big": "₹1 lakh",
-    "sub": "the limit before Feb 2020",
-    "style": "small",
-    "bg": "notes_stack"
-   },
-   {
-    "cue": "risk.",
-    "big": "₹5 lakh at risk",
-    "sub": "",
-    "style": "alert",
-    "bg": "chart_crash"
-   },
-   {
-    "cue": "Spread",
-    "big": "Spread it",
-    "sub": "across banks",
+    "cue": "insurance",
     "style": "gold",
-    "bg": "globe"
+    "sub": "insured if the bank fails"
+   },
+   {
+    "bg": "counter_grille",
+    "big": "Per BANK",
+    "cue": "Per",
+    "style": "small",
+    "sub": "not per account"
+   },
+   {
+    "bg": "globe",
+    "big": "Split it",
+    "cue": "split",
+    "style": "gold",
+    "sub": "across two banks"
+   },
+   {
+    "bg": "notes_stack",
+    "big": "Send this",
+    "cue": "Send",
+    "style": "small",
+    "sub": "to someone with an FD"
    }
   ]
  },
@@ -170,7 +157,7 @@
   "topic": "SCAM 1992",
   "glow": "#4a3a10",
   "source": "1992 Indian stock market scam, Wikipedia (JPC reports)",
-  "say": "In 1992, one man got India's banks to hand him thousands of crores. With pieces of paper. Harshad Mehta used bank receipts that weren't backed by real securities. Banks lent against them. He poured the money into stocks, and the Sensex flew. Then it came out. The market crashed from about forty five hundred to twenty five hundred. Banks lost around four thousand crore. With pieces of paper.",
+  "say": "In 1992, one man robbed India's banks with pieces of paper. Harshad Mehta used bank receipts backed by nothing to borrow thousands of crores. The Sensex flew, then crashed from forty five hundred to twenty five hundred. Banks lost four thousand crore. Save this.",
   "gold": [
    "paper.",
    "receipts",
@@ -180,39 +167,39 @@
   ],
   "beats": [
    {
-    "cue": "1992,",
+    "bg": "letter_desk",
     "big": "1992",
-    "sub": "India's biggest market scam",
-    "style": "gold",
-    "bg": "vault_door"
+    "cue": "In",
+    "style": "alert",
+    "sub": "robbed with paper"
    },
    {
-    "cue": "pieces",
+    "bg": "stamp",
     "big": "Paper",
-    "sub": "that wasn't backed by anything",
-    "style": "small",
-    "bg": "notes_stack"
-   },
-   {
-    "cue": "poured",
-    "big": "Sensex ↑",
-    "sub": "",
+    "cue": "receipts",
     "style": "gold",
-    "bg": "chart_crash"
+    "sub": "backed by nothing"
    },
    {
-    "cue": "crashed",
+    "bg": "chart_crash",
     "big": "4,500 → 2,500",
-    "sub": "Sensex crash",
+    "cue": "crashed",
     "style": "alert",
-    "bg": "chart_crash"
+    "sub": "Sensex"
    },
    {
-    "cue": "lost",
+    "bg": "ledger_red",
     "big": "₹4,000 cr",
-    "sub": "lost by banks",
-    "style": "alert",
-    "bg": "vault_door"
+    "cue": "lost",
+    "style": "gold",
+    "sub": "lost by banks"
+   },
+   {
+    "bg": "notes_stack",
+    "big": "Save this",
+    "cue": "Save",
+    "style": "small",
+    "sub": ""
    }
   ]
  }
