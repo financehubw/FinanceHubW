@@ -73,4 +73,4 @@ jobs:
               p.parent.mkdir(parents=True, exist_ok=True); p.write_bytes(urllib.request.urlopen(url).read()); print(path, p.stat().st_size)
           PY
           git config user.name FinanceHubW; git config user.email financehubw@gmail.com
-          git add -A && git commit -m "fetch: files via assets_admin" && git push
+          git add -A && git commit -m "fetch: files via assets_admin" && git pull --rebase && git push
