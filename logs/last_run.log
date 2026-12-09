@@ -1,3 +1,125 @@
+=== run 2026-12-09T05:10:54Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 8f8a9e3009
+daily cap: 12, room left in the last 24h: 4
+98/171 sources returned news, 986 recent items
+241 new trusted stories, posting up to 3 this run
+---
+🌐 GOLD AND SILVER BRACE FOR US FED DECISION
+
+📌 Investors expect swings in gold and silver prices ahead of the US Fed meeting outcome.
+💡 Central bank rate decisions often influence precious metal prices worldwide.
+
+📍 Global · 📰 Mint · ✅ 11 sources
+https://www.livemint.com/market/commodities/gold-silver-rates-today-9-december-can-mcx-gold-price-hit-rs-1-50-lakh-silver-price-rs-2-lakh-after-us-fed-meeting-11796782276995.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about investor expectations and Fed impact are directly supported by the Livemint article.
+  Groq GPT-OSS 20B: FAIL - The post claims a global location and 11 sources, but the Mint article is Indian (Bengaluru) and only six sources are listed, so the facts are not fully supported.
+  -> blocked by fact-check
+---
+🌏 ASIAN MARKETS FALL AHEAD OF US FED RATE DECISION
+
+📌 Asian stocks fell as investors wait for the US central bank rate decision.
+💡 Central bank rate decisions can affect borrowing costs worldwide.
+#Fed
+
+📍 Asia · 📰 Moneycontrol.com · ✅ 3 sources
+https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbWl4NHhNWFhiSEk4RXVWWWczZE1vbEVwOG82aVNXdXNvcUZvbm90dVF2RF9udTBPRWdDQ2xFOVVESlBaRUU1SDR1MTVfZFNycHdrM29WcEQ3czd6eHJDX0VKdm1xTW1rUE1XNzU5Y3A3dW1oaFB4b0c4dVBGSVR6a3doV3NraGJpZ3FEWlpfd0N1bmo2R09FaHk0MjQzMjZkOTJvRG5KY2R0TjREQWlkR2VIVV9BSGRoTThrUVU5TW12dVBJdmpHZVFiMVg5NldzMGlPVEtDV2lKSkZlaEFUMXlMT283T01sQi1ISXRvVXR4d2F4eUcxQWpR0gH_AUFVX3lxTE9aQlR5VU5wWktJcS1OQ2JCVUdXOUNlMHF0NGdyLXlMQ2xZWkxBU3d1Um9mTDZxSE4wQVZSVmF0cmQzOERGYVlTd2s0YTRKejYyYnZSSDNGcjUtQXBvYXhxS3BuTEs3Qnd2cXJoU0YyMW9oeGh0ZDZzOXpTWjlzRDV4am1uRlRRNk9ib0pOR0RySHJuZUU3ZXJMUTA0MFZucHFtX3ZnVWFQeW9qVXdwOWEzc0Ntd0w0WnZ5eXJQemNRVVF0THNxNTFqSGZfbVVBRnEyZTA4UlgzX2RBSXltLWtFRUw2NzhUWWZ2U3dDUGRWVVpXMnpWcU9oX2RyRTdHOA?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about Asian markets falling ahead of the Fed decision are supported by the Moneycontrol source, and the general explanation is accurate.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources and the post contains no unsupported or predictive statements.
+  Groq Qwen: SKIP - unavailable (HTTP 404: {"error":{"message":"The model `qwen/qwen3-32b` does not exist or you do not have access to it.","type":"invalid_request_error","code":"mode)
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇮🇳 INDIAN RUPEE TRADES AT 92.61 AGAINST US DOLLAR
+
+📌 The Indian rupee traded at 92.61 against the US dollar in early trade.
+📊 USD/INR: 92.61
+
+📍 India · 📰 Moneycontrol.com · ✅ 8 sources
+https://news.google.com/rss/articles/CBMiyAFBVV95cUxQekZXUUxqYnFzLW5WYTFhTWpLa1Z1WnFYeWVXNEh1MEZnMlVOalpiakZLa05YVDJBODZUT3N0RWdwbWNwdzBlOUZ2ZzhQZWo0Vk9feEJpMTFBUVR5MEIxelJQQkxqdDZWTGdlMFlIenZBdG1ieFpWUml1X05XY3lCQUl4NWhYbzNCZVdNc29VNEs0SkNSdzZoRjhtelV0MzZlX1pXTXlISW1lelBPckwyZjVDc0ZybmM5bHVJYnowVm9zMXFCejZlUtIBzgFBVV95cUxQT3lLREJIOVM3Z1J6X3VDcXZ3MkdTT05ac2FCWnUxQTJEYmwzQkF6Mzg4SjZKNHU0VmtkcU42VGVVRnFEMnVNbE5TS2RHdVFsMTlqM3FESFZWbXFPbWI2ZmwzSW5OMlU3WXlCN2FIQ0x4T1FVdEwwT0N4SVc1dDdiOE9JTnhUeVlQUzhXMXVJTmFrXzhYN3MtdUZoNWRRTWZKal85ZmpmZ1cwM2FScVF5NjRCOFVXVTc5bHdWSUtrV09zZW5kS29KdGtQWmtYQQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post attributes the 92.61 rate to Moneycontrol.com, but Moneycontrol reports 92.67, not 92.61
+  -> blocked by fact-check
+---
+🇺🇸 DOLLAR NEAR 21-MONTH HIGH AHEAD OF FED DECISION
+
+📌 The US dollar stays near a 21-month high as people wait for the central bank's rate decision.
+
+📍 US · 📰 Economic Times · ✅ 3 sources
+https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-near-21-month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike/articleshow/136577556.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about the dollar near a 21‑month high ahead of the Fed decision are directly supported by the Economic Times source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source.
+  Groq Qwen: PASS - All factual claims regarding the dollar's position, the upcoming Fed decision, and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-7204a317c400
+---
+🇮🇳 SENSEX RISES IN EARLY TRADE
+
+📌 The Sensex index went up by 301 points to reach 84,708.
+📊 Sensex: 84,708 (+301 pts)
+📊 SBI Life: ₹1,796 (-1.37%)
+#Nifty
+
+📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 2 sources
+https://www.thehindubusinessline.com/markets/sensex-up-301-points-at-84708-markets-eye-fed-policy-announcement/article71794124.ece
+  written by Gemini
+  Groq GPT-OSS: PASS - All numbers, percentages, and source attribution are directly supported by the cited article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the Sensex movement, SBI Life performance, and source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-a807b9728b61
+---
+🇮🇳 SENSEX RISES OVER 400 POINTS
+
+📌 Indian shares went up while waiting for a big US central bank decision.
+📊 Sensex: +400 pts
+💡 Lower interest rates usually make loans costlier for everyday people.
+#Nifty
+
+📍 India · 📰 Economic Times · ✅ 3 sources
+https://news.google.com/rss/articles/CBMi_gFBVV95cUxOcjVkamFXbEVUOUpNZXdUMEZLM29aN3laSjZBUGIwcjRvV3lmdjZTMjFDdU5jQkozNHh5YTFuQWhWVlVXZFZXUFdUYjIyOTdhRWRGNVNja2dlSkUyeVBIVVFhNXBZUG42QkxVU18ycFBJNHJSVE84RDVucVRwQ3M0dk9mcV9xekt4UWRIREtVckVBRWdPdmJnY0dON2RhVjEwOWR1WlAwZVhFYTIzd1JfVEVvbnljQXo0NVdJYnJDWnJhY3VEUHFDVG1SamhFWVA2dUZReHdVZ2NuSTBTR3dQcHA3ZjdNeUNVMFd5bFFBaFVnRVJxQWR6Q1Zyd3JKd9IBgwJBVV95cUxQU0hSdU9rbUJhZW44TWUyRmJmMWM0cVlDRFJzWU1NQ29mdmlFWE5aUzJvbUJaTEc0Y2UyLTF5OVVWaW9ibWZPdXhXWHlhYXktNzZJM3hQQ0RPVmFRamNtOWhacUpSSVZfalVtamhvUm5rNHZTUnowS3czbE9Kckk1SWthVzR2RWstekdKbEMzdHhjZzdyVGZ5WHBKQXh1c2NtbHdXYzB2U3piUEpSWHZ1ZDFrOUNuOHc1ZVV3X0F1dXg4SjFDdnBKNzZLUjFIem4zOWwtNlhUc2dmUGpvWERjUmYxcE5pWnp4X0FZTzBmQmt6V3NFMmxfUy1BdHlsaER1ZFJz?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The 💡 line incorrectly states that lower interest rates make loans costlier.
+  -> blocked by fact-check
+skip (off-topic or nothing new): Oil edges lower as US crude and fuel inventories rise
+---
+🇺🇸 GAMESTOP SELLS ALL ITS BITCOIN
+
+📌 GameStop dumped all its Bitcoin holdings before a market crash.
+📊 $BTC: $47,000
+#Crypto
+
+📍 US · 📰 Yahoo Finance · ✅ 2 sources
+https://news.google.com/rss/articles/CBMimgFBVV95cUxONF9aamFwT0ZobmJuOXNDTHkwV3k3LXJuTWd4TlVrVXFicmFSYnpFeXdzWmtQYlFHajFiMUlrMjhBcUpKVXRmY3hBV21fMG9YeTlucThrcFhSaTZVVF9ibXBQU3hUYW5MMzA0R2RyT0tOOVExVG1xX01Bc1NFU2I0UVRRQTQxcW9Sb3dXaG5LUDdDSnp3UWJZTmRn?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims (GameStop sold all Bitcoin before a crash, BTC price $47k, US source) are directly supported by the cited Yahoo Finance and Coindoo articles.
+  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
+  Groq Qwen: FAIL - The claim that GameStop sold its Bitcoin 'before a market crash' is unsupported by the provided sources, which only state it 'dumps all its coins' and 'steadies at $47k' without confirming a subsequen
+  -> blocked by fact-check
+---
+🌏 ASIAN STOCKS FALL AHEAD OF FED DECISION
+
+📌 Stock markets in Asia dropped as traders wait for a major US interest rate choice.
+💡 Global market shifts can affect retirement funds and investments everywhere.
+#Fed
+
+📍 Asia · 📰 Kuwait Times · ✅ 5 sources
+https://news.google.com/rss/articles/CBMiowFBVV95cUxNY3Qxel9rWlROMks0c0RrQXF5TW5YT3B6ZjFZLWs3YnhvOWQxeDhFWmxyZHJabVJDUkZjcHMyLUF4UGhsb3p4eGs3MDRMUFJQcVEwU04wc1lfc1dlUjh0VlYxa3BRdHY2RkpzVi1uYWxHYUtfcmFwXzgyRlZSY1VEd3A5M2RpSFh0cHB6TGlIX0tNRklZVWlVcVlQcTI0dVFBbXVJ0gGnAUFVX3lxTE5rZnVXcjh6OEpsSTlSMkZDRWoxQ2JPTS03ZGRNaVlpTnpWcHcyOTNyX3g2MjNRbE1MYmZEcDRwVTFQQlNmNEh5SENqY29INjJlaV9TNHRheGNndjFXUHZaQ1pLYndoMDU4cGYzM0FlYUh2cTgySjhWTjdWQ2hNdm1NT1JodDFkZE94SUdyNldBbE5lYUlhODBMSXJhN0dPR3RtOFhlLVZn?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the Kuwait Times article and the general explanation is accurate.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding Asian stock declines and the upcoming Fed decision are supported by the sources, and the location and source attribution match.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-be280e24893f
+done: 3 post(s) this run
 === run 2026-12-09T03:42:39Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1376,125 +1498,3 @@ published to: website, Instagram Story
 done: 1 post(s) this run
 === run 2026-12-06T00:21:31Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-66/171 sources returned news, 453 recent items
-106 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-05T22:22:21Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-69/171 sources returned news, 495 recent items
-99 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-05T21:59:44Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-73/171 sources returned news, 502 recent items
-108 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-05T20:23:02Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-72/171 sources returned news, 527 recent items
-112 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-05T19:29:04Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 3
-74/171 sources returned news, 544 recent items
-121 new trusted stories, posting up to 2 this run
----
-🌐 GOLD AND SILVER RECOVER FROM 15-MONTH LOWS
-
-📌 Gold rose to near $3,793 an ounce and silver reached $46.24 on weak US jobs data.
-📊 Gold: $3,793/oz
-💡 Weak job market data often drives investors toward gold as a safer investment.
-
-📍 Global · 📰 Mint
-https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source.
-  Groq Qwen: PASS - All factual claims regarding prices, drivers, and source attribution are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-6f2de1b95a47
----
-🇺🇸 S&P 500 ENDS WEEK FLAT AT 7,297 AS NVIDIA DELAYS FILING
-
-📌 The S&P 500 index closed flat at 7,297 after $NVDA delayed its quarterly report.
-📊 S&P 500: 7,297
-
-📍 US · 📰 The Eastern Herald · ✅ 2 sources
-https://news.google.com/rss/articles/CBMib0FVX3lxTFBDMWR3ajdzRXQ2UmtaYnIwMFBaY3daUHNjQTVyY1VYVlhHVUtZT3pTc3lYZ2llRUFiaGV1S1ZBY1ZpbU1WS0lwVlVrQmgxb0JMSElEcEF2NGtKUGx6dFJGWlhmOFQtSzcyT3JFRFVYcw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (S&P 500 level, flat close, Nvidia filing delay, source and location) are directly supported by the cited articles.
-  Groq GPT-OSS 20B: FAIL - Unsupported claim about S&P 500 closing flat at 7,297 and Nvidia delay.
-  -> blocked by fact-check
----
-🇮🇳 INDIAN COURT CONVICTS FOUR SEASON FARMS IN SEBI CASE
-
-📌 A special court convicted Four Season Farms Ltd in a SEBI legal case.
-💡 Legal actions against fraud help protect investor money.
-#SEBI
-
-📍 India · 📰 SEBI · 🏛️ Official
-https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/conviction-by-the-special-court-in-the-prosecution-case-sebi-vs-four-season-farms-ltd-and-others-sebi-spl-case-no-428-2014-_106061.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly confirmed by the SEBI press release.
-  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
-  Groq Qwen: FAIL - The post claims the court convicted 'four' farms, whereas the source only confirms the conviction of 'Four Season Farms Ltd' and does not specify the number of other entities convicted.
-  -> blocked by fact-check
----
-🇮🇳 INDIA REGULATOR ORDERS ACCOUNT ATTACHMENT
-
-📌 India's market regulator attached accounts to recover funds from Money Secure Investor.
-💡 Regulatory actions aim to protect investors by enforcing compliance.
-#SEBI
-
-📍 India · 📰 SEBI · 🏛️ Official
-https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-notice-of-demat-account-and-mutual-fund-folio-s-for-recovery-certificate-no-8615-of-2025-against-money-secure-investor-proprietor-ms-alka-shrivastava-in-the-matter-o-_106040.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements are directly supported by the SEBI order notice
-  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
-  Groq Qwen: PASS - The post accurately reflects the source documents regarding SEBI's order to attach accounts (including bank/post office and demat/mutual fund folios) for recovery against Money Secure Investor.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-1b873c31a556
-done: 2 post(s) this run
-=== run 2026-12-05T17:30:01Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 4
-80/171 sources returned news, 635 recent items
-149 new trusted stories, posting up to 1 this run
----
-🇺🇸 US FED UPDATES INTEREST RATE POLICY
-
-📌 The US Federal Reserve is updating its interest rate policy this week.
-💡 Changes in central bank rates usually affect loan and mortgage costs.
-#Fed
-
-📍 US · 📰 AP News · ✅ 4 sources
-https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEJERGFtMkVESU1rUzBhSWJSU251NExlMVFXNGMzcTB4dVZHQWxjdTJhWWZLZk02NGliVVBIVDg5MTJ1T2NzMkNFWjMwdmREZjZkQzRrcTNsV05oTnBkWmR0bElXY0hPVFE0ZVRZRVlHNm5CX0NQUnJleTFJNmJDVlE5Qy1MNzhpZWdUWS04c3Z0QzhBUzQ3OWFlMm1lS0Vh?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements are directly supported by the AP News article and are accurate.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the AP News source and the explanation is a general, widely accepted effect of rate changes.
-  Groq Qwen: PASS - All factual claims regarding the entity, action, timing, and source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-328dbda48cb1
-done: 1 post(s) this run
-=== run 2026-12-05T15:34:53Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
