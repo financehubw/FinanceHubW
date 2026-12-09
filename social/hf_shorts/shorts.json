@@ -120,12 +120,7 @@
    },
    {
     "bg": "notes_stack",
-    "big": "₹5,00,000",
-    "count": [
-     0,
-     500000
-    ],
-    "pre": "₹",
+    "big": "₹5 lakh",
     "cue": "insurance",
     "style": "gold",
     "sub": "insured if the bank fails"
