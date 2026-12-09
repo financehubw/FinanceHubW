@@ -1,25 +1,9 @@
 {
  "totals": {
-  "ig_views": 17905,
+  "ig_views": 17838,
   "fb_views": 0
  },
  "shorts": [
-  {
-   "file": "loop_50_30_20.mp4",
-   "title": "The 50/30/20 rule in 10 seconds",
-   "posted": "2026-11-09T18:32:11Z",
-   "ig": {
-    "views": 123,
-    "reach": 102,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "saved": 0
-   },
-   "fb": {
-    "views": 0
-   }
-  },
   {
    "file": "clip_reagan81_inflation.mp4",
    "title": "Reagan explains inflation in 14 seconds (1981)",
@@ -1865,8 +1849,8 @@
    "title": "Future ECB chief backs measured rate tightening (today's money news)",
    "posted": "2026-12-08T07:53:27Z",
    "ig": {
-    "views": 28,
-    "reach": 26,
+    "views": 32,
+    "reach": 29,
     "likes": 1,
     "comments": 1,
     "shares": 0,
@@ -1915,6 +1899,22 @@
    "ig": {
     "views": 135,
     "reach": 114,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saved": 0
+   },
+   "fb": {
+    "views": 0
+   }
+  },
+  {
+   "file": "vs_cost_tgt_2010.mp4",
+   "title": "Costco vs Target: $1,000 in 2010, who wins?",
+   "posted": "2026-12-09T06:15:08Z",
+   "ig": {
+    "views": 52,
+    "reach": 33,
     "likes": 0,
     "comments": 1,
     "shares": 0,
