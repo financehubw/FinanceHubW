@@ -1,25 +1,9 @@
 {
  "totals": {
-  "ig_views": 17912,
+  "ig_views": 17750,
   "fb_views": 0
  },
  "shorts": [
-  {
-   "file": "clip_reagan81_inflation.mp4",
-   "title": "Reagan explains inflation in 14 seconds (1981)",
-   "posted": "2026-11-10T09:32:11Z",
-   "ig": {
-    "views": 162,
-    "reach": 114,
-    "likes": 1,
-    "comments": 1,
-    "shares": 0,
-    "saved": 1
-   },
-   "fb": {
-    "views": 0
-   }
-  },
   {
    "file": "blow_10k_year.mp4",
    "title": "How much a day blows $10,000 a year?",
@@ -1898,7 +1882,7 @@
    "posted": "2026-12-08T22:33:05Z",
    "ig": {
     "views": 136,
-    "reach": 114,
+    "reach": 115,
     "likes": 0,
     "comments": 1,
     "shares": 0,
@@ -1914,12 +1898,20 @@
    "posted": "2026-12-09T06:15:08Z",
    "ig": {
     "views": 125,
-    "reach": 103,
+    "reach": 104,
     "likes": 0,
     "comments": 1,
     "shares": 0,
     "saved": 0
    },
+   "fb": {
+    "views": 0
+   }
+  },
+  {
+   "file": "hf_harshad.mp4",
+   "title": "1992: India's banks were robbed with pieces of paper",
+   "posted": "2026-12-09T15:01:14Z",
    "fb": {
     "views": 0
    }
