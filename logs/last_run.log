@@ -1,3 +1,89 @@
+=== run 2026-12-09T21:46:21Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+95/171 sources returned news, 905 recent items
+re-check of earlier post: 0 fail / 4 pass
+202 new trusted stories, posting up to 1 this run
+---
+🇺🇸 GOLD RISES 2.1% AHEAD OF FED RATE DECISION
+
+📌 Gold futures rose 2.1% to $3,875.50 ahead of the US central bank's rate decision.
+📊 Gold futures: $3,875.50 (+2.1%)
+
+📍 US · 📰 Cryptonews.net · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiW0FVX3lxTE5paXdEYWkyTURrU3ptd1pKeElWZGJXSUplaWZUVHdITXJhSks3QTRRRDUyMWlRc2gwaFI0NGprc1NDVmNIOGRLUDI5XzRveFcyWGFXeW4zT1ZiZ0k?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post tags the US and Cryptonews.net, but the gold price claim is only supported by the 'Around Prague' article, not the listed source or location.
+  -> blocked by fact-check
+---
+🇺🇸 US STOCKS CLOSE FLAT AFTER RECOVERING FROM FED HIKE
+
+📌 The S&P 500 erased an earlier 1.4% drop to close nearly flat after a Fed hike.
+📊 $MU: +11%
+
+📍 US · 📰 Business Upturn · ✅ 3 sources
+https://news.google.com/rss/articles/CBMitwFBVV95cUxPdTF0MzVqb0VEdHhvRXhSUnhKSzEwbVBEMWRodWdFQklPeUtJUkNfeDRmM2VqeWhQSkRYX1BqRlFOSlJJX055ZURwX2RGX3RlbzZ0a1dRaFZIbFJXeE83Y0UzR3VyQm8yTV93SHQyYkZJM3hTMDJDWkEwVTlkamVyc3J2d3d2bUhRNkdVVzlpbFpGajllc0pVUFpSZlFENzlEMzJNSEZSb2xqSkhQQXZoczREUWVCSEE?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (S&P 500 recovery, 1.4% drop erased, flat close, Micron +11%) are confirmed by the three cited sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the S&P 500's performance, the specific 1.4% drop erased, and Micron's 11% gain are directly supported by the provided sources, and the location and source attribution are
+  -> HOLD by risk gate: single stock: $MU
+---
+🇺🇸 FED SIGNALS MORE INTEREST RATE HIKES
+
+📌 The US Federal Reserve signaled 50 bps more in interest rate hikes ahead.
+📊 More rate hikes signaled: 50 bps
+
+📍 US · 📰 Bloomberg · ✅ 11 sources
+https://news.google.com/rss/articles/CBMirAFBVV95cUxPbV9aSDh5U3QxLXJ6ZjFPcl91Nkp6ZGZRUlEzV1FkcENRVUcyWEZEVHo0SUxCaHJqbFVadHBwVndhT3ZDelBYVHJod3F0OWZ0UXFrM3NEYUdNX0dLa1RzQS1OMlQtaU95X3EwLWxKSXFmSERFdHFwNlBIWWQxZG1uVnFmOXg5bW5NOGJYSDVmVTh0QTJrS2gya1R2Q1VEeXpZR28zak1pM2FmMTRl?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The Bloomberg source does not specifically state a 50‑basis‑point increase, so the claim is unsupported
+  -> blocked by fact-check
+---
+🌐 83 CRYPTO FIRMS COMMIT TO QUANTUM-PROOF SECURITY
+
+📌 83 firms pledged to prepare crypto systems for future quantum computers.
+📊 Signatories: 83 crypto firms
+
+📍 Global · 📰 The Block · ✅ 6 sources
+https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (83 firms, global scope, post‑quantum security commitment) are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the number of firms (83), the nature of the pledge (post-quantum security/roadmaps), and the source attribution are directly supported by the provided sources.
+  -> HOLD by risk gate: crypto: CRYPTO
+---
+🇺🇸 FED RAISES RATES AND SIGNALS MORE HIKES
+
+📌 The US Fed raised interest rates and signaled two more rate hikes ahead.
+📊 Future hikes signaled: 2
+
+📍 US · 📰 Reuters · ✅ 2 sources
+https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about the Fed raising rates and signaling two more hikes are directly supported by the cited Reuters and TradingView sources.
+  Groq GPT-OSS 20B: FAIL - The claim that the Fed signaled two more hikes is sourced from TradingView, not Reuters, so the source attribution is incorrect.
+  -> blocked by fact-check
+---
+🇨🇦 BANK OF CANADA RAISES INTEREST RATES AGAIN
+
+📌 The Bank of Canada has raised its key interest rate again.
+💡 Higher rates usually make mortgages and loans more expensive.
+#BankOfCanada
+
+📍 Canada · 📰 The Globe and Mail · ✅ 3 sources
+https://www.theglobeandmail.com/business/commentary/article-the-bank-of-canada-should-be-in-no-rush-to-raise-rates-again/
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims (rate hike, location, source list, and general effect of higher rates) are supported by the cited articles.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - The factual claim that the Bank of Canada raised interest rates is supported by two of the three provided sources, and the general explanation regarding loan costs is accurate.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-6d4969f28fdc
+done: 1 post(s) this run
 === run 2026-12-09T20:46:25Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1412,89 +1498,3 @@ https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead
 💡 Crypto prices can move quickly when market fears rise.
 #Crypto
 
-📍 Global · 📰 Yahoo Finance · ✅ 3 sources
-https://news.google.com/rss/articles/CBMimwFBVV95cUxPd2RFNC04bTVqdUtPMEpkcmh5dFF5dVJlR3IzZWI2dk1lV0o2XzV6T1kyWUNhY0xwZG1EQW12UjR2TlhSNkNYODFKeEt1anU3VGZsSjhHRTNFeHRySkdoSjE3clJ2OTBEREFHckdmQUg0amZtMlg3cUVMRlpQZEtlVTNiQUpQbUROYWg0OXBVUTdnVHRJU3l1MDh2RQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited Yahoo Finance and Investing.com articles.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the price, cause, and source attribution are directly supported by the provided sources.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (HTTP 400: {"error":{"message":"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice","code":400,"metadata":{")
-  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC; fact-check only just passed (2 checkers)
----
-🇲🇾 MALAYSIAN RINGGIT RISKS FALLING PAST 1-YEAR LOW
-
-📌 Malaysia's ringgit risks dropping past a 1-year low due to US trade concerns.
-💡 A weaker currency can make imported goods more expensive.
-#Ringgit
-
-📍 Malaysia · 📰 Mint · ✅ 3 sources
-https://www.livemint.com/market/ringgit-seen-extending-slide-as-chip-curbs-fed-worries-mount-11796602741130.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Mint article.
-  Groq Qwen: FAIL - The post attributes the risk to 'US trade concerns' while omitting the specific and significant factors of 'tighter chip curbs' and 'Federal Reserve rate-hike bets' cited in the sources, resulting in 
-  -> blocked by fact-check
----
-🇮🇳 RBI RAISES REPO RATE TO 6%
-
-📌 RBI raised its repo rate (the rate banks borrow at) to 6%.
-📊 Repo rate: 6%
-💡 Higher rates usually make bank loans costlier for borrowers.
-#RBI
-
-📍 India · 📰 Economic Times
-https://news.google.com/rss/articles/CBMihAJBVV95cUxNY3RXTmRlcjR3RjZ6QjdKandZeGRjTEp0VjZwdGc5YWEzOVBRR0d1Q3FvQ0hfdkJRa3cycHAxNUljVUVkVmJINWZXS0pOeUxVVjFXTGNhYmhlbW9LZGFOaENRVFVnNW10dmtqbTRQUENRcWc3cURjaFROWWZwN25UaFU2Z1B6aWxtSy0xbDNPTEdDMFZVWFpSZzA1eUhhTWtDMjF2WmFaZmR0S28tTUxqM1lsUm1GUE5tSndaZU9LVkFCNWNKc3pjNDNaam1WcklLRW0yVjdLMGJwU3hXMUZaLVFsS0Jvb1FsN0Q3UFZ3QS15bzBXUFpFNWlNTlk1UWp2X3k2bQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about the RBI raising the repo rate to 6% are directly supported by the Economic Times article.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited Economic Times article and the general explanation is accurate.
-  Groq Qwen: PASS - All factual claims regarding the RBI raising the repo rate to 6% are directly supported by the source headlines, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-485b2e580344
----
-🌐 GOLD STEADIES AFTER THREE-DAY ADVANCE
-
-📌 Gold paused after rising for three days as investors watch US Federal Reserve rate plans.
-💡 Central bank interest rate decisions can affect the demand for gold.
-#Gold
-
-📍 Global · 📰 Mint · ✅ 4 sources
-https://www.livemint.com/market/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes-11796603041057.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the Livemint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint source and the explanation is accurate.
-  Groq Qwen: PASS - All factual claims regarding gold's movement, the duration of the prior advance, and the reason (Fed rate assessment) are directly supported by the sources, and the location and source attribution are
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-a408bbc31a45
-done: 3 post(s) this run
-=== run 2026-12-07T00:22:56Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 3
-86/171 sources returned news, 664 recent items
-143 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-06T22:23:33Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 3
-74/171 sources returned news, 625 recent items
-124 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-06T22:02:31Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 3
-69/171 sources returned news, 528 recent items
-121 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-06T20:24:24Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 3
-76/171 sources returned news, 571 recent items
-145 new trusted stories, posting up to 0 this run
