@@ -113,7 +113,7 @@ jobs:
             ${{ env.WORK }}/[0-9][0-9][0-9].mp4
             ${{ env.WORK }}/[0-9][0-9][0-9].key
             ${{ env.WORK }}/credits_*.json
-            ${{ env.WORK }}/000_clip.mp4
+            ${{ env.WORK }}/000_*clip.mp4
           if-no-files-found: ignore
 
   join:

@@ -363,7 +363,10 @@ def photo3d(i: int, dest: Path, query: str = "") -> Path | None:
 
 
 def get_footage(i: int, query: str, work: Path, photo: str | None = None, hero: str | None = None) -> str | None:
-    dest = work / f"{i:03}_clip.mp4"
+    # Key the cached clip by what it shows, so changing a scene's hero/photo/query never reuses a stale clip.
+    import hashlib
+    key = hashlib.md5(f"{hero}|{photo}|{query}".encode()).hexdigest()[:8]
+    dest = work / f"{i:03}_{key}_clip.mp4"
     if photo and not dest.exists():
         if photo3d(i, dest, photo):
             return str(dest)
@@ -1132,7 +1135,7 @@ def soundtrack(work, chapters, total):
 
 def thumb(work, path):
     im = Image.new("RGB", (1280, 720), INK)
-    clip = work / "000_clip.mp4"
+    clip = next(iter(sorted(work.glob("000_*clip.mp4"))), work / "000_clip.mp4")
     if clip.exists():
         fr = work / "thumb_src.jpg"
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", "2", "-i", str(clip), "-frames:v", "1", "-vf",
