@@ -5983,6 +5983,58 @@
    "series": "Money in Congress",
    "ig_trial": true,
    "polish": true
+  },
+  {
+   "file": "clip_auto_monetary_policy_and_the_economy_1.mp4",
+   "title": "Fed Chair Powell: Interest rates are likely to peak higher",
+   "caption": "Fed Chair Jerome Powell testified before the Senate Banking Committee on monetary policy. He stated that stronger economic data could warrant faster and higher interest rate increases.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#JeromePowell",
+    "#FederalReserve",
+    "#InterestRates",
+    "#Economy",
+    "#Inflation"
+   ],
+   "comment": "Do you expect the Federal Reserve to continue raising interest rates?",
+   "thumb": "Rates may peak *higher*",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-09",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true,
+   "polish": true
+  },
+  {
+   "file": "clip_auto_monetary_policy_and_the_economy_2.mp4",
+   "title": "Fed Chair Powell: Congress really needs to raise the debt ceiling",
+   "caption": "Senator Bob Menendez questioned Federal Reserve Chair Jerome Powell regarding the risks of a federal debt default. Powell responded that failing to raise the borrowing limit could cause longstanding economic harm.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#JeromePowell",
+    "#DebtCeiling",
+    "#USDebt",
+    "#Economy",
+    "#FederalReserve"
+   ],
+   "comment": "How do you think a debt default would affect everyday Americans?",
+   "thumb": "Powell warns on *debt ceiling*",
+   "thumb_photo": "",
+   "thumb_tag": "FED HISTORY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-09",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true,
+   "polish": true
   }
  ]
 }
