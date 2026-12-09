@@ -992,3 +992,6 @@ for _k, (_s, _t) in enumerate(SCENES):
     if _s.startswith("stat|₹1.44 lakh crore"): HERO3D[_k] = "loan_files_1"
     if _s.startswith("card|Who is still holding"): HERO3D[_k] = "notes_stack_0"
     if _s.startswith("card|The real story"): HERO3D[_k] = "bank_facade_1"
+for _k, (_s, _t) in enumerate(SCENES):
+    if _s.startswith("card|The side effect"): HERO3D[_k] = "counter_grille_0"   # was desert/camel stock clip
+    if _s.startswith("card|The pattern"): HERO3D[_k] = "evidence_board_0"      # was another bank's (SBI) branch
