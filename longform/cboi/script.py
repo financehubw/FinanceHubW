@@ -995,3 +995,5 @@ for _k, (_s, _t) in enumerate(SCENES):
 for _k, (_s, _t) in enumerate(SCENES):
     if _s.startswith("card|The side effect"): HERO3D[_k] = "counter_grille_0"   # was desert/camel stock clip
     if _s.startswith("card|The pattern"): HERO3D[_k] = "evidence_board_0"      # was another bank's (SBI) branch
+for _k, (_s, _t) in enumerate(SCENES):
+    if _s.startswith("quote|'The PCA framework helped"): HERO3D[_k] = "boardroom_0"   # was a random stock person
