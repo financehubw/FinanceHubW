@@ -15,6 +15,9 @@ on:
       names:
         description: "delete: space-separated asset names"
         default: ""
+      urls:
+        description: 'fetch: JSON {"path/in/repo.mp3": "https://..."} for files a session cannot download itself'
+        default: "{}"
 
 permissions:
   contents: write
@@ -58,3 +61,16 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: for n in ${{ inputs.names }}; do gh release delete-asset "${{ inputs.release }}" "$n" -y && echo "deleted $n"; done
+      - name: Fetch files into the repo
+        if: inputs.task == 'fetch'
+        env:
+          URLS: ${{ inputs.urls }}
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib, urllib.request
+          for path, url in json.loads(os.environ["URLS"]).items():
+              p = pathlib.Path(path); assert ".." not in p.parts and not p.is_absolute()
+              p.parent.mkdir(parents=True, exist_ok=True); p.write_bytes(urllib.request.urlopen(url).read()); print(path, p.stat().st_size)
+          PY
+          git config user.name FinanceHubW; git config user.email financehubw@gmail.com
+          git add -A && git commit -m "fetch: files via assets_admin" && git push
