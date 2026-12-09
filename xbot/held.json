@@ -1,38 +1,5 @@
 [
  {
-  "id": "cb3dfb1379",
-  "text": "🌐 BITCOIN STAYS NEAR $47K AHEAD OF FED DECISION\n\n📌 Bitcoin stays near $47,000 as traders wait for the US Fed rate decision.\n📊 $BTC: $47,000\n\n📍 Global · 📰 Cointelegraph.com News · ✅ 2 sources\nhttps://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "why": [
-   "crypto: BITCOIN",
-   "single stock: $BTC",
-   "fact-check only just passed (2 checkers)"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-08T17:57:42Z",
-  "approved": false
- },
- {
-  "id": "5724fab3e3",
-  "text": "🇺🇸 SEC PROPOSES CRYPTO CUSTODY RULES FOR BROKERS\n\n📌 The SEC proposed rules for brokers to hold crypto with a 20% haircut (capital buffer).\n📊 Crypto haircut: 20%\n\n📍 US · 📰 The Block · ✅ 14 sources\nhttps://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
-  "why": [
-   "crypto: CRYPTO"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-08T18:14:14Z",
-  "approved": false
- },
- {
-  "id": "f12378b656",
-  "text": "🇺🇸 US ALLOWS CRYPTO IN 401(K) RETIREMENT PLANS\n\n📌 The US Labor Department finalized a rule allowing crypto and private assets in 401(k) plans (retirement savings accounts).\n📊 $BTC\n\n📍 US · 📰 Bitcoin Magazine · ✅ 5 sources\nhttps://bitcoinmagazine.com/news/labor-department-finalizes-rule-crypto",
-  "why": [
-   "crypto: CRYPTO",
-   "single stock: $BTC"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-08T18:18:57Z",
-  "approved": false
- },
- {
   "id": "afa9eb81bf",
   "text": "🌏 ASIAN MARKETS FALL AHEAD OF US FED RATE DECISION\n\n📌 Asian stocks fell as investors wait for the US central bank rate decision.\n💡 Central bank rate decisions can affect borrowing costs worldwide.\n#Fed\n\n📍 Asia · 📰 Moneycontrol.com · ✅ 3 sources\nhttps://news.google.com/rss/articles/CBMi-gFBVV95cUxPbWl4NHhNWFhiSEk4RXVWWWczZE1vbEVwOG82aVNXdXNvcUZvbm90dVF2RF9udTBPRWdDQ2xFOVVESlBaRUU1SDR1MTVfZFNycHdrM29WcEQ3czd6eHJDX0VKdm1xTW1rUE1XNzU5Y3A3dW1oaFB4b0c4dVBGSVR6a3doV3NraGJpZ3FEWlpfd0N1bmo2R09FaHk0MjQzMjZkOTJvRG5KY2R0TjREQWlkR2VIVV9BSGRoTThrUVU5TW12dVBJdmpHZVFiMVg5NldzMGlPVEtDV2lKSkZlaEFUMXlMT283T01sQi1ISXRvVXR4d2F4eUcxQWpR0gH_AUFVX3lxTE9aQlR5VU5wWktJcS1OQ2JCVUdXOUNlMHF0NGdyLXlMQ2xZWkxBU3d1Um9mTDZxSE4wQVZSVmF0cmQzOERGYVlTd2s0YTRKejYyYnZSSDNGcjUtQXBvYXhxS3BuTEs3Qnd2cXJoU0YyMW9oeGh0ZDZzOXpTWjlzRDV4am1uRlRRNk9ib0pOR0RySHJuZUU3ZXJMUTA0MFZucHFtX3ZnVWFQeW9qVXdwOWEzc0Ntd0w0WnZ5eXJQemNRVVF0THNxNTFqSGZfbVVBRnEyZTA4UlgzX2RBSXltLWtFRUw2NzhUWWZ2U3dDUGRWVVpXMnpWcU9oX2RyRTdHOA?oc=5",
   "why": [
@@ -51,6 +18,27 @@
   ],
   "quote_tweet_id": null,
   "held_at": "2026-12-09T17:43:23Z",
+  "approved": false
+ },
+ {
+  "id": "9780530f01",
+  "text": "🇺🇸 BREAKING: US FED RAISES INTEREST RATES BY 0.25%\n\n📌 The US Fed raised interest rates by 0.25% to between 4.00% and 4.25%.\n📊 Fed Rate: 4.00% to 4.25%\n\n📍 US · 📰 Cointelegraph.com News · ✅ 5 sources\nhttps://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "why": [
+   "crypto: crypto",
+   "breaking/unconfirmed: BREAKING"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-09T19:37:30Z",
+  "approved": false
+ },
+ {
+  "id": "93c01a9679",
+  "text": "🇺🇸 BREAKING: US FED RAISES INTEREST RATES TO 4%-4.25%\n\n📌 The US Fed raised its key rate (main lending rate) to 4%-4.25%.\n📊 Fed Key Rate: 4%-4.25%\n💡 Higher rates usually make loans and borrowing more expensive.\n#Fed\n\n📍 US · 📰 Business · ✅ 9 sources\nhttps://www.euronews.com/2026/12/09/federal-reserve-raises-rates-and-signals-more-hikes-in-2027-despite-trumps-call-for-cuts",
+  "why": [
+   "breaking/unconfirmed: BREAKING"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-09T19:38:24Z",
   "approved": false
  }
 ]

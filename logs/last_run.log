@@ -1,3 +1,146 @@
+=== run 2026-12-09T19:38:51Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: cb3dfb1379
+held post expired: 5724fab3e3
+held post expired: f12378b656
+daily cap: 12, room left in the last 24h: 4
+85/171 sources returned news, 926 recent items
+re-check of earlier post: 5 fail / 0 pass
+207 new trusted stories, posting up to 1 this run
+---
+🇺🇸 BREAKING: US FED RAISES INTEREST RATES BY 0.25%
+
+📌 The US Fed raised interest rates by 0.25% to between 4.00% and 4.25%.
+📊 Fed Rate: 4.00% to 4.25%
+
+📍 US · 📰 Cointelegraph.com News · ✅ 5 sources
+https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about the Fed's 0.25% rate hike to a 4.00‑4.25% range are directly supported by the listed sources.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the 0.25% rate hike, the new target range of 4.00%-4.25%, the location, and the source attribution are directly supported by the provided sources.
+  -> HOLD by risk gate: crypto: crypto; breaking/unconfirmed: BREAKING
+---
+🇺🇸 BREAKING: US FED RAISES INTEREST RATES TO 4.25%
+
+📌 The US Fed raised its main interest rate by 0.25% to a 4.00%-4.25% range.
+📊 US Fed Rate: 4.00% - 4.25%
+
+📍 US · 📰 MarketWatch.com · ✅ 16 sources
+https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about the Fed's 0.25% hike to a 4.00‑4.25% range are confirmed by the listed sources.
+  Groq GPT-OSS 20B: FAIL - The claim that there are 16 sources is unsupported by the listed sources.
+  -> blocked by fact-check
+---
+🇺🇸 FED RAISES INTEREST RATES BY A QUARTER POINT
+
+📌 The US central bank raised interest rates by a quarter point in a unanimous vote.
+💡 Higher interest rates usually make loans and debt more expensive.
+#Fed
+
+📍 US · 📰 BeInCrypto · ✅ 3 sources
+https://news.google.com/rss/articles/CBMidkFVX3lxTE51RWRWMFB3cXpBV0RkalptTGxhaWlHVko5cXQ3Nmx2QUhzODBQcm1ORkdTeHhrSlhndE4zOFBpbDkxLTlvUjZSV3A2U1M2SGVpaENhTkFFLXNrWVJMVmFZbnBCeFBQMzJ6Smp0SlFvanljYWZMQ3c?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim of a unanimous quarter‑point rate hike is not directly supported by the listed BeInCrypto source, which discusses expected hikes, not the actual decision.
+  -> blocked by fact-check
+---
+🇺🇸 🔄 UPDATE: BREAKING: US FED RAISES INTEREST RATES BY 0.25%
+
+📌 The US Federal Reserve raised its main interest rate by 25 basis points (0.25%).
+📊 Rate hike: +25 bps
+
+📍 US · 📰 Al Jazeera · ✅ 27 sources
+https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim of "✅ 27 sources" is not supported by the provided source list.
+  -> blocked by fact-check
+---
+🇺🇸 US FED RAISES INTEREST RATES BY 0.25%
+
+📌 The US Fed raised its key interest rate by 25 basis points (0.25%).
+📊 Fed rate hike: +0.25% (25 bps)
+
+📍 US · 📰 Mint · ✅ 10 sources
+https://www.livemint.com/market/stock-market-news/us-fed-rate-hike-meeting-outcome-announced-after-fomc-deliberations-decision-for-25-bps-what-kevin-warsh-said-11796837991597.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All stated facts (0.25% rate hike, US location, Mint source) are directly supported by the cited article.
+  Groq GPT-OSS 20B: FAIL - The claim that the post cites 10 sources is unsupported by the provided list.
+  -> blocked by fact-check
+---
+🇺🇸 BITCOIN RECLAIMS $50K AHEAD OF FED DECISION
+
+📌 Bitcoin jumped $10,000 to reclaim $50,000 as US stock indexes fell.
+📊 $BTC: $50,000
+💡 Interest rate changes usually affect borrowing costs on loans.
+
+📍 US · 📰 Cointelegraph.com News · ✅ 3 sources
+https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim that Bitcoin jumped $10,000 to reclaim $50,000 is not directly supported; the source cites a $10,000 rebound to a $51,570 price, not exactly $50,000.
+  -> blocked by fact-check
+---
+🇺🇸 BREAKING: US FED RAISES INTEREST RATES TO 4%-4.25%
+
+📌 The US Fed raised its key rate (main lending rate) to 4%-4.25%.
+📊 Fed Key Rate: 4%-4.25%
+💡 Higher rates usually make loans and borrowing more expensive.
+#Fed
+
+📍 US · 📰 Business · ✅ 9 sources
+https://www.euronews.com/2026/12/09/federal-reserve-raises-rates-and-signals-more-hikes-in-2027-despite-trumps-call-for-cuts
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about the Fed's rate increase to 4%-4.25% and the generic explanation are directly supported by the cited Euronews article.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the rate hike to 4%-4.25%, the entity (US Fed), and the location are directly supported by the sources.
+  -> HOLD by risk gate: breaking/unconfirmed: BREAKING
+---
+🇺🇸 GOLD RISES AS TREASURY YIELDS FALL AHEAD OF FED DECISION
+
+📌 Gold, silver, and platinum rose as US Treasury yields fell before the Fed rate decision.
+
+📍 US · 📰 Seeking Alpha · ✅ 2 sources
+https://news.google.com/rss/articles/CBMioAFBVV95cUxQZzF0MkpoeTNSczgyTjBMQjFaZU9jNTNId2l6aG5UZV9wdmRfOUNEeVQzQ29FdTQzcW1CeHc5SENMcEZVTjR3X1pqRzJmVFJRZkxfV1VVYjQtYUdkdnd1RlJRVmpKQTJGLVBuV2l2c0hhSUh6V3FDWEZ5U3ZQQlJYbUE4M29IVmhaQWxHb1JJaHhpRW5jZGhkZGI2VGg2YnM5?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about gold, silver, platinum rising as Treasury yields fell ahead of the Fed decision are directly supported by the two cited sources.
+  Groq GPT-OSS 20B: FAIL - Source name does not match all cited sources (only Seeking Alpha listed, but Pluang also cited).
+  -> blocked by fact-check
+---
+🇺🇸 US FED EXPECTED TO RAISE RATES TO 4%-4.25%
+
+📌 The US Fed is expected to raise interest rates to 4%-4.25% today.
+📊 Fed Target Rate: 4%-4.25%
+💡 Higher rates usually make loans and borrowing more expensive.
+#Fed
+
+📍 US · 📰 Beinsure · ✅ 2 sources
+https://news.google.com/rss/articles/CBMijAFBVV95cUxONnFsNjM1bFZacnM0WWZRcXdGN1h5dDRmd2hvbllxeEtqWExQODFPM2NONHNSNFJfV3BtREJ5MmJOSzliZUdhODY0X2tONEhNckxjbTd6Q3JHY2NRdjVWdU93ZF9GZnQ3b3RnX2c0aG5PY2Y1dF9xUzkwUm5CTHU2OFpsMzh5UEdVVVZGQw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims are directly supported by the Beinsure source and the general explanation is correct.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Beinsure source and the explanation is a general, widely accepted fact.
+  Groq Qwen: FAIL - The draft claims there are 2 sources, but only one unique source (Beinsure) is provided in the source list (News18 is not included).
+  -> blocked by fact-check
+---
+🇺🇸 US FED RAISES INTEREST RATES BY 0.25%
+
+📌 The US Fed raised interest rates (cost of borrowing) by 0.25% to 4%-4.5%.
+📊 US Fed Rate: 4%-4.5% (+0.25%)
+💡 Higher interest rates usually make loans and borrowing more expensive.
+#Fed
+
+📍 US · 📰 Mint
+https://www.livemint.com/market/stock-market-news/us-fed-rate-hike-impact-us-stocks-remain-under-pressure-after-widely-expected-25-bps-rate-hike-11796837060781.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about the 0.25% rate hike to 4%-4.5% are directly supported by the Mint article.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the source.
+  Groq Qwen: PASS - All factual claims regarding the rate hike magnitude, new rate range, and source attribution are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-96c9e1ce9e4a
+done: 1 post(s) this run
 === run 2026-12-09T17:43:51Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1355,146 +1498,3 @@ re-check of earlier post: 5 fail / 0 pass
 💡 Higher interest rates usually make bank loans more expensive.
 #RBI
 
-📍 India · 📰 Business Standard
-https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWklMbWxnOTdJRHZ5YmZuaUNvSEJHZzBUQWU5eTNfUUpGZWdGRURNYWNLZ1JFSFNBTE85bXRmZnhhYmdhaUJ3RDNyeXRNYmN6dlFTaVpyYVZGRFVIQ0RxN2Q0ZUxiOTVMVG1lR0ZPLVR6UDVjN09vZ0NfZG53UVJsR3czb0NkSnpfUzl4SFkwdWpqZjZVV05QWFNuTXQydEl4bkRJTTBqRHhDTTNuYk5Va2FKd21KMnpMQkNxamxTX0xtbld1Qi1Mcjh4UVdTYTB6NXVrQtIB2gFBVV95cUxOb1pIaVRGdThIVUVBVEtLU1FZc1lPQlJCUUVNa0N4eUsyaFVqdTlxVFVUX2lnZ1kyR3BzRFF6b2Z4WURJcFNfaUg5T2FhVi1KMzhfQTBkUHJnNHdUNE1fMmxndXUxM0NhLUEyWms0QmZnYVl4Vm81SktybnljY3BXclNkYzVQeVY2TjlkbUxkZHduUkF0d1p3d2llQnRYOHJjUUFya1pBcDJRYi1RQ2FiUWY0MEhQdGtKUWdoODFpU1ZOMmo1OTJTcnVKbUlTSE5DOVYwd1pET2h4dw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements are directly supported by the Business Standard article and the general explanation is accurate.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
-  Groq Qwen: PASS - The post accurately reflects the source headline regarding RBI rate hikes and inflation risks, with correct location and source attribution.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-466272b50bb1
----
-🇺🇸 TRUMP CALLS ON FED TO MAKE GIANT RATE CUT
-
-📌 Reports state Trump called on the US Fed to make steep interest rate cuts.
-💡 Lower interest rates typically make borrowing cheaper for loans.
-#Fed
-
-📍 US · 📰 Bloomberg.com · ✅ 9 sources
-https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmxMaGNtWTMyVnNKamluNVRSd3JrSl9SOUtJSmVid2w3QXR0QmJXeDFKQVVnOWtkUnRpRktpWXdxWXBQRU1nUnBfSjMzMHJWVlZ2cDlUVElmQmVNT0gwajk4OElXeVBfd09Yb2FoMHBabHlNYm9XSXkxeU4yUzMzR1o4ZGxPSDZUcnMwdm13RWU5ZWdfajFfQV9BZWkzRlNqRWg5RnhKbjJhbFRsUlVvVQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the Bloomberg article and other listed sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
-  Groq Qwen: PASS - All factual claims regarding Trump's demand for rate cuts are supported by the sources, and the general explanation of interest rates is accurate.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: PASS - All factual claims are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-ac6b607cff02
-done: 2 post(s) this run
-=== run 2026-12-06T15:23:02Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 3
-79/171 sources returned news, 610 recent items
-re-check of earlier post: 1 fail / 2 pass
-148 new trusted stories, posting up to 3 this run
----
-🇮🇳 MARKETS LOOK AHEAD TO FED MEETING AND BUDGET
-
-📌 Investors are watching the US Fed meeting, oil prices, and the budget next week.
-💡 Big policy announcements can cause changes in stock prices.
-#Nifty
-
-📍 India · 📰 TKer by Sam Ro · ✅ 2 sources
-https://news.google.com/rss/articles/CBMia0FVX3lxTE5FTk5sWGJXenJIZHFQVHV6TTRwejFCZTZEcVZjeGtmYUY3M2tRaEllMHJwSUc1cWVZb1F2YjUtbExRN3FHQTlyYklHbnZXRzlLdkxYSkRHeDhleDJLZXJNZExFSHpHM2I3dEMw?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The factual claim about investors watching the Fed meeting, oil prices, and the budget next week is sourced from theopenpress.in, not the cited TKer by Sam Ro article.
-  -> blocked by fact-check
----
-🇮🇳 GOLD PRICE CROSSES ₹1.30 LAKH AGAIN
-
-📌 Gold prices in India crossed ₹1.30 lakh per 10 grams.
-📊 Gold: ₹1.30 lakh / 10g
-📊 RBI Rate Hike: 50 bps
-💡 Gold jewelry becomes more expensive to buy.
-#Gold
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/money/personal-finance/gold-price-crosses-1-30-lakh-again-despite-rbi-rate-hike-why-bullion-prices-are-rising-and-what-investors-should-know-11796564366770.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about price, rate hike, location, and source are directly supported by the Livemint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint source.
-  Groq Qwen: PASS - All factual claims regarding the gold price (₹1.30 lakh/10g), RBI rate hike (50 bps), location, and source are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-6dd014702e35
----
-🇮🇳 RBI RAISES KEY INTEREST RATE BY 0.50%
-
-📌 India's central bank raised its repo rate (rate banks borrow at) by 0.50%.
-📊 Repo rate hike: +0.50%
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/money/personal-finance/rbi-rate-hike-why-home-loan-borrowers-may-face-higher-emis-before-fd-investors-benefit-from-higher-interest-rates-11796566451762.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about a 0.50% RBI repo rate increase are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited Livemint article.
-  Groq Qwen: PASS - All factual claims regarding the 0.50% (50 bps) repo rate hike, the entity (RBI), and the source attribution are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-cd0bc4d1e2b2
----
-🇺🇸 US MARKETS FACE FED MEETING AND INFLATION DATA
-
-📌 Investors await inflation data, a Fed meeting, and major earnings reports.
-💡 Fed interest rate decisions can change borrowing costs for consumers.
-#Fed
-
-📍 US · 📰 Yahoo Finance
-https://news.google.com/rss/articles/CBMimAFBVV95cUxPOXJMUmFCdFJLQi1HZTFjbTYxdDV1UEpHa0F0NUN1S0FEaFdZTlR4NlJZTTJPZ2xUbTc2MGI2Y2c5WjN2WmNUYXhNVlA4WW4xc2JISHZjdkdtSWxkRHhKLXVrSkFUR2VuVHdrdHE5YnFfUHF6VnJiRnBpSFlOQlNJaW5UX1RQMktIellzR1FvcGN3Ry1Lb0lZRw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims are directly supported by the Yahoo Finance source and the general explanation is accurate.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
-  Groq Qwen: PASS - The post accurately summarizes the key market events (Fed meeting, inflation data, earnings) mentioned in the source title, and the general explanation of interest rates is correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-3c464d8d64ce
-done: 3 post(s) this run
-=== run 2026-12-06T14:02:04Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: b3adcc3908
-daily cap: 12, room left in the last 24h: 2
-82/171 sources returned news, 637 recent items
-136 new trusted stories, posting up to 1 this run
----
-🌐 BITCOIN AND ETHEREUM SURGE OVER 10 PERCENT
-
-📌 Bitcoin climbed 10.44% and Ethereum jumped 11.35% during a strong crypto rally.
-📊 $BTC: +10.44%
-
-📍 Global · 📰 Investing.com UK · ✅ 4 sources
-https://news.google.com/rss/articles/CBMimgFBVV95cUxQaU9GcEFMaGlUeUtmVnhkRi1NMXVoXzUybENxcFN0Z2twTHI1WXloY21oc1JKVkJxUG1WRE5ha3FPQWRnRWFBSVlYYWViSnFmODFadmJqbHk1WmRrdk10Vm04Nm5hZzFuWkdrVnhPQXpzenQwaFRBN3JNWUVLc3BsSWQ3TmxzSTFPU3V3QWJSZzVSUkhyVk9jV2JB?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims 4 sources but lists 5, and the 📍 location (Global) does not match the Investing.com UK source region
-  -> blocked by fact-check
----
-🇺🇸 FED DECEMBER RATE HIKE LIKELY DESPITE WEAK JOBS
-
-📌 The Fed may raise interest rates in December despite weak jobs data.
-💡 Higher rates usually make loans and borrowing more expensive.
-#Fed
-
-📍 US · 📰 FXEmpire · ✅ 2 sources
-https://news.google.com/rss/articles/CBMitwFBVV95cUxPdWdYTHdSenlmUVhiRmhtTFFCajR2MGN4ZmdoM09kTXBpZUtHN0wyelFNMzZCVHgyWW1rZmJpSXRSM0R1NVp0TWxWN1Zid2RRN2FWVXVsdkRjQlctRWhFdnVia3RWVXdwM3hZcDJRZVlQREdmZUFJTERaUDFkTXV3S3FEU2xMQnNOYUNiMkFyX2ItLXJzbnhQWFpmX0hUX1dHbmJXUkczemdSMTRyeEYtWWlyaDJtMVk?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the FXEmpire article.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - The post accurately reflects the headline and source attribution, and the general explanation of interest rates is correct.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: PASS - All factual claims and sources are directly supported by the provided headlines.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-8f8e4f9e9279
-done: 1 post(s) this run
-=== run 2026-12-06T13:40:15Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
---- special
-🧾 OUR WEEK, IN THE OPEN
-
-🔎 Stories scanned: 10,175
-✅ Confirmed by 2+ sources or official: 2,106
-🛑 Blocked by our fact-check: 27
