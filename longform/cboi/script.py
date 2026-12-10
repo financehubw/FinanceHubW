@@ -1027,3 +1027,30 @@ LABELS[1] = "Source: Central Bank of India annual report FY19 (gross NPA 19.29%)
 for _k, (_s, _t) in enumerate(SCENES):
     if _s.startswith("card|Who is still holding"):
         PHOTOS.pop(_k, None)
+
+# 11 Dec v11: simulated-panel fixes. Edits by CURRENT index, then cut and remap.
+SCENES[3] = (SCENES[3][0], "This is how it happened. Chapter one. A bank for Indians.")
+SCENES[5] = (SCENES[5][0], "Bombay, the 1880s. Indians put their savings into the city's banks. But every person "
+             "making a decision inside them is British. Indians can deposit money. They cannot run the bank.")
+SCENES[6] = (SCENES[6][0], "In 1881, Sorabji Pochkhanawala is born here. When he is six, his father dies, and the bank "
+             "holding the family's savings fails. He learns early what it costs when a bank lets people down.")
+SCENES[11] = (SCENES[11][0], SCENES[11][1] + " He died in 1937. Within thirty years, the bank he built would no "
+              "longer belong to the people who built it. And ninety years later, it would be in the RBI's cage.")
+SCENES[23] = (SCENES[23][0], "Remember the six thousand four hundred crore? Here's where it came from. " + SCENES[23][1])
+SCENES[27] = (SCENES[27][0], "The bank said its bad loans were smaller than they really were. The RBI checked. For 2019, "
+              "the bank reported net bad loans of about eleven thousand three hundred crore rupees. The RBI's own "
+              "inspectors found about thirteen thousand nine hundred. Bankers call that gap divergence.")
+SCENES[53] = (SCENES[53][0], "Then the regulator's own findings. Between 2020 and 2026, the RBI fined the bank five "
+              "times, about three point eight crore rupees in all. In one case, customers robbed in frauds they had "
+              "nothing to do with were left waiting for their money, past the ten days the rules allow. Small money "
+              "for a bank this size. So, did the bank ever recover?")
+_CUT11 = {4, 12, 13, 51, 52}
+_keep = [i for i in range(len(SCENES)) if i not in _CUT11]
+_m = {o: n for n, o in enumerate(_keep)}
+SCENES = [SCENES[o] for o in _keep]
+BROLL = [BROLL[o] for o in _keep]
+ART = [ART[o] for o in _keep]
+for _name in ("DOCS", "MAPS", "PHOTOS", "NEWS", "HERO3D", "LABELS", "STAT_FROM", "STAT_DELAY"):
+    globals()[_name] = {_m[k]: v for k, v in globals()[_name].items() if k in _m}
+HINGE = _m[HINGE]
+HOLD = {3: 3.0, len(SCENES) - 1: 22.0}
