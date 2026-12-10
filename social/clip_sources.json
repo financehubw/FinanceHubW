@@ -559,5 +559,16 @@
   "moments": 2,
   "discovered": "Consumer Financial Protection Bureau",
   "pick_hint": "Prefer short, surprising, self-contained statements about money, prices, banks, debt or markets. Name the real speaker in the title."
+ },
+ "fomc_20261209": {
+  "kind": "brightcove",
+  "id": "6409483368112",
+  "page": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261209.htm",
+  "title": "FOMC Press Conference, December 9, 2026",
+  "date": "Dec 9, 2026",
+  "credit": "Federal Reserve Board (public domain)",
+  "speaker": "Fed Chair Vice",
+  "tag": "FED WATCH",
+  "series": "Fed Watch"
  }
 }

@@ -1,2 +1,565 @@
-clips made: 0
+scout fomc_20261209: FOMC Press Conference, December 9, 2026 | {'width': 960, 'height': 540, 'duration': 2301.845}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0;93m2026-12-10 00:41:52.300174990 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+  [   10.4-   12.0] Good day. Welcome everyone.
+  [   13.2-   14.7] Seems a little busier than usual.
+  [   16.3-   18.6] This morning, by unanimous vote,
+  [   20.0-   27.0] the FOMC decided to raise the federal funds rate by one-quarter percentage point to four to four and a quarter percent
+  [   27.0-   29.9] in support of the Federal Reserve's dual mandate.
+  [   30.8-   33.4] You heard this at two o'clock, but it's worth repeating.
+  [   34.7-   37.4] Economic activity is expanding at a strong pace,
+  [   37.4-   40.0] but uncertainty remains elevated,
+  [   40.6-   43.0] owing in part to geopolitical developments.
+  [   44.1-   46.5] Still, domestic spending has been resilient.
+  [   47.5-   48.9] Productivity growth strong,
+  [   49.6-   51.5] and capital investment remains robust.
+  [   52.9-   54.9] Job gains have kept pace with the workforce,
+  [   55.6-   57.7] and the unemployment rate has changed little.
+  [   58.7-   60.8] But inflation remains elevated.
+  [   61.8-   64.5] Today's policy action will help support
+  [   64.8-   66.7] a timely return of inflation
+  [   66.7-   68.6] to the committee's 2% goal.
+  [   69.4-   75.1] The committee will deliver price stability, a statement of our resolve that bears repeating.
+  [   78.7-   83.5] Today we've also released the summary of economic projections, the so-called dot plot.
+  [   84.3-   90.2] As is my practice, you've heard this before, I did not submit a dot of my own, but I pledged
+  [   90.2-   96.2] to my colleague six months ago that I will dutifully report on their dot plot until we've
+  [   96.2-  100.5] determined a different practice, something I anticipate in the new year.
+  [  101.5-  105.2] Now this document collects the individual views of FOMC participants.
+  [  106.1-  114.9] In the summary's median projections, real GDP rises at 2.9% this year and 2.5% next year.
+  [  115.7-  122.1] Total PC inflation runs at 3.7% this year, falling to 2.4% next year.
+  [  122.1-  129.0] The unemployment rate ends this year at 4.1 percent, next year just a touch higher at 4.2.
+  [  129.8-  137.7] The median participant projects the appropriate federal funds rate to rise to 4.6 percent at the end of next year.
+  [  138.9-  144.4] This summer, as many of you know, I outlined a set of guiding principles in Jackson Hole.
+  [  145.1-  147.2] Around here we call it the Jackson Hole framework.
+  [  147.2-  147.4] work.
+  [  148.0-  154.7] Among these principles, I emphasize that monetary policy must do its part to ensure that the
+  [  154.7-  159.8] aggregate demand side of the economy is broadly consistent with aggregate supply.
+  [  160.6-  164.9] My colleagues and I continue to assess the economy closely to see what's really going
+  [  164.9-  165.2] on.
+  [  165.8-  168.4] Here are some of the key elements of our current assessment.
+  [  169.1-  171.1] Let's start with overall activity.
+  [  171.1-  178.3] Real GDP advanced in the third quarter, at an annual rate over 4 percent, and growth in
+  [  178.3-  181.2] the fourth quarter appears to be quite strong as well.
+  [  182.1-  187.5] Consumer spending remains resilient, and business fixed investment, a subject we've talked about
+  [  187.5-  191.7] in these four frequently, continues to expand at a remarkable pace.
+  [  192.8-  198.5] While investment growth is relatively broad-based, the technology sector remains the largest
+  [  198.5-  198.9] driver.
+  [  199.7-  202.2] Advances in super intelligence are having a
+  [  202.2-  205.3] significant effect on our economy and on the
+  [  205.3-  207.6] economies of our biggest trading partners.
+  [  208.9-  212.2] These advances hold great promise, though we're
+  [  212.2-  216.2] right to be concerned that bad actors are using
+  [  216.2-  219.3] these new technologies to disrupt the U.S.
+  [  219.3-  220.2] financial system.
+  [  220.8-  223.6] At the Fed, we're alert to these risks.
+  [  224.4-  227.3] We're being vigilant, working with our
+  [  227.3-  233.2] counterparts across the government to address vulnerabilities in defending infrastructure
+  [  233.2-  234.7] and critical systems.
+  [  235.6-  241.4] As a supervisor and regulator of financial institutions across the country, we are actively
+  [  241.4-  245.9] engaged in efforts to step up both preparedness and resiliency.
+  [  246.9-  248.7] Let's return to the state of the economy.
+  [  249.6-  252.7] We observe a labor market that's close to full employment.
+  [  253.5-  259.9] Last Friday's report shows a jobless rate that remains around 4 percent, a testament
+  [  259.9-  261.4] to economic strength.
+  [  262.4-  267.1] Job openings have trended up just a bit, while layoffs have remained subdued.
+  [  268.2-  273.3] Average monthly payroll gains have been lower in recent months by historical standards,
+  [  273.9-  277.4] but I'd call that consistent with modest growth in the labor force.
+  [  278.5-  280.9] Inflation, meanwhile, has remained too high.
+  [  281.4-  283.6] And it's not just bad for the economy
+  [  283.6-  285.6] in some textbook macro sense.
+  [  286.9-  290.4] More than that, it erodes people's sense of well-being,
+  [  291.1-  293.0] making it among the most regressive
+  [  293.4-  296.7] and unfair burdens for our fellow Americans.
+  [  297.5-  301.3] Well, we at the Fed are working to do something about it.
+  [  302.6-  305.9] The most recent headline numbers show the 12-month change
+  [  305.9-  313.4] in PCE prices rose at 3.8 percent and core prices 3.3 percent.
+  [  314.3-  319.4] Then I go through an exercise, which I do frequently, to try to look behind those numbers.
+  [  320.1-  327.5] If I were to look at the 199 individual components of PCE price measures over the past 12 months,
+  [  327.9-  328.8] what do we find?
+  [  328.8-  334.7] And 52 percent of those goods and services showed price increases above 3 percent.
+  [  335.7-  341.7] That is still well above the 32 percent level in the two decades that preceded the pandemic
+  [  341.7-  342.6] and its aftermath.
+  [  343.7-  348.7] Now the six month measure has shown a bit of improvement, as did the measure I just referenced,
+  [  348.9-  350.8] but I wouldn't take too much from that.
+  [  351.1-  353.5] It's still telling us largely the same story.
+  [  353.5-  356.0] Now, again, these numbers aren't perfect,
+  [  356.6-  358.8] and they're backward-looking by definition.
+  [  359.6-  362.9] But they point to an economy that, while quite strong overall,
+  [  363.5-  367.9] has some supply and demand imbalances, a result in part
+  [  367.9-  371.4] of shocks and past monetary policy decisions.
+  [  372.4-  376.6] The imbalances, in turn, have affected trends in consumer prices.
+  [  377.4-  380.1] To understand how our recent policies are working
+  [  380.1-  381.9] to reduce inflation pressures,
+  [  381.9-  388.9] let's assess common transmission mechanisms of monetary policy. Now first
+  [  388.9-  394.4] a little bit of the textbook. Most transition transmission channels operate
+  [  394.4-  399.4] through financial conditions of one kind or another. Monetary policy affects
+  [  399.4-  405.1] borrowing costs throughout the economy. Tighter monetary policy should temper
+  [  405.1-  411.3] elevated investor risk-taking, including heightened leverage. Tighter policy might
+  [  411.3-  416.4] also cause higher and more disparate risk premiums in certain parts of the equity and
+  [  416.4-  417.0] debt markets.
+  [  418.2-  424.1] It might also bring about stricter bank lending standards to certain firms and in some activities.
+  [  425.1-  429.7] And all else equal, tighter policy would lift the exchange value of the dollar.
+  [  430.8-  431.6] So what's happened?
+  [  432.4-  437.6] Since our policy action in September, it's clear that financial conditions have tightened
+  [  437.6-  444.1] for some businesses and households. While 10-year yields are basically flat
+  [  444.1-  449.5] since then, what do we see? Spreads on the lowest rated corporate bonds have
+  [  449.5-  454.8] increased rather considerably. That is, the least capitalized firms are finding
+  [  454.8-  459.4] credit somewhat harder to come by. Financial markets too, they're
+  [  459.4-  464.2] experiencing bouts of volatility. As market participants scrutinize some
+  [  464.2-  471.4] individual firms, and some sectors, querying in some cases whether the scale of investment
+  [  471.4-  473.6] will be justified by expected revenues.
+  [  474.5-  477.6] Some market participants are also asking when.
+  [  478.6-  479.9] What about for households?
+  [  481.2-  484.6] Borrowing costs for mortgages and consumer credit are up just a bit.
+  [  485.9-  491.4] But consumers are showing their resilience, and they will be the biggest beneficiaries
+  [  491.4-  497.3] of lower inflation. Now it's not the Fed's role to make pronouncements on the
+  [  497.3-  501.4] dollar, that's the province of the Treasury Secretary and of course of the
+  [  501.4-  506.2] President, but we do monitor the foreign exchange value of the dollar and its
+  [  506.2-  511.8] implications for output, for employment, and for inflation. Since our rate
+  [  511.8-  516.8] decision in September, the dollar is appreciated by nearly 5% on a trade
+  [  516.8-  523.4] weighted basis, putting downward pressure on inflation largely through lower import prices.
+  [  524.6-  531.3] And the stronger demand for dollar-denominated assets is an unmistakable vote of confidence
+  [  531.3-  534.3] in our country's economy and its prospects.
+  [  535.5-  541.8] In short, financial conditions are tighter, partly in response to our conduct of monetary
+  [  542.0-  542.4] policy.
+  [  542.4-  549.2] And while the tightening has been substantial for some firms and some sectors, I would be
+  [  549.2-  552.9] hard pressed to characterize overall financial conditions as tight.
+  [  554.3-  561.1] Beyond that, however, forward-looking market-based measures of inflation have moved in the right
+  [  561.1-  561.6] direction.
+  [  562.6-  569.2] The decline in inflation compensation has coincided with declines in energy and a broad range
+  [  569.2-  570.5] of other commodity prices.
+  [  570.5-  577.7] In longer-term measures of inflation compensation, well, they remain well anchored, demonstrating
+  [  577.7-  584.7] that our commitment to price stability reaffirmed today continues to register quite plainly in
+  [  584.7-  585.1] markets.
+  [  586.5-  592.0] While these readings are encouraging, what matters for policy is what happens next to
+  [  592.0-  592.8] the real economy.
+  [  593.3-  598.5] That is the change in prices and behaviors of households and of businesses.
+  [  599.2-  602.9] The true test of policy isn't just whether it's
+  [  602.9-  605.9] working on Wall Street, but whether it works for
+  [  605.9-  609.1] Main Street, and we at the Fed will be watching.
+  [  610.3-  613.2] At a time of fast-moving events in technology, the
+  [  613.2-  616.2] economy, and geopolitics, there's no escaping
+  [  616.2-  617.0] uncertainties.
+  [  617.8-  620.3] Yet, the Fed's job is to be serious and steady,
+  [  621.3-  622.8] deliberative, and decisive.
+  [  624.1-  627.4] My standard for policy action is the one I
+  [  627.4-  629.0] defined in the Jackson Hole framework.
+  [  630.2-  636.9] We have to be confident that underlying inflation is moving to our objective, clearly and at
+  [  636.9-  637.7] sufficient speed.
+  [  638.6-  642.5] The trends going into today's meeting showed that further action was needed.
+  [  643.4-  649.4] So by unanimous vote just earlier today, we removed a second dose of accommodation.
+  [  650.5-  653.1] We're using our tools to lower inflation.
+  [  653.1-  661.1] In a vigorous, resilient economy, quite near full employment, our aim is to make this period
+  [  661.1-  665.4] of expansion longer, more durable, and more far-reaching.
+  [  666.6-  669.8] And I should note, we are not acting alone.
+  [  670.8-  676.0] Other major central banks appear to be making judgments similar to ours.
+  [  676.9-  679.9] Inflation is a problem not confined to our shores,
+  [  680.5-  683.5] so asynchronous tightening is to be expected.
+  [  684.7-  688.1] Now that's the shape of things as we near the end of 2026
+  [  688.1-  689.5] and look to the new year.
+  [  690.2-  695.0] In the weeks to come, we'll start to receive some of the findings
+  [  695.0-  697.3] of the task forces that you've heard me speak
+  [  697.3-  698.4] about from this podium.
+  [  698.9-  701.0] We'll be considering more changes
+  [  701.0-  703.4] to improve the conduct of monetary policy
+  [  703.8-  708.8] and taking appropriate action as circumstances require but all of that
+  [  708.8-  713.0] is for another day for now I want to wish all of you the very best for this
+  [  713.0-  717.6] holiday season and to take any questions you might have thank you I see a few
+  [  717.6-  728.8] hands up thank you mr. chairman given how you've outlined the economic
+  [  728.8-  732.6] strength right now and your view on inflation what would you say to those
+  [  732.6-  736.4] people who say the Fed is behind the curve in setting interest rates thank
+  [  736.4-  736.5] Thank you.
+  [  737.4-  739.9] Well, I'd say they're wrong, first off.
+  [  741.8-  744.7] We take this job seriously and soberly.
+  [  746.0-  748.9] We look out the window and see what we find.
+  [  750.8-  756.0] We've asked ourselves the question about what's the strength of the economy, and we consider
+  [  756.0-  758.1] the economy strong and durably so.
+  [  758.5-  764.0] You heard me say about some imbalances confined to some sectors, but we see a strong economy.
+  [  764.0-  766.1] What do we think about the labor markets?
+  [  766.4-  768.5] We think they're largely in balance, and we have
+  [  768.5-  773.3] an over-red signals from recent readings.
+  [  774.2-  775.5] But what do we think about inflation?
+  [  776.0-  779.2] We think it's too high, and we're prepared to do
+  [  779.2-  780.6] what we have about it.
+  [  780.9-  783.9] But as for being behind the curve, that's not our
+  [  783.9-  784.2] judgment.
+  [  784.5-  787.1] We continue to be on our front foot looking at
+  [  787.1-  788.2] what's in front of us.
+  [  793.5-  793.9] Thank you.
+  [  794.4-  796.0] Chris Regeber at Associated Press.
+  [  796.0-  800.7] So, I just have to ask about the President's email to governors over the weekend.
+  [  800.9-  805.2] Can you speak to this, confirm it, and are you worried that it undercuts your authority
+  [  805.2-  809.7] as chairman, and also are you worried about the focus on the board of governors and what
+  [  809.7-  815.9] that might mean for his next steps, such as potential future efforts to remove governors?
+  [  816.5-  816.8] Thank you.
+  [  817.3-  819.1] So, I'm not going to have a ton for you on that.
+  [  819.7-  821.0] You might be disappointed here.
+  [  821.1-  822.6] I did not receive one of those emails.
+  [  824.6-  832.9] My judgment is that I for myself periodically have discussions with the
+  [  832.9-  838.3] president. I have a good relationship with the president, a very good one. I personally
+  [  838.3-  844.3] am happy to engage with him. His remit is different but in some sense broader than
+  [  844.3-  849.5] ours. I'm always interested in his views and I'm quite secure speaking for myself
+  [  849.5-  853.3] communicating with the president, communicating with the Treasury
+  [  853.3-  857.3] Secretary, as I do frequently, and communicating with oversight committees
+  [  857.3-  862.8] in the Congress. As to emails that he sent to my fellow governors, I will say I
+  [  862.8-  869.6] heard about it from them, and they expressed to me what they received in
+  [  869.6-  874.4] their emails. Most of what I heard from them is what they said in the, what the
+  [  874.4-  878.3] email said is what the president has said repeatedly publicly, so none of
+  [  878.3-  888.3] them took it as a that consequential of news. Thanks so much Elizabeth Scholzli
+  [  888.3-  891.6] with ABC News. Just to follow up on that Chairman Worsch, this is the second time
+  [  891.6-  895.0] since you became chairman that the Fed hiked rates even as President Trump is
+  [  895.0-  900.0] demanding a rate cut. What message does that send to the president? So I don't
+  [  900.0-  903.5] need to communicate to the president through you because as I mentioned I
+  [  903.5-  907.9] get I get a chance to speak to him periodically. The message that's
+  [  907.9-  913.5] important I can express very clearly American people. I showed up I don't know
+  [  913.5-  918.0] six and a half seven months ago. I said that we would be independent the
+  [  918.0-  922.4] conduct of monetary policy and that's exactly what we've been. But I want to
+  [  922.4-  928.6] maybe offer one other point. Independent does not mean isolated. The President,
+  [  929.0-  933.3] leaders in Congress, the Treasury Secretary, they can express their views
+  [  933.3-  937.7] on a whole range of matters including monetary policy. That doesn't set me
+  [  937.7-  938.4] trouble me.
+  [  938.8-  939.7] I'm interested in their views.
+  [  939.9-  941.7] I'm interested in a whole range of people's views.
+  [  942.0-  945.7] That's in some ways what we're trying to do is hear what's going on out there.
+  [  947.1-  949.2] The conduct of monetary policy is independent.
+  [  949.6-  953.5] We've acted independently from the first day through today.
+  [  954.0-  957.1] It's the assurance of the American people as that's what we'll continue to do.
+  [  962.1-  962.8] Thank you.
+  [  963.1-  964.2] Colby Smith with the New York Times.
+  [  964.9-  969.8] How much importance do you ascribe to the wealth effect in terms of fueling consumer
+  [  969.8-  974.5] are spending and propping up growth at this juncture, is it at least a partial reversal
+  [  974.5-  979.4] of that by way of a decline in equity prices or a further tightening of financial conditions,
+  [  980.0-  983.9] a necessary adjustment in order for the Fed to achieve the 2% inflation target?
+  [  984.5-  988.3] So it's a fair question, just to see if I can broaden it out for public consumption.
+  [  989.0-  995.5] Among the financial conditions that drive the conduct of policy, that are the transmission
+  [  995.5-  998.9] for the conduct of policy, it's not just credit spreads and debt markets.
+  [  998.9- 1003.4] according to some it's the equity markets too. I don't I don't want to say
+  [ 1003.4- 1008.1] that the equity markets are irrelevant. Obviously the increases in wealth that
+  [ 1008.1- 1013.6] have happened to certainly the top half of the US population is meaningful. It
+  [ 1013.6- 1017.3] affects their confidence, it affects their well-being, it affects their
+  [ 1017.3- 1022.6] consumption. When I think Colby about financial conditions my first look isn't
+  [ 1022.6- 1026.7] to what's happening in the stock market. I'm looking at financial conditions with
+  [ 1026.7- 1028.7] a much broader measure than all of that.
+  [ 1029.6- 1033.4] Looking at what's happening in the bond market, the foreign exchange markets, I'm also looking
+  [ 1033.4- 1034.4] commodity markets.
+  [ 1034.8- 1038.0] I gave a rendition of the things that were top of mind in Jackson Hole.
+  [ 1038.1- 1039.0] They continue to be.
+  [ 1039.6- 1043.7] So I wouldn't describe myself as terribly focused on the equity markets, per se.
+  [ 1051.6- 1053.3] Thank you, Claire Jones, Financial Times.
+  [ 1054.7- 1059.1] Ahead of this meeting, there was a lot of talk about back-to-back rate rises both today
+  [ 1059.1- 1059.9] and in January.
+  [ 1059.9- 1063.9] can you tell us a little bit about the nature of the discussion over the past
+  [ 1063.9- 1073.1] two days on that topic please yeah we had a great discussion Claire we I think
+  [ 1073.1- 1078.1] it's been six weeks since we last met I'd said when we last met that it would
+  [ 1078.1- 1083.4] be an information rich period that turned out to be a pretty good forecast
+  [ 1083.4- 1087.8] for a guy that doesn't like to give forecasts I said there'd be likely big
+  [ 1087.8- 1093.1] changes and there have been. Geopolitics have been quite significant during this
+  [ 1093.1- 1098.8] inter-meeting period. Geopolitics have been another. But the overall trends are
+  [ 1098.8- 1102.8] what matter and what did we see in the inter-meeting period. Economy stayed
+  [ 1102.8- 1109.0] strong and resilient. Labor markets stayed solid, well balanced, and inflation
+  [ 1109.0- 1117.0] stayed above target. Inflation stayed a bit too high. Inflation is elevated
+  [ 1117.0- 1122.0] And so we looked at all of that, and we made a decision today under what I described as
+  [ 1122.0- 1123.0] the Jackson Hole standard.
+  [ 1123.3- 1126.2] I think I could better than repeat it.
+  [ 1126.2- 1131.7] I'll just restate what I said in my prepared remarks.
+  [ 1132.2- 1135.9] The standard for policy action is the one I defined in Jackson Hole.
+  [ 1136.7- 1141.2] We have to be confident that underlying inflation is moving to our objective clearly and at
+  [ 1141.2- 1142.0] sufficient speed.
+  [ 1142.6- 1145.8] The trends going into today's meeting showed that further action was needed.
+  [ 1145.8- 1149.6] So, by unanimous vote, we removed a second dose of accommodation.
+  [ 1150.3- 1154.5] We'll apply the Jackson Hole standard when we meet seven, seven and a half weeks from
+  [ 1154.5- 1154.9] now.
+  [ 1155.5- 1157.9] We'll continue to evaluate what's happening.
+  [ 1159.0- 1163.2] My colleagues have proffered for you some of their forecasts.
+  [ 1163.7- 1165.3] I'll keep mine a little closer to the vest.
+  [ 1173.6- 1174.3] Thank you, Chair.
+  [ 1174.7- 1177.8] I'm Goro Hui from TV Tokyo, Japanese broadcasting company.
+  [ 1177.8- 1184.1] So, some policymakers, including Governor Warren, have suggested that a large rate increase
+  [ 1184.1- 1185.3] may be necessary.
+  [ 1185.9- 1190.0] Why did you choose a quarter point increase rather than a half point increase?
+  [ 1190.4- 1193.1] And what would just require more aggressive move?
+  [ 1193.6- 1196.3] So I'm glad you didn't ask me about BOJ policy.
+  [ 1196.6- 1198.7] I was fearful that's where you're going with the question.
+  [ 1200.1- 1206.3] Governor Wade is a good friend and a friend for a couple of decades now, certainly before
+  [ 1206.3- 1208.7] he was in that post and before I was in this one.
+  [ 1209.1- 1211.2] And I've got a lot of confidence in his judgment.
+  [ 1211.9- 1217.4] I get to speak to him rather frequently, both at meetings overseas and from time to time
+  [ 1217.4- 1218.4] between those.
+  [ 1219.4- 1225.2] So like I would say about any foreign central banker, he's going to make judgments that
+  [ 1225.2- 1229.4] he thinks are appropriate in his home country based on his remit.
+  [ 1230.7- 1232.8] And that's exactly what we'll do here.
+  [ 1232.8- 1240.0] I wouldn't for a minute think that he's giving me advice about what central bank policy should be and I won't be giving him advice either
+  [ 1242.5- 1247.9] Thank You mr. Chairman Edward Lawrence with Fox Business
+  [ 1248.4- 1252.8] We've seen some cyber scares. We have a coalition of companies now saying that
+  [ 1253.5- 1258.3] Companies need to get post quantum cryptography. Jamie Dimon just told Fox Business
+  [ 1258.3- 1262.0] Actually, the AI is making it the cyber threat even worse
+  [ 1262.0- 1265.9] What's your level of concern about attack on one bank reaching the Federal Reserve or
+  [ 1265.9- 1270.7] on the Federal Reserve itself, and is there a concern that the system is at risk with this
+  [ 1270.7- 1271.7] more advanced AI?
+  [ 1272.5- 1275.1] Yeah, so I, Edward, it's a fair question.
+  [ 1276.0- 1280.6] When you speak to banks over the last several months and you were to ask them about what's
+  [ 1280.6- 1285.2] going on with the economy, what's going on with inflation, they would immediately turn
+  [ 1285.2- 1288.4] the discussion around to cyber, meaning I think it's top of mind for them.
+  [ 1288.4- 1294.1] As you know, we're the supervisor for thousands of banks across the country because it's top
+  [ 1294.1- 1294.9] of mind to them.
+  [ 1294.9- 1296.4] It's also top of mind for us.
+  [ 1297.0- 1301.1] You heard me say before that this new technology holds great promise, and it does.
+  [ 1301.9- 1307.3] But as I said in my opening remarks, we and the institutions we regulate are concerned
+  [ 1307.3- 1311.8] about bad actors trying to disrupt the U.S. financial system.
+  [ 1312.2- 1313.8] We're alert to those risks.
+  [ 1313.8- 1317.7] We're working with our counterparts across government to address vulnerabilities.
+  [ 1318.7- 1319.9] We're vigilant about it.
+  [ 1320.6- 1325.6] And as you mentioned, we're working with financial institutions, both on preparation and resilience.
+  [ 1326.7- 1328.2] So we're on the case.
+  [ 1334.4- 1335.7] Rachel Barber with USA Today.
+  [ 1336.4- 1341.5] You said in your opening remarks that the true test of policy is whether it works for
+  [ 1341.5- 1342.0] Main Street.
+  [ 1342.6- 1346.6] Americans' credit card balances just hit a record high in the third quarter.
+  [ 1346.6- 1353.2] So, for people struggling with the cost of living who may not have time to follow all
+  [ 1353.2- 1357.8] of this as closely as we do, how would you explain to them the ways that this move may
+  [ 1357.8- 1359.7] help them in their financial situation?
+  [ 1360.4- 1360.5] Yeah.
+  [ 1360.6- 1364.6] So, first of all, inflation erodes people's sense of well-being.
+  [ 1364.6- 1365.9] That's what I said in my remarks.
+  [ 1366.5- 1370.6] To make it concrete for the economists among us, it erodes their purchasing power.
+  [ 1370.6- 1376.0] So, their well-being isn't just some social effect.
+  [ 1376.7- 1380.6] It's because inflation is making it harder for them to pay their bills.
+  [ 1381.8- 1387.9] And you know, while in my experience, Wall Street often is looking for cheap money, what
+  [ 1387.9- 1388.9] does Main Street need?
+  [ 1389.2- 1391.1] Main Street needs stable money.
+  [ 1391.6- 1394.6] Main Street needs to know that its purchasing power is going to last.
+  [ 1394.6- 1399.8] So, I think the good news that we have to offer to Wall Street is we're on the case.
+  [ 1400.5- 1406.8] We are going to bring inflation to target well within the forecasted period.
+  [ 1408.4- 1413.2] And in so doing, we'll make it such that real take-home pay can last longer.
+  [ 1413.5- 1414.6] That's what we're here to do.
+  [ 1415.8- 1416.3] Nick.
+  [ 1420.3- 1421.9] Nick Temeros of the Wall Street Journal.
+  [ 1421.9- 1430.0] Chairman Worsch, what is your diagnosis for why inflation, core inflation has
+  [ 1430.0- 1437.3] climbed from about 2.6% in early 2025 to 3.3% in October. The measure, the
+  [ 1437.3- 1443.2] breadth of price increases above 3% has moved up from late 24 until now. What
+  [ 1443.2- 1448.8] is your diagnosis for why that has transpired? Yeah, so it's a fair
+  [ 1448.8- 1453.0] question, and you've captured a lot of ground in those endpoints.
+  [ 1453.6- 1458.7] What I would say is first, during the period that I've been here or back here, I think
+  [ 1458.7- 1460.5] inflation has been elevated.
+  [ 1461.1- 1464.7] I do not, in my judgment, think that inflation's gotten worse.
+  [ 1465.4- 1469.4] Now, there are contemporaneous measures that would show to the right of the decimal point
+  [ 1469.4- 1474.9] an inflation situation that might appear worse by some measure of CPI or PCE.
+  [ 1474.9- 1478.8] I don't want to sound — I don't want to sound sanguine at all about it.
+  [ 1478.9- 1481.7] Inflation is too high, and our job is to get it down.
+  [ 1482.2- 1487.5] But I don't believe that the — that the inflation situation is deteriorating.
+  [ 1488.1- 1490.8] I think that inflation is a level which is too high.
+  [ 1491.2- 1496.6] We have begun to bring it down through the transmission mechanisms in financial markets.
+  [ 1497.0- 1501.1] And the test is, what will we see in the real economy in 2027?
+  [ 1501.1- 1507.7] As for prior periods and why inflation has moved up and down during that period, as
+  [ 1507.7- 1512.7] I said in my prepared remarks, Nick, I think it's a mix of shocks and past policy decisions,
+  [ 1512.9- 1514.9] decisions that preceded my time in this post.
+  [ 1518.7- 1519.8] Steve Leesman, CNBC.
+  [ 1520.2- 1521.1] Happy holidays, Mr. Chairman.
+  [ 1524.0- 1531.0] Wondering the long-run mutual rate or funds rate ticked up again, as did the long-run
+  [ 1531.0- 1531.9] GDP rate.
+  [ 1533.2- 1537.2] What's going on there, would you estimate in the minds of your fellow committee members?
+  [ 1537.4- 1542.5] And are you incorporating, you personally and or the committee, incorporating more AI into
+  [ 1542.5- 1545.4] your thinking about the long run effects on the economy?
+  [ 1545.7- 1546.0] Thank you.
+  [ 1546.4- 1551.3] So I'm not going to try to read out for them what's involved in their dot.
+  [ 1551.6- 1555.5] I was quite dutiful, Steve, in giving the summary of those conclusions.
+  [ 1556.1- 1560.0] They will not miss opportunities to come onto your show and explain their dots in great
+  [ 1560.0- 1560.3] detail.
+  [ 1560.3- 1564.8] So, I don't need to help them do that, but I will say this, Steve.
+  [ 1566.1- 1571.9] As I look to see what's happening in the economy, productivity has been moving up for the last
+  [ 1571.9- 1573.0] couple of years.
+  [ 1573.5- 1579.0] That's a trend that I expect, can't say with certainty, but I expect will continue.
+  [ 1579.8- 1585.0] I think potential growth in the United States over the period of a long period of time,
+  [ 1585.0- 1591.2] And many years out, perhaps beyond the policy conjuncture that is of interest to the financial
+  [ 1591.2- 1596.0] market watchers that are listing this show, but over the long term, I think that there
+  [ 1596.0- 1602.5] is a positive supply shock that is affecting the U.S. economy, is affecting the U.S. economy
+  [ 1602.5- 1605.1] more than most of our trading partners.
+  [ 1605.2- 1610.8] As a result, potential GDP has moved up, and I don't want that to be misinterpreted.
+  [ 1611.7- 1616.4] GDP, potential GDP product has moved up nicely over the last couple of years.
+  [ 1617.0- 1621.3] I don't think that's terribly relevant for the policy decisions we'll be making
+  [ 1621.3- 1622.9] over the next several quarters.
+  [ 1623.5- 1625.5] But over the long term, I'm pretty optimistic.
+  [ 1626.2- 1629.1] And if I think about the challenges in the U.S. economy,
+  [ 1629.9- 1632.8] I'd rather have our problems and our strengths than anyone else's
+  [ 1632.8- 1633.3] in the world.
+  [ 1634.0- 1637.8] U.S. economic growth, I think, is on a very strong trajectory.
+  [ 1638.2- 1643.8] Now, there can be shocks that can knock it down from time to time, but I think US potential
+  [ 1643.8- 1644.9] looks pretty darn good.
+  [ 1645.6- 1648.3] I think the labor markets look in quite good shape.
+  [ 1649.1- 1653.6] The question is really inflation, which doesn't look as good, and that's what we're focused
+  [ 1653.6- 1654.2] on right now.
+  [ 1659.0- 1659.3] Thank you.
+  [ 1659.5- 1660.8] Christine Romans, NBC News.
+  [ 1662.1- 1665.0] We had a very weak home sales, existing home sales number today.
+  [ 1665.2- 1667.8] It's a real estate market in a deep freeze.
+  [ 1667.8- 1672.5] amid rising rates what will it take for regular Americans to be able to afford a
+  [ 1672.5- 1680.2] home? So it's a it's a fair question. We are in the macroeconomic business. We are
+  [ 1680.2- 1686.9] in the business of doing what we can to hit our dual mandate to ensure full
+  [ 1686.9- 1692.8] employment and stable prices. There is no question that the housing market is
+  [ 1692.8- 1697.6] strained relative to almost all the other major sources of wealth and
+  [ 1697.6- 1701.0] sources of livelihoods for a lot of Americans.
+  [ 1701.6- 1704.7] That was true three months ago, six months ago, nine months ago.
+  [ 1704.7- 1705.9] That isn't new news.
+  [ 1706.6- 1708.7] As I mentioned, the risk-free rate
+  [ 1708.7- 1712.1] for a typical 30-year fixed-rate mortgage is the 10-year.
+  [ 1712.6- 1714.9] The 10-year hasn't changed much, if at all,
+  [ 1714.9- 1718.4] since we started our tightening in September.
+  [ 1719.0- 1721.5] But that's not going to be any consolation to people
+  [ 1721.5- 1723.4] that see mortgages that are out of reach.
+  [ 1723.4- 1729.9] I think what we can do at the Federal Reserve is we can get price levels down.
+  [ 1730.3- 1731.7] We can get inflation down.
+  [ 1732.3- 1740.1] We can get it so that the W-2 paychecks that people are getting, they can last longer because
+  [ 1740.1- 1741.3] they're going to have stable prices.
+  [ 1742.0- 1746.9] That should put them in better shape to afford not just necessities, but put a down payment
+  [ 1746.9- 1747.5] on a house.
+  [ 1748.2- 1751.6] But I also don't want to sound like I don't understand this, I do.
+  [ 1752.6- 1756.0] Housing wealth is an important part of the American dream,
+  [ 1756.6- 1758.6] and the housing markets have been going
+  [ 1758.6- 1760.6] in the wrong direction for quite some time.
+  [ 1761.2- 1764.2] What we've got to do here is tighten financial conditions,
+  [ 1764.7- 1768.0] and I'll add where we've been tightening financial conditions,
+  [ 1768.1- 1770.0] as I mentioned in my prepared remarks,
+  [ 1770.5- 1774.2] is in some of the sections of the economy
+  [ 1774.8- 1776.3] where the credits are lower.
+  [ 1777.4- 1780.4] Sections of the economy like during the build
+  [ 1780.4- 1785.3] out in data centers and the like, there what are we seeing?
+  [ 1786.0- 1792.9] We're seeing pretty tight conditions for some small subset of the sector, pretty good conditions
+  [ 1792.9- 1793.5] for the rest.
+  [ 1794.6- 1801.1] I imagine there are some of that discrimination happening in the housing market too, but we
+  [ 1801.1- 1804.2] understand the housing market is suffering more than these other asset markets.
+  [ 1809.8- 1812.6] Steve Thompson, Washington Post, thank you for taking my question.
+  [ 1812.6- 1817.0] You mentioned earlier that you get a chance to talk with the president occasionally.
+  [ 1817.3- 1821.0] He tells us that you called him ahead of this meeting.
+  [ 1822.2- 1828.7] Your public calendar shows the meetings and calls that you've had with private sector
+  [ 1828.7- 1835.6] officials and foreign central bakers and members of Congress, the Treasury Secretary.
+  [ 1836.4- 1838.8] Why do you exclude calls from the president?
+  [ 1838.8- 1846.0] it so very simple reason really my schedule is my schedule my schedule is
+  [ 1846.0- 1850.5] what's on my schedule for the day for the week for the month and that is what it
+  [ 1850.5- 1857.6] is I don't know about you but my schedule gets interrupted events transpire phone
+  [ 1857.6- 1861.2] calls come in and phone calls go out as part of trying to assess what's going on
+  [ 1861.2- 1865.9] so my schedule is a dutiful rigorous examination of what's on my schedule
+  [ 1865.9- 1868.0] people for that day, no more, no less.
+  [ 1872.7- 1873.3] Thanks Mr. Chairman.
+  [ 1873.7- 1874.5] Neil Irwin with Axios.
+  [ 1875.0- 1877.7] So, it's the end of the year, it's a good time for reflection, you've now been in this
+  [ 1877.7- 1882.0] job for seven months, five FOMC meetings, is there anything you might share on what you've
+  [ 1882.0- 1886.0] learned about this job or how your approach to the second year on the job might be different
+  [ 1886.0- 1886.5] than your first?
+  [ 1887.8- 1889.2] It's a fair question.
+  [ 1890.5- 1897.1] I'm not one for a ton of reflection, but I'll say this, first I'd say six, seven
+  [ 1897.1- 1900.8] months into the job I feel like we're on the right track. I think we're on the
+  [ 1900.8- 1905.9] right track to deliver on the mandate that Congress gave us. Second I'd say I
+  [ 1905.9- 1911.0] couldn't be prouder of the team of dedicated professionals both on the
+  [ 1911.0- 1914.6] staff here at the board the Reserve Banks but also the principals around the
+  [ 1914.6- 1918.0] table. I know you guys don't like the expression of a good family fight but
+  [ 1918.0- 1922.6] we just had one and people are putting their notes down and engaging in real
+  [ 1922.6- 1927.0] time, events are moving quickly, and I'm impressed by the deliberation.
+  [ 1928.6- 1933.9] Also say one other thing that's been something I'm proud of in this first six or seven months.
+  [ 1934.7- 1940.0] As you know, in your organization, this one, what's the most important thing that binds
+  [ 1940.0- 1943.4] the organization together to ultimately make good decisions?
+  [ 1944.5- 1945.1] Culture and strategy.
+  [ 1945.8- 1949.7] And the culture of the Fed is a long and proud one, and I hope over the first six
+  [ 1949.7- 1952.2] or seven months, we've been burnishing that culture.
+  [ 1952.7- 1957.0] We've been focusing on strategy so we can make better decisions in the year ahead, so
+  [ 1957.0- 1958.5] we can demonstrate better results.
+  [ 1960.0- 1964.2] I would say it has not been, it's not all been positive lessons.
+  [ 1964.4- 1970.6] At my very first meeting of the FOMC, I'm not one for lunch, and so I said, let's just
+  [ 1970.6- 1973.4] take a 30-minute break on day one of the FOMC.
+  [ 1973.9- 1975.2] It was a massive revolt.
+  [ 1975.2- 1979.9] But I haven't made that mistake again to yesterday we took the full hour.
+  [ 1980.4- 1983.4] So I'm taking some lessons from the rank and file as well.
+  [ 1987.9- 1989.2] Zach Halshak, Washington Examiner.
+  [ 1990.0- 1994.0] Payroll growth is slow, but the unemployment rate remains low and claims are very low.
+  [ 1994.4- 1998.9] What is your working estimate for the break-even level of payroll growth, and is it much above
+  [ 1998.9- 1999.2] zero?
+  [ 1999.8- 2000.2] Yeah.
+  [ 2000.4- 2001.9] So it's above zero.
+  [ 2003.6- 2005.1] I'm not sure how much.
+  [ 2005.1- 2007.9] Let me see if I can go behind the question a little bit.
+  [ 2008.8- 2014.2] I have long found that the best indicator of the underlying strength of the labor market
+  [ 2014.2- 2015.6] is jobless claims.
+  [ 2016.1- 2020.0] Now they're a volatile series, especially around the holidays, different periods.
+  [ 2020.5- 2023.2] The four-week moving average usually tells us something.
+  [ 2023.9- 2028.3] And so I rely on that, and the four-week moving average of jobless claims is about
+  [ 2028.3- 2030.3] as good as it's been in a few generations.
+  [ 2030.3- 2034.5] We don't end the analysis there, but to be candid, that's where I begin.
+  [ 2035.9- 2040.4] If you look more broadly at the labor markets, you want to see if there's some job opportunities
+  [ 2040.4- 2041.8] that are out there.
+  [ 2041.9- 2044.1] You want to see if job postings are moving higher.
+  [ 2045.3- 2050.3] It's not a perfect measurement either, but as we've advanced during the six or seven
+  [ 2050.3- 2054.6] months I've been here, the availability of new jobs, new postings, they've moved up.
+  [ 2055.0- 2058.1] It makes me think that there can be some churn coming to these labor markets.
+  [ 2058.1- 2060.7] So there's opportunity to do that.
+  [ 2061.1- 2064.0] And in terms of on the other side of the terminations,
+  [ 2064.3- 2065.7] we just don't see a lot of it.
+  [ 2066.2- 2071.0] So things can change, but the labor markets look to me
+  [ 2071.0- 2072.3] to be quite well balanced.
+  [ 2072.7- 2074.2] I said my prepared remarks.
+  [ 2074.7- 2079.4] It doesn't take a lot of positive payrolls
+  [ 2079.4- 2082.7] to keep the unemployment rate down in an environment
+  [ 2082.7- 2086.8] where there's not that large of a growing of a workforce.
+  [ 2086.8- 2089.7] I'll just make one other cautionary comment.
+  [ 2090.0- 2093.4] I do know that on Wall Street there is anticipation
+  [ 2093.4- 2096.4] for that monthly payroll number.
+  [ 2097.0- 2098.4] I pay attention to it too.
+  [ 2099.2- 2102.9] That number, when it's first announced, is accurate
+  [ 2102.9- 2108.7] with a confidence interval of 95%, plus or minus 120,000.
+  [ 2109.4- 2111.7] This is why I would not be terribly focused
+  [ 2111.7- 2112.7] on any one number.
+  [ 2112.8- 2114.3] I'd look at this broader set of trends.
+  [ 2114.3- 2118.4] And when I do I feel pretty comfortable about the state of the labor market
+  [ 2123.4- 2125.1] Hi Victoria Guida with Politico
+  [ 2125.1- 2129.3] I wanted to ask you about the stance of policy because you said today that
+  [ 2129.3- 2136.0] The Fed removed a dose of accommodation and you also said that you wouldn't overall characterize financial conditions as tight
+  [ 2136.6- 2142.2] But the statement does also say that today's policy action will help support the timely return of inflation
+  [ 2142.2- 2144.7] to the committee's goal, inflation goal.
+  [ 2145.0- 2145.8] And so I'm just wondering,
+  [ 2145.9- 2148.4] do you view the Fed's policy rate
+  [ 2148.4- 2150.1] as actively fighting inflation?
+  [ 2150.4- 2152.1] Is it boosting inflation?
+  [ 2152.8- 2154.5] And if you'll indulge me since I'm the last question,
+  [ 2154.6- 2156.0] are we doing press conferences next year?
+  [ 2158.2- 2160.4] So first of all, I've got to correct,
+  [ 2161.0- 2164.1] you cut and pasted quite well from things that I said,
+  [ 2164.6- 2167.0] but I did say, by unanimous vote,
+  [ 2167.1- 2169.4] we removed a second dose of accommodation.
+  [ 2171.3- 2177.7] More broadly, my judgment about the broad conduct of monetary policy is it's helping
+  [ 2178.4- 2179.4] bring inflation down.
+  [ 2180.1- 2182.1] Now, that works with long and variable lags.
+  [ 2183.0- 2188.4] And then if you try to get me to parse this statement, Victoria, more, I think I can just
+  [ 2188.4- 2194.7] restate what I said before, which is financial conditions are tighter.
+  [ 2194.9- 2196.7] I think that's just objectively true.
+  [ 2196.7- 2199.2] They tighten between September and October.
+  [ 2199.4- 2202.4] They've tightened further from October until this moment.
+  [ 2203.9- 2207.2] They are substantially tighter in certain sectors
+  [ 2207.2- 2208.7] than for some certain firms.
+  [ 2210.5- 2213.7] They're trying to, markets are policing some
+  [ 2213.7- 2217.0] of these institutions and firms quite closely.
+  [ 2217.5- 2219.4] But overall, I said I would be hard pressed
+  [ 2219.4- 2221.2] to call financial conditions as tight.
+  [ 2221.6- 2222.5] You had a follow-up.
+  [ 2222.6- 2223.5] It's the last question.
+  [ 2223.6- 2224.2] It's her birthday.
+  [ 2224.2- 2232.4] so so I guess I guess we can indulge that I expect there to be changes in
+  [ 2232.4- 2239.0] communications in 2027 it won't be done without advance notice the likes of all
+  [ 2239.0- 2244.8] of you I'll have more to say about communications and that strategy early
+  [ 2244.8- 2250.4] next year as you know will be we the committee will be hearing from a series
+  [ 2250.4- 2255.0] of task forces, including the communications task force, just to give you more broadly
+  [ 2255.0- 2262.2] a sense of what the rhythm of those will be. Starting at the January FOMC, one of the task
+  [ 2262.2- 2269.6] forces will be showing up, reporting, give their briefing on what they've concluded.
+  [ 2270.2- 2277.8] The committee will hear them. I bet interrogate them quite a bit. Like with other task forces,
+  [ 2277.8- 2282.4] We're likely to have a series of public conferences on some of the research and some of their
+  [ 2282.4- 2282.8] thinking.
+  [ 2283.4- 2286.0] Ultimately, reports from the task forces will be made public.
+  [ 2286.5- 2287.6] This is true in communications.
+  [ 2287.9- 2289.2] It's true in the other areas as well.
+  [ 2290.4- 2293.0] Before I end, let me wish you all a happy holiday season.
+  [ 2293.6- 2294.5] Thank you for your attention.
+  pick 1132-1158s: Fed Chair Vice on standard for *rate* decisions
+  pick 1382-1415s: Fed Chair Vice says Main Street needs *stable money*
+clip: clip_fomc_20261209_1
+  -> clip_fomc_20261209_1.mp4 | Fed Chair Vice: Standard for policy action defined in Jackson Hole
+clip: clip_fomc_20261209_2
+  -> clip_fomc_20261209_2.mp4 | Fed Chair Vice: Main Street needs stable money over cheap money
+clips made: 2
 campaign sources to clip: none (add campaigns to social/campaigns.json)
