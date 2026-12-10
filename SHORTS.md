@@ -1,10 +1,10 @@
 # Shorts catalog
 
-Every Short FinanceHubW has published, newest first: 173 so far, 70,326 YouTube views in total.
+Every Short FinanceHubW has published, newest first: 173 so far, 70,325 YouTube views in total.
 Views and watch-through (the average share of the Short that people watch) come from the YouTube Data and Analytics
 APIs and refresh daily. Each video file is kept in the [`shorts` release](../../releases/tag/shorts).
 
-_Updated 10 Dec 2026, 11:38 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
+_Updated 10 Dec 2026, 12:38 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
 
 | Cover | Short | Posted | Views | Watched | Links |
 |---|---|---|--:|--:|---|
@@ -145,7 +145,7 @@ _Updated 10 Dec 2026, 11:38 UTC by [`social/archive_shorts.py`](social/archive_s
 | <a href="https://youtube.com/shorts/2c487mK0xTw"><img src="site/media/shorts/thumbs/compound_1_snowball.jpg" height="112" alt=""></a> | **Compound interest explained in 20 seconds · Compound Interest #1**<br><sub>Money lesson · Compound Interest, Explained</sub> | 6 Nov | 245 | 48% | [YouTube](https://youtube.com/shorts/2c487mK0xTw) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/compound_1_snowball.mp4) |
 | <a href="https://youtube.com/shorts/cNuvUk5yHjI"><img src="site/media/shorts/thumbs/clip_reagan82_rates.jpg" height="112" alt=""></a> | **When US interest rates hit 21.5% (Reagan, 1982)**<br><sub>Real footage · Money History, in Real Footage</sub> | 6 Nov | 2,071 | 90% | [YouTube](https://youtube.com/shorts/cNuvUk5yHjI) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_reagan82_rates.mp4) |
 | <a href="https://youtube.com/shorts/-C8VeufkIY4"><img src="site/media/shorts/thumbs/janitor_millionaire.jpg" height="112" alt=""></a> | **A janitor quietly left $8 million · Money Stories #7**<br><sub>Money story · Money Stories</sub> | 5 Nov | 52 | 79% | [YouTube](https://youtube.com/shorts/-C8VeufkIY4) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/janitor_millionaire.mp4) |
-| <a href="https://youtube.com/shorts/SIoj4UTQfH4"><img src="site/media/shorts/thumbs/clip_fomc_20261028_1.jpg" height="112" alt=""></a> | **Fed Chair Warsh: Why not raise interest rates today?**<br><sub>Real footage · Fed Watch</sub> | 5 Nov | 1,249 | 49% | [YouTube](https://youtube.com/shorts/SIoj4UTQfH4) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_fomc_20261028_1.mp4) |
+| <a href="https://youtube.com/shorts/SIoj4UTQfH4"><img src="site/media/shorts/thumbs/clip_fomc_20261028_1.jpg" height="112" alt=""></a> | **Fed Chair Warsh: Why not raise interest rates today?**<br><sub>Real footage · Fed Watch</sub> | 5 Nov | 1,248 | 49% | [YouTube](https://youtube.com/shorts/SIoj4UTQfH4) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_fomc_20261028_1.mp4) |
 | <a href="https://youtube.com/shorts/KuVzYKh8lJQ"><img src="site/media/shorts/thumbs/news_20261104.jpg" height="112" alt=""></a> | **US stocks and Bitcoin surge after vote (today's money news)**<br><sub>Money news · Today's Money News</sub> | 4 Nov | 88 | 85% | [YouTube](https://youtube.com/shorts/KuVzYKh8lJQ) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/news_20261104.mp4) |
 | <a href="https://youtube.com/shorts/kGavwRgGC1E"><img src="site/media/shorts/thumbs/hard_drive_bitcoin.jpg" height="112" alt=""></a> | **He threw away a hard drive with 8,000 bitcoin · Money Stories #6**<br><sub>Money story · Money Stories</sub> | 4 Nov | 70 | 63% | [YouTube](https://youtube.com/shorts/kGavwRgGC1E) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/hard_drive_bitcoin.mp4) |
 | <a href="https://youtube.com/shorts/QTETFzWwr1c"><img src="site/media/shorts/thumbs/loop_500_a_month.jpg" height="112" alt=""></a> | **$500 a month can make you a millionaire**<br><sub>10-second loop · Money Basics</sub> | 4 Nov | 5 | 88% | [YouTube](https://youtube.com/shorts/QTETFzWwr1c) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/loop_500_a_month.mp4) |
