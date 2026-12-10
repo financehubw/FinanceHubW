@@ -1,16 +1,5 @@
 [
  {
-  "id": "d507dfa8d3",
-  "text": "🌐 BITCOIN RECLAIMS $50,000 AS QUANTUM FEARS FADE\n\n📌 Bitcoin rose over 6% to $50,135 as fears about quantum computing eased.\n📊 $BTC: $50,135 (+6%)\n#Crypto\n\n📍 Global · 📰 CryptoSlate · ✅ 4 sources\nhttps://cryptoslate.com/bitcoins-rebound-toward-50000-is-squeezing-short-sellers/",
-  "why": [
-   "crypto: BITCOIN",
-   "single stock: $BTC"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-09T17:43:23Z",
-  "approved": false
- },
- {
   "id": "9780530f01",
   "text": "🇺🇸 BREAKING: US FED RAISES INTEREST RATES BY 0.25%\n\n📌 The US Fed raised interest rates by 0.25% to between 4.00% and 4.25%.\n📊 Fed Rate: 4.00% to 4.25%\n\n📍 US · 📰 Cointelegraph.com News · ✅ 5 sources\nhttps://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "why": [
@@ -69,6 +58,16 @@
   ],
   "quote_tweet_id": null,
   "held_at": "2026-12-10T08:52:23Z",
+  "approved": false
+ },
+ {
+  "id": "c619be835f",
+  "text": "🇺🇸 US INFLATION HOLDS AT 3.7%\n\n📌 US inflation stayed at 3.7% as consumer prices fell 0.1% in November.\n📊 US Inflation: 3.7%\n💡 High inflation often leads central banks to keep interest rates high.\n\n📍 US · 📰 Cointelegraph.com News · ✅ 2 sources\nhttps://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "why": [
+   "crypto: crypto"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-10T18:22:22Z",
   "approved": false
  }
 ]

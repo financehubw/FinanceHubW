@@ -1,3 +1,95 @@
+=== run 2026-12-10T18:22:51Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: d507dfa8d3
+daily cap: 12, room left in the last 24h: 2
+100/171 sources returned news, 1089 recent items
+283 new trusted stories, posting up to 2 this run
+---
+🇺🇸 FED RAISES INTEREST RATES AGAIN, SIGNALS MORE HIKES
+
+📌 The US Federal Reserve raised interest rates and signaled further hikes.
+💡 Higher rates usually make borrowing and loans more expensive.
+#Fed
+
+📍 US · 📰 Reuters · ✅ 11 sources
+https://news.google.com/rss/articles/CBMirAFBVV95cUxORUYxVVk1SWJrVmpZTmlLT1JSSGFnQVpxOGlqNTQ2UEpyZFZ1S1V3TG12elVOR0hCQTFKTWJEWmFTTVRkQjh2S2JjSWdiVGFzaHVCX1AwdGgtdUd0WmJmQ243dFZjOXN5aEpSbzJsb0ZIY3RCRnJXODZySkI0N3R5ZEFyZUlRWXJJTFBPcHY0RVNCVm4zOTV0MjgtMzZ1R1NGUWtuamxUWnYtWHhH?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about the Fed raising rates and signaling further hikes are supported by the Reuters sources, and the general explanation about higher rates is correct.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Reuters source and the explanation is a widely accepted general fact.
+  Groq Qwen: PASS - All factual claims regarding the Fed's rate hike and signal for further hikes are directly supported by the provided sources, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-17fa696e9f58
+---
+🇺🇸 US CONSUMER PRICES DIP IN NOVEMBER
+
+📌 US consumer prices dropped 0.1% in November, with annual inflation at 3.7%.
+📊 Annual Inflation: 3.7%
+
+📍 US · 📰 International: Top News And Analysis · ✅ 3 sources
+https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post states actual drops and inflation rates, but the source only provides a forecast, not confirmed data.
+  -> blocked by fact-check
+---
+🇺🇸 US INFLATION HOLDS AT 3.7%
+
+📌 US inflation stayed at 3.7% as consumer prices fell 0.1% in November.
+📊 US Inflation: 3.7%
+💡 High inflation often leads central banks to keep interest rates high.
+
+📍 US · 📰 Cointelegraph.com News · ✅ 2 sources
+https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  written by Gemini
+  Groq GPT-OSS: PASS - All numeric and factual claims are directly supported by the Cointelegraph article.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
+  Groq Qwen: PASS - All factual claims regarding the inflation rate, price change, and source attribution are directly supported by the provided sources.
+  -> HOLD by risk gate: crypto: crypto
+---
+🇺🇸 US FED RAISES INTEREST RATES BY 0.25%
+
+📌 The US Fed (central bank) raised interest rates by 0.25%.
+📊 Fed rate hike: +0.25%
+💡 Higher rates usually make loans and credit more expensive for people.
+#Fed
+
+📍 US · 📰 Reuters · ✅ 3 sources
+https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFJ1MTFhZ3ZjeS1QbEwtZktRMWRGMWxXdy1BcGtfQ0ZfLVhPRVYydlQxRWhlWUpQQjU5VVVxY1hncnZRcXVzcUdaSHhvdnhBUk8xZ0oxdHhjb1FxYThXWExKRWE3dnJackZTZlpqaDhUeVhfdXYwWTlENGZKb25GNFBZRUdyYkdSTGZibnFIN0RUcGpsS05mVnFIZWo5aFlGd29fNDZ3S01aLWFlcFVINml3?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - Reuters confirms the Fed raised rates by 0.25% and the general explanation about higher rates is correct.
+  Groq GPT-OSS 20B: FAIL - The post claims there are 3 sources, but the list actually contains 4 sources.
+  -> blocked by fact-check
+---
+🇺🇸 FED FINALIZES NEW BANK RULES IN WIN FOR WALL ST
+
+📌 US regulators finalized rules requiring big banks to hold less cash in reserve.
+💡 Lower reserve rules usually let banks lend more to people and businesses.
+#Fed
+
+📍 US · 📰 Reuters · ✅ 7 sources
+https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaEtaTnB4VFpDR3d1OTZ5emREVWpBc1FPMFlISGRURkwzU0U3RElKZ1F1NU1VNW5sN2stNmRFQUNILVJ1NC1xbGFpTkI0YVE0NTlEV0E5a3hIRXZfaWIzaUFhMlRDLTltaUd6ZWRsN2FXS0hQTk9ab3gxRVpCcnMyMUhlNHdiV1R0TFpHaS11N25ZcXp2eFRaTWVKUmI2WnYzZnZUbFRSS3BRcHFLTTFXeHdxc3pjMm1FQm1J?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The source discusses capital rule changes, not a reduction in cash reserve requirements
+  -> blocked by fact-check
+---
+🇺🇸 US FED RAISES INTEREST RATES
+
+📌 The Fed (US central bank) raised interest rates.
+💡 Higher rates usually make credit cards and loans more expensive.
+#Fed
+
+📍 US · 📰 USA Today · ✅ 4 sources
+https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZXlmd0dZdTBpZ0R2T0wtaGU1X2ZmNzhfeHBNOXE3c0tfOFNkUTE2LV9kMVhIOWtDRTFQZmMzeG94ZGt1VjhDYU4zRnhEcS1HRUEwSkRocGRvQngwR2hYMU0wa29PaXdUSHVpeTlQb3o2UW1NT1gxLU1ydHNnd2VTcjZsa0ZzM0tHYnVibUtZbElpdkt1cHlFZDhNX1ZDLUdmRnBWcHhqeDhQaExPWmtpSDVod1V4ZVZsM0hkNFVCdkFSQmNKNUlGLVdSUmlHQkJq?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the listed sources and the general explanation is correct.
+  Groq GPT-OSS 20B: PASS - All factual statements are directly supported by the cited USA Today article.
+  Groq Qwen: PASS - All factual claims regarding the Fed rate hike and its general impact on credit are supported by the sources, and the location and primary source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-848a86b67274
+done: 2 post(s) this run
 === run 2026-12-10T16:19:48Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1406,95 +1498,3 @@ https://news.google.com/rss/articles/CBMixAFBVV95cUxPNGo3MnlwNkE2dXAwbzlKUnotQjY
 💡 Higher rates usually make loans costlier
 #Fed
 
-📍 US · 📰 Economic Times · ✅ 7 sources
-https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaDBjMjBoN05nOXQ0ekE5TTJYdWVzRFhIQ0dmR1VaR0dKZG8wRnZnQURIbzBIdjJRcGlUYk9SeGd2UUdJczRoNXM1aVF0eXFUMnFRQ3BiU0FjdnpVek15LUJkVEtvZENtaWg5V0EtZnFXLTdHUldhQ25wRWdremxGSWp1dGNaS3dUYjM4dTZLVU9VdFhjRXplSU5sMnRMem9FZDg1Q3h3UjVDMEdCVEM0MnhZbTJKN29nS1VGanVoQ29hdkZBV1Q2ZHFva08zUk96dnRXc1RwUVhuZDhIQ2FPWtIB5gFBVV95cUxPWUxXdGo4T0s0cHQ5bzVabTJKaC0tLWZTODQybGEzZExTdVdnRGlJS3FqSTZrbjV5MW9SUlY4V25HdWpaZnd3VXJSbWJfY2EtR2RIRklBQXM3TXRMZXZTQWk3dG93eUdBTmczNWJZaDlkOXZ4c3hZd0FWVGZ2M1JTWTVQMms4Z3N3SG42SC1va1hLMzBMczE4S1BxYWV3d0lYdzlQQTRZRGJickZ6WFlZamFhZy1UMmJKcVdhUHlkUDdWLU1SellBVW5VSWJ1bFFvQmZSYkhpczNTXzFOczRwR1hIcEloQQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements are directly supported by the cited Economic Times article and related sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - The post accurately reflects the sources regarding Trump's statement about being unhappy if the Fed raises rates, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-597c981217db
----
-🇨🇭 SWISS FRANC FALLS AGAINST US DOLLAR
-
-📌 The Swiss Franc dropped versus the US Dollar before upcoming central bank decisions.
-#Forex
-
-📍 Switzerland · 📰 FXStreet · ✅ 3 sources
-https://news.google.com/rss/articles/CBMirgFBVV95cUxNa2hRZ1owWllZaDFMRWpDMnRneTY1UWM5MnlBWDJuTnA0YWt1dEVESWx4MF81b1hidV91R0tXRWJQQTN4Sk13aUVlMk9GeWd6bzk4RmpFenF1OUx6bWhKdUNFekRzeFVxOWJBOVpJTkM0LXNWdE9sQ1R3TTVEdDc3Y2U1MU1OcjJHX2JwdTJsY3U0cWs4ck00YjE5Um5MeHVmZW9JMkdHT051RmpuLXc?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements are directly supported by the cited sources.
-  Groq GPT-OSS 20B: FAIL - The post claims there are 3 sources, but six are listed, which is unsupported.
-  -> blocked by fact-check
----
-🇮🇳 INDIA INFLATION SEEN RISING TO 6.33%
-
-📌 India's retail inflation (cost of living increase) is estimated to rise to 6.33% in November.
-📊 November inflation: 6.33%
-
-📍 India · 📰 Economic Times · ✅ 3 sources
-https://economictimes.indiatimes.com/news/economy/indicators/india-retail-inflation-seen-rising-to-6-33-in-november-as-food-prices-harden-ubi/articleshow/136545740.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about India's November retail inflation of 6.33% are directly supported by the Economic Times source.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the inflation rate (6.33%), month (November), country (India), and source attribution (Economic Times/UBI) are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-68128fd723cb
-skip (off-topic or nothing new): Statement by the Monetary Policy Board: Monetary Policy Decision
----
-🇦🇺 AUSTRALIA KEEPS RATES AT 18-YEAR HIGH
-
-📌 Australia held its main interest rate steady as economic growth slows down.
-💡 Higher rates usually make loans costlier.
-#Australia
-
-📍 Australia · 📰 CNBC · ✅ 3 sources
-https://news.google.com/rss/articles/CBMif0FVX3lxTE5xdGxTQ3d6TzdCaEF4c3huWXJDZWoxcGd0MDhXdTRhSDZ0a1hFVzNhZ09HVjVtM0dMQXVFanZsZ0hzNExEQ2dZTTVuMWl0ZWc1djRSa2RIN3lwV1hPeWR6akxtNS10T3k1RjJWdnpjeHpJOHhxbGU0M1pYRzRtNG_SAYQBQVVfeXFMUGd2ZUh4bVprRWVOXzBXVnZGd0RmazJQVThqR2paZENIelkydV9Wc2hWcFZWT3dwc1J4Y3lOZFNXY2k2U1MwbGZYVlp3U0x2TzlsS3ZaaThUTGlPOXN4RHYtU0o5UmhqRE1UdDA5S3JRbEI1MXpKVDd5MEM4X0dsa1NWVTBH?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements are directly supported by the CNBC article.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited CNBC article.
-  Groq Qwen: PASS - All factual claims regarding the rate decision, the 18-year high status, and the economic context are directly supported by the sources, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-2b60d5b106c4
-done: 4 post(s) this run
-=== run 2026-12-08T01:53:12Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-08T01:47:52Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-07T23:48:58Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-07T21:49:40Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-07T19:50:42Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-07T17:55:43Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-96/171 sources returned news, 1046 recent items
-255 new trusted stories, posting up to 2 this run
----
-🇮🇳 INDIAN STOCKS SURGE AS SENSEX JUMPS 681 POINTS
-
-📌 India's Sensex rose 681 points as technology shares led a market recovery.
