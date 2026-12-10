@@ -3,7 +3,7 @@ import numpy as np
 F="/home/claude/financehubw/longform/fonts/"
 W,H=1280,720; CREAM=(240,228,204); RED=(196,30,36)
 bg=Image.open("f827074341.png").convert("RGB").resize((W,H))
-bg=ImageEnhance.Brightness(bg).enhance(1.1).filter(ImageFilter.GaussianBlur(3))
+bg=ImageEnhance.Brightness(bg).enhance(1.6).filter(ImageFilter.GaussianBlur(1)).filter(ImageFilter.SHARPEN)
 # warm cream-paper tint
 bg=Image.blend(bg, Image.new("RGB",(W,H),(60,40,25)),0.35)
 face=Image.open("/home/claude/financehubw/longform/cboi/thumb.jpg").convert("RGB").crop((600,0,1280,720))
@@ -19,6 +19,6 @@ def osw(s,w): f=ImageFont.truetype(F+"Oswald[wght].ttf",s); f.set_variation_by_a
 d.text((60,70),"CENTRAL BANK OF INDIA",font=ImageFont.truetype(F+"CourierPrime-Bold.ttf",34),fill=CREAM)
 d.rectangle((60,118,430,122),fill=RED)
 d.text((54,165),"₹6,430 CR",font=osw(140,700),fill=RED,stroke_width=3,stroke_fill=(20,8,8))
-d.text((58,375),"WHERE DID",font=osw(108,700),fill=CREAM,stroke_width=2,stroke_fill=(15,10,8))
-d.text((58,505),"IT GO?",font=osw(108,700),fill=CREAM,stroke_width=2,stroke_fill=(15,10,8))
+d.text((58,385),"WHERE DID",font=osw(94,700),fill=CREAM,stroke_width=2,stroke_fill=(15,10,8))
+d.text((58,495),"IT GO?",font=osw(94,700),fill=CREAM,stroke_width=2,stroke_fill=(15,10,8))
 bg.save("thumb_v2.jpg",quality=92)
