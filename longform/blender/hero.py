@@ -898,6 +898,7 @@ def main(argv):
         bpy.ops.render.render(write_still=True); return
     sc.frame_step = int(os.environ.get("FRAME_STEP", "2"))
     sc.render.filepath = f"{out}/{shot}_{VAR}_"
+    sc.render.use_overwrite = not os.environ.get("RESUME")   # PNG frames: a crashed run picks up where it stopped
     if os.environ.get("DIRECT_MP4"):                 # no ffmpeg needed: Blender writes the finished 1080p25 H.264 clip
         sc.frame_step = 1; sc.render.fps = 25; sc.render.resolution_x, sc.render.resolution_y = 1920, 1080
         sc.render.image_settings.file_format = "FFMPEG"
