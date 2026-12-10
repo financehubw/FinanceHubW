@@ -1,0 +1,53 @@
+{
+ "id": "news_20261210",
+ "title": "Bank of canada raises interest rate to 2.75% (today's money news)",
+ "thumb": "*TODAY:* Bank of canada raises interest rate to 2",
+ "thumb_photo": "bank building",
+ "thumb_tag": "NEWS",
+ "caption": "Canada's central bank raised its key interest rate to 2.75%.\nKey Rate: 2.75%\nHigher rates usually make loans and mortgages costlier.",
+ "comment": "Good news or bad news for your money? 👇",
+ "tags": [
+  "#news",
+  "#finance",
+  "#stockmarket",
+  "#money",
+  "#economy",
+  "#breaking"
+ ],
+ "sources": [
+  "Canada,  The Globe and Mail,  20 sources"
+ ],
+ "scenes": [
+  {
+   "say": "Today in money. Bank of canada raises interest rate to 2.75%.",
+   "chat": "Bank of canada raises interest rate to 2.75%."
+  },
+  {
+   "say": "Canada's central bank raised its key interest rate to 2.75%.",
+   "photo": "bank building",
+   "clip": {
+    "kicker": "Canada",
+    "year": "10 Dec",
+    "text": "Bank of canada raises interest rate to 2.75%"
+   }
+  },
+  {
+   "say": "Key Rate: 2.75%.",
+   "photo": "bank building",
+   "big": "2.75%",
+   "sub": "Key Rate"
+  },
+  {
+   "say": "Why it matters. Higher rates usually make loans and mortgages costlier.",
+   "slide": [
+    "Higher rates usually make loans and mortgages costlier."
+   ]
+  },
+  {
+   "say": "Follow for the day's money news in under a minute.",
+   "photo": "newspaper",
+   "big": "Follow",
+   "sub": "daily money news"
+  }
+ ]
+}

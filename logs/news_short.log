@@ -1,3 +1,19 @@
 /home/runner/work/FinanceHubW/FinanceHubW/social/news_short.py:27: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now = dt.datetime.utcnow()
-news short: already made today
+news short: Bank of canada raises interest rate to 2.75% (today's money news)
+rendering news_20261210
+  -> news_20261210.mp4 | Bank of canada raises interest rate to 2.75% (today's money news)
+[vost#0:0/rawvideo @ 0x620758a0b3c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x620758a0b040] Error muxing a packet
+[out#0/rawvideo @ 0x620758a0b040] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x620758a0b040] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x619ef9e913c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x619ef9e91040] Error muxing a packet
+[out#0/rawvideo @ 0x619ef9e91040] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x619ef9e91040] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x620758a0b040] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x620758a0b040] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x619ef9e91040] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x619ef9e91040] Error closing file: Broken pipe
