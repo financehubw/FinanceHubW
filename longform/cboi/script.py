@@ -1015,3 +1015,15 @@ for _k, (_s, _t) in enumerate(SCENES):
 # 10 Dec: file-stack signature shot is rendered; back in its three placements.
 for _k, (_s, _t) in enumerate(SCENES):
     if _s.startswith(("stat|₹1.44 lakh crore", "card|Who is still holding", "card|The real story")): HERO3D[_k] = "file_stack_0"
+
+# 11 Dec: tighter cold open (title at ~32 s). Restrictions stay in ch4 (scenes 30-31).
+STAT_DELAY = {0: 1.5}
+SCENES[1] = ("card|2019|Almost 1 in 5 rupees lent had gone bad",
+             "By 2019, almost one in every five rupees it had lent had gone bad.")
+SCENES[2] = (SCENES[2][0],
+             "And this bank was founded in 1911 by a twenty-rupee clerk who believed Indians should run their own money. So what went wrong?")
+LABELS[1] = "Source: Central Bank of India annual report FY19 (gross NPA 19.29%)"
+# "Who is still holding the loss?" must show the file stack, not the bank photo.
+for _k, (_s, _t) in enumerate(SCENES):
+    if _s.startswith("card|Who is still holding"):
+        PHOTOS.pop(_k, None)
