@@ -318,6 +318,9 @@ def ok_clip(p: Path) -> bool:
 def hero_shot(name: str, dest: Path) -> Path | None:
     """A story-specific 3D shot from longform/blender/hero.py (rendered by the 3D B-roll workflow)."""
     repo = os.environ.get("GITHUB_REPOSITORY", "financehubw/FinanceHubW")
+    local = Path(__file__).parent / "hero" / f"hero_{name}.mp4"   # shots rendered on the laptop, committed directly
+    if local.exists():
+        dest.write_bytes(local.read_bytes()); print("  3d hero (repo):", name); return dest
     try:
         data = urllib.request.urlopen(f"https://github.com/{repo}/releases/download/broll3d/hero_{name}.mp4", timeout=120).read()
         if len(data) > 50_000:

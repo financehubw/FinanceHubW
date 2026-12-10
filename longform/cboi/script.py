@@ -1012,3 +1012,6 @@ for _k, (_s, _t) in enumerate(SCENES):
 LABELS = {k: v for k, v in LABELS.items()}
 for _k, (_s, _t) in enumerate(SCENES):
     if _s.startswith("card|The numbers look better"): LABELS[_k] = "Source: bank results filing Apr 2026 · MDPI (2022) PCA study"
+# 10 Dec: file-stack signature shot is rendered; back in its three placements.
+for _k, (_s, _t) in enumerate(SCENES):
+    if _s.startswith(("stat|₹1.44 lakh crore", "card|Who is still holding", "card|The real story")): HERO3D[_k] = "file_stack_0"
