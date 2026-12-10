@@ -1,26 +1,20 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "weights": {
-  "micro": 1.7,
-  "news": 0.4,
-  "story": 0.76,
-  "data": 0.5,
   "campaign": 2.0,
-  "lesson": 0.52,
-  "clip": 4.0
+  "story": 0.76,
+  "lesson": 0.51,
+  "news": 0.4,
+  "clip": 4.0,
+  "data": 0.5,
+  "micro": 1.7
  },
  "table": {
-  "micro": {
-   "shorts": 5,
-   "median_views": 128,
-   "mean_views": 115.2,
-   "median_watch_pct": 100.55
-  },
-  "news": {
-   "shorts": 14,
-   "median_views": 28.0,
-   "mean_views": 39.2,
-   "median_watch_pct": 56.150000000000006
+  "campaign": {
+   "shorts": 0,
+   "median_views": null,
+   "mean_views": null,
+   "median_watch_pct": null
   },
   "story": {
    "shorts": 10,
@@ -28,29 +22,35 @@
    "mean_views": 89.0,
    "median_watch_pct": 55.0
   },
+  "lesson": {
+   "shorts": 36,
+   "median_views": 36.0,
+   "mean_views": 102.1,
+   "median_watch_pct": 63.599999999999994
+  },
+  "news": {
+   "shorts": 15,
+   "median_views": 27,
+   "mean_views": 38.3,
+   "median_watch_pct": 53.1
+  },
+  "clip": {
+   "shorts": 76,
+   "median_views": 396.0,
+   "mean_views": 828.8,
+   "median_watch_pct": 65.6
+  },
   "data": {
    "shorts": 29,
    "median_views": 43,
    "mean_views": 51.9,
    "median_watch_pct": 64.1
   },
-  "campaign": {
-   "shorts": 0,
-   "median_views": null,
-   "mean_views": null,
-   "median_watch_pct": null
-  },
-  "lesson": {
-   "shorts": 35,
-   "median_views": 37,
-   "mean_views": 104.3,
-   "median_watch_pct": 63.599999999999994
-  },
-  "clip": {
-   "shorts": 74,
-   "median_views": 409.0,
-   "mean_views": 844.0,
-   "median_watch_pct": 65.6
+  "micro": {
+   "shorts": 5,
+   "median_views": 128,
+   "mean_views": 115.2,
+   "median_watch_pct": 100.55
   }
  }
 }
