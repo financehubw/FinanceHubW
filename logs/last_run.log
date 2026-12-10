@@ -1,3 +1,25 @@
+=== run 2026-12-10T00:42:23Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+91/171 sources returned news, 829 recent items
+198 new trusted stories, posting up to 1 this run
+---
+🇺🇸 US FED RAISES INTEREST RATES BY 0.25%
+
+📌 The US Federal Reserve raised its key rate by 25 basis points (0.25%).
+📊 Rate hike: 25 basis points
+
+📍 US · 📰 Nikkei Asia · ✅ 7 sources
+https://asia.nikkei.com/business/markets/currencies/yen-hits-4-month-low-against-dollar-after-fed-rate-hike
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about the Fed raising rates by 0.25% are directly supported by the cited Nikkei Asia article.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the 25 basis point rate hike, the entity (US Fed), and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-604aded11d9b
+done: 1 post(s) this run
 === run 2026-12-09T22:44:24Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1476,25 +1498,3 @@ https://news.google.com/rss/articles/CBMilgFBVV95cUxNLXdnbnlTQ3hnc1cyV2FQTTdibVR
   Groq GPT-OSS: FAIL - The post claims "✅ 7 sources" but only six sources are listed.
   -> blocked by fact-check
 ---
-🌐 GOLD RISES FOR FOURTH DAY AHEAD OF FED MEETING
-
-📌 Gold rose for a fourth straight day to near $3,750 ahead of the US Fed meeting.
-📊 Gold: ~$3,750
-
-📍 Global · 📰 Investing.com · ✅ 4 sources
-https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNDFTOUJKWGUyVWNKTVozc0JQb0ZUUHVmMHEzdG14R2lVNEdGNFJvcXhaNHBNYnpkSHNQT3BPSHJLSFU5ME1HQ09aQjNkNmw0OWYwS0RmNTFTanE0ZWtJdVJfV3F6Zk4xWU9yTjc0ejRRd0xvelpKdF81dWNRbno1eW1oMklBR0IwQ3F2cWVxMzZZOEhtRE13UUtYWTgyLXZPUkJKUGhaRHl6WkJBd3ItamwxOVB0ZVFDcU11N1pYb1phUlVrUFZIb2JLS25kTWxk?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim that gold rose for a fourth straight day conflicts with the FXStreet source, which reports a retreat
-  -> blocked by fact-check
----
-🇺🇸 TRUMP CALLS FOR GIANT US RATE CUT
-
-📌 Donald Trump urged the Federal Reserve to cut interest rates sharply.
-💡 Lower interest rates usually make borrowing money for loans cheaper.
-#Fed
-
-📍 US · 📰 Al Jazeera · ✅ 3 sources
-https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements are directly supported by the Al Jazeera article and other listed sources.
-  Groq GPT-OSS 20B: FAIL - The post claims there are 3 sources, but the provided list contains 5 sources.
