@@ -1,3 +1,9 @@
+=== run 2026-12-10T10:43:21Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-10T10:37:19Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ published to: website, Instagram Story
 #Fed
 
 📍 US · 📰 The Oakland Press · ✅ 4 sources
-https://news.google.com/rss/articles/CBMitwFBVV95cUxPbHBZSXhVVno5UDdpMGhKOUJXWEFrM3htQUd1X1VFY01faFp0WTRvV0hnWjBaNHZvYkNsR0JubWItaVU3SHBFOXlBZGRDVVFKcFhDNGtsVk5nX0ZMMU9JLVRmMFAybEl4OEVQODVCR29PUEJ1bHA0NWo2djBqU2pPb1ZrYXdkMXZreGYwY0tyb3oyZTA3S0ZDb192cXEzRl9COGRfU0RsUXpSUnJHbWsxbFBrVFdadTg?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims (Trump demanding a giant Fed rate cut and the general effect of lower rates) are directly supported by the listed sources.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources.
-  Groq Qwen: PASS - The post accurately reflects the sources' reporting that Trump demanded a 'giant' rate cut from the Fed, and the general explanation of interest rates is correct.
-published to: website, Instagram Story
