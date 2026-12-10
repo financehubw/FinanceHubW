@@ -6210,6 +6210,75 @@
    "series": "Money Truth, India",
    "not_before": "2026-12-13T13:00:00Z",
    "priority": true
+  },
+  {
+   "file": "monthly_isrg_2005.mp4",
+   "title": "$100 a month into Intuitive Surgical since 2005 is now worth this",
+   "caption": "$100 every month into Intuitive Surgical since 2005.\nToday that would be worth about $283,286 (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in Intuitive Surgical since 2005 = *$283,286*",
+   "thumb_photo": "surgery robot",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-10",
+   "sources": [
+    "Intuitive Surgical price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_now_2012.mp4",
+   "title": "$1,000 in ServiceNow in 2012 is now worth this",
+   "caption": "In 2012, ServiceNow was a new software company.\n$1,000 in it then would be worth about $16,339 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with ServiceNow in 2012? 👇",
+   "thumb": "$1,000 in ServiceNow 2012 = *$16,339*",
+   "thumb_photo": "office software",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-10",
+   "sources": [
+    "ServiceNow price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_regn_2010.mp4",
+   "title": "$1,000 in Regeneron in 2010 is now worth this",
+   "caption": "In 2010, Regeneron was a biotech company.\n$1,000 in it then would be worth about $42,206 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Regeneron in 2010? 👇",
+   "thumb": "$1,000 in Regeneron 2010 = *$42,206*",
+   "thumb_photo": "laboratory",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-10",
+   "sources": [
+    "Regeneron price history, Yahoo Finance (split-adjusted), at render time"
+   ]
   }
  ]
 }

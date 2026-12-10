@@ -1,0 +1,49 @@
+{
+ "id": "monthly_isrg_2005",
+ "title": "$100 a month into Intuitive Surgical since 2005 is now worth this",
+ "thumb": "$100/month in Intuitive Surgical since 2005 = *{dca:ISRG:2005-01-03}*",
+ "thumb_photo": "surgery robot",
+ "thumb_tag": "MONTHLY HABIT",
+ "caption": "$100 every month into Intuitive Surgical since 2005.\nToday that would be worth about {dca:ISRG:2005-01-03} (price growth only, no dividends).",
+ "comment": "Could you put away $100 a month? 👇",
+ "tags": [
+  "#investing",
+  "#sip",
+  "#money",
+  "#stocks",
+  "#finance",
+  "#habits"
+ ],
+ "sources": [
+  "Intuitive Surgical price history, Yahoo Finance (split-adjusted), at render time"
+ ],
+ "scenes": [
+  {
+   "say": "One hundred dollars a month, into Intuitive Surgical, starting in 2005.",
+   "photo": "surgery robot",
+   "big": "$100",
+   "sub": "every month since 2005"
+  },
+  {
+   "say": "Back then, Intuitive Surgical was making surgical robots.",
+   "photo": "surgery robot",
+   "clip": {
+    "kicker": "Sunnyvale",
+    "year": "2005",
+    "text": "Intuitive Surgical: making surgical robots"
+   }
+  },
+  {
+   "say": "Today, those monthly payments would be worth about {dca:ISRG:2005-01-03}.",
+   "photo": "piggy bank coins",
+   "big": "{dca:ISRG:2005-01-03}",
+   "sub": "$100 a month, every month"
+  },
+  {
+   "say": "Small, boring, every month. That's how wealth is built.",
+   "photo": "calendar",
+   "big": "Every month",
+   "sub": "the habit that compounds"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "whatif_now_2012",
+ "title": "$1,000 in ServiceNow in 2012 is now worth this",
+ "thumb": "$1,000 in ServiceNow 2012 = *{growth:NOW:2012-06-29}*",
+ "thumb_photo": "office software",
+ "thumb_tag": "WHAT IF",
+ "caption": "In 2012, ServiceNow was a new software company.\n$1,000 in it then would be worth about {growth:NOW:2012-06-29} today (price growth only, no dividends).",
+ "comment": "What would you have done with ServiceNow in 2012? 👇",
+ "tags": [
+  "#investing",
+  "#stocks",
+  "#money",
+  "#whatif",
+  "#finance",
+  "#compounding"
+ ],
+ "sources": [
+  "ServiceNow price history, Yahoo Finance (split-adjusted), at render time"
+ ],
+ "scenes": [
+  {
+   "say": "In 2012, ServiceNow was a new software company.",
+   "photo": "office software",
+   "clip": {
+    "kicker": "Santa Clara",
+    "year": "2012",
+    "text": "ServiceNow: a new software company"
+   }
+  },
+  {
+   "say": "Say you put in one thousand dollars.",
+   "photo": "dollar bills",
+   "big": "$1,000",
+   "sub": "2012"
+  },
+  {
+   "say": "Watch what it turns into. Today, it would be worth about {growth:NOW:2012-06-29}.",
+   "growth": {
+    "tick": "NOW",
+    "name": "ServiceNow",
+    "start": "2012-06-29"
+   }
+  },
+  {
+   "say": "Time in the market does the heavy lifting.",
+   "photo": "hourglass",
+   "big": "Time",
+   "sub": "the real ingredient"
+  }
+ ]
+}
