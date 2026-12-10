@@ -77,7 +77,7 @@ def render(path,w,h,compact=False):
 
     fig.text(0.022,0.105,"SOURCE  Central Bank of India audited annual results & analyst presentations  \u00b7  Business Standard  \u00b7  RBI  \u00b7  PIB",
              fontproperties=BOLD,fontsize=10.5*k,color=MUTED,va="center")
-    fig.text(0.022,0.068,"FY19 divergence disclosed 19 Nov 2019: net NPAs reported 11,333 vs RBI-assessed 13,898 crore.",
+    fig.text(0.022,0.068,f"FY26 profit includes a one-time deferred-tax benefit of {RS}632 crore.  FY19 divergence disclosed 19 Nov 2019.",
              fontproperties=REG,fontsize=10.5*k,color=MUTED,va="center")
     fig.text(0.022,0.031,"FY15 606  \u00b7  FY16 (1,418)  \u00b7  FY17 (2,439)  \u00b7  FY18 (5,105)  \u00b7  FY19 (5,641)  \u00b7  FY20 (1,121)  \u00b7  FY21 (888)  \u00b7  FY22 1,045  \u00b7  FY23 1,582  \u00b7  FY24 2,549  \u00b7  FY25 3,785  \u00b7  FY26 4,369",
              fontproperties=REG,fontsize=9.5*k,color="#9A9282",va="center")

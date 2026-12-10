@@ -997,3 +997,18 @@ for _k, (_s, _t) in enumerate(SCENES):
     if _s.startswith("card|The pattern"): HERO3D[_k] = "evidence_board_0"      # was another bank's (SBI) branch
 for _k, (_s, _t) in enumerate(SCENES):
     if _s.startswith("quote|'The PCA framework helped"): HERO3D[_k] = "boardroom_0"   # was a random stock person
+
+# 10 Dec: research-report facts (sourced in the ledger).
+for _k, (_s, _t) in enumerate(SCENES):
+    if _s.startswith("card|The taxpayer steps in"):
+        SCENES[_k] = ("card|The taxpayer steps in|FY18–FY21: ₹19,903 crore of government capital|Sept 2018: ₹2,350 crore; March 2021: share of ₹14,500 crore|Source: Business Standard",
+                      _t.replace("Thousands of crores of taxpayer money, in 2018 and again in 2021.",
+                                 "Nearly twenty thousand crore rupees of taxpayer money, between 2017 and 2021."))
+    if _s.startswith("card|The numbers look better"):
+        SCENES[_k] = ("card|The numbers look better|Profit every year since FY22|FY26 net profit: ₹4,369 crore (incl. ₹632 cr one-time tax benefit)|Only 1 of 13 PCA banks to exit without a merger",
+                      _t + " And it was the only one of thirteen restricted banks to get out without being merged into another.")
+    if _s.startswith("card|But look closer"):
+        SCENES[_k] = ("card|But look closer|Share price about ₹34, near or below its book value|10-year share price return: about -9% a year|Taxpayers still own 81%", _t)
+LABELS = {k: v for k, v in LABELS.items()}
+for _k, (_s, _t) in enumerate(SCENES):
+    if _s.startswith("card|The numbers look better"): LABELS[_k] = "Source: bank results filing Apr 2026 · MDPI (2022) PCA study"
