@@ -1,0 +1,127 @@
+{
+ "writer": "Gemini",
+ "regions": [
+  {
+   "name": "THE AMERICAS",
+   "text": "The Okanagan real estate market cooled as the policy rate rose to 2.75%."
+  },
+  {
+   "name": "EUROPE",
+   "text": "UK aerospace company Melrose received an £8.8bn takeover bid from Advent and Bain."
+  },
+  {
+   "name": "MIDDLE EAST",
+   "text": "Oil steadied as a robust supply outlook outweighed tanker attacks."
+  }
+ ],
+ "story_ids": [
+  10,
+  30,
+  40,
+  21,
+  27,
+  25,
+  24
+ ],
+ "review": [
+  {
+   "slot": "big",
+   "story": 10,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "pol",
+   "story": 30,
+   "free_checkers": "Groq GPT-OSS: FAIL - The sources do not state that the digital euro will be a €1 denomination, so that claim is unsupported."
+  },
+  {
+   "slot": "biz",
+   "story": 40,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "up",
+   "story": 21,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r1",
+   "story": 27,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r2",
+   "story": 25,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r3",
+   "story": 24,
+   "free_checkers": "Groq GPT-OSS: FAIL - The sources discuss global oil supply outlook and price movements but do not specifically support the claim that oil steadied in the Middle East"
+  }
+ ],
+ "cover_title": "US interest rates",
+ "cover_dek": "The US central bank raised its key rate despite calls for lower rates.",
+ "big_headline": "The Federal Reserve, the US central bank, raised its key interest rate to 4%–4.25%.",
+ "big_body": "The bank voted unanimously for the hike. It projects two more increases in 2027, despite calls for lower rates.",
+ "big_stat": "4.25%",
+ "big_stat_l1": "The US central bank raised",
+ "big_stat_l2": "its key rate up to this",
+ "pol_headline": "EU agrees on digital euro",
+ "pol_body": "EU institutions agreed on a legal framework for the digital euro, an electronic currency. The deal sets cash limits and safeguards.",
+ "pol_stat": "€1",
+ "pol_stat_l1": "digital euro currency",
+ "pol_stat_l2": "in EU legal agreement",
+ "biz_headline": "Nvidia cuts chief pay to $1",
+ "biz_body": "Nvidia cut chief Jensen Huang's pay to $1. The company warned of penalty risks and disclosed new legal challenges.",
+ "biz_stats": [
+  {
+   "value": "$1",
+   "name": "Jensen Huang",
+   "note": "chief's new pay"
+  },
+  {
+   "value": "$1",
+   "name": "Nvidia chief",
+   "note": "massive pay cut"
+  }
+ ],
+ "up_headline": "Currency market: Yen gains",
+ "up_body": "The Japanese Yen rises following a poll that indicates an increase in borrowing costs by the central bank in December.",
+ "cover_photo": "fed",
+ "big_photo": "dollars",
+ "pol_photo": "eu",
+ "biz_photo": "chips",
+ "up_photo": "tokyo",
+ "sources_used": [
+  "Al Jazeera",
+  "BBC News",
+  "Barrie 360",
+  "Bloomberg.com",
+  "Business",
+  "BusinessToday Malaysia",
+  "Daily Voice Of Asia",
+  "Global Banking & Finance Review"
+ ],
+ "market": {
+  "title": "Shares, gold, bitcoin",
+  "rows": [
+   {
+    "chg": "+0.0%",
+    "color": "#0B6B3A",
+    "text": "<strong>US shares</strong> (the S&amp;P 500) last closed at 7,258."
+   },
+   {
+    "chg": "+0.4%",
+    "color": "#0B6B3A",
+    "text": "<strong>Gold</strong> trades at about $3,811 an ounce."
+   },
+   {
+    "chg": "+3.6%",
+    "color": "#0B6B3A",
+    "text": "<strong>Bitcoin</strong> trades at about $48,997."
+   }
+  ]
+ },
+ "status": "draft"
+}
