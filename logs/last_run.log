@@ -1,3 +1,116 @@
+=== run 2026-12-10T06:41:27Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: afa9eb81bf
+daily cap: 12, room left in the last 24h: 4
+100/171 sources returned news, 1101 recent items
+222 new trusted stories, posting up to 3 this run
+---
+🇮🇳 INDIAN RUPEE RISES TO 92.46 AGAINST US DOLLAR
+
+📌 The Indian rupee rose 12 paise to 92.46 against the US dollar in early trade.
+📊 Rupee vs Dollar: 92.46 (+12 paise)
+
+📍 India · 📰 Economic Times · ✅ 6 sources
+https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-12-paise-to-92-46-against-us-dollar-in-early-trade/articleshow/136610686.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All numbers, direction, date, and source attribution are directly confirmed by the cited Economic Times article and corroborating sources.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: FAIL - The source 'Investment Guru' states the rupee 'weakens' against the US dollar, which contradicts the post's claim that it 'rises'.
+  -> blocked by fact-check
+---
+🇺🇸 FED RAISES US INTEREST RATES TO 4%-4.25%
+
+📌 The US central bank raised its benchmark interest rate to 4%-4.25%.
+📊 Fed rate: 4%-4.25%
+💡 Higher rates usually make loans costlier.
+#Fed
+
+📍 US · 📰 Gulf News · ✅ 15 sources
+https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUZ0NzUwb090bDFyVmRwR1VuR0ltQ3FERmdNbmdURnlNMWp0SC1teE1DVFlDbEluYmxmVUFvVjhaM2dtNFVVS2Fka29fbWdIOEhHdXc0S1YzSl9xUE9fb25NbWRadHM5Zm9CaWJuVHZqbWlRdm16Z3piWktueThYMHhVeTNWZjRZcEF0ZlVvaGZDSk04VzRaM0tmY9IBqwFBVV95cUxQUWgxU0UzTW5ZRTJycVN0ZTdCMDA0MG1MWV94RTA5anJ2ZE55cnJDQ3EwNV9YQTlUcUFzNGZiaWZ5MUUwUXhJOWhXOTZaNFJ5WVo3bDJiNXN3R1J1WkJkUHdUa2xsWElfWU5tQUlGSEF4d3MzRUo4cGo3SU0yVFRqYkFGdHBFTW85ZzRzR3ZaX0NnUE1WX0YtQWFtaGgtd0F1UXBNVk9Gdm8zVEE?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about the Fed raising rates to 4%-4.25% and the general effect of higher rates are directly supported by the cited sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
+  Groq Qwen: FAIL - The source 'Dainik Jagran MP CG' explicitly states the decision was made in 2026, which contradicts the historical fact that the Fed raised rates to 4%-4.25% in 2023, and the post presents this as a c
+  -> blocked by fact-check
+skip (off-topic or nothing new): Fed rate hike impact on Indian stock market: How will Nifty and Bank Nifty react? Check support, resistance levels
+skip (off-topic or nothing new): Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow
+---
+🇮🇳 RUPEE GAINS AS OIL PRICES FALL
+
+📌 The Indian rupee strengthened while government bonds faded on US rate signals.
+💡 Lower oil prices can reduce import costs for the country.
+#Rupee
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/market/rupee-gains-bond-rally-fades-as-markets-weigh-us-fed-s-hawkish-signals-11796881128976.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about rupee strengthening, bond fading, US rate signals, and oil price impact are directly supported by the Mint article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Mint article and the general explanation is a widely accepted economic principle.
+  Groq Qwen: PASS - All factual claims regarding the rupee's strength, bond market movement, and the impact of oil prices and US Fed signals are directly supported by the source text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-eb2b6df55f05
+---
+🇮🇳 STOCKS OPEN FLAT ON FED RATE HIKES
+
+📌 Indian stock markets opened flat after hints of more interest rate hikes.
+📊 Sensex: Flat
+📊 Nifty: Flat
+💡 Higher interest rates usually make loans costlier.
+#Nifty
+
+📍 India · 📰 DD News · ✅ 2 sources
+https://news.google.com/rss/articles/CBMijwFBVV95cUxNOFJVN2gzZXVaMWpzWEEyUE01c2xJbUdmQUQxa3pPRjBhQi1teWh5c1Q4Q1kxYnM0UlNKWmtjRjV5Wl9LYmF3WXJjc2ItdWVwOXVGLXk0MFBtWnFqQ2haX0FIX01tYmF3NXptLW1PZzRzLUJ1NVpIM2pid3hLci1HQlNRd0twZ2NOc3JYZExCRQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about flat opening, Sensex/Nifty status, and Fed hike hints are supported by the DD News source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited DD News article and the general explanation is accurate.
+  Groq Qwen: PASS - All factual claims regarding the flat opening of Sensex and Nifty, the attribution to Fed rate hike signals, and the source details are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-385a3330f586
+skip (off-topic or nothing new): FTSE 100 Live: UK stocks to open flat after Fed hikes interest rates
+---
+🌏 ASIAN MARKETS RISE DESPITE FED RATE FEARS
+
+📌 Asian stocks and Japan's Nikkei index went up, while SoftBank shares jumped 6%.
+📊 Nikkei: Up
+💡 Global market shifts can impact retirement and mutual funds.
+
+📍 Asia · 📰 Economic Times · ✅ 4 sources
+https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaS1ZVGRhRkY0SUZWYU1GRzM2T0Zla3ZHdTlPaWU0ZEdsUUFwOFppc0I3ODNaQ0FwUm1BQkJlSklsTF9LRGhZZnVJRXpOd3hma2puVXdZV1dPX3VKbE5oZjNyTG1BaVBMcVU5Vlg0TXdYOXFURDQ2SXpiZmJkM0VnUEpNODN6NW54QmRDSFVObG9oWUliYU1hd3lZY2w1VnE1N1hld2h2OVQyMXNzYmxnQ0h4SWRtU0pNQ2xRN1lhSEVwVWIyMGtjT1hJTmc4cWFicm1WQnhES3FVaXFqZlE0aXYydTPSAeoBQVVfeXFMTkdCaWhmUUo4LVAwMVptSlozRXRVR2ZNX2I3LU1kUndIOHBiRXlFS0pIM29NQXRIbExNVEpsMFZPcUVzNG1iMW5FUWFjTUhOY0RFb2pVRXVLR0tKWXVjeEUxbTVVbHlHLUdsenV3T1p2UUdab3NCeTlNSHdWLVdmdHZJQnIwcTVPbHk4UlBSaTdVcXZld1JFSW9Ud19qWW8yRWpNTlFyTUxFTWNydE5XSVpxUTFoQ2RsaEF6WlAwN3lYMVhfZy0zUy1TbG01OVBxNEhDbmZMMnNwQjljSzFqekx0ck9nd0ZGUlhB?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims are directly supported by the cited sources.
+  Groq GPT-OSS 20B: FAIL - The post claims there are 4 sources, but the list contains 6 sources.
+  -> blocked by fact-check
+---
+🇮🇳 INDIA STOCKS RISE AFTER US FED RATE CUT
+
+📌 Sensex and Nifty posted modest gains following the US Fed move.
+📊 Sensex: Modest gains
+
+📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 2 sources
+https://www.thehindubusinessline.com/markets/sensex-nifty-see-modest-gains-after-us-fed-move-it-stocks-weigh-on-sentiment/article71798309.ece
+  written by Gemini
+  Groq GPT-OSS: FAIL - The source mentions a US Fed move but does not specify a rate cut, so the claim of a Fed rate cut is unsupported.
+  -> blocked by fact-check
+skip (off-topic or nothing new): Share Market Today, Dec 10: Sensex Up, Nifty Down at Open
+skip (off-topic or nothing new): Strong US Growth, Sticky Inflation Keep Fed Rate Hikes in Focus for 2027
+---
+🇨🇦 CANADA AND US RAISE INTEREST RATES
+
+📌 Central banks in Canada and the US both increased their key borrowing costs.
+💡 Higher rates usually make loans costlier
+#Fed
+
+📍 Canada · 📰 FXStreet · ✅ 2 sources
+https://news.google.com/rss/articles/CBMinAFBVV95cUxPV1hTbE5OX1F0TlMwS21LRGhzTnB4RV9wNDVZbGtqRS1uNTV5aFJOTVJWRDl6RnkwMmZhcmxySG9BcFpTbWVNSDZ5Slh6Q0djYm9ubFB1ZjRlQ09BekZSWUNCU3NMbkhoc3h5T1BxbG9FQ2syU1Y3UUM3WHVhREl2Y0UxQ25FUXl3VFFESGV3VGZTZkFPVkJWMkprUlc?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about Canada and US raising rates are supported by the FXStreet source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the FXStreet source and the explanation is generally correct.
+  Groq Qwen: PASS - The claim that both the Fed and BoC raised rates is directly supported by the source headlines, and the general explanation regarding loan costs is accurate.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-13e4bb877e7e
+done: 3 post(s) this run
 === run 2026-12-10T04:39:31Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1385,116 +1498,3 @@ done: 1 post(s) this run
 === run 2026-12-07T15:57:10Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 4
-103/171 sources returned news, 1184 recent items
-re-check of earlier post: 2 fail / 1 pass
-282 new trusted stories, posting up to 3 this run
----
-🇺🇸 NASDAQ FALLS 1.5% AS TESLA AND NVIDIA DROP
-
-📌 The Nasdaq fell 1.5% as Tesla and Nvidia dragged down US stock futures ahead of the Fed.
-📊 Nasdaq: -1.5%
-
-📍 US · 📰 Yahoo Finance · ✅ 2 sources
-https://news.google.com/rss/articles/CBMingFBVV95cUxQdjN5MWhaeVJ0cDg1N2xlWkJOUThvTHZYbWVGSUE3REpTN2ZCUnE3Rm9weG9Hd3ltcG9rdGNpQmxpZWZ6QnRXNXFPTXgzMGQwemhFd3pqNXhUOHlLY2QyVzczTHY2ejFsZDNwVHhkLURQOEtWY05QWHZNeUdZMG13bEhmWGlkYjZQcTJ2UnMyeVotM3A0cGpwWDA1X2Nsdw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims (1.5% Nasdaq drop, Tesla and Nvidia decline, Fed timing) are directly supported by the Yahoo Finance and Invezz sources
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: FAIL - The post claims the Nasdaq index fell 1.5%, but the sources report that Wall Street *futures* (specifically Nasdaq futures) fell, which is a distinct financial instrument from the index itself.
-  -> blocked by fact-check
----
-🇪🇺 FUTURE ECB CHIEF BACKS MEASURED RATE TIGHTENING
-
-📌 The next ECB (Europe central bank) chief supports gradual rate tightening.
-💡 Higher central bank rates usually make loans more expensive.
-#ECB
-
-📍 Europe · 📰 Reuters · ✅ 4 sources
-https://news.google.com/rss/articles/CBMiogFBVV95cUxOVUYtYlFVNFJFSFJHamoyUVVWZVRKUXRoaDBLRGxyRmsxMGFBMUxnOGVuM3RWQTdJWTJLWV9nSkFYdlNXaXRYZWpqbDFMRjFMU3M1cFlsU2NIMU1pRWVXS1VDTTFBa3J2Um02WllWeVdDRmVNZlo4TGlyXzJzc09uTGVYZ3A0Z1Q2aWZxZDdqQ25TRXVUMkI2aGllZlJabXlPd1E?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements are directly supported by the Reuters article and general knowledge
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Reuters source and the explanation is accurate.
-  Groq Qwen: PASS - The post accurately reflects the source headlines regarding the next ECB chief supporting measured tightening, and the general explanation of rate impacts is correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-0275e888a9d6
----
-🇬🇧 UK SETS PLAN TO DIGITISE FINANCIAL MARKETS
-
-📌 The UK unveiled an 18-step plan to digitise markets to add up to £33B a year to GDP.
-📊 Potential UK GDP boost: £33 billion/year
-
-📍 UK · 📰 FCA · 🏛️ Official
-https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the FCA source.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
-  Groq Qwen: PASS - All factual claims regarding the 18-step plan, £33B GDP boost, and the entities involved (FCA/Bank of England) are directly supported by the source text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-648599b10643
----
-🇮🇳 INDIAN BANKS RAISE LENDING RATES AFTER RBI HIKE
-
-📌 Major Indian banks raised lending rates following the RBI repo rate hike.
-💡 Higher lending rates usually increase monthly loan payments for home borrowers.
-#RBI
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/money/personal-finance/bank-lending-rates-rise-after-rbi-repo-rate-hike-check-revised-rates-of-bank-of-baroda-icici-bank-and-others-11796656729996.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about banks raising rates after the RBI hike and the effect on loan payments are directly confirmed by the Mint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Mint article.
-  Groq Qwen: PASS - All factual claims regarding the rate hike, affected banks, and the general impact on borrowers are directly supported by the source text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-ddfade8e4447
-done: 3 post(s) this run
-=== run 2026-12-07T13:56:06Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 43c855480c
-daily cap: 12, room left in the last 24h: 2
-100/171 sources returned news, 1219 recent items
-272 new trusted stories, posting up to 2 this run
----
-🇮🇳 RUPEE RISES 31 PAISE AGAINST US DOLLAR
-
-📌 The Indian rupee gained 31 paise to reach 92.72 against the US dollar.
-📊 Rupee: 92.72 (+31 paise)
-📊 Sensex: +681 points
-#Rupee
-
-📍 India · 📰 Economic Times · ✅ 4 sources
-https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-31-paise-to-92-72-against-us-dollar-amid-stocks-rally/articleshow/136526125.cms
-  written by Gemini
-  Groq GPT-OSS: FAIL - Sensex +681 points and "4 sources" are not directly supported by the cited sources
-  -> blocked by fact-check
----
-🇺🇸 GOLD AND SILVER PRICES FACE CRUCIAL TEST
-
-📌 Precious metals face a key test ahead of US inflation data and Fed rate decisions.
-#Gold
-
-📍 US · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/money/personal-finance/gold-silver-price-outlook-can-the-recent-rebound-continue-key-levels-to-watch-as-fed-decision-us-inflation-data-loom-11796649870202.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the Livemint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Livemint article.
-  Groq Qwen: PASS - All factual claims regarding the upcoming test for gold and silver prices due to Fed decisions and US inflation data are directly supported by the source, and the location and source attribution are c
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-c19316e42e12
----
-🇺🇸 GOLD FALLS FROM TWO-WEEK HIGH
-
-📌 Gold prices dropped as the dollar strengthened while investors awaited a US Federal Reserve meeting.
-#Gold
-
-📍 US · 📰 Mint · ✅ 4 sources
-https://www.livemint.com/market/commodities/gold-slips-from-2-week-high-as-dollar-strengthens-ahead-of-us-fed-meet-should-investors-book-profits-or-stay-invested-11796647974290.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about gold falling from a two‑week high, dollar strength, and Fed meeting are directly supported by the cited sources.
-  Groq GPT-OSS 20B: FAIL - The post incorrectly states there are 4 sources, while the article lists 5.
-  -> blocked by fact-check
----
-🇮🇳 INDIAN BONDS RISE ON RATE CUT BETS
-
