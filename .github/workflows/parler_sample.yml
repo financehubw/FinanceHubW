@@ -11,6 +11,8 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
       - run: pip install --quiet git+https://github.com/huggingface/parler-tts.git soundfile
       - env: {TEXT: "${{ inputs.text }}", SPK: "${{ inputs.speakers }}"}
         run: |
