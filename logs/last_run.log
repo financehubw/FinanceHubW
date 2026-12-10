@@ -1,3 +1,103 @@
+=== run 2026-12-10T02:49:38Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+95/171 sources returned news, 955 recent items
+206 new trusted stories, posting up to 2 this run
+---
+🌏 ASIA MARKETS RISE AFTER US FED LIFTS RATES BY 0.25%
+
+📌 The US Federal Reserve raised its policy rate by 0.25% to a 4.00%-4.25% range.
+📊 Fed rate: 4.00% to 4.25%
+
+📍 Asia · 📰 Mint · ✅ 8 sources
+https://www.livemint.com/market/stock-market-news/asia-markets-stage-relief-rally-after-us-fed-rate-hike-sensex-nifty-in-focus-11796865946452.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about the Fed's 0.25% rate hike to 4.00‑4.25% and Asian market rise are directly supported by the Mint article.
+  Groq GPT-OSS 20B: FAIL - The claim of 8 sources is unsupported by the provided list.
+  -> blocked by fact-check
+---
+🇺🇸 US FED RAISES INTEREST RATES BY 25 BASIS POINTS
+
+📌 The US Federal Reserve raised interest rates by 25 basis points (0.25%).
+📊 Rate hike: 25 basis points
+
+📍 US · 📰 Economic Times · ✅ 4 sources
+https://economictimes.indiatimes.com/markets/forex/forex-news/us-dollar-jumps-against-yen-after-fed-delivers-hawkish-rate-hike/articleshow/136608890.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about the 25‑basis‑point Fed rate hike are directly supported by the Economic Times source.
+  Groq GPT-OSS 20B: FAIL - Incorrect attribution of Fed Chair Kevin Warsh.
+  -> blocked by fact-check
+---
+🇦🇺 AUSTRALIAN DOLLAR FALLS BELOW 0.6600 AFTER FED RATE HIKE
+
+📌 The Australian dollar fell below 0.6600 after the US Fed raised interest rates.
+📊 $AUD: Below 0.6600
+
+📍 Australia · 📰 FXStreet · ✅ 2 sources
+https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWWRlWmJRMkU3ZHIwajAtdXFJTVBFV0VOelBJZ1dFTl93WTMtZEw3TkNPYXdYTjFwLUlfV3pfdEZmcnFlZFh5T2pDRzNIbHdfWnNJRFB3eGZRemdCbXlOaHJTajh6THEzSENsN2Y5bDBEOHFjbTNUbkk3bWFwZHd0OU8ybjh3NTkwakJsN2NpdG1oMm1raEZhRXcwUFc4VDJ3RlN5Sm1NUVdXb3Iya2Vyb19PbmNXYkowa2hmNTEwQ3M4SlJMNW5fNDB0am5Rd3ZPbHBz?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about the AUD falling below 0.6600 after the Fed's rate hike are directly supported by the cited FXStreet sources
+  Groq GPT-OSS 20B: FAIL - The post claims there are 2 sources, but 5 sources are listed, which is unsupported.
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN STOCKS RISE, RUPEE FLAT AHEAD OF US FED DECISION
+
+📌 Indian shares ended higher while the rupee closed flat at 92.54.
+📊 Rupee: 92.54
+💡 Investors are waiting to see if US interest rates will change.
+
+📍 India · 📰 Economic Times · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLWNGMktUdjhnZEV4WjBfc0VrMWYzNFllc3lGZlhnTE84anlPcEFxRGJIZHQ0ZmJRMGFEdmttYW9PZmNvSTlMeUhvcEt3azRMclBDTEdkaW9NTnpLelNXMEtfY3JZVWlTYjZEaXIxbF9fSmxCaEZwcHlBS0RFa04tbFhqakhfTkhEQlc2UkllUDczZ19aaTJhWXVVLWJNa0R5YndyenBzNXJWM3JFMnZzMEh4YW1tRmFyOGlReC1jczRQUdIBxwFBVV95cUxORVpNQ1RUTHRHUnM5QlVCaVpKV0YzVmpyZTZwM0oyU0R1aXFPTmRkb2o5RW5DN2xFejkyOGpWUmZKclM0WUpqdFFzdDZaZnczMTFzMDdocVVuMmp6N0R5bFo0MXpSMFdVWUpoVWdOSUxEUHhNNWpvRDdhZEFuNHZTYlhXSjFVZVpMZkhYNlpCQ1ZrVkl2TlZBUFdydmZEX3I1MEFLeWhZemZrTktWVWxwNGlZelBackdKaGxlYVc2V25hS1lmR3I4?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All numeric and factual claims (rupee at 92.54, shares higher, Fed decision context) are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the rupee's closing rate, the direction of Indian stocks, and the context of the US Fed decision are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-a7e2f9deb387
+---
+🇺🇸 US FED HIKES INTEREST RATES TO 4.00%-4.25%
+
+📌 The US central bank raised interest rates to 4.00%-4.25% to fight high inflation.
+📊 Fed rate: 4.00%-4.25%
+
+📍 US · 📰 Mint · ✅ 4 sources
+https://www.livemint.com/market/stock-market-news/indian-shares-may-open-marginally-lower-after-fed-rate-hike-11796869460532.html
+  written by Gemini
+  Groq GPT-OSS: FAIL - Incorrectly identifies Kevin Warsh as the Fed Chair, which is factually wrong.
+  -> blocked by fact-check
+---
+🇯🇵 JAPAN WHOLESALE INFLATION HITS 7.7% IN NOVEMBER
+
+📌 Japan's wholesale inflation (prices between businesses) hit 7.7% in November.
+📊 Wholesale inflation: 7.7%
+
+📍 Japan · 📰 Reuters · ✅ 4 sources
+https://news.google.com/rss/articles/CBMirwFBVV95cUxNbDBWdGp0bzZlWWNZaUlLckdvMkl5MENCR1RaT2ZJZlZZam9pV25LZzJwaFZtS1h3bDBhWm5Nb3g3R2x1U3diN2d3OWF0aHhNOU5ueTFmd3JhZmk2Ykx1VXVGQk9jSE9ia2hwaHFyeG5QVElHTnZ3X3RuNUFWdkVCdHB5YnB4eVNHUUNCVU9GYllaVXFtWVhhUXlqNjJEOU9UamZ5NFkzeFhrMHhhVzI4?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about Japan's wholesale inflation rate and source attribution are supported by the Reuters article.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - The factual claims regarding the 7.7% wholesale inflation rate in November and the location are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: FAIL - (plain-text verdict)
+  -> blocked by fact-check
+---
+🇭🇰 HONG KONG RAISES INTEREST RATE TO 4.5%
+
+📌 Hong Kong's central bank raised its main interest rate by 0.25% to 4.5%.
+📊 HK Base Rate: 4.5%
+💡 Higher interest rates usually make loans and mortgages costlier.
+
+📍 Hong Kong · 📰 Business · ✅ 3 sources
+https://www.scmp.com/business/banking-finance/article/3377497/hong-kong-follows-us-federal-reserve-second-base-rate-increase-year
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited SCMP article.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
+  Groq Qwen: PASS - All factual claims regarding the rate increase to 4.5%, the 0.25% hike, and the entity (HKMA) are directly supported by the sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-c0fb20d891bc
+done: 2 post(s) this run
 === run 2026-12-10T00:42:23Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1398,103 +1498,3 @@ https://www.livemint.com/market/commodities/gold-slips-from-2-week-high-as-dolla
 📍 India · 📰 Economic Times · ✅ 2 sources
 https://economictimes.indiatimes.com/markets/bonds/india-bonds-track-treasuries-higher-rbi-cash-infusion-bets-rise/articleshow/136529800.cms
   written by Gemini
-  Groq GPT-OSS: FAIL - The source mentions RBI cash‑infusion bets but does not support the claim that bonds rose on expectations of a rate cut.
-  -> blocked by fact-check
----
-🌍 OIL PRICES RISE AFTER FIVE TANKER ATTACKS
-
-📌 Oil prices went up after five tankers were attacked near the UAE.
-💡 Higher oil prices usually make fuel and transport costlier.
-#Oil
-
-📍 Middle East · 📰 Reuters · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about five tanker attacks near the UAE and oil price rise are supported by the cited Reuters and CryptoSlate sources, and the general explanation is correct.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the Reuters source.
-  Groq Qwen: PASS - All factual claims regarding the rise in oil prices, the number of tanker attacks (five), and the location (near UAE) are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-11e3acbbdc22
-done: 2 post(s) this run
-=== run 2026-12-07T11:53:47Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-07T09:54:48Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-07T07:55:38Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-07T06:19:57Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-07T04:20:40Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-07T03:51:33Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
---- special
-⏱️ 60-second market recaps, every day.
-
-Watch FinanceHubW Shorts on YouTube 👇
-https://www.youtube.com/@FinanceHubW
-published to: website, Instagram Story
-85/171 sources returned news, 816 recent items
-re-check of earlier post: 0 fail / 4 pass
-198 new trusted stories, posting up to 0 this run
-done: 1 post(s) this run
-=== run 2026-12-07T02:29:58Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 3
-94/171 sources returned news, 863 recent items
-196 new trusted stories, posting up to 3 this run
----
-🇮🇳 SPICEJET REPORTS SHARPLY WIDER QUARTERLY LOSS
-
-📌 Airline SpiceJet reported a much larger loss for the quarter.
-💡 Big losses can make it harder for a company to stay healthy.
-#SpiceJet
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-spicejet-adani-ports-ioc-brainbees-iex-vodafone-idea-and-10-others-in-focus-on-7-dec-11796608354042.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about SpiceJet's wider quarterly loss and the general explanation are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
-  Groq Qwen: PASS - The claim that SpiceJet reported a sharply wider quarterly loss is directly supported by the source text, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-98015cfb5251
----
-🇺🇸 US STOCK FUTURES RISE BEFORE FED DECISION
-
-📌 US stock futures went up as investors wait for the Fed rate decision.
-💡 Higher interest rates usually make borrowing more expensive.
-#Fed
-
-📍 US · 📰 Yahoo Finance · ✅ 7 sources
-https://news.google.com/rss/articles/CBMilgFBVV95cUxNLXdnbnlTQ3hnc1cyV2FQTTdibVR0V0V0REt4aFRIMlI4V0huYTRDOFFXXzBfcURpS2pBTjlQX1RRRnAxS005T3Y2Mk95MGpWeFZOUTNzX3NvZ0pOMmpId1pmUWtKOE12UlA4cnBFWUNqbURNTC1YanlaY016U1BOOERvOVhmMnlZa1NOWExuVGhDM0dfWEE?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims "✅ 7 sources" but only six sources are listed.
-  -> blocked by fact-check
----
