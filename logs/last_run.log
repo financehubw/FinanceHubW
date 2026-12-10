@@ -1,3 +1,9 @@
+=== run 2026-12-10T16:19:48Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-10T14:20:41Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ daily cap: 12, room left in the last 24h: 2
 🇮🇳 INDIAN STOCKS SURGE AS SENSEX JUMPS 681 POINTS
 
 📌 India's Sensex rose 681 points as technology shares led a market recovery.
-📊 Sensex: +681 pts
-
-📍 India · 📰 The Indian Awaaz · ✅ 6 sources
-https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3A5MDZjUDd1eENaQldyUXBBRF9heWxucVRVMDRSR1h0QVNWa3d2MlU3NENTSTZHV042UVQ3R2Z3YlhORnZtVC05VkZST3BXcmljbDlTdU93TnlGbXhQUXlud1AyUkRFVDBOWXE4S1FSNnRtWGVDRkpYaG5fXzFCNVVCb19RZmlEYTI2QUFBcGUxcjF0Q0ZXdWY3TnkzRFNJTEVhODYxUnhGSnRDbWZhcWhn?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims (Sensex +681 points, IT/technology stocks leading, Nifty 25,900) are directly supported by the cited source.
