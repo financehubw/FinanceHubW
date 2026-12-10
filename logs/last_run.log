@@ -1,3 +1,109 @@
+=== run 2026-12-10T08:52:58Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+104/171 sources returned news, 1200 recent items
+re-check of earlier post: 5 fail / 0 pass
+254 new trusted stories, posting up to 1 this run
+---
+🇺🇸 FED SIGNALS MORE RATE HIKES AHEAD
+
+📌 The Fed signaled more interest rate hikes, sending gold and stock futures down.
+📊 Spot gold: $3,763.29 (-1.8%)
+
+📍 US · 📰 Moneyweb · ✅ 12 sources
+https://www.moneyweb.co.za/mineweb/gold-reverses-gain-as-hawkish-fed-signals-more-rate-hikes-ahead/
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (Fed signaling hikes, gold price drop to $3,763.29 (-1.8%), stock futures down) are directly supported by the cited sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the Fed's signal, gold price movement ($3,763.29, -1.8%), and stock futures direction are directly supported by the provided sources, and the location and source attributi
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇺🇸 🔄 UPDATE: US DOLLAR RISES AFTER FED RATE HIKE
+
+📌 The US dollar gained strength following the US central bank's rate hike.
+💡 Higher rates usually make loans costlier.
+#Fed
+
+📍 US · 📰 Yahoo Finance · ✅ 6 sources
+https://news.google.com/rss/articles/CBMioAFBVV95cUxPUTJLREtSZ2xPTGRzRHVPMWNOQnZSU3ZyWDlZWkNKSzJDdV9QWVJaQlYxVnliaTktdGlhUk1yTm56Yk9ibTV0aG8wNUM5X3FsN1locDRnNnN0aVZ4a2lSd3RscVJ0SldnamJRc2JnOEs4QXZKXzZQYnlWY3lxcy1WWi1LU3haalg0UmhVNHZjYjVLOXhVZHRSd0t3RS1HdjdE?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited Yahoo Finance/Reuters articles.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Yahoo Finance article.
+  Groq Qwen: PASS - The post accurately reflects the source headlines stating the dollar firmed after the Fed's hike, and the general explanation is correct.
+---
+🇺🇸 🔄 UPDATE: FED SIGNALS TWO MORE RATE HIKES
+
+📌 The US Fed (central bank) signaled two more rate hikes.
+💡 Higher rates usually make loans more expensive.
+#Fed
+
+📍 US · 📰 Yahoo Finance Singapore · ✅ 13 sources
+https://news.google.com/rss/articles/CBMigwFBVV95cUxNTXEzdm9zV2hrOEpWa1c2aXd4T1FKM2R5Y1Bsb090N1hVVlVwMEFfY2hhN093dWwtdjNMOG5WbFNQaF9WNzQxclNYMXRvb2cxbWJZWnVxMFNsUmxoRkRpRWxzOGNESFFFTU80VC11OVI1Nm4xaDBtbTlWcEhpZXpyS01PRQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim that the Fed signaled "two more rate hikes" is not directly supported by the cited sources, which only mention further hikes without specifying a count
+  -> blocked by fact-check
+---
+🇺🇸 GOLD FALLS FROM THREE-WEEK HIGH AFTER US RATE HIKE
+
+📌 Gold prices fell from a three-week high after the US central bank raised interest rates.
+
+📍 US · 📰 Bloomberg.com · ✅ 5 sources
+https://news.google.com/rss/articles/CBMixwFBVV95cUxOcnpuMUwzVkwxZGZVT3I5NHBockVPWm1QQTZlWWlFWEpuQnlKb093Z0pqUndUWVJCMXF6NlZEVWJKcWo3UHBJVDFSb0pPWmUtQXlnamoweEZpUm01eWIzMGpjUnd4MTRIOHZmRWYzcTRBZFRXNmx0N2V4dGlPdmcxR1huWmI3YnJHQm1tTEVodHdBTnBJTEl3ZVhQcFBHSzduODdxMzNmZzBBVEMtWVpLYzNFbEs2MFpzN2RpZUJJMVdBNXhFX0xN?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims (gold fell from a three‑week high after a US rate hike, location US, source Bloomberg) are directly supported by the listed sources.
+  Groq GPT-OSS 20B: FAIL - The claim that gold fell from a three‑week high after the US rate hike is not directly supported by the cited Bloomberg source; only other listed sources mention it.
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN SHARES FALL AS IT STOCKS DROP
+
+📌 India's Sensex fell 134 points to 84,378 and Nifty dropped 85 points to 25,877.
+📊 Sensex: 84,378.38 (-0.16%)
+
+📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 2 sources
+https://www.thehindubusinessline.com/markets/d-street-pares-gains-amid-us-fed-rate-hike-and-it-stocks-slide-nse-mcap-crosses-6-lakh-crore/article71798721.ece
+  written by Gemini
+  Groq GPT-OSS: PASS - All numbers, percentages, and source attribution match the provided article.
+  Groq GPT-OSS 20B: FAIL - Source name does not match the actual source.
+  -> blocked by fact-check
+---
+🇺🇸 US FED RAISES INTEREST RATES
+
+📌 The US Fed raised interest rates while investors wait for inflation data.
+💡 Higher interest rates usually make loans and debt more expensive.
+#Fed
+
+📍 US · 📰 FXStreet · ✅ 3 sources
+https://news.google.com/rss/articles/CBMikgFBVV95cUxNV1ZnRVRIOHZ2X28wdThhc1VOajhVcWZtR19RQ2dkbGNfQ0lOSlYtUDNjQjNEWERQMjRCVFN3ZjBUZTFYMlJ4X1hUaWhjcnFIQVN4c3BXMDBFTFhLNHFoNDhhQXk3WmlWMkNoc29xTjZVT0lybG1xeWNQSWdhRDRtaDQxTUZvaGctVnFNSFU3aW10QQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about the Fed raising rates and investors awaiting inflation data are supported by the cited sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - The post accurately reflects the sources' reporting on the Fed rate hike and investor anticipation of CPI data, with correct attribution and a valid general explanation.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇬🇧 FTSE 100 SEEN FLAT AFTER FED RATE HIKE
+
+📌 London's FTSE 100 index is set to open flat near a high of 10,978.17.
+📊 FTSE 100: 10,978.17
+💡 Changes in US interest rates can affect stock markets globally.
+#UK
+
+📍 UK · 📰 London South East · ✅ 2 sources
+https://news.google.com/rss/articles/CBMisAFBVV95cUxPTUVqWHJqZjlpUHU5ZXZhQ1gwbDRnWUQ5aWN0Q1NXeXNwcDlBMEpJY21pN3Q1TFlKal9pY2prMmxFNUt4bUJJUGFFZTJoQ2NsQXRrakZjMzZLVmNNTkR5ZHA4azFBRndDNkcxeGd1N0t2ZEd1a2JJek9ubEVaaWxLWmxSOUxKMm1PN2hvQl9Rek0zekxLcjVZTjE1R0dRNHFyNm1jQVZKR28zV0tvZ3VVSw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements, numbers, and source attribution are directly supported by the cited articles.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the FTSE 100 level, the 'flat' outlook, and the context of the Fed rate hike are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-7248ab13b81d
+done: 1 post(s) this run
 === run 2026-12-10T06:41:27Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1392,109 +1498,3 @@ done: 2 post(s) this run
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-103/171 sources returned news, 1127 recent items
-re-check of earlier post: 2 fail / 2 pass
-278 new trusted stories, posting up to 1 this run
----
-🇯🇵 JAPAN CENTRAL BANK PLANS 1.5% INTEREST RATE
-
-📌 Japan's central bank plans to set its main interest rate to 1.5%.
-📊 BoJ Rate Plan: 1.5%
-💡 Higher interest rates usually make loans costlier for people and businesses.
-
-📍 Japan · 📰 CNBC · ✅ 3 sources
-https://news.google.com/rss/articles/CBMicEFVX3lxTE5JV05UbmlIelh6ZW5HYWFqdnN1RTlIbHVUNEcxMjVEWHVjU1M2eHZ2S3l2a2VKYTAtUmI3Q3Q0ZVBWbGJkZFVkLWtHMGRaQzZ6Mm9NR1N3dTVKOGhoZFk2WFRDcGtxMkxFRy1SbzZGUlrSAXZBVV95cUxQUEVlOWV3cDhySHEycjFDWThvM0lVUEVaN0JQSHo4dzNaRVdRdnk5WVozTDlXMnM5Y0NXOGZPaXMtTTdMcUJ6eTNMNVJTNk9hM2JRYzhXREZYSGgtOUJLM25naWVhb0lVa0JabVVjcHJXZFdndTd3?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post attributes the rate plan to CNBC and claims three sources, but the supporting articles are from tmgm.com, not CNBC, and there are more than three sources listed.
-  -> blocked by fact-check
----
-🇺🇸 TESLA DROPS 12% AS NASDAQ SLIDES 1.3%
-
-📌 Tech stocks fell as Tesla dropped 12% and the Nasdaq lost 1.3%.
-📊 $TSLA: -12%
-💡 Stock market drops can lower the value of investment funds.
-#Nasdaq
-
-📍 US · 📰 San Francisco Chronicle · ✅ 7 sources
-https://news.google.com/rss/articles/CBMirAFBVV95cUxQOG4zUU80angyNFVaVFhjczZKbFRuR3ZtNk9raEFtWEVzam9HQndfUnRyQldiNVBNSnNRZjk4Nk5xVk1KNjZnYThpU2JiYmkxdl9kc2tDTzI0N01lbkZNakV4MXRvZ1VpMlZ3SFNXdDZveERqT2pjOW14cXlzc1pvLU9PeTR0UzE5Y1lSRm94MVJuSHZLUk1XeHZ4ODhOUC1iWG50ZnhDQlNFSVh4?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All numerical and factual claims are directly supported by the cited San Francisco Chronicle source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited San Francisco Chronicle article.
-  Groq Qwen: PASS - All factual claims regarding the percentage drops for Tesla and the Nasdaq are directly supported by the source headlines, and the location and source attribution are correct.
-  -> HOLD by risk gate: single stock: $TSLA
----
-🌐 BITCOIN DROPS OVER 22%
-
-📌 Bitcoin fell over 22% as 10-year yields topped 5%.
-📊 $BTC: Down over 22%
-📊 10-Yr Yield: Above 5%
-#Crypto
-
-📍 Global · 📰 Investorideas.com · ✅ 2 sources
-https://news.google.com/rss/articles/CBMi-wFBVV95cUxOU3ZMYnVCVE1DakN0YXRSQkQ0czFkbnFnUmZSemFxNld3UUUyaF9CU3VueXBuSjV5dWJ3YS1iYjhkR0lJMGlTa2UxSGJqVFI1SVNpeWZsbkRLcllSTmIyUFRqWklCdlBIc2xHaW1BRXdhVUhyMkRhd2trdll3Q25GZGlON0tZTF85b3pwU0RBcGlvRUNhMDNPdHVvRi10Z0FaNlk3YVNPR1kzeDRvYkNsUmIyNVdOSEYyZG9rWHgwaWY0dmZtRkd4MlhaTFFMdXRScW54cFIxX3BDZjEyQWtzZXBQdHdtVVo5dGtIeDJKNFUzQktNUjVSQlI1RQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (Bitcoin down >22% and 10‑yr yield >5%) are directly confirmed by the cited article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the listed sources.
-  Groq Qwen: FAIL - The post claims the 10-year yield is 'Above 5%', but the provided sources only state that yields are 'Steady' and do not confirm the specific level of 5%.
-  -> blocked by fact-check
----
-🇺🇸 TESLA AND SPACEX CALL OFF MERGER TALKS
-
-📌 Tesla and SpaceX ended talks to merge into one business over valuation issues.
-💡 Mergers combine two separate companies into one single firm.
-#Tesla
-
-📍 US · 📰 The Straits Times World News · ✅ 14 sources
-https://www.straitstimes.com/business/companies-markets/tesla-spacex-call-off-merger-talks-after-valuation-deadlock
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements are directly supported by the cited Straits Times article and are factually accurate.
-  Groq GPT-OSS 20B: FAIL - The claim that the article cites 14 sources is not verified by the provided sources.
-  -> blocked by fact-check
----
-🇺🇸 TESLA AND SPACEX SCRAP MERGER TALKS
-
-📌 Tesla shares fell 13% after the company ended merger talks with SpaceX.
-📊 $TSLA: -13%
-#Tesla
-
-📍 US · 📰 Mint · ✅ 4 sources
-https://www.livemint.com/market/stock-market-news/tesla-shares-crash-spacex-jump-after-merger-talks-collapse-what-does-it-mean-for-musks-business-empire-and-investors-11796650746429.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims (13% Tesla drop, merger talks ending) are directly supported by the Mint source.
-  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
-  Groq Qwen: PASS - The claim that Tesla shares fell 13% after merger talks with SpaceX ended is directly supported by the Mint source, and the location and source attribution are correct.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (HTTP 400: {"error":{"message":"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice","code":400,"metadata":{")
-  -> HOLD by risk gate: single stock: $TSLA; fact-check only just passed (2 checkers)
----
-🇺🇸 US DIESEL PRICES DROP BELOW $5.50 A GALLON
-
-📌 Average US retail diesel dropped to $5.46 a gallon, the lowest since August.
-📊 US Diesel: $5.46/gal
-
-📍 US · 📰 Oilprice.com · ✅ 3 sources
-https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Falls-Below-80-for-First-Time-Since-October.html
-  written by Gemini
-  Groq GPT-OSS: FAIL - The provided link points to a European gas article, not the US diesel price article supporting the claims
-  -> blocked by fact-check
----
-🇺🇸 NASDAQ 100 FUTURES DROP 2.4% AHEAD OF FED MEETING
-
-📌 Nasdaq 100 futures (contracts on stock prices) fell 2.4% as tech shares dropped.
-📊 Nasdaq 100 Futures: -2.4%
-
-📍 US · 📰 Yahoo Finance UK
-https://news.google.com/rss/articles/CBMif0FVX3lxTFAtUDMxMlowRjh5d3RmQWhxQzFrcmdha3dueGhuSWNiOTJIT1E4dDQyYWR2YlpEa0d2Ync0eS1fdUpOSmRmQmdDRjNoYldhR3N5N1k2OHNtb29UbVJNWE4yOEc1MzBUeXVfMXNoX29TcUszNEhDanpZdnQwa2lSU28?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (2.4% drop, tech share decline, Fed meeting context, source and location) are directly supported by the Yahoo Finance UK article.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
-  Groq Qwen: PASS - The post accurately reflects the source headline regarding the 2.4% drop in Nasdaq 100 futures ahead of the Fed meeting, with correct location and source attribution.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-4f6789b3d71d
-done: 1 post(s) this run
-=== run 2026-12-07T15:57:10Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
