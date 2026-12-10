@@ -2221,6 +2221,22 @@
     "Instagram": "Instagram could not process the video: Error: Media upload has failed with error code 2207052"
    },
    "format": "hf_short"
+  },
+  {
+   "file": "hf2_bank_freeze.mp4",
+   "title": "FROZEN: your bank can lock your money overnight",
+   "date": "2026-12-10T15:02:22Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/H72PFJb0E88",
+    "Facebook": "1459917139543603"
+   },
+   "failed": [
+    "Instagram"
+   ],
+   "errors": {
+    "Instagram": "Instagram could not process the video: Error: Media upload has failed with error code 2207052"
+   },
+   "format": "hf_short"
   }
  ]
 }
