@@ -1,3 +1,108 @@
+=== run 2026-12-11T08:20:31Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 3
+100/171 sources returned news, 1218 recent items
+270 new trusted stories, posting up to 3 this run
+---
+🇮🇳 INDIAN STOCKS TRADE IN THE RED AT MIDDAY
+
+📌 Sensex and Nifty 50 traded lower, with broader markets also facing selling pressure.
+💡 Falling market prices can lower the value of stock and mutual fund investments.
+
+📍 India · 📰 RBI · 🏛️ Official
+https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64175
+  written by Gemini
+  Groq GPT-OSS: FAIL - The stock market claims are sourced from Kotak Neo, not the RBI press release cited
+  -> blocked by fact-check
+---
+🌐 S&P 500 FALLS 2.9% AS AI FEARS AND RATE HIKE HIT MARKETS
+
+📌 The S&P 500 fell 2.9% and Bitcoin dropped below $47,000 amid AI funding concerns.
+📊 S&P 500: -2.9%
+
+📍 Global · 📰 Cointelegraph.com News · ✅ 2 sources
+https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  written by Gemini
+  Groq GPT-OSS: FAIL - The S&P 500 decline claim is sourced from PrimeXBT, but only Cointelegraph is listed as the source
+  -> blocked by fact-check
+---
+🇮🇳 INDIA GOVERNMENT BOND YIELDS FALL
+
+📌 India's benchmark bond yield fell 3 basis points to 7.2264%.
+📊 Benchmark yield: 7.2264% (-3 bps)
+
+📍 India · 📰 Economic Times · ✅ 3 sources
+https://economictimes.indiatimes.com/markets/bonds/india-bonds-ride-treasury-rally-before-new-10-year-sale/articleshow/136645142.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All stated figures and details are directly supported by the Economic Times article.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the yield drop (3 bps), the specific rate (7.2264%), the country, and the source attribution are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇮🇳 RBI RAISES RS 34,000 CRORE VIA NEW 2036 BOND
+
+📌 RBI sold new 2036 government bonds worth ₹34,000 crore at a 7.21% yield.
+📊 Amount raised: ₹34,000 crore
+
+📍 India · 📰 RBI · 🏛️ Official
+https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64178
+  written by Gemini
+  Groq GPT-OSS: PASS - All numbers, yield, amount, and source details match the RBI press release.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the RBI press release.
+  Groq Qwen: PASS - All factual claims regarding the bond amount, yield, maturity, and issuing entity are directly supported by the RBI press release source.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-b36a3d1d581a
+---
+🇺🇸 US FED RAISES INTEREST RATES DESPITE TRUMP PRESSURE
+
+📌 The US central bank raised interest rates, ignoring pushback from Donald Trump.
+💡 Higher interest rates usually make loans and borrowing more expensive.
+
+📍 US · 📰 The Japan News · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiggFBVV95cUxNcnMzcGZ0bDFSNXFtQzFqaVlFelRDN3NFTFRESHFVaWlXcmRVbDRrbHRycUFTM3VXWENGR3dOYUhFZ19SbTRXXzRHYVdmd0tlbDhvOHVnclF0ejFZUjJGN01KSk04QXFaNHZPQzF2UE9QdFdwd29PRjI3Q21JYTh4c2tR?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly backed by the cited articles and the general explanation is correct.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources and the explanation is accurate.
+  Groq Qwen: FAIL - The source title 'Fed Raises Interest Rate' is ambiguous and does not explicitly confirm a recent rate hike (as opposed to a hold or cut), and the second source discusses a stock plunge blamed on poli
+  -> blocked by fact-check
+---
+🌐 OIL PRICES DROP 3% AS SUPPLY CONCERNS EASE
+
+📌 Crude oil prices fell 3% as Middle East supply concerns eased.
+📊 Brent crude: $88.07
+💡 Lower oil prices usually lead to cheaper fuel for consumers.
+#Oil
+
+📍 Global · 📰 Forbes Middle East · ✅ 7 sources
+https://news.google.com/rss/articles/CBMirAFBVV95cUxNVFg3cWpOSkEwTl9taVhZeUVrSnM2QzNTeWlxM2QyX2VnekE0YVNOQjJJdl9uYUdDaGFoNkpOQ1ZKWmRkaUoyUjZOeGl3QUJNNml4OUZ4YlZwLW45U2wxcGdITmNuYlduRXJSdGNCM1VfMjJOUlV0c2hkREYxUjRzd3pYcnEtZFBiNmNQY2RSaXI4WGRHaDRHX1R3NFlLQ01FSVpqYXVza0NvRGFQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited Forbes Middle East and Oilprice.com sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Forbes Middle East article and corroborated by Oilprice.com.
+  Groq Qwen: PASS - All factual claims regarding the 3% drop, Brent price of $88.07, and the cause (easing Middle East supply concerns) are directly supported by the sources, and the location and source attribution are c
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-38d1557719ad
+---
+🇺🇸 DOW FUTURES FALL AS TECH STOCKS DROP
+
+📌 Dow futures (bets on market prices) fell due to rate and AI worries.
+💡 Falling stock markets can reduce the value of retirement savings.
+#DowJones
+
+📍 US · 📰 FXStreet · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiygFBVV95cUxOQm1EOC1xdUZGMmp6TXAyVWRTVnJtdTdSM0hUZDF4YWNWeHNTWDEwMEVVS1ZrQXhsRTZqMGlSZkFmOUdNdkRCZVB3N0F2VUlGTGx2S0ZqOGk2N0lYRGpwanAwSFM3Um1DMGxyS2xhbzhLWEtKX0Y1QmtYX0VxVnZyOWZ4NUcxLXh2VWpzUmJtS0hqNnI1SV9maHdrdG9TUzd0bDB4SC1RMllURVFFaVU1cllvQ1BKNFJib3NUdWZFa3BqVHNhTXlBbjd3?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about Dow futures falling, rate and AI concerns, tech selloff, and US context are confirmed by the FXStreet source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the FXStreet article and the general statement about retirement savings is widely accepted.
+  Groq Qwen: PASS - All factual claims regarding the fall in Dow futures, the causes (rate and AI worries), and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-f7456fea20a8
+done: 3 post(s) this run
 === run 2026-12-11T06:14:31Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1393,108 +1498,3 @@ https://news.google.com/rss/articles/CBMimgFBVV95cUxONF9aamFwT0ZobmJuOXNDTHkwV3k
 
 📌 Stock markets in Asia dropped as traders wait for a major US interest rate choice.
 💡 Global market shifts can affect retirement funds and investments everywhere.
-#Fed
-
-📍 Asia · 📰 Kuwait Times · ✅ 5 sources
-https://news.google.com/rss/articles/CBMiowFBVV95cUxNY3Qxel9rWlROMks0c0RrQXF5TW5YT3B6ZjFZLWs3YnhvOWQxeDhFWmxyZHJabVJDUkZjcHMyLUF4UGhsb3p4eGs3MDRMUFJQcVEwU04wc1lfc1dlUjh0VlYxa3BRdHY2RkpzVi1uYWxHYUtfcmFwXzgyRlZSY1VEd3A5M2RpSFh0cHB6TGlIX0tNRklZVWlVcVlQcTI0dVFBbXVJ0gGnAUFVX3lxTE5rZnVXcjh6OEpsSTlSMkZDRWoxQ2JPTS03ZGRNaVlpTnpWcHcyOTNyX3g2MjNRbE1MYmZEcDRwVTFQQlNmNEh5SENqY29INjJlaV9TNHRheGNndjFXUHZaQ1pLYndoMDU4cGYzM0FlYUh2cTgySjhWTjdWQ2hNdm1NT1JodDFkZE94SUdyNldBbE5lYUlhODBMSXJhN0dPR3RtOFhlLVZn?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements are directly supported by the Kuwait Times article and the general explanation is accurate.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding Asian stock declines and the upcoming Fed decision are supported by the sources, and the location and source attribution match.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-be280e24893f
-done: 3 post(s) this run
-=== run 2026-12-09T03:42:39Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-09T02:08:02Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-101/171 sources returned news, 954 recent items
-229 new trusted stories, posting up to 2 this run
----
-🌏 ASIAN STOCKS FALL AHEAD OF FED RATE DECISION
-
-📌 Asian stocks fell as investors wait for the US Fed interest rate decision.
-💡 Interest rate changes can affect borrowing costs for people and businesses.
-#Fed
-
-📍 Asia · 📰 Economic Times · ✅ 9 sources
-https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-fall-ahead-of-fed-rate-decision-nvidia-woes-weigh-on-sentiment/articleshow/136576813.cms
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims "✅ 9 sources" but the listed sources total fewer than nine.
-  -> blocked by fact-check
----
-🇺🇸 TRUMP DEMANDS LOWEST INTEREST RATES FOR THE US
-
-📌 Trump wants the lowest rates as the Fed plans a 0.25% hike to 4%-4.25%.
-📊 Expected Fed rate: 4%-4.25%
-
-📍 US · 📰 Moneycontrol.com · ✅ 7 sources
-https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVWlpelZJbHYzSXJ1blBfWWYtSVBjejBTSGpEdHBiYzNuY1Q2aDhMeUR5dUU3aGxydEFhemp5a2lSX1FvQlN2ZF9QSDNuZkp1ZXI2d2FvaFQ1MHVnTWgzaXVxLXA1cEJEdXVQWDFPcndjU0hhTE9ET1ZHQnpROHZBdzB5V3pfV0Q0YktFYUpROXJSd3BObU1Kcm1nMFR1d0k5cFYtbkFsMFpZQ3BCUW13Um5xWThqODB2d2JVRW9UVFBFbTdPNnBEQ2NYQWQ3WktnNUhwR2dPeXFZbTVPLUtpM1JDZGVJYzdXYzhkTktGNTE0VmxlV05mSg?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about Trump's demand and the Fed's expected 0.25% hike to 4%-4.25% are directly supported by the sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the listed sources.
-  Groq Qwen: PASS - All factual claims regarding Trump's demand for low rates, the expected 0.25% hike to 4%-4.25%, and the source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-d51a3db0cbd6
----
-🇳🇿 NEW ZEALAND RAISES INTEREST RATE BY 0.25%
-
-📌 New Zealand's central bank raised its main interest rate by 0.25%.
-📊 RBNZ rate hike: 25 bps
-
-📍 New Zealand · 📰 FXStreet · ✅ 3 sources
-https://news.google.com/rss/articles/CBMiygFBVV95cUxNREhBSW1icjd6Si15M0FOblY0QzlMMzkweFNLTUJQd1dzVHJrWU5MSGsweEFfaG5reHBSWjVFR3pxQ25WRkRYdEVLQWk0cHpJR004cS1UeVlUSVRWRG5LcUViN2NqUWJObmxRcS15Tm50ZnVrSFhYVmtXZi16RjN4VEFxcjVFR2xNQjlJaGRXYXl0Nm9TUkJHaGVOLVl1V09DZFo3dzRwWWowYkExNUNYT3Z6RkN2QzktZ2MyNFhXRTBtd1dnLUxwYVNn?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims (0.25% rate hike, 25 bps, source attribution) are directly supported by the listed FXStreet sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited FXStreet source.
-  Groq Qwen: PASS - All factual claims regarding the 0.25% (25 bps) rate hike by the RBNZ in New Zealand are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-3bbad3c795c9
-done: 2 post(s) this run
-=== run 2026-12-09T00:07:11Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-87/171 sources returned news, 885 recent items
-174 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-08T22:08:02Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-84/171 sources returned news, 854 recent items
-196 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-08T20:08:48Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-93/171 sources returned news, 966 recent items
-221 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-08T18:58:59Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-97/171 sources returned news, 1034 recent items
-226 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-08T18:22:25Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 4
-97/171 sources returned news, 1104 recent items
