@@ -1796,7 +1796,7 @@ fetch('ticker.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return
  var it=(j.items||[]).filter(function(x){return x&&x.label&&x.value;});if(!it.length)throw 0;
  box.innerHTML=it.map(function(x){var up=(x.change||'').charAt(0)!=='-';return '<div class="flex items-center gap-space-xs bg-surface-container px-space-sm py-space-xs"><span class="font-label-caps text-label-caps uppercase text-outline">'+esc(x.label)+'</span><span class="font-data-mono text-data-mono text-on-surface">'+esc(x.value)+'</span><span class="font-label-caps text-label-caps '+(up?'text-secondary':'text-primary')+'">'+esc(x.change||'')+'</span></div>';}).join('');
  if(asof)asof.textContent='last close'+(j.updated?', '+esc(j.updated):'');
-}).catch(function(){var w=asof&&asof.parentNode;if(w)w.classList.add('hidden');box.classList.add('hidden');});
+}).catch(function(){var w=asof&&asof.parentNode;if(w)w.style.display='none';box.style.display='none';});
 fetch('tweets.json',{cache:'no-store'}).then(function(r){return r.json();}).then(function(j){
  var p=(j.posts||[]).sort(function(a,b){return new Date(b.date)-new Date(a.date);})[0];var h=document.getElementById('fh-tick-head');
  if(p&&h&&!j.sample)h.textContent=String(p.text||'').split('\n')[0].slice(0,140);
