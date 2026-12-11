@@ -1,3 +1,144 @@
+=== run 2026-12-11T04:33:17Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+92/171 sources returned news, 926 recent items
+224 new trusted stories, posting up to 2 this run
+---
+🇺🇸 DOW DROPS 1,586 POINTS AS TECH SELLOFF DEEPENS
+
+📌 US stock futures fell further led by tech stocks after the Dow lost 1,586 points.
+📊 Dow: -1,586 points
+
+📍 US · 📰 Yahoo Finance · ✅ 3 sources
+https://news.google.com/rss/articles/CBMikwFBVV95cUxOWmhWeHBvV2JMYlFzUzBqX3N6MUc5T1p1eWdGZzc2NDZDdnEyZnJFMWo2NWlPTXp4c0hselN5NXBZNTBRS3d5ejRsbHp0dy03M1lGTXVBVGl0VGdGZTZuaGhfWkVLTUFvdDlUUFg0YWRPTU1ORFB2bU1nWFRzUF9IMkxxS1ctTF9hR2F4UnkzclMyZUE?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim that the Dow dropped 1,586 points is not directly supported by the cited Yahoo Finance source, which discusses futures rather than an actual Dow decline of that magnitude.
+  -> blocked by fact-check
+---
+🇮🇳 GOLD AND SILVER PRICES DROP SHARPLY IN INDIA
+
+📌 Gold fell over ₹2,000 and silver fell nearly ₹5,000 in early trading in India.
+📊 Gold (MCX): Down over ₹2,000
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/market/stock-market-news/gold-silver-rates-today-india-11-december-test-for-mcx-prices-as-soft-inflation-fails-to-ease-us-fed-rate-hike-buzz-11796956795916.html
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim of two supporting sources is false; the second source does not verify the gold and silver price drops
+  -> blocked by fact-check
+---
+🇺🇸 US STOCKS CRASH AS NASDAQ AND S&P 500 DROP 4%
+
+📌 US stock markets dropped sharply, wiping out $2.3 trillion in value.
+📊 Nasdaq & S&P 500: -4%
+💡 Market drops can reduce the value of retirement savings.
+#USMarkets
+
+📍 US · 📰 Kotak Neo · ✅ 2 sources
+https://news.google.com/rss/articles/CBMigAJBVV95cUxPWnBpb3Y3MVpfMzRaMlU0NDJFZ1Y0akYxR1hEMjNlQ2pLbzk3WWFKTFJWU3lHX29CUWVkTU9hS1E1eVJaNDZqYkV4YW5aNFpsaUdKYkhlQXUtRG1nSmVOQW5nQVV4eXV4STRQVlZ3QVo1VWE0ZXNFU2V1X0Y2Q1Bfam54VGlKLXowYkdNQnlMNXBSbGdKbEp2cUhkYlpKU0JPcnlHcTA2UVR2YjBVYTY1bGQ3WEUzZDFXeEpsVkRvLUl5elk4b3RFZXBSNmhTRF9iMlVFZ1NpVjdRUHd6TEFYLW9CdUJwQmJPQlU0RnRqanFTUi00LWd4VGJuR09FRWlS?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All numerical and factual claims are directly supported by the cited Kotak Neo and Goodreturns articles.
+  Groq GPT-OSS 20B: FAIL - Source name does not match the source of the facts.
+  -> blocked by fact-check
+---
+🌐 GOLD HEADS FOR WEEKLY LOSS AS US FED SIGNALS RATE HIKES
+
+📌 Spot gold fell 0.8% to $3,650.79 an ounce after the US Fed raised rates.
+📊 Gold: $3,650.79 (-0.8%)
+
+📍 Global · 📰 Economic Times · ✅ 3 sources
+https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-weekly-drop-as-fed-signals-more-rate-hikes/articleshow/136640780.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All numerical and factual statements are directly supported by the Economic Times article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Economic Times article.
+  Groq Qwen: FAIL - The post title claims the Fed 'signals rate hikes' (plural/future), whereas the source states the Fed 'signals more rate hikes' following a recent hike, and the post body incorrectly states the Fed 'r
+  -> blocked by fact-check
+---
+🇺🇸 🔄 UPDATE: WALL STREET TUMBLES ON AI AND FED RATE CONCERNS
+
+📌 US markets dropped over worries about AI funding and interest rate hikes.
+💡 Higher interest rates usually make loans costlier.
+#WallStreet
+
+📍 US · 📰 Bloomberg.com · ✅ 8 sources
+https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0FkNHhVQXlTWEZIQmUzNWttSk9oOHk5MDNTZkF3MEhOd0Y0WERESmplR1k1cE5kWUViQ3B6Q1J1eGptaHVHeWlGWkFHbm5Fa2Z0aXNxNjhwYjVXeDVDemVudWllY3dzRG00YTc4RzYyUVUxTTJGMm82ZlJ3R1Bpa1JzQnBOOFhXZ2NkbDdRSlo2Vkg4ZVNQYWozS3RTOEdMZlRZWVNPeXhvNTVsZDRxYw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about US market decline due to AI funding and Fed rate concerns are directly supported by the Bloomberg source, and the general explanation about higher rates is accurate.
+  Groq GPT-OSS 20B: FAIL - The post claims there are 8 sources, but only six are listed, which is unsupported by the provided sources.
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN STOCKS SET TO OPEN LOWER AFTER SHARP FALL
+
+📌 Indian stock markets prepare for a lower open following a sharp drop on Thursday.
+
+📍 India · 📰 Mint · ✅ 4 sources
+https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-adani-green-aditya-birla-capital-au-small-finance-bank-meesho-and-10-others-in-focus-11796954939274.html
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims “✅ 4 sources” but the listed references include more than four entries and only three distinct sources, which isn’t supported by the provided sources.
+  -> blocked by fact-check
+---
+🌏 ASIAN STOCKS TUMBLE ON US RATE AND AI CONCERNS
+
+📌 Asian stock markets fell, with South Korean shares dropping over 4%.
+📊 South Korean stocks: down >4%
+
+📍 Asia · 📰 Nikkei Asia · ✅ 5 sources
+https://asia.nikkei.com/business/markets/asian-stocks-currencies-fall-amid-fed-hawkishness-ai-concerns
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about Asian market declines and South Korean >4% drop are directly supported by the cited sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the decline in Asian stocks, the specific drop in South Korean shares, and the cited causes (Fed hawkishness/AI concerns) are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇮🇳 INDIAN MARKETS FALL AT OPEN
+
+📌 Indian stock markets fell at open, with the Nifty index down 129 points.
+📊 Nifty: -129 points
+💡 A drop in stock markets can reduce the value of investments.
+#Nifty
+
+📍 India · 📰 Hindustan Times · ✅ 3 sources
+https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLWJEWUN0bUU2QXA4ZzI4QWc5X0s1MTRIYTlabTYxb1BabzFiTXZsUGcyc3paUXZtT0ZqRmhxaUJqaVRVOXdsaVRLWjdFeEdaNWNxZldWanBSQ2JZRGhNX3lvYWhWNHJNMTMwN3RwcEJTbWRGSVh0d1pGb0t3dlNnSHN4M092Smdidkt1emtDdVl1cENqQXJhUzRuYU54Njc1UUprbzFQdnB6Wnk1NHJqOHRzampNc1c1aFJwZEhEYUZxeGlncWNPTjZoVGsxblVuQUHSAdcBQVVfeXFMUGhDVHdfQkltcGQtbWRlby1fUWpidHc1Z0c1NkV1ZlZseU1PTmdaQmstdVZxa0xSa2xCdmJpdlcxY014cDl2SGREZXR0cDZhMktmUmdlSWJZelJuVUtxTFR1Z2FtR29tdUtnaVFZaXYwb2FJRXhmdzRta3NpZ3ZNZ3FhRUJjQ3YwV0JkOUlXbV9HZ2g1bGZmUG9MUHMwSHdRTFZUZXFfUFFyb2Z0bkdQaHVGX29jMXBheFVJdzhLZlFDOWpPTVpKQWZoNEk4eS02Z1RxanZMZEE?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (Nifty down 129 points, markets falling at open, source attribution) are directly supported by the cited Hindustan Times, ANI News, and India Today articles.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Hindustan Times source.
+  Groq Qwen: PASS - The claim that the Nifty index fell 129 points at open is directly supported by multiple sources, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-14b6a7d16c5e
+---
+🇯🇵 JAPAN CENTRAL BANK SEES WIDER PAY RISES NEXT YEAR
+
+📌 Japan's central bank says many smaller companies will likely keep raising wages next year.
+
+📍 Japan · 📰 Miami Herald · ✅ 5 sources
+https://news.google.com/rss/articles/CBMicEFVX3lxTE9zUV9XZEc4aXhsaDN6bjYtRkhIYXN6eGxWSDdfVFN2N0F4ODhzempJTjhXYWlvd1lUSElYcVFFU2h0cTlFeUdlWVF5WGtEelp2YXlBMU12SlcxRWtyZlZVZFJFWkJINTJ5LU9Ob2UtTkQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims are directly supported by the cited Miami Herald article and related sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - The post accurately reflects the source headlines regarding the BOJ's expectation of sustained wage hikes at smaller firms, and the location and source attribution are correct.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇦🇺 AUSTRALIAN DOLLAR FALLS AFTER BUDGET UPDATE
+
+📌 The Australian dollar dropped following the release of the mid-year budget update.
+💡 Currency shifts can change the cost of imported goods and overseas travel.
+
+📍 Australia · 📰 FXStreet · ✅ 3 sources
+https://news.google.com/rss/articles/CBMiugFBVV95cUxQU3kxd2VnWDVwRUxXNU94QTNlRmx6dm9Kazl0UTJRbFZFNkNsWEJlOFVCbVdEQ1V6QnJuWDdoSEtER0FoaTU0R0NxYnJoa0M4SlpEc2ttbWZHVzRvaEZBaUhjZld5ejRNVG9ETUg2QVppUEVNNHYtZFdvZGpCWUdEZ1F2cVMzNklROHJXbHJIOFJTUnRVZ1VRS3UtWmxwSTBDbU1aMjBnS0wwNDFzdFpNLXFnblZTektUcFE?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about the Australian dollar weakening after the budget update are directly supported by the FXStreet sources, and the general explanation is accurate.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited FXStreet source.
+  Groq Qwen: PASS - The post accurately reflects the sources which report the Australian dollar softened/eased/weakens following the mid-year budget update, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-a85aa1475168
+done: 2 post(s) this run
 === run 2026-12-11T02:28:31Z
 daily cap: 12, room left in the last 24h: 2
 95/171 sources returned news, 895 recent items
@@ -1357,144 +1498,3 @@ re-check of earlier post: 0 fail / 4 pass
 https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551
   written by Gemini
   Groq GPT-OSS: PASS - All factual statements (20% haircut, SEC proposal, US context) are directly supported by The Block source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source.
-  Groq Qwen: PASS - All factual claims regarding the SEC's proposal, the 20% haircut, and the source attribution are directly supported by the provided sources.
-  -> HOLD by risk gate: crypto: CRYPTO
----
-🇺🇸 FED INTEREST RATE HIKE EXPECTED AS INFLATION STAYS HIGH
-
-📌 Markets expect the US central bank to raise rates due to high inflation.
-💡 Higher interest rates usually make loans and borrowing more expensive.
-#Fed
-
-📍 US · 📰 ABC Columbia · ✅ 3 sources
-https://news.google.com/rss/articles/CBMivgFBVV95cUxPNVItMldOWWhBbXppQXMwMng5bkdzNlE3Nmw0Ykx4cEpMRmtFa1JXY3RtcllvRU1MeTdhSjcwcUV6bzh5X2QyLU9JcUVDVEhPWGpvcWtacnA5WWUtLU1pZjg2WHlKaU5SRWt5Y2dIaDNQREV1QUR3MGtyYkR0WC0zWnBVUy1QN3NZS0VDSVhmcXJUTjV3dERsTjhKaWRwSmdTMWE4aS0teUFlZVR5MlhIZ19xUjA5NjB3ZExxOTF3?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim that "Markets expect" a rate hike is not directly supported by the listed sources
-  -> blocked by fact-check
----
-🇺🇸 US ALLOWS CRYPTO IN 401(K) RETIREMENT PLANS
-
-📌 The US Labor Department finalized a rule allowing crypto and private assets in 401(k) plans (retirement savings accounts).
-📊 $BTC
-
-📍 US · 📰 Bitcoin Magazine · ✅ 5 sources
-https://bitcoinmagazine.com/news/labor-department-finalizes-rule-crypto
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements are directly supported by the Bitcoin Magazine article about the DOL rule.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source.
-  Groq Qwen: PASS - All factual claims regarding the US Labor Department finalizing a rule to allow crypto in 401(k) plans are directly supported by the provided sources, and the location and source attribution are corre
-  -> HOLD by risk gate: crypto: CRYPTO; single stock: $BTC
-skip (off-topic or nothing new): US Bond Yields Return Above 5%: Stocks, Bitcoin & Gold Await Fed Decision
----
-🇺🇸 STOCKS EDGE HIGHER AHEAD OF FED MEETING
-
-📌 US stock indexes rose slightly as big tech companies led a market recovery.
-📊 $SPX
-💡 Central bank meetings often sway borrowing costs and overall market direction.
-#Fed
-
-📍 US · 📰 Reuters · ✅ 2 sources
-https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post says big‑tech companies led a market recovery, but the Reuters article reports a tech rebound faltering and indexes merely treading water.
-  -> blocked by fact-check
----
-🇬🇧 FTSE 100 SLIPS FROM RECORD HIGH
-
-📌 The UK stock market dropped 0.23% as shop shares fell.
-📊 FTSE 100: -0.23%
-💡 Lower stock prices usually mean less value for retirement funds.
-#FTSE
-
-📍 UK · 📰 Yahoo Finance UK · ✅ 3 sources
-https://news.google.com/rss/articles/CBMiggFBVV95cUxPT0RFeXBUTzItVjR1czhSbjZaQ0dUR2g4TXI1X0FIMDU1S1VJVW9IRm93Slo0ZUZCWnA1RlJ5N3BzdmlFZVN4amtuZ0FEd2NaTnNXY2ZWMFdyVzdnenl6M3Voa25MNzFpaElUMGFDazJvYzJBN3ZCbVE5UG9MdGxndGRR?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about the FTSE 100 drop, percentage, record high, and retailer impact are confirmed by the cited sources, and the general explanation is accurate.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the FTSE 100's 0.23% drop, the impact of retailer shares, and the source attribution are directly supported by the provided sources.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: PASS - All factual claims, including the percentage drop and the reason for the decline, are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-25f6948d9b3a
----
-🇺🇸 FED RATE HIKE EXPECTED THIS WEEK
-
-📌 Markets await another interest rate hike (the cost of borrowing money) by the Fed.
-💡 Higher rates usually make loans costlier.
-#Fed
-
-📍 US · 📰 BigGo Finance · ✅ 3 sources
-https://news.google.com/rss/articles/CBMidkFVX3lxTE9rTjA0WllaVGlDQ05UNWZqNm56WVVrSWc1NmlGbmxMUEYtZTMxOGdiRFRyWW5wbkNtd29iWDExWnFkYWZkVFhEX2F4bllsSzB6bnUtVlBUb0QzT1pUMmFVcUlpcGpFZXhOZHlUZDRIYjVPNXFWVmc?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about an expected Fed rate hike this week and the general effect of higher rates are supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source.
-  Groq Qwen: PASS - The post accurately reflects the sources' reporting that the Fed is expected to hike rates this week, and the general explanation of higher rates is correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-ae25edd6e991
-done: 2 post(s) this run
-=== run 2026-12-08T18:00:46Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 7d97be61fe
-held post expired: 22ed3ff3ce
-daily cap: 12, room left in the last 24h: 4
-95/171 sources returned news, 1017 recent items
-224 new trusted stories, posting up to 2 this run
----
-🇺🇸 US STOCKS MOVE AHEAD OF FED INTEREST RATE DECISION
-
-📌 US markets shifted and Tesla fell 10% ahead of the Fed rate decision.
-📊 $TSLA: -10%
-💡 Rate decisions often affect how much people pay for loans.
-#Fed
-
-📍 US · 📰 FinanceFeeds · ✅ 2 sources
-https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ3cyVzRkTmJ0MzRhakVROEJkOHliR1c2Z2xJMGFJTHE2XzMwWmh1ZTVHcy1CUXR4NndqMlZ1eVdpeEV6NFN1OHRNM2NScWFPOXRXdjZBSFM3Tnl4c0h5TnNVZEsyRFJLNFFiR0VKbFpCTElZRmJoRUR2czAzVldwdk5CRDVTb3VxUUhWNnlMVFFyeXlLR2hnZmZpaE9XUkJrakJEYmpleGlvYmls?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims (Tesla -10%, market movement ahead of Fed decision) are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: FAIL - The post claims US markets shifted (implying a general move or specific direction not fully supported by the mixed source data) and attributes the source to 'FinanceFeeds' for the TSLA drop, but the s
-  -> blocked by fact-check
----
-🌐 BITCOIN STAYS NEAR $47K AHEAD OF FED DECISION
-
-📌 Bitcoin stays near $47,000 as traders wait for the US Fed rate decision.
-📊 $BTC: $47,000
-
-📍 Global · 📰 Cointelegraph.com News · ✅ 2 sources
-https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about Bitcoin's price near $47K and awaiting the Fed decision are directly supported by the Cointelegraph and TradingView sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding Bitcoin's price, the upcoming Fed decision, and the source attribution are directly supported by the provided sources.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC; fact-check only just passed (2 checkers)
----
-🌐 BRENT CRUDE OIL FALLS BELOW $90
-
-📌 Brent crude oil fell below $90 a barrel as global demand weakened.
-📊 Brent Crude: Below $90
-💡 Lower oil prices usually help reduce fuel and transport costs.
-#Oil
-
-📍 Global · 📰 Oilprice.com · ✅ 3 sources
-https://oilprice.com/Energy/Crude-Oil/Brent-Breaks-Below-90-as-the-2027-Demand-Outlook-Darkens.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about Brent falling below $90 and weakened global demand are directly supported by the Oilprice.com article, and the general explanation is accurate.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source.
-  Groq Qwen: PASS - All factual claims regarding the price drop, cause (weakened demand), and source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-7a4ad8bd4101
----
-🇺🇸 TRADERS EXPECT US FED TO RAISE RATES THIS WEEK
-
-📌 Traders expect the Fed to raise interest rates this week amid 5% bond returns.
-📊 Bond yield: 5%
-
-📍 US · 📰 CNBC · ✅ 3 sources
-https://news.google.com/rss/articles/CBMihwFBVV95cUxOQm5yOVo0X3hfQTktQ3Q5VmtYdksxeWNVTlFBMkx2bEpRcHVLVUVhSDhfRUNEdlg4Q0FzUUszUTVLQmtXeUViMHhlZkFjZEE1TFpobmdNbkJ3R3NJbHhHQ3dBVzVtbHVCb2JtMTM2bDZleHROaXc3eHJYaGQydmJEVy1SM1VrQVXSAYcBQVVfeXFMTkJucjlaNF94X0E5LUN0OVZrWHZLMXljVU5RQTJMdmxKUXB1S1VFYUg4X0VDRHZYOENBc1FLM1E1S0JrV3lFYjB4ZWZBY2RBNUxaaG5nTW5Cd0dzSWx4R0N3QVc1bWx1Qm9ibTEzNmw2ZXh0Tml3N3hyWGhkMnZiRFctUjNVa0FV?oc=5
