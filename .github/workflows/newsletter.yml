@@ -6,6 +6,9 @@ name: Sunday Brief
 on:
   schedule:
     - cron: "30 3 * * 0"   # Sundays 9:00 IST
+  push:   # a push that touches social/brief_test.txt sends one TEST copy to the FinanceHubW inbox only
+    branches: [main]
+    paths: ["social/brief_test.txt"]
   workflow_dispatch:
     inputs:
       force:
@@ -40,6 +43,7 @@ jobs:
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
           BREVO_SENDER_EMAIL: ${{ secrets.BREVO_SENDER_EMAIL }}
           FORCE: ${{ github.event.inputs.force || '0' }}
+          TEST_TO: ${{ github.event_name == 'push' && 'financehubw@gmail.com' || '' }}
         run: python3 social/sunday_brief.py
       - uses: actions/upload-artifact@v4
         with:
@@ -48,8 +52,9 @@ jobs:
           if-no-files-found: ignore
       - name: Save the send record
         run: |
-          [ -z "$(git status --porcelain social/brief_sent.json)" ] && exit 0
+          [ -z "$(git status --porcelain social/brief_sent.json logs/brief_test.txt)" ] && exit 0
           git config user.name FinanceHubW && git config user.email financehubw@gmail.com
-          git add social/brief_sent.json && git commit -m "Sunday Brief sent"
+          for f in social/brief_sent.json logs/brief_test.txt; do [ -f "$f" ] && git add "$f"; done
+          git commit -m "Sunday Brief record"
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q && exit 0; sleep 5; done
           exit 1

@@ -96,10 +96,19 @@ def build(today: dt.date) -> tuple[str, str]:
 
 
 # ---------------------------------------------------------------- sending
+def sb_headers(key: str) -> dict:
+    """Works with Supabase's new secret key (sb_secret_...) and the legacy service_role JWT.
+    The new keys go in the apikey header only; a JWT also goes in Authorization."""
+    h = {"apikey": key}
+    if key.startswith("eyJ"):
+        h["Authorization"] = f"Bearer {key}"
+    return h
+
+
 def signups(key: str) -> list[str]:
     r = requests.get(f"{SUPABASE_URL}/rest/v1/newsletter_signups", timeout=30,
                      params={"select": "email", "unsubscribed_at": "is.null", "consent": "is.true"},
-                     headers={"apikey": key, "Authorization": f"Bearer {key}"})
+                     headers=sb_headers(key))
     r.raise_for_status()
     return sorted({row["email"].strip().lower() for row in r.json() if row.get("email")})
 
@@ -120,6 +129,41 @@ def list_id(key: str) -> int:
     return brevo("POST", "/contacts/lists", key, json={"name": LIST_NAME, "folderId": fid})["id"]
 
 
+TEST_LOG = ROOT / "logs" / "brief_test.txt"
+
+
+def test_send(to: str, subject: str, body: str, bkey: str, skey: str) -> None:
+    """Test mode: checks both keys, then emails this week's issue to one address only. The sign-up list is
+    counted, never mailed. Writes logs/brief_test.txt (counts and statuses, no addresses or keys)."""
+    out = [f"Test run {dt.datetime.utcnow():%Y-%m-%d %H:%M} UTC"]
+    ok = True
+    try:
+        out.append(f"Supabase key: ok, {len(signups(skey))} active sign-ups (not mailed)")
+    except Exception as e:  # noqa: BLE001
+        ok = False
+        out.append(f"Supabase key: FAILED {str(e)[:200]}")
+    sender_email = os.environ.get("BREVO_SENDER_EMAIL") or "financehubw@gmail.com"
+    try:
+        snd = [x for x in brevo("GET", "/senders", bkey).get("senders", []) if x.get("email") == sender_email]
+        out.append(f"Brevo key: ok. Sender {sender_email}: " +
+                   ("active" if snd and snd[0].get("active") else "NOT verified yet" if snd else "missing"))
+    except Exception as e:  # noqa: BLE001
+        ok = False
+        out.append(f"Brevo key: FAILED {str(e)[:200]}")
+    if ok:
+        try:
+            r = brevo("POST", "/smtp/email", bkey, json={
+                "sender": {"name": "FinanceHubW", "email": sender_email}, "to": [{"email": to}],
+                "subject": "[TEST] " + subject, "htmlContent": body.replace("{{ unsubscribe }}", SITE)})
+            out.append(f"Test email to the FinanceHubW inbox: sent (message {r.get('messageId', '?')[:40]})")
+        except Exception as e:  # noqa: BLE001
+            ok = False
+            out.append(f"Test email: FAILED {str(e)[:300]}")
+    TEST_LOG.parent.mkdir(exist_ok=True)
+    TEST_LOG.write_text("\n".join(out) + "\n", encoding="utf-8")
+    print("\n".join(out))
+
+
 def main() -> None:
     today = dt.date.today()
     week = f"{today.isocalendar()[0]}-W{today.isocalendar()[1]:02d}"
@@ -129,6 +173,10 @@ def main() -> None:
     bkey, skey = os.environ.get("BREVO_API_KEY", ""), os.environ.get("SUPABASE_SERVICE_ROLE_KEY", "")
     if not (bkey and skey):
         print(f"Preview only ({PREVIEW}): add BREVO_API_KEY and SUPABASE_SERVICE_ROLE_KEY secrets to send. Subject: {subject}")
+        return
+    test_to = os.environ.get("TEST_TO", "")
+    if test_to:
+        test_send(test_to, subject, body, bkey, skey)
         return
     sent = load(SENT, {"issues": []})
     if any(i.get("week") == week for i in sent["issues"]) and os.environ.get("FORCE") != "1":
