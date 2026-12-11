@@ -1,3 +1,9 @@
+=== run 2026-12-11T23:52:41Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-11T23:05:12Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://news.google.com/rss/articles/CBMiywFBVV95cUxNbzktZTBiSkw3QktVYXNHeEd5b1F
   written by Gemini
   Groq GPT-OSS: PASS - All claims about US stocks drifting sideways ahead of the Fed decision are supported by the BNN Bloomberg source, and the general loan cost explanation is accurate.
   Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited BNN Bloomberg article and the general explanation is accurate.
-  Groq Qwen: PASS - All factual claims regarding US stocks drifting ahead of the Fed decision are supported by the sources, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-ecfa263c5c09
-done: 2 post(s) this run
-=== run 2026-12-09T15:37:56Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
