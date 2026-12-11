@@ -1,0 +1,46 @@
+name: Channel updates
+
+# Applies channel page text (social/channel_page.py) and one-off title fixes (social/retitles.json) right after
+# they change, instead of waiting for the nightly stats run. Results go to logs/retitle.txt.
+on:
+  push:
+    branches: [main]
+    paths: ["social/retitles.json", "social/retitle.py", "social/channel_page.py", ".github/workflows/channel-updates.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: channel-updates
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: |
+            social
+            logs
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -q google-api-python-client google-auth
+      - name: Channel page (description, trailer, shelves)
+        run: python social/channel_page.py 2>&1 | tee logs/channel_page.txt || true
+        env:
+          YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
+      - name: Title fixes
+        run: python social/retitle.py || true
+        env:
+          YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
+      - name: Save log
+        run: |
+          git config user.name FinanceHubW && git config user.email financehubw@gmail.com
+          git add logs/retitle.txt logs/channel_page.txt 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Channel updates log"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q && exit 0; sleep 5; done

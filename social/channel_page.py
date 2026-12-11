@@ -15,18 +15,15 @@ from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 
 ROOT = Path(__file__).resolve().parent.parent
-DESCRIPTION = """Money, explained in under a minute.
+DESCRIPTION = """Real footage of the moments that shaped money.
 
-• Real footage of the moments that shaped money: presidents, Fed chairs and history's biggest money decisions, in their own words.
-• Fed Watch: the key answers from every Federal Reserve press conference.
-• Money rules, true money stories and the math behind wealth, with real numbers.
+Presidents, Fed chairs and crashes, in their own words: the speech or newsreel, the number and the year. New clips every day, plus a weekly long video.
 
-New Shorts every day. Every figure is sourced and every clip is credited.
-Educational content, not financial advice.
+Every clip is sourced and credited. Educational content, not financial advice.
 
-Website: https://financehubw-site.vercel.app"""
+Free Sunday newsletter and money calculators: https://financehubw-site.vercel.app"""
 KEYWORDS = ('finance money investing "personal finance" inflation "interest rates" "federal reserve" "stock market" '
-            '"money history" economics "compound interest" budgeting "financial literacy" "fed chair" "real footage"')
+            '"money history" "archival footage" "economic history" economics "compound interest" budgeting "financial literacy" "fed chair" "real footage"')
 SHELVES = ["Money History, in Real Footage", "Fed Watch", "Money Stories", "Money Basics", "Compound Interest, Explained"]
 
 
