@@ -1,3 +1,154 @@
+=== run 2026-12-11T02:28:31Z
+daily cap: 12, room left in the last 24h: 2
+95/171 sources returned news, 895 recent items
+re-check of earlier post: 5 fail / 0 pass
+219 new trusted stories, posting up to 2 this run
+---
+🇮🇳 GIFT NIFTY DROPS 380 POINTS SIGNALING WEAK START
+
+📌 GIFT Nifty fell 380 points, signaling a weak opening for Indian stock markets.
+📊 GIFT Nifty: -380 points
+
+📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 3 sources
+https://www.thehindubusinessline.com/markets/nifty-may-see-a-gap-down-opening-of-over-200-points/article71802541.ece
+  written by Gemini
+  Groq GPT-OSS: FAIL - The source name shown (📰 Latest Share Market News, Sensex, Nifty) does not directly match the cited sources (News18, BusinessLine).
+  -> blocked by fact-check
+---
+🇺🇸 US DOLLAR SOARS TO 21-MONTH HIGH
+
+📌 The US dollar hit a 21-month high, rising over 7% this year as global stocks fall.
+📊 US Dollar: 21-month high
+
+📍 US · 📰 Economic Times · ✅ 4 sources
+https://economictimes.indiatimes.com/markets/forex/forex-news/king-dollar-reigns-as-ai-trade-turns-sour/articleshow/136640124.cms
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims "✅ 4 sources" but the listed sources total five, making the source count inaccurate.
+  -> blocked by fact-check
+---
+🇺🇸 NEW 3X BITCOIN ETF DROPS 16.5% ON FIRST DAY
+
+📌 A new 3x Bitcoin ETF (a traded fund) fell 16.5% on its first trading day.
+📊 $BTC 3x ETF: -16.5%
+
+📍 US · 📰 Cointelegraph.com News · ✅ 4 sources
+https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about the 3x Bitcoin ETF dropping 16.5% on its first trading day are directly supported by the Cointelegraph source.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: SKIP - unavailable (HTTP 404: {"error":{"message":"The model `qwen/qwen3-32b` does not exist or you do not have access to it.","type":"invalid_request_error","code":"mode)
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  only 1 checker(s) passed, need 2
+  -> blocked by fact-check
+---
+🌐 🔄 UPDATE: GOLD HOLDS DECLINE AFTER BIGGEST DROP SINCE SEPT
+
+📌 Gold stayed down after its biggest one-day fall since September.
+💡 Higher interest rates usually make gold less attractive.
+#Gold
+
+📍 Global · 📰 Mint · ✅ 4 sources
+https://www.livemint.com/market/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets-11796947129856.html
+  written by Gemini
+  Groq GPT-OSS: FAIL - The 📍 location 'Global' does not match the Mint source, which is an Indian outlet
+  -> blocked by fact-check
+skip (off-topic or nothing new): The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high
+---
+🇯🇵 BREAKING: JAPAN SAYS EXCESSIVE YEN MOVES WILL BE CORRECTED
+
+📌 Japan's currency chief says markets overreacted and yen moves will naturally correct.
+#Yen
+
+📍 Japan · 📰 Bloomberg · ✅ 5 sources
+https://news.google.com/rss/articles/CBMitAFBVV95cUxOM2s5VUNzT2dQdVo1M1RvcnRRN3cweUdHV3d2NERXR0hzX09KYmtGWHgzSFJSbU00cmpBRUE3R0VnSmp2TTFRa1dVWFN1V3Q3MzBwTWY5eTBoTHR2WkwwdlpYM1pEbUZFN1NYcG5GM1MteW1nNXNhTmJKV0VfRXc4R1NtTnFWdFIweE9pbURwUy1pbTg5OWNGZEtuV0RhN3FzZmczTnBESmlvdUJhekg4cmtiZVc?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about the official’s statement and correction of yen moves are directly supported by the listed Bloomberg and related sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Bloomberg and other sources.
+  Groq Qwen: PASS - All factual claims regarding the speaker (Mimura), the message (excessive moves will be corrected, markets overreacted), and the source attribution are directly supported by the provided sources.
+  -> HOLD by risk gate: breaking/unconfirmed: BREAKING
+---
+🇺🇸 TRUMP SLAMS FED RATE HIKES AFTER US STOCKS DROP 3%
+
+📌 Trump criticized Fed rates, saying a point cut saves $660B after stocks fell 3%.
+📊 New York stocks: -3%
+
+📍 US · 📰 NDTV Profit · ✅ 2 sources
+https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTHlwZlhyakRubTJZZzVubko3T2xtRnBHQWFPZmFfZktGeTZHdEJ0U1ptZU5PMllTamViNnJOcjdQenFVOU45NHdFNFFIdmNRd01hRkdVUnJGVVRyM0FpVHVWNk5HemFySWdreE1abkxQczFhYTFpcG10eGlpbzFnWlA5bl9ZTEczLWFMODJ1Mi1SR0ZuZ2NHMFJQenRkNVR5VjA5d0NGX0RKUHAzVUZpQVoxbWhqUWEtOHFpYlZQSEh3YTZiQkxkM1ZNalpMd096QkZCenNRVDVNMEXSAeMBQVVfeXFMUC05ODNiOE9KR25vXzNXYTFqZUpvaXYxS05iQkNMVExidVlTdmFCdzhSZnRTYlBXekhaaEFhMTNZSy1xSU5EaGRjVVZRQ19oaHNvODI5Q0RjZnZOZk0tNm1VSlBKY0Q2Ym1jd2pnNzAzMS1vM2xPNzFIYnNJckxnNURVTUFENkwyQkUxTXdGU0xIaXdoSWd6c3VLdklQSmkwa2x1WVVlaHhKVmlEU0pCcHRDX3BnbFZfdlNOY2o0X0hOc3E0azZsZXc4N2N2Zjh5bHpuUGNBQ3BPa0p0SU5KeXQ5dTQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (Trump's criticism, $660 B per point, 3% NY stock drop) are directly confirmed by the NDTV Profit and bloomingbit articles.
+  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
+  Groq Qwen: FAIL - The post claims the source is NDTV Profit, but the provided sources include Bloomingbit, and the specific claim about the 3% stock drop is attributed to Bloomingbit in the source list, not NDTV Profit
+  -> blocked by fact-check
+---
+🇺🇸 🔄 UPDATE: US STOCKS DROP ON AI COST AND FED RATE HIKE FEARS
+
+📌 S&P 500 and Nasdaq fell on fears over AI costs and Fed (US central bank) rate hikes.
+
+📍 US · 📰 NDTV Profit
+https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVJuRWJocWNScE9yLUZISEV2aG1ZZFBINXFNbTU3R2ZnRm9BOXlYZFNFd3VNb2UwZS1qV0diSU55TmVSRkFtWVVTS1NxSl9Bc05oNWxwMVoyUVdlYUNfUnktenVtTnBWc0ltYTFodGRwRkQzM25icDB2OHBSN0I5Q1hoWVZDa2dMcGl0R3dpQWhaS0luZlBKbHRNNHB0Y0J4d0VnU2dqQ21nT3pGOF95NWJhYzN3VHFjV0NtZUJ4VTdId9IBygFBVV95cUxOUEVrdVVxYUdTRWZiakxucFZaUk9DbG5Dd1RGbzJXcmYwcUNUNVlncG5OT254TjB0azJUYTZDdWVERVZFSXA5cG84VUFnQ0lKLUIzTUFaZnVYaGRCWFlpNUdzZEtRU0c3UVFpZUFHWTVad284MUh5dnRUMWZnMENVLWhpbUE0V0RwWVZqbkNscTBtM1BCN0hQYnFxc3oxb3lPbnlJbGVxdS1ETTdyRlVzbTNmUGFIWG5Kdy1tZVg5T0xKMjBKZkFvRE5n?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about US stocks falling due to AI cost and Fed‑rate‑hike fears are supported by the NDTV Profit article.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
+  Groq Qwen: PASS - The post accurately reflects the source headline regarding S&P 500 and Nasdaq falling due to AI funding fears and Fed-hike wagers, with correct location and source attribution.
+---
+🇮🇳 FIVE FACTORS TO WATCH FOR INDIAN STOCKS TODAY
+
+📌 Global tech stock falls and gold prices will guide Indian markets today.
+💡 Global market trends often affect local stock prices.
+#Nifty
+
+📍 India · 📰 NDTV Profit
+https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRW94cXRQdkVUMnk4OWVjSjNPQjd6dXVzdXRqbmh3ZktKNk45VWE1bkNvTVZETHZzaUswSU1TTHltYTlodTNJeFlwZ1JkT1laVG0tNk9lYjRQQXRGbmtoYWhLbVNyLU5xVXd6R2xpOFQyLXBFa2RidkNNTW1MbmQ5TEQ5Q0pTZ0JDclhmN3E2NXFOWS16d1lQSl9FTWQtbzh3SGVfN3EwOXc4UjM4Q1BPZ1g1RGhnVkN1S2FDa1FFUGdNYktwWjZjTU5vR2tWbEFFVmpiaHVsaDM1TklTdllTUU9ib0VWQnRuQmpNQ3BkckxJbE9oR1NtaDRRc9IBgwJBVV95cUxNNHY4NVFQaDhxMTh0Vl82NkRsZVBKSGJBTW5sV1ZVbWc1a2Yxb3dqb0FyRFh5dGU2Uk83eHZjeVN1bEJ4N3RvQlhFVUg4enhPMzB5OE5BTHZLemdNRHhUTnBPTmlFN0ZSU05LQ0dxZ2xYVXZYQlBJdktaMTR0NWFJcEhDQm5PeWxJWGJUMy1KeUc0UkRtWTRyUHhFbjNGSnlaQ1BxakthWUFBUUpONGVGTVJXbVI1UWd2MDJaamJRQ0piVTc4Nk5fazgxeTZmSDFuQm55LUVXbXNsLVBNbjg3VkdPVV9zMGhYclJaNWFzaDBfWm9KX1FCTmljSzYzR2o2ODVN?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about five factors, tech stock falls, gold prices influencing Indian markets, and source details are directly supported by the NDTV Profit article.
+  Groq GPT-OSS 20B: FAIL - The post includes predictions and claims not directly supported by the source.
+  -> blocked by fact-check
+---
+🇺🇸 BREAKING: US TO EXTEND CHINA TRADE TRUCE
+
+📌 Donald Trump said the US will extend its trade truce with China.
+💡 Trade pauses usually help prevent sudden new taxes on imported goods.
+#USChina
+
+📍 US · 📰 Nikkei Asia · ✅ 6 sources
+https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly backed by the cited sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding Trump's statement to extend the trade truce are directly supported by the provided sources, and the location and source attribution are correct.
+  -> HOLD by risk gate: breaking/unconfirmed: BREAKING
+---
+🇯🇵 BANK OF JAPAN TO RAISE RATE TO 1.5%
+
+📌 Japan's central bank plans to raise its main interest rate to 1.5%.
+📊 BOJ Rate: 1.5%
+💡 Higher rates usually make borrowing money more expensive.
+#BOJ
+
+📍 Japan · 📰 Nikkei Asia
+https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-policy-rate-to-1.5-poised-to-continue-hikes-in-2027
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about the BOJ raising its rate to 1.5% are directly supported by the Nikkei Asia article, and the general explanation about higher rates is correct.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Nikkei Asia article and the explanation is a general, widely accepted fact.
+  Groq Qwen: PASS - The post accurately reflects the source headline regarding the BOJ raising the rate to 1.5%, and the general explanation of higher rates is correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-dac98fc5f7ce
+---
+🇮🇳 TATA SONS PLANS TO GO PUBLIC WITHIN 180 DAYS
+
+📌 Tata Sons told the RBI it will list shares within 180 days of shareholder approval.
+📊 Listing timeline: Within 180 days
+
+📍 India · 📰 The Times of India · ✅ 2 sources
+https://news.google.com/rss/articles/CBMipwJBVV95cUxNeDFLa3B3SkhDREVGN2hSVXI4U3JrdVM5NVZkZHBUOWd3dU5IdDBWNXpINWVEakxaem1ENmxsX1FNMTMwWVZQUHVmejZQN3VYeUJaSGhuSWU5NGt6OWFlTHVoRjZVN2NvZm14WDFMdmtsa3dNWmFJU1lVZC0wWnpuQkpoNFNsRHBHQVlIQnVPQTRvVnV1VVJZV1hNU09yakxCelNWUkZWT1lUSDFyV2F3SzVVNHBINEpQZ0JlX182dlY2d1VTcEJmdUx0VFVfcWNiU3h2UUhYQVdhQUVURnRVLVV6SkkyR1BPNXA5VHAxZnhMWmNPY1FjaWpzSWNjOGdUbm8zdkk2QWNkUjF4ZWxsUHVWd3dqdDVqcXdDMGVMWjdNWDdCbkFF0gGnAkFVX3lxTE14MUtrcHdKSENERUY3aFJVcjhTcmt1Uzk1VmRkcFQ5Z3d1Tkh0MFY1ekg1ZURqTFp6bUQ2bGxfUU0xMzBZVlBQdWZ6NlA3dVh5QlpIaG5JZTk0a3o5YWVMdWhGNlU3Y29mbXhYMUx2a2xrd01aYUlTWVVkLTBaem5CSmg0U2xEcEdBWUhCdU9BNG9WdXVVUllXWE1TT3JqTEJ6U1ZSRlZPWVRIMXJXYXdLNVU0cEg0SlBnQmVfXzZ2VjZ3VVNwQmZ1THRUVV9xY2JTeHZRSFhBV2FBRVRGdFUtVXpKSTJHUE81cDlUcDFmeExaY09jUWNpanNJY2M4Z1RubzN2STZBY2RSMXhlbGxQdVZ3d2p0NWpxd0MwZUxaN01YN0JuQUU?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about Tata Sons' 180‑day listing plan and RBI notification are directly supported by the cited Times of India and News18 articles.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited Times of India and News18 sources.
+  Groq Qwen: PASS - All factual claims regarding the 180-day timeline, the entity (Tata Sons), the regulator (RBI), and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-2db2d0910862
+done: 2 post(s) this run
 === run 2026-12-11T00:17:08Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1347,154 +1498,3 @@ published to: website, Instagram Story
 
 📍 US · 📰 CNBC · ✅ 3 sources
 https://news.google.com/rss/articles/CBMihwFBVV95cUxOQm5yOVo0X3hfQTktQ3Q5VmtYdksxeWNVTlFBMkx2bEpRcHVLVUVhSDhfRUNEdlg4Q0FzUUszUTVLQmtXeUViMHhlZkFjZEE1TFpobmdNbkJ3R3NJbHhHQ3dBVzVtbHVCb2JtMTM2bDZleHROaXc3eHJYaGQydmJEVy1SM1VrQVXSAYcBQVVfeXFMTkJucjlaNF94X0E5LUN0OVZrWHZLMXljVU5RQTJMdmxKUXB1S1VFYUg4X0VDRHZYOENBc1FLM1E1S0JrV3lFYjB4ZWZBY2RBNUxaaG5nTW5Cd0dzSWx4R0N3QVc1bWx1Qm9ibTEzNmw2ZXh0Tml3N3hyWGhkMnZiRFctUjNVa0FV?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about trader expectations, 5% bond yield, and source attribution are directly supported by the CNBC article
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited CNBC article and its duplicates.
-  Groq Qwen: PASS - All factual claims regarding trader expectations, the 5% bond yield context, and the source attribution are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-0d0309965b85
-done: 2 post(s) this run
-=== run 2026-12-08T15:52:26Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-103/171 sources returned news, 1160 recent items
-272 new trusted stories, posting up to 2 this run
----
-🇺🇸 US STOCKS EDGE HIGHER AS FED MEETING BEGINS
-
-📌 US stock indexes opened higher as the Federal Reserve started its policy meeting.
-💡 Interest rate decisions can change borrowing costs for people and businesses.
-
-📍 US · 📰 NDTV Profit · ✅ 9 sources
-https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZi04WjI3cmFxMDRQbms5ZkxWVDRmeHBHaHFkazJObVR0QzFpbVo1N29hc3FSNTJ1N04tN2RHNTZ0MDVwanZIM2xzZHoxMUhDSG5MVGowM1NDZm1wdTJsZVdSMnZXT081YnlkbXA3WHo2eW9mbGZDTUl5SnJ6VndfU1FsbU96SmxyUG41cUZrRzA5MVRXelVXU040SDFnaDdldUVRVWpjNVJsOFkxa2tqVzhJM3Y3T2hCYzRNNlc5N2gtUdIBygFBVV95cUxNbnR3STVmd25NaVduNk5ScGVNTjRHQmtjeFJyWGE5aHM3dlhNck5JdXZnTi1RSlhaWGw2dklLZks2Y3JOUHV3VE5BdndCYzFXbEpxWUI0N0M4a1YtUmdBeFJMYU10T0p4RS13czk2QjA3SjBXNzVBcGZLWjYwMEIzRkdubGlOLUxINDlXRjdjdU1WSEFmTG1NZ2hVcW5MRURSeTFsdGY0WW4xSVgwVC1QaTdhQUF1QWc3MVJYbVZRa2UtZk9ENjBGbUVB?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about US stocks opening higher and the Fed meeting are supported by the cited sources, and the general explanation about interest rates is accurate.
-  Groq GPT-OSS 20B: FAIL - The post claims it used 9 sources, but only six are listed, so the source count is unsupported.
-  -> blocked by fact-check
----
-🇺🇸 TRADERS AWAIT FED DECISION AS BITCOIN AND GOLD HOLD HIGH
-
-📌 Bitcoin stays near $47K and gold holds near a 3-week high before the US Fed decision.
-📊 $BTC: Near $47K
-
-📍 US · 📰 The Crypto Times · ✅ 2 sources
-https://news.google.com/rss/articles/CBMirAFBVV95cUxPWU5ENVRtV3Q4UE1xVERLZ29sRWRxVTU2Nzl0VVY1R2JxLWJ3aFpQemR4N1NxUWJwQ2xTd29vRjBDbGpoenE2YW4zQTNockhZMFA4OTNmQUVCak04Mkc5c1RMUDdLMnpoOTRCS3J0cmk1S3JJRV9XY0JheWl3aWtxdEptV2dxcVYxdUFlUUk0R0hGOTNPOUwyQnVEc2VxUWpEc1lVeGRUTWw1RzNm?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (Bitcoin ~ $47K, gold near 3‑week high, traders awaiting Fed decision, US location, source attribution) are directly supported by the cited articles.
-  Groq GPT-OSS 20B: FAIL - The post lists only The Crypto Times as source, but also cites CoinCodex, so the source name does not match all cited sources.
-  -> blocked by fact-check
----
-🌐 BITCOIN HOLDERS FACE RECORD $177 BILLION LOSSES
-
-📌 Bitcoin holders are sitting on a record $177 billion in paper losses.
-📊 $BTC Paper Losses: $177B
-
-📍 Global · 📰 The Block · ✅ 2 sources
-https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims “✅ 2 sources” but only lists one source (The Block), mismatching the source count.
-  -> blocked by fact-check
----
-🇺🇸 BREAKING: US SEC PROPOSES NEW CRYPTO RULES FOR BROKERS
-
-📌 The US SEC proposed new rules for how brokers hold and manage crypto assets.
-💡 Clear rules aim to better protect customer assets at financial firms.
-
-📍 US · 📰 Press Releases · 🏛️ Official
-https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about the SEC proposing new broker crypto rules and their protective intent are directly supported by the official press release
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the SEC press release.
-  Groq Qwen: PASS - The post accurately reflects the source's announcement of proposed SEC amendments to broker-dealer rules regarding crypto assets, with correct attribution and location.
-  -> HOLD by risk gate: crypto: CRYPTO; breaking/unconfirmed: BREAKING
----
-🇮🇳 INDIAN MARKETS END FLAT AHEAD OF US FED DECISION
-
-📌 Indian stocks ended flat as Nifty rose 0.05% to 25,935 ahead of US Fed news.
-📊 Sensex: 84,406.94 (-0.08%)
-
-📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 4 sources
-https://www.thehindubusinessline.com/markets/nifty-ends-flat-on-expiry-day-as-investors-await-fed-decision/article71791345.ece
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post says Indian markets ended flat, but the source shows Nifty up 0.05% and Sensex down 0.08%, not a flat close.
-  -> blocked by fact-check
----
-🇮🇳 FEDERAL BANK RAISES DEPOSIT INTEREST RATES
-
-📌 Federal Bank raised deposit rates, offering up to 7.75% interest.
-📊 Senior citizens rate: Up to 7.75%
-💡 Savers can earn more interest on their bank deposits.
-#Banking
-
-📍 India · 📰 Mint · ✅ 3 sources
-https://www.livemint.com/money/personal-finance/federal-bank-revises-term-deposit-rates-after-rbi-repo-rate-hike-senior-citizens-can-earn-up-to-7-75-interest-11796738268629.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All stated rates and details are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
-  Groq Qwen: FAIL - The post claims the general deposit rate is 'up to 7.75%', but the source states the rate for general customers is up to 7.15% (7.75% is exclusively for senior citizens).
-  -> blocked by fact-check
----
-🇮🇳 RBI PROPOSES NEW LOAN RATE DISCLOSURE RULES
-
-📌 RBI proposes common rules for lenders to show loan interest rates.
-📊 Target date: April 2027
-
-📍 India · 📰 Economic Times · ✅ 5 sources
-https://news.google.com/rss/articles/CBMi_gFBVV95cUxQU21FWlpzWWYtdERVWlVOMGVGSTA2WmF1Y2NMamszdlU1X3RNb1Q4RU9YX29HbWk1Q2J1Uzd4UjRaNnJoLTRxSDZ6MFEyUXYteG1hUVJHS0JKWmVRTzZHSEtsbVl5c2FfajV0MzBxS0huaTB1WElfMjYzWThrdWhkNURuYy1NdjNZb1RlX2k5bFVuZFJia3pMWi1XUnc5Y0xpdlQtcTR4QktkMzNYNWlsRkFLZGI5eEdmOW1qWGRzRVZ1V3oyVHlMZGpLSjZxay13M2Y1a0hqcTlzenJxQ01Od3ZrYmxoRkJHQWpaVGVsVWZvb1VvTnlaTmFkbmRyQdIBgwJBVV95cUxQeFJNVC1YUWItWEVRNGNjSXRXYXF2Ym40M09KNl9VT0RxNWY2WTY4ZVZVbG1VdVNObjBGZXFWTmpvbWxSRlJlZkwxVTFXS20tX2liSV9FRUtmcV9sY3pUejd3ZE95YTRaYVJKdFpZTjUyMjlrVi1lWVd6UEhuWFZVaTk4VTNIejg0ekRZb0FpV201MF9tTFJLUm01b2pUa25UREtrQTZvclk4c0FYSUN5MjF1akQtZkZTSlBNR2N6NFJkYmI5SWN3MGctdXdsUmxKWDdYSEJxOEhzOTgtb2Z2YnhMYUtMSldMYmlreWFQZTlvRXUxM0YyVnh5ZDFOWnl5YUxz?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims (RBI proposal, common disclosure rules, target date April 2027, India source) are supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the listed sources.
-  Groq Qwen: PASS - All factual claims regarding the RBI's proposal, the target date of April 2027, and the source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-cb71dff52408
----
-🇨🇦 CANADA TRADE SURPLUS NARROWS TO $4.5 BILLION
-
-📌 Canada's trade surplus (extra goods sold) dropped to $4.5 billion in October.
-📊 Trade Surplus: $4.5 Billion
-
-📍 Canada · 📰 The Globe and Mail · ✅ 7 sources
-https://www.theglobeandmail.com/business/economy/article-canadas-trade-surplus-us-exports-october-2026/
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (amount, month, narrowing) are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the trade surplus amount ($4.5 billion), the direction (narrowed/dropped), the month (October), and the source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-4e79ab342a14
-done: 2 post(s) this run
-=== run 2026-12-08T13:48:32Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-08T11:49:04Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-08T09:49:53Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-08T07:50:39Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-08T05:51:43Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-08T05:22:01Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
