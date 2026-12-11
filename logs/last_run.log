@@ -1,3 +1,24 @@
+=== run 2026-12-11T21:05:42Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+88/171 sources returned news, 843 recent items
+192 new trusted stories, posting up to 1 this run
+---
+🇺🇸 FED'S WALLER SAYS HE DELETED TRUMP EMAIL ON RATES
+
+📌 Fed Governor Waller said he read and deleted an email from Trump about interest rates.
+
+📍 US · 📰 The Globe and Mail · ✅ 7 sources
+https://www.theglobeandmail.com/business/article-us-fed-waller-trump-interest-rate-email/
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly confirmed by the cited Globe and Mail and Bloomberg articles.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source.
+  Groq Qwen: PASS - All factual claims regarding Waller's statement about reading and deleting the email are directly supported by the provided sources, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-37fb86b6983d
+done: 1 post(s) this run
 === run 2026-12-11T19:12:27Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1477,24 +1498,3 @@ models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, Open
 daily cap: 12, room left in the last 24h: 1
 100/171 sources returned news, 1046 recent items
 re-check of earlier post: 0 fail / 4 pass
-229 new trusted stories, posting up to 1 this run
----
-🇮🇳 INDIAN SHARES RISE AHEAD OF US RATE DECISION
-
-📌 Indian stock indexes climbed higher on Wednesday morning before a major US policy update.
-📊 Sensex: 26,000
-
-📍 India · 📰 NDTV Profit · ✅ 7 sources
-https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNkx2S2lyeUNQMFYwOGptdzlsX25UcW5VWDIyQWhBa0IxSWRzVlRuUkZwRDIzRlBnZ3JzMjc1aVByMnBEWTEzQjlfRXIwa3R3cjhRcXdyRXd5TXVGbnluNFBqSXFXVnpKZDlkUDZIem9lQkg4aGs2WTJVSl9PZ1NPU3dGR0h3SVZCa1VvM2pfSzQ2b0I4cDNpVFpRQVp0SDlaUmFzZGk4RmRTekRSbm5uZENSMi14b21GTG9ZemlsNUZtcW5LTFppZkttTWI5clJqZUNLRUFUUl9lc0hiZUktOTA0ZXRGM2fSAe8BQVVfeXFMTXh2TDlubzE0a2FPNGp2bXJxYW93ckFVYjNKRjN5c1NYeXk5Und4RzUzdW9UdHRpWlRWZTY3ak5PWGZBV0kybnRYTXRkUUltZ0VJOUIyOThUMV91OEp6LTRncml1dHFfaUJBdENOQ2xKdml6d0dqUV9paTVCM2wwcjM0dm5wYUhUWmpxMjNUdmpYeHhoOFVQMlk4QUpJQUxaeElOa19PdTdZZGtQdEYtajVfUENVTU9SLWRrcjJ5bnpnblFEQ2VnRWpPSGtMWjc5Y1NGS2lyc01EOExWWXhNdnR0S3Z5SXNLNWEtLW9CZkk?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims the Sensex is at 26,000, but sources only report the Nifty around 26,000, not the Sensex.
-  -> blocked by fact-check
----
-🇺🇸 TRUMP AIDE DEMANDS FED RATE CUTS
-
-📌 A top aide emailed Fed board members demanding lower interest rates.
-💡 Lower rates usually make borrowing cheaper for people and businesses.
-#Fed
-
-📍 US · 📰 Forbes · ✅ 8 sources
-https://news.google.com/rss/articles/CBMi2AFBVV95cUxONzdrYnFVcG51eGxzRzNjenR5MGl1WTlfd0p0cDVib1AyRE4xaGVwUVR2d1g2S3huSkplYmk4WEtuQUVOd2FRSkpKX3h1SklIT25DUkRyaEhOT1YwZDBhZkFXZWRSYVlVMjdvVE9IWFRYQnJMZWVwbDZtYm5PMl8yU01mM1FkMU1oeWk4c2xCS0ZyN0Q2SzNuRW1KX25POWdIdDJZMWVwcXNDRTVXMUZCTWVBaWdYUHVhS2xKRy1HZmY3LXJIMnN4UktmdFRzY3Zxa1VQdDB3ejI?oc=5
