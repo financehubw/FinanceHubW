@@ -1,3 +1,38 @@
+=== run 2026-12-11T23:05:12Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+83/171 sources returned news, 811 recent items
+169 new trusted stories, posting up to 1 this run
+---
+🇺🇸 NASDAQ AND S&P 500 END HIGHER AS TECH SELLING PAUSES
+
+📌 The Nasdaq and S&P 500 rose as tech stock selling paused and oil prices fell.
+📊 $DOW: 48,994.68 (-0.31%)
+#Stocks
+
+📍 US · 📰 The Straits Times World News · ✅ 4 sources
+https://www.straitstimes.com/business/companies-markets/nasdaq-sp-500-end-higher-with-pause-in-tech-selling-decline-in-oil
+  written by Gemini
+  Groq GPT-OSS: PASS - All numbers, market movements, and source attribution are directly supported by the cited article.
+  Groq GPT-OSS 20B: FAIL - Unsupported claim about number of sources
+  -> blocked by fact-check
+---
+🇺🇸 US FED SEES TWO TO THREE MORE INTEREST RATE HIKES
+
+📌 A Fed official says 2 to 3 more interest rate hikes are needed to cut inflation.
+📊 Rate Hikes Needed: 2 to 3
+
+📍 US · 📰 BigGo Finance · ✅ 6 sources
+https://news.google.com/rss/articles/CBMidkFVX3lxTE82TzAwLWluNW9ZSmt2SEdMRkdrTUxkOUNuQmptVWh3MkVjR0dvNkRRSUhlVU5pSjBrTmtaWkVrMnYyUDhQRktDcU5SbmdSdXV1YTdQTU1DS0gzWmtNLVEtWDI4RlJBZFNQUTlwMHBfU2RuSHNseVE?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about 2‑3 additional Fed hikes are directly supported by the listed sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - The post accurately reflects the sources, which confirm that Fed Governor Lisa Cook stated two to three more rate hikes are needed to curb inflation.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-db78f638d1bc
+done: 1 post(s) this run
 === run 2026-12-11T21:05:42Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1463,38 +1498,3 @@ published to: website, Instagram Story
 done: 2 post(s) this run
 === run 2026-12-09T15:37:56Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-09T13:38:43Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-09T11:39:40Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-09T09:40:05Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-09T07:40:58Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-09T05:47:27Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-100/171 sources returned news, 1046 recent items
-re-check of earlier post: 0 fail / 4 pass
