@@ -44,7 +44,7 @@ jobs:
       - name: Save log
         run: |
           git config user.name FinanceHubW && git config user.email financehubw@gmail.com
-          git add logs/retitle.txt logs/channel_page.txt logs/start_here.txt 2>/dev/null || true
+          for f in logs/retitle.txt logs/channel_page.txt logs/start_here.txt; do [ -e "$f" ] && git add "$f"; done
           git diff --cached --quiet && exit 0
           git commit -m "Channel updates log"
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q && exit 0; sleep 5; done

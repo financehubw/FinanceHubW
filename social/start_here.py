@@ -46,4 +46,9 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception as e:  # noqa: BLE001
+        (ROOT / "logs").mkdir(exist_ok=True)
+        (ROOT / "logs" / "start_here.txt").write_text(f"FAILED: {str(e)[:400]}\n", encoding="utf-8")
+        raise
