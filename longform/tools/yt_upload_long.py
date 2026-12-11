@@ -17,6 +17,15 @@ for v in yt.playlistItems().list(part="snippet", playlistId=up, maxResults=50).e
         vid = v["snippet"]["resourceId"]["videoId"]; print("already on YouTube:", vid)
         rec.write_text(json.dumps({"id": vid, "url": f"https://youtu.be/{vid}", "note": "found existing"})); sys.exit(0)
 desc = (d / f"{name}_description.txt").read_text().split("\n", 2)[2]
+if "Photos:" in desc:
+    i, j = desc.index("Footage:") if "Footage:" in desc else desc.index("Photos:"), desc.index("This video is for education")
+    desc = desc[:i] + f"Footage and photo credits (Pexels, Pixabay, Wikimedia Commons, Internet Archive, Poly Haven): https://github.com/financehubw/FinanceHubW/blob/main/longform/{name}/CREDITS.md\n" + desc[j:]
+pen = [l for l in desc.splitlines() if l.startswith("RBI penalty, ")]
+if pen:
+    desc = desc.replace(pen[0], f"RBI penalty orders 2020-2026 (5 links): https://github.com/financehubw/FinanceHubW/blob/main/longform/{name}/CREDITS.md")
+    for l in pen[1:]: desc = desc.replace(l + "\n", "")
+desc = desc.replace("/amp/article/", "/article/").replace("/news/amp/", "/news/")
+assert len(desc.encode()) <= 5000, len(desc.encode())
 desc = desc.replace("This video is for education", "Narration: AI voice. This video is for education")
 body = {"snippet": {"title": title, "description": desc, "categoryId": "27", "defaultLanguage": "en", "defaultAudioLanguage": "en",
                     "tags": ["Central Bank of India", "Indian banking", "RBI", "PCA", "NPA", "bank fraud", "documentary", "Indian economy"]},
