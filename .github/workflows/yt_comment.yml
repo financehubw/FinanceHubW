@@ -1,0 +1,24 @@
+name: yt-comment
+on:
+  workflow_dispatch:
+    inputs:
+      id: {required: true}
+      text: {required: true}
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    steps:
+      - run: pip install -q google-api-python-client google-auth
+      - env: {YT_TOKEN_JSON: "${{ secrets.YT_TOKEN_JSON }}", VID: "${{ inputs.id }}", TXT: "${{ inputs.text }}"}
+        shell: python
+        run: |
+          import json, os
+          from google.oauth2.credentials import Credentials
+          from googleapiclient.discovery import build
+          yt = build("youtube", "v3", credentials=Credentials.from_authorized_user_info(json.loads(os.environ["YT_TOKEN_JSON"])), cache_discovery=False)
+          vid, txt = os.environ["VID"], os.environ["TXT"]
+          ex = yt.commentThreads().list(part="snippet", videoId=vid, maxResults=100).execute().get("items", [])
+          if any(t["snippet"]["topLevelComment"]["snippet"]["textOriginal"].strip() == txt.strip() for t in ex):
+              print("already posted"); raise SystemExit
+          r = yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": vid, "topLevelComment": {"snippet": {"textOriginal": txt}}}}).execute()
+          print("COMMENT", r["id"])
