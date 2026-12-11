@@ -633,7 +633,7 @@ Return ONLY a JSON list, each item:
  "headline": "<= 75 chars, names the speaker, 1-3 key words wrapped in *asterisks*>",
  "quote": "<= 12 words copied exactly from the moment",
  "thumb": "<= 6 words, 1-2 key words in *asterisks*",
- "title": "<= 70 chars, sentence case, in the form 'Speaker: key claim or question' (e.g. 'Fed Chair Warsh: Why not raise interest rates today?'), no hype words>",
+ "title": "<= 70 chars, sentence case: who + the most striking number or fact said in this moment + the year in brackets (e.g. 'Reagan shows what inflation did to the dollar (1981)', 'When US interest rates hit 21.5% (Reagan, 1982)'). Use only numbers said in the moment or the source date; no hype words, no 'Speaker: topic' labels>",
  "caption": "<2 short factual sentences of context>",
  "comment": "<one question for viewers>",
  "tags": ["#tag", "#tag", "#tag", "#tag", "#tag"]}}
