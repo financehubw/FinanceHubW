@@ -1,0 +1,47 @@
+name: Site ticker
+
+# Writes site/ticker.json (last-close prices for the homepage ticker) after the Indian and US closes,
+# and pings the newsletter database so Supabase's free tier never pauses it for inactivity.
+on:
+  schedule:
+    - cron: "35 10,21 * * *"
+  push:
+    branches: [main]
+    paths: ["social/site_ticker.py", ".github/workflows/site-ticker.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-ticker
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Keep the newsletter database awake
+        run: |
+          curl -fsS -m 20 -X POST "https://neztjdajraekjmipcbgj.supabase.co/rest/v1/rpc/ping" \
+            -H "apikey: sb_publishable_eZlNpVmlW9-3khHCRpxyNg_9TE2dWfn" -H "Content-Type: application/json" -d '{}' \
+            && echo " database awake" || echo "::warning::newsletter database ping failed"
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/site/media/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q "yfinance>=0.2.40"
+      - run: python3 social/site_ticker.py
+      - name: Save
+        run: |
+          git diff --quiet -- site/ticker.json 2>/dev/null && [ -z "$(git status --porcelain site/ticker.json)" ] && exit 0
+          git config user.name FinanceHubW && git config user.email financehubw@gmail.com
+          git add site/ticker.json && git commit -m "Site ticker prices"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q && exit 0; sleep 5; done
+          exit 1
