@@ -1,10 +1,10 @@
 # Shorts catalog
 
-Every Short FinanceHubW has published, newest first: 174 so far, 70,387 YouTube views in total.
+Every Short FinanceHubW has published, newest first: 174 so far, 70,389 YouTube views in total.
 Views and watch-through (the average share of the Short that people watch) come from the YouTube Data and Analytics
 APIs and refresh daily. Each video file is kept in the [`shorts` release](../../releases/tag/shorts).
 
-_Updated 11 Dec 2026, 09:11 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
+_Updated 11 Dec 2026, 12:24 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
 
 | Cover | Short | Posted | Views | Watched | Links |
 |---|---|---|--:|--:|---|
@@ -13,7 +13,7 @@ _Updated 11 Dec 2026, 09:11 UTC by [`social/archive_shorts.py`](social/archive_s
 | <a href="https://youtube.com/shorts/R7AUQ5mwMxE"><img src="site/media/shorts/thumbs/vs_cost_tgt_2010.jpg" height="112" alt=""></a> | **Costco vs Target: $1,000 in 2010, who wins?**<br><sub>Data race · Head to Head</sub> | 9 Dec | 52 | 89% | [YouTube](https://youtube.com/shorts/R7AUQ5mwMxE) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/vs_cost_tgt_2010.mp4) |
 | <a href="https://youtube.com/shorts/ow2O0Fq7MXw"><img src="site/media/shorts/thumbs/clip_auto_senate_banking_committee_hearing_on_silicon_valley_bank_coll_1.jpg" height="112" alt=""></a> | **Fed Vice Chair Barr: Why Silicon Valley Bank failed**<br><sub>Real footage · Money in Congress</sub> | 8 Dec | 399 | 54% | [YouTube](https://youtube.com/shorts/ow2O0Fq7MXw) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_auto_senate_banking_committee_hearing_on_silicon_valley_bank_coll_1.mp4) |
 | <a href="https://youtube.com/shorts/G28VL2hmelg"><img src="site/media/shorts/thumbs/clip_energy_crisis_1975_2.jpg" height="112" alt=""></a> | **1975 Documentary: Oil shortage forced half a million out of work**<br><sub>Real footage · Money History, in Real Footage</sub> | 8 Dec | 137 | 44% | [YouTube](https://youtube.com/shorts/G28VL2hmelg) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_energy_crisis_1975_2.mp4) |
-| <a href="https://youtube.com/shorts/GW62hZs24Tc"><img src="site/media/shorts/thumbs/hf_five_lakh.jpg" height="112" alt=""></a> | **Your ₹10 lakh FD is only half safe**<br><sub>Money lesson · Money Truth, India</sub> | 8 Dec | 28 | 0% | [YouTube](https://youtube.com/shorts/GW62hZs24Tc) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/hf_five_lakh.mp4) |
+| <a href="https://youtube.com/shorts/GW62hZs24Tc"><img src="site/media/shorts/thumbs/hf_five_lakh.jpg" height="112" alt=""></a> | **Your ₹10 lakh FD is only half safe**<br><sub>Money lesson · Money Truth, India</sub> | 8 Dec | 30 | 0% | [YouTube](https://youtube.com/shorts/GW62hZs24Tc) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/hf_five_lakh.mp4) |
 | <a href="https://youtube.com/shorts/5IZRThZdKA4"><img src="site/media/shorts/thumbs/news_20261208.jpg" height="112" alt=""></a> | **Future ECB chief backs measured rate tightening (today's money news)**<br><sub>Money news · Today's Money News</sub> | 8 Dec | 27 | 58% | [YouTube](https://youtube.com/shorts/5IZRThZdKA4) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/news_20261208.mp4) |
 | <a href="https://youtube.com/shorts/IH2UqAejxW4"><img src="site/media/shorts/thumbs/clip_energy_crisis_1975_1.jpg" height="112" alt=""></a> | **1975 Documentary: Oil prices jumped fourfold after 1973 embargo**<br><sub>Real footage · Money History, in Real Footage</sub> | 7 Dec | 117 | 70% | [YouTube](https://youtube.com/shorts/IH2UqAejxW4) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_energy_crisis_1975_1.mp4) |
 | <a href="https://youtube.com/shorts/dKd7VbH-wqU"><img src="site/media/shorts/thumbs/hf_pmc_1000.jpg" height="112" alt=""></a> | **₹1,000. That's all you could withdraw.**<br><sub>Money lesson · Money Truth, India</sub> | 7 Dec | 11 | 27% | [YouTube](https://youtube.com/shorts/dKd7VbH-wqU) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/hf_pmc_1000.mp4) |
