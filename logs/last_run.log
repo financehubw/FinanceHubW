@@ -1,3 +1,83 @@
+=== run 2026-12-11T19:12:27Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: c619be835f
+daily cap: 12, room left in the last 24h: 2
+92/171 sources returned news, 983 recent items
+261 new trusted stories, posting up to 2 this run
+---
+🇺🇸 CHICAGO FED CHIEF WARNS INFLATION IS GETTING WORSE
+
+📌 Chicago Fed President Goolsbee warned inflation is worsening and backed rate hikes.
+
+📍 US · 📰 International Business Times · ✅ 6 sources
+https://news.google.com/rss/articles/CBMikAFBVV95cUxPVXNaOFlmTVhrb255SVZJcFRpMXdEV2lrMmhSUHNYWEtrbUMyN25sUDR4Yjl1V2tjMkFNQVV3SVBnWE1iQUcwSUJqaVF6MnBxeklMUmlNTE9nc0liZlVLeEU5MjEzbThhSXBtQVJUcDZOcmQtbE9lcEJYMkNUSmdmQzVlWUFQU0lQcFFIa2lhdFU?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post calls Goolsbee the "Chief," but sources refer to him as the Chicago Fed President.
+  -> blocked by fact-check
+---
+🇺🇸 GOLDMAN SACHS DROPS PLANS FOR BITCOIN INCOME ETF
+
+📌 The bank asked the SEC to cancel its Bitcoin income ETF after buying manager NEOS.
+📊 Delays before withdrawal: 7
+📊 Days after NEOS deal closed: 8
+#Crypto
+
+📍 US · 📰 The Block · ✅ 4 sources
+https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (SEC withdrawal, seven delays, eight days after NEOS deal, US location, source The Block) are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the entity, action, timeline (7 delays, 8 days), and source attribution are directly supported by the provided sources.
+  -> HOLD by risk gate: crypto: BITCOIN
+---
+🇺🇸 FED COULD HIKE RATES BY 50 BPS IN 2027: REPORT
+
+📌 Stubborn US inflation could lead to 50 bps in Fed rate hikes in early 2027.
+📊 Expected hike: 50 bps in H1 2027
+
+📍 US · 📰 Big News Network.com · ✅ 3 sources
+https://news.google.com/rss/articles/CBMiywFBVV95cUxOVU1iYndSNmRDWGw3TjRLeUVUSUpIT29icER6dTl3UTJENVNWU0RvcHdULVVMT3hUbU9aZlBaczhXLW1JU1JyT0tVRW5WWmN3bUNXOUlkQTdvajJUWjNtWmg1VS1JVkpVcGdOdHBGOEJnbC14aVl1MzQxTndLNmlpaVBUbGhBRmFvUEIyM3lhSnZ4b3BYWmNxbl9wWDRqTXYwcy04cl9WMDMwSk1jSHBDRi1CV1A1aXVFRW9TNzdVMk5FVFhrVkVHSFZXUQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about a 50 bps Fed hike in H1 2027 due to stubborn US inflation are directly supported by the cited Big News Network article.
+  Groq GPT-OSS 20B: FAIL - The post claims there are 3 sources, but lists 4, which is inaccurate.
+  -> blocked by fact-check
+---
+🇮🇳 RBI RAISES BANK RATE TO 6.25%
+
+📌 The RBI raised its bank rate by 50 basis points, from 5.75% to 6.25%.
+📊 Bank Rate: 6.25% (+0.50%)
+💡 Higher central bank rates usually make borrowing more expensive for banks.
+#RBI
+
+📍 India · 📰 RBI · 🏛️ Official
+http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0
+  written by Gemini
+  Groq GPT-OSS: PASS - All numerical and factual statements are directly supported by the RBI notification.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the RBI source.
+  Groq Qwen: PASS - All factual claims regarding the rate increase, magnitude, and direction are directly supported by the source text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-8ac65ba12555
+---
+🇮🇳 RBI RAISES REPO RATE TO 6%
+
+📌 The RBI raised its repo rate (rate banks borrow at) to 6%.
+📊 Repo rate: 6%
+💡 Higher interest rates usually make loans costlier.
+#RBI
+
+📍 India · 📰 Mint
+https://www.livemint.com/economy/rbi-governor-sanjay-malhotra-announces-next-mpc-meeting-date-dec-2026-policy-review-minutes-to-be-published-on-dec-18-11796363026865.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about the RBI raising the repo rate to 6% are directly supported by the Mint article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source.
+  Groq Qwen: PASS - All factual claims regarding the rate increase to 6%, the entity (RBI), the location (India), and the source (Mint) are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-d7578fbec46b
+done: 2 post(s) this run
 === run 2026-12-11T17:06:28Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1418,83 +1498,3 @@ https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNkx2S2lyeUNQMFYwOGptdzlsX25
 
 📍 US · 📰 Forbes · ✅ 8 sources
 https://news.google.com/rss/articles/CBMi2AFBVV95cUxONzdrYnFVcG51eGxzRzNjenR5MGl1WTlfd0p0cDVib1AyRE4xaGVwUVR2d1g2S3huSkplYmk4WEtuQUVOd2FRSkpKX3h1SklIT25DUkRyaEhOT1YwZDBhZkFXZWRSYVlVMjdvVE9IWFRYQnJMZWVwbDZtYm5PMl8yU01mM1FkMU1oeWk4c2xCS0ZyN0Q2SzNuRW1KX25POWdIdDJZMWVwcXNDRTVXMUZCTWVBaWdYUHVhS2xKRy1HZmY3LXJIMnN4UktmdFRzY3Zxa1VQdDB3ejI?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - Claims like "top aide" and "✅ 8 sources" are not supported by the listed sources
-  -> blocked by fact-check
----
-🇨🇳 CHINA INFLATION COOLS
-
-📌 China's inflation slows down and its currency drops against the US dollar.
-📊 Yuan: down vs dollar
-💡 Lower inflation means prices are rising at a slower pace.
-#China
-
-📍 China · 📰 Economic Times
-https://news.google.com/rss/articles/CBMi8gFBVV95cUxQa2puREd5MUNzUDYza0xJMnRVVHNIemxoRHNwcG52WFBRbG4wc09kQ1V2SXhUSHozNUdfeEYwSXQzUjV4ZzBBaGFxSGlfOFFsQ3I5T0xhOS13R1dKVkxZS1NBbUVIYzg0cDl0d0tiTjM2VnRHdU1nNjFkeDEwdDI3a2IzakxKb1Nsb3pPTW4tRWExczlodlF1QWZPODZqdHA5R3pYbzZweDlkZGNsd2x5ZHoxa1cxWW55aXg3Q3FGMkZsRUltcTdvejN0UHJjMnJMY2dWeTczaGxpRG14Skt5Smd6VVVITGJYMDV4RGswalZpQdIB9wFBVV95cUxOcmhWU0E2STBzb0lzUHo5N01SZ0xvdDJlSHNGWmg0OUdQNndzNl9nV2lUSjBiaGZ6UWNhTkxhSlpXUFJCaUEzVUZKaHpSaUwxb0Fvc2VXeV9IbVJ2dzJrbzVtRHBwS1pkS0xSVTJuVWQzXzU1ZXZoTm9PR2JXRHpqV0V5NUtWalRVZHZNSEdGMzMyaklJdktTVWZ5b25wdVRFTGlZckt3Vk5WZHlKYVlyeW9IM01LZXhiajIxVXJ4QTk5QlQ1RThtSG11QTJBYnY2MFo2b3h1cU9BcEE2cHJmaXpSWWY2LVhkd0ttclBLWTJiWjVsd01r?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about slowing inflation and yuan depreciation are directly supported by the Economic Times article.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the source.
-  Groq Qwen: PASS - All factual claims regarding China's inflation cooling and the yuan's decline against the dollar are directly supported by the source headline, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-8363d33dc055
-done: 1 post(s) this run
-=== run 2026-12-09T05:10:54Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 8f8a9e3009
-daily cap: 12, room left in the last 24h: 4
-98/171 sources returned news, 986 recent items
-241 new trusted stories, posting up to 3 this run
----
-🌐 GOLD AND SILVER BRACE FOR US FED DECISION
-
-📌 Investors expect swings in gold and silver prices ahead of the US Fed meeting outcome.
-💡 Central bank rate decisions often influence precious metal prices worldwide.
-
-📍 Global · 📰 Mint · ✅ 11 sources
-https://www.livemint.com/market/commodities/gold-silver-rates-today-9-december-can-mcx-gold-price-hit-rs-1-50-lakh-silver-price-rs-2-lakh-after-us-fed-meeting-11796782276995.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about investor expectations and Fed impact are directly supported by the Livemint article.
-  Groq GPT-OSS 20B: FAIL - The post claims a global location and 11 sources, but the Mint article is Indian (Bengaluru) and only six sources are listed, so the facts are not fully supported.
-  -> blocked by fact-check
----
-🌏 ASIAN MARKETS FALL AHEAD OF US FED RATE DECISION
-
-📌 Asian stocks fell as investors wait for the US central bank rate decision.
-💡 Central bank rate decisions can affect borrowing costs worldwide.
-#Fed
-
-📍 Asia · 📰 Moneycontrol.com · ✅ 3 sources
-https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbWl4NHhNWFhiSEk4RXVWWWczZE1vbEVwOG82aVNXdXNvcUZvbm90dVF2RF9udTBPRWdDQ2xFOVVESlBaRUU1SDR1MTVfZFNycHdrM29WcEQ3czd6eHJDX0VKdm1xTW1rUE1XNzU5Y3A3dW1oaFB4b0c4dVBGSVR6a3doV3NraGJpZ3FEWlpfd0N1bmo2R09FaHk0MjQzMjZkOTJvRG5KY2R0TjREQWlkR2VIVV9BSGRoTThrUVU5TW12dVBJdmpHZVFiMVg5NldzMGlPVEtDV2lKSkZlaEFUMXlMT283T01sQi1ISXRvVXR4d2F4eUcxQWpR0gH_AUFVX3lxTE9aQlR5VU5wWktJcS1OQ2JCVUdXOUNlMHF0NGdyLXlMQ2xZWkxBU3d1Um9mTDZxSE4wQVZSVmF0cmQzOERGYVlTd2s0YTRKejYyYnZSSDNGcjUtQXBvYXhxS3BuTEs3Qnd2cXJoU0YyMW9oeGh0ZDZzOXpTWjlzRDV4am1uRlRRNk9ib0pOR0RySHJuZUU3ZXJMUTA0MFZucHFtX3ZnVWFQeW9qVXdwOWEzc0Ntd0w0WnZ5eXJQemNRVVF0THNxNTFqSGZfbVVBRnEyZTA4UlgzX2RBSXltLWtFRUw2NzhUWWZ2U3dDUGRWVVpXMnpWcU9oX2RyRTdHOA?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about Asian markets falling ahead of the Fed decision are supported by the Moneycontrol source, and the general explanation is accurate.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources and the post contains no unsupported or predictive statements.
-  Groq Qwen: SKIP - unavailable (HTTP 404: {"error":{"message":"The model `qwen/qwen3-32b` does not exist or you do not have access to it.","type":"invalid_request_error","code":"mode)
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🇮🇳 INDIAN RUPEE TRADES AT 92.61 AGAINST US DOLLAR
-
-📌 The Indian rupee traded at 92.61 against the US dollar in early trade.
-📊 USD/INR: 92.61
-
-📍 India · 📰 Moneycontrol.com · ✅ 8 sources
-https://news.google.com/rss/articles/CBMiyAFBVV95cUxQekZXUUxqYnFzLW5WYTFhTWpLa1Z1WnFYeWVXNEh1MEZnMlVOalpiakZLa05YVDJBODZUT3N0RWdwbWNwdzBlOUZ2ZzhQZWo0Vk9feEJpMTFBUVR5MEIxelJQQkxqdDZWTGdlMFlIenZBdG1ieFpWUml1X05XY3lCQUl4NWhYbzNCZVdNc29VNEs0SkNSdzZoRjhtelV0MzZlX1pXTXlISW1lelBPckwyZjVDc0ZybmM5bHVJYnowVm9zMXFCejZlUtIBzgFBVV95cUxQT3lLREJIOVM3Z1J6X3VDcXZ3MkdTT05ac2FCWnUxQTJEYmwzQkF6Mzg4SjZKNHU0VmtkcU42VGVVRnFEMnVNbE5TS2RHdVFsMTlqM3FESFZWbXFPbWI2ZmwzSW5OMlU3WXlCN2FIQ0x4T1FVdEwwT0N4SVc1dDdiOE9JTnhUeVlQUzhXMXVJTmFrXzhYN3MtdUZoNWRRTWZKal85ZmpmZ1cwM2FScVF5NjRCOFVXVTc5bHdWSUtrV09zZW5kS29KdGtQWmtYQQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post attributes the 92.61 rate to Moneycontrol.com, but Moneycontrol reports 92.67, not 92.61
-  -> blocked by fact-check
----
-🇺🇸 DOLLAR NEAR 21-MONTH HIGH AHEAD OF FED DECISION
-
-📌 The US dollar stays near a 21-month high as people wait for the central bank's rate decision.
-
-📍 US · 📰 Economic Times · ✅ 3 sources
-https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-near-21-month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike/articleshow/136577556.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about the dollar near a 21‑month high ahead of the Fed decision are directly supported by the Economic Times source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source.
-  Groq Qwen: PASS - All factual claims regarding the dollar's position, the upcoming Fed decision, and the source attribution are directly supported by the provided sources.
