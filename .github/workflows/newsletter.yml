@@ -1,0 +1,55 @@
+name: Sunday Brief
+
+# Emails the newsletter sign-ups once a week through Brevo's free plan (social/sunday_brief.py).
+# Until the secrets BREVO_API_KEY and SUPABASE_SERVICE_ROLE_KEY exist it only builds a preview, so it never fails.
+# Optional secret BREVO_SENDER_EMAIL: a sender address verified in Brevo (defaults to financehubw@gmail.com).
+on:
+  schedule:
+    - cron: "30 3 * * 0"   # Sundays 9:00 IST
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Send again even if this week's issue already went out (1 = yes)"
+        default: "0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sunday-brief
+  cancel-in-progress: false
+
+jobs:
+  brief:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/site/media/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Build and send
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          BREVO_SENDER_EMAIL: ${{ secrets.BREVO_SENDER_EMAIL }}
+          FORCE: ${{ github.event.inputs.force || '0' }}
+        run: python3 social/sunday_brief.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: brief-preview
+          path: logs/brief_preview.html
+          if-no-files-found: ignore
+      - name: Save the send record
+        run: |
+          [ -z "$(git status --porcelain social/brief_sent.json)" ] && exit 0
+          git config user.name FinanceHubW && git config user.email financehubw@gmail.com
+          git add social/brief_sent.json && git commit -m "Sunday Brief sent"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q && exit 0; sleep 5; done
+          exit 1
