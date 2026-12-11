@@ -1,3 +1,9 @@
+=== run 2026-12-11T17:06:28Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-11T15:07:23Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-near-21-mon
   Groq GPT-OSS: PASS - All claims about the dollar near a 21‑month high ahead of the Fed decision are directly supported by the Economic Times source.
   Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source.
   Groq Qwen: PASS - All factual claims regarding the dollar's position, the upcoming Fed decision, and the source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-7204a317c400
----
-🇮🇳 SENSEX RISES IN EARLY TRADE
-
-📌 The Sensex index went up by 301 points to reach 84,708.
