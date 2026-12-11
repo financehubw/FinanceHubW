@@ -55,6 +55,13 @@ def next_item() -> dict | None:
              and i.get("not_before", "") <= now]                 # scheduled items wait for their slot
     if not ready:
         return None
+    try:   # series switched off in social/paused_series.json are skipped (hand-approved priority items still go)
+        import paused
+        ready = [i for i in ready if i.get("priority") or not paused.is_paused(i)]
+    except Exception as e:  # noqa: BLE001
+        print(f"  pause check skipped - {e}", file=sys.stderr)
+    if not ready:
+        return None
     pri = [i for i in ready if i.get("priority")]                  # hand-approved Shorts go first once due
     if pri:
         return pri[0]

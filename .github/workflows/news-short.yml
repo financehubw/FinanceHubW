@@ -39,6 +39,9 @@ jobs:
           PYTHONUNBUFFERED: "1"
         run: |
           mkdir -p logs
+          if python3 -c "import json,sys; sys.exit(0 if \"Today's Money News\" in json.load(open('social/paused_series.json')).get('paused', []) else 1)"; then
+            echo "Today's Money News is paused in social/paused_series.json; no news Short today." | tee logs/news_short.log; exit 0
+          fi
           python social/news_short.py 2>&1 | tee logs/news_short.log
       - name: Save
         if: always()
