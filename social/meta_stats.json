@@ -1,25 +1,9 @@
 {
  "totals": {
-  "ig_views": 17782,
+  "ig_views": 17666,
   "fb_views": 0
  },
  "shorts": [
-  {
-   "file": "clip_jfk62_taxcut.mp4",
-   "title": "JFK explains his tax cut plan (1962 footage)",
-   "posted": "2026-11-10T16:17:34Z",
-   "ig": {
-    "views": 116,
-    "reach": 106,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "saved": 0
-   },
-   "fb": {
-    "views": 0
-   }
-  },
   {
    "file": "lehman_collapse.mp4",
    "title": "A 158-year-old bank collapsed in one weekend | Money Stories #10",
@@ -1920,6 +1904,14 @@
     "shares": 0,
     "saved": 0
    },
+   "fb": {
+    "views": 0
+   }
+  },
+  {
+   "file": "hf2_five_lakh.mp4",
+   "title": "₹10 lakh FD? Only ₹5 lakh is safe",
+   "posted": "2026-12-11T15:01:00Z",
    "fb": {
     "views": 0
    }
