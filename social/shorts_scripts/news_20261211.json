@@ -1,0 +1,47 @@
+{
+ "id": "news_20261211",
+ "title": "Wall street sinks as dow tumbles 1,500 points (today's money news)",
+ "thumb": "*TODAY:* Wall street sinks as dow tumbles 1,500 p",
+ "thumb_photo": "wall street new york",
+ "thumb_tag": "NEWS",
+ "caption": "US stocks fell sharply on high inflation fears, with the S&P 500 dropping 2.9%.\nS&P 500: -2.9%",
+ "comment": "Good news or bad news for your money? 👇",
+ "tags": [
+  "#news",
+  "#finance",
+  "#stockmarket",
+  "#money",
+  "#economy",
+  "#breaking"
+ ],
+ "sources": [
+  "US,  PrimeXBT,  6 sources"
+ ],
+ "scenes": [
+  {
+   "say": "Today in money. Wall street sinks as dow tumbles 1,500 points.",
+   "chat": "Wall street sinks as dow tumbles 1,500 points."
+  },
+  {
+   "say": "US stocks fell sharply on high inflation fears, with the S&P 500 dropping 2.9%.",
+   "photo": "wall street new york",
+   "clip": {
+    "kicker": "US",
+    "year": "11 Dec",
+    "text": "Wall street sinks as dow tumbles 1,500 points"
+   }
+  },
+  {
+   "say": "S&P 500: -2.9%.",
+   "photo": "wall street new york",
+   "big": "-2.9%",
+   "sub": "S&P 500"
+  },
+  {
+   "say": "Follow for the day's money news in under a minute.",
+   "photo": "newspaper",
+   "big": "Follow",
+   "sub": "daily money news"
+  }
+ ]
+}
