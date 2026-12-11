@@ -1,0 +1,29 @@
+name: yt-stats
+on:
+  workflow_dispatch:
+    inputs:
+      id: {required: true}
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    steps:
+      - run: pip install -q google-api-python-client google-auth
+      - env: {YT_TOKEN_JSON: "${{ secrets.YT_TOKEN_JSON }}", VID: "${{ inputs.id }}"}
+        shell: python
+        run: |
+          import json, os
+          from google.oauth2.credentials import Credentials
+          from googleapiclient.discovery import build
+          c = Credentials.from_authorized_user_info(json.loads(os.environ["YT_TOKEN_JSON"]))
+          yt = build("youtube", "v3", credentials=c, cache_discovery=False)
+          v = yt.videos().list(part="snippet,status,statistics,processingDetails,contentDetails", id=os.environ["VID"]).execute()["items"][0]
+          print("STATUS", json.dumps(v["status"]))
+          print("STATS", json.dumps(v["statistics"]))
+          print("PROC", json.dumps(v.get("processingDetails", {})))
+          print("DUR", v["contentDetails"]["duration"], v["contentDetails"].get("definition"), "caption", v["contentDetails"].get("caption"))
+          print("THUMBS", list(v["snippet"]["thumbnails"].keys()), v["snippet"]["publishedAt"])
+          try:
+              ya = build("youtubeAnalytics", "v2", credentials=c, cache_discovery=False)
+              r = ya.reports().query(ids="channel==MINE", startDate="2026-12-11", endDate="2026-12-31", metrics="views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage", filters=f"video=={os.environ['VID']}").execute()
+              print("ANALYTICS", json.dumps(r.get("rows")))
+          except Exception as e: print("ANALYTICS unavailable:", str(e)[:200])
