@@ -5,7 +5,7 @@ name: Channel updates
 on:
   push:
     branches: [main]
-    paths: ["social/retitles.json", "social/retitle.py", "social/channel_page.py", ".github/workflows/channel-updates.yml"]
+    paths: ["social/retitles.json", "social/retitle.py", "social/start_here.py", "social/channel_page.py", ".github/workflows/channel-updates.yml"]
   workflow_dispatch:
 
 permissions:
@@ -37,10 +37,14 @@ jobs:
         run: python social/retitle.py || true
         env:
           YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
+      - name: Start Here playlist
+        run: python social/start_here.py || true
+        env:
+          YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
       - name: Save log
         run: |
           git config user.name FinanceHubW && git config user.email financehubw@gmail.com
-          git add logs/retitle.txt logs/channel_page.txt 2>/dev/null || true
+          git add logs/retitle.txt logs/channel_page.txt logs/start_here.txt 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "Channel updates log"
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q && exit 0; sleep 5; done
