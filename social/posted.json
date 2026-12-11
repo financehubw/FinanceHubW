@@ -2238,6 +2238,22 @@
     "Instagram": "Instagram could not process the video: Error: Media upload has failed with error code 2207052"
    },
    "format": "hf_short"
+  },
+  {
+   "file": "hf2_five_lakh.mp4",
+   "title": "₹10 lakh FD? Only ₹5 lakh is safe",
+   "date": "2026-12-11T15:01:00Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/fCcPkpvw-8U",
+    "Facebook": "5575693042656146"
+   },
+   "failed": [
+    "Instagram"
+   ],
+   "errors": {
+    "Instagram": "Instagram could not process the video: Error: Media upload has failed with error code 2207052"
+   },
+   "format": "hf_short"
   }
  ]
 }
