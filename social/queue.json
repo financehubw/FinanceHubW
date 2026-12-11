@@ -6302,6 +6302,27 @@
    "sources": [
     "Regeneron price history, Yahoo Finance (split-adjusted), at render time"
    ]
+  },
+  {
+   "file": "cboi_teaser.mp4",
+   "title": "The government bank that lost ₹6,430 crore in one year",
+   "caption": "A government bank lost ₹6,430 crore in one year, spent five years under RBI restrictions, and was rescued with public money.\n\nWatch the full 14-minute documentary: https://youtu.be/S_zRlSrRy74\n\nSource: Business Standard/PTI, 19 Nov 2019.\nNarration: AI voice.",
+   "tags": [
+    "#centralbankofindia",
+    "#banking",
+    "#rbi",
+    "#india",
+    "#documentary"
+   ],
+   "thumb": "",
+   "thumb_photo": "",
+   "thumb_tag": "DOCUMENTARY",
+   "ai_voice": true,
+   "made": "2026-12-11",
+   "format": "teaser",
+   "series": "Documentary",
+   "not_before": "2026-12-11T12:30:00Z",
+   "priority": true
   }
  ]
 }
