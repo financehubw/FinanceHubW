@@ -1,3 +1,72 @@
+=== run 2026-12-12T11:55:42Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+83/171 sources returned news, 808 recent items
+182 new trusted stories, posting up to 1 this run
+---
+🌐 BITCOIN REBOUNDS TOWARDS $47,400, ETHEREUM OVER $1,400
+
+📌 Bitcoin rose toward $47,400 while Ethereum traded above $1,400.
+📊 $BTC: near $47,400
+💡 Inflation and Fed rate fears continue to weigh on crypto markets.
+#Crypto
+
+📍 Global · 📰 Economic Times
+https://news.google.com/rss/articles/CBMimgJBVV95cUxOVUFvMGRWZUxzdlg1bXBzQVMxbGlscFRYc2VzdGpjcDRJWUhGS1lUQjFPSnc2cnltSEdoRVJPM2NaWk1CQUhUWXI5bmN6NHRENzZydzhTOUFjMVkwQWJNck5MY2RVRzZpWHZ1UERibndFckdyZ3ZEMXZDcDNSTFpCREN6YXZ0cndTN2FiV1FZWFdTcWcxUF9UT18weDdDZWh1QWJnWTdQYnJqQUlrN25jM0pKd2tJMHJyX3k2cnpwVGZxeS1QRXc3MEtVazhCcTZJX1JTQkNwa2cydmNzRUFHVUVKZXlzRi1vYlVCUzVxbjJoMWxuQlpNdjdRTDJ1eGhTSHdhMHQxVS1xUFRPTVlwYjFMdlBoYmxCRFHSAZ8CQVVfeXFMTnpvVlZZNWhYVWhKd0NWbE84a0pJcWV4Q3ZTV01yODlEaEo5ZVMzYjMtanFaY2p4Zk1VRU9OaHhyZWUyTkNyLVVPd2E3clhvNGxxU1NyNW9pa3BPWVNYRTdqeERMX1lJQXF5UFNXcHJrSG5YUEpwM3FfeUR0V3R0WU1Ranc0cGs4dVdud2tXTG4tUEZscHZ1aDR1RkxCT29IZ1RtY092Znc0U0M1cGkyYWwteW1taWVVVDlhbkhaSTVVOFJuV01nLXRPRFZDTDJHM1g5Q0VxUGtEYU5WTy1XdVcxX2JPTjBHVnlRQ24wT1ZfM0ZrOEp1SlpMYkdQSjNfRzhYMERtSkhwY1p6Q1A4Rm5nb25uZGJQVGVWclJobTQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All numbers, statements, and attribution match the Economic Times article.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
+  Groq Qwen: PASS - All factual claims regarding Bitcoin and Ethereum prices, market sentiment drivers, location, and source attribution are directly supported by the provided source headlines.
+  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
+---
+🇮🇳 INDIAN BANKS RAISE FIXED DEPOSIT RATES
+
+📌 Multiple banks increased fixed deposit rates following an RBI repo rate hike.
+💡 Savers can now earn higher interest returns on their bank deposits.
+#RBI
+
+📍 India · 📰 Economic Times · ✅ 2 sources
+https://news.google.com/rss/articles/CBMivwJBVV95cUxQTFJpSnM4QUg5YjhYTXVVWHQ1LV9hYTdUeHJGc24wOTZadXNwOWRjeVNrNjVLT0ctc3VGZW5Bd1RPU2dGNFFXclRnUWdObURWVGlfeGxEclNWVVR1Y2VxR2N2dWM4Y2hzdEZ0UmIyLVRRaE9jcUItNjl4TVhsdFFVT2JJdmZDbEQxWWoxV3NHSmJKaFUzV3V4N2p6VHlISlVUdFVOZ3hvM2hCbXN4YnpkRnBJN1RfdzBCYjZ0ZWNTUm9mdUZlR3pYSG9sYkJ3dm14T1BYblJLdjFuaUZWQkh6QTBJWG9hV0F6QzVPNkswZE5aOFdKYVZDWWtrNXBidUpLaXJYd0xYNlE3OEg2ZkdraDBvVEVJWEppaXJTY0VMVkRYUzdhRlY1NUoxSlJWUXJ2OXFpdy1icjl2N0JrZElN0gHEAkFVX3lxTE5QWEVDZW41aE14YzY1dG1DWUk2ZEZLVnFodjQ2amNWOHNQM0NSSFg4WXM0QmlkNHJXMGl6RVpvLXVMYXJvWmdTZkNXZ0QzRWxHVF9MSFdSbjhzd29UT2tCems4OElKb2JZRGdUS3d6ZXhXV2t5RlpNTzRHYlVvUU1aS2pTNzQzenJ0VmwxTGdNbXZ0SXdGaU5nZmM4eFpvX2JreXE5V2FWN2VTRHg0MFFXcjM5Q2QxTEVpenpmMEFOR0paRE92dDBQLWRuZjVNdk9WLVNCS09EcFpsWXFHMUtzNUFkLTVZYzRCcXV3Zk5Ed2ppSXlqdVkzeGx4RHRTYzNMbjhmLUZJSWtXdXktTS1ZMUtCN0gyMGtRTnFNNWZRcUtlVkJSQndmNEQtNm52dUxpNGJqWDk0Ti1mVklTeUZBM0tnZw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about banks raising FD rates after the RBI repo hike are confirmed by the Economic Times and Upstox articles.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: FAIL - The draft claims the rate hikes followed an RBI repo rate hike, but the Economic Times source does not mention the RBI or the cause, and the Upstox source title does not explicitly link the hikes to t
+  -> blocked by fact-check
+---
+🇮🇳 SBI SEES RUPEE AT 90-92 PER DOLLAR
+
+📌 SBI expects the rupee to hit 90-92 per dollar as the US Fed keeps interest rates high.
+📊 Rupee projection: 90-92 per dollar
+
+📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 2 sources
+https://www.thehindubusinessline.com/economy/hawkish-us-fed-clouds-global-outlook-sbi-sees-rupee-at-90-92-rbi-pause-in-fy27/article71807377.ece
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about SBI's 90‑92 rupee projection and the Fed's high rates are directly supported by the cited article.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - The post accurately reflects the source's claim that SBI sees the rupee at 90-92 per dollar and attributes the outlook to the hawkish US Fed, with matching location and source details.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇵🇰 PAKISTAN GOLD PRICES SEE SHARP MOVEMENTS
+
+📌 Reports show sharp price shifts in gold rates across Pakistan.
+💡 Gold price changes affect jewelry costs and personal savings.
+#Gold
+
+📍 Pakistan · 📰 Dunya News · ✅ 4 sources
+https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XRW1iaVVjdlUyeHlobWFRNHFSc2YySTFjaW5wRXNwUXBPRG53Z3dVcjNOek5WTnZvUFd6Y01ib21QM2EyalYyc1R6Vzc4aDRT0gFWQVVfeXFMTk10SE01QmhIY01DV3NSSXIwTVhuQWpOOWFnbU02NHFWZWwwMTV3bXJoazVzSFpYbzNSc3k3VVNRUnUxdEY5aEQ3THlfVmYtVVV1emdkRVE?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about sharp gold price movements and the cited Dunya News source are supported, and the general explanation is accurate.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the listed sources and the post contains no unsupported or exaggerated statements.
+  Groq Qwen: PASS - The post's general claim of 'sharp price shifts' is supported by the sources reporting significant movements (both a plunge of Rs11,500 and gains of Rs6,400), and the metadata matches the provided sou
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-61ff7fa0c705
+done: 1 post(s) this run
 === run 2026-12-12T09:47:36Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1429,72 +1498,3 @@ https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-fir
   Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
   Groq Qwen: PASS - All factual claims regarding the number of firms (83), the nature of the pledge (post-quantum security/roadmaps), and the source attribution are directly supported by the provided sources.
   -> HOLD by risk gate: crypto: CRYPTO
----
-🇺🇸 FED RAISES RATES AND SIGNALS MORE HIKES
-
-📌 The US Fed raised interest rates and signaled two more rate hikes ahead.
-📊 Future hikes signaled: 2
-
-📍 US · 📰 Reuters · ✅ 2 sources
-https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about the Fed raising rates and signaling two more hikes are directly supported by the cited Reuters and TradingView sources.
-  Groq GPT-OSS 20B: FAIL - The claim that the Fed signaled two more hikes is sourced from TradingView, not Reuters, so the source attribution is incorrect.
-  -> blocked by fact-check
----
-🇨🇦 BANK OF CANADA RAISES INTEREST RATES AGAIN
-
-📌 The Bank of Canada has raised its key interest rate again.
-💡 Higher rates usually make mortgages and loans more expensive.
-#BankOfCanada
-
-📍 Canada · 📰 The Globe and Mail · ✅ 3 sources
-https://www.theglobeandmail.com/business/commentary/article-the-bank-of-canada-should-be-in-no-rush-to-raise-rates-again/
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims (rate hike, location, source list, and general effect of higher rates) are supported by the cited articles.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - The factual claim that the Bank of Canada raised interest rates is supported by two of the three provided sources, and the general explanation regarding loan costs is accurate.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-6d4969f28fdc
-done: 1 post(s) this run
-=== run 2026-12-09T20:46:25Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 3
-91/171 sources returned news, 962 recent items
-re-check of earlier post: 0 fail / 5 pass
-219 new trusted stories, posting up to 1 this run
----
-🇺🇸 US FED HIKES INTEREST RATE BY 25 BPS
-
-📌 The US Federal Reserve raised interest rates by 25 basis points (0.25%).
-📊 Rate hike: 25 bps
-💡 Higher interest rates usually make loans more expensive.
-#Fed
-
-📍 US · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/market/stock-market-news/us-fed-meeting-what-fomc-rate-outcome-means-for-sensex-nifty-gold-silver-rates-in-india-check-targets-stoploss-11796837085359.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about a 25‑basis‑point Fed rate hike and its general effect on loan costs are directly supported by the Livemint source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Livemint source and the general statement is accurate.
-  Groq Qwen: PASS - The factual claims regarding the 25 bps rate hike, the entity (US Fed), and the source attribution (Mint/Livemint) are directly supported by the provided source text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-a6b3aa8374a0
-done: 1 post(s) this run
-=== run 2026-12-09T19:38:51Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: cb3dfb1379
-held post expired: 5724fab3e3
-held post expired: f12378b656
-daily cap: 12, room left in the last 24h: 4
-85/171 sources returned news, 926 recent items
-re-check of earlier post: 5 fail / 0 pass
-207 new trusted stories, posting up to 1 this run
----
-🇺🇸 BREAKING: US FED RAISES INTEREST RATES BY 0.25%
-
