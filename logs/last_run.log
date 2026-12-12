@@ -1,3 +1,65 @@
+=== run 2026-12-12T03:10:25Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 22638c627b
+held post expired: 2c79519f50
+daily cap: 12, room left in the last 24h: 2
+--- special
+🌅 MORNING BRIEF | 3 things to know today
+
+1️⃣ 🇺🇸 US FED SEES TWO TO THREE MORE INTEREST RATE HIKES
+2️⃣ 🇺🇸 FED'S WALLER SAYS HE DELETED TRUMP EMAIL ON RATES
+3️⃣ 🇮🇳 RBI RAISES BANK RATE TO 6.25%
+
+Verified finance news, explained simply. Follow @FinanceHubW
+published to: website, Instagram Story
+64/171 sources returned news, 581 recent items
+141 new trusted stories, posting up to 1 this run
+---
+🌐 GOLD REBOUNDS AS OIL PLUNGES AND DOLLAR WEAKENS
+
+📌 Gold prices bounced back as falling oil prices pulled down the dollar and bond yields.
+
+📍 Global · 📰 NDTV Profit · ✅ 2 sources
+https://news.google.com/rss/articles/CBMipAFBVV95cUxOczNObkpBa1NXcVNlOFdrUGtwblJVY3VOcy1uS1pzcFhGUjFON0ttX1A5T0pxY1M0dFZNNTNfUTZoUmpaSnFNUDhwOWt4c2lZaG1ldmxGdF9uSGl5V2V4V2NrODdhX1FxOU9haTZ4OGFjakhkcXlUTWhHVnZVbzVFMWlidEgxYW5EMjVlWHM1WURsNzhiaTdBMEItZVBVTHBHUnpxQ9IBrAFBVV95cUxQRnBGOHpiMWV1ek05ckRTRXVoM3NMQXE1a0VJcjhBRnJpanNFc2JwVi1lMVlZMnBMS19ncW1QcVVQUXhDMFlMZTJhNlA3YV82UGw5dFpNb3o4UVFfdVdJYzlqZXB1OWlhSW1kXzZkZEJVak40U1pxVWtSSWlOaTRWUF85S2VDTkduaElWWVF6NWVjb2MwM1g0LWlDb3pPd0xaYmtuaWdqM3B6RjBI?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited NDTV Profit article.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - The factual claims regarding gold rebounding due to falling oil prices, bond yields, and the dollar are directly supported by the source headlines, and the location and source attribution are correct.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🌐 GLOBAL GOLD PRICES SURGE
+
+📌 World gold prices moved higher as the global market recovered.
+💡 Higher gold prices can make buying jewelry more expensive.
+#Gold
+
+📍 Global · 📰 Vietnam.vn · ✅ 3 sources
+https://news.google.com/rss/articles/CBMimAFBVV95cUxOZnhObUt3TUpIWElYekdCX2pkbzYtZ1hwc2hYWGhtbV80ZzRwVDdTYTNNUGhtZ3lCU1BmN2lmV0dJLUNnTlgtWVV1RG9xT0NLRUhuc29COGhDR2xISV9ManBLVkhjQUZDVzUxMnNndEwyVTY0RV9IMkgyT0RwNTF0WG9VaGlab3hHbDVkSnpLSHdxZGdUVVpBTw?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The location tag (📍 Global) does not match the source (Vietnam.vn), violating the required place‑source consistency
+  -> blocked by fact-check
+---
+🇮🇳 GOLD AND SILVER RATES UPDATED ACROSS INDIA
+
+📌 Retail rates for gold and silver were updated across major Indian cities on Dec 12.
+💡 Local retail rates determine what buyers pay for physical gold and silver.
+#Gold
+
+📍 India · 📰 Mint · ✅ 5 sources
+https://www.livemint.com/money/personal-finance/gold-silver-prices-today-12-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797036409313.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are supported by the cited Livemint article and no unsupported claims are made.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Livemint article and the general statement is accurate.
+  Groq Qwen: PASS - All factual claims regarding the date, location, commodities, and source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-6825b9ef148a
+done: 2 post(s) this run
 === run 2026-12-12T01:03:11Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1436,65 +1498,3 @@ daily cap: 12, room left in the last 24h: 2
 #Fed
 
 📍 US · 📰 Mint · ✅ 9 sources
-https://www.livemint.com/market/stock-market-news/us-stocks-today-dow-jones-s-p-500-nasdaq-trade-higher-ahead-of-expected-fed-rate-hike-micron-broadcom-shares-ga-11796829261236.html
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim about Trump pressure is not supported by the cited Mint source, violating the required source attribution
-  -> blocked by fact-check
----
-🇨🇦 BANK OF CANADA RAISES INTEREST RATE TO 2.75%
-
-📌 Canada's central bank raised its key interest rate to 2.75%.
-📊 Key Rate: 2.75%
-💡 Higher rates usually make loans and mortgages costlier.
-#Canada
-
-📍 Canada · 📰 The Globe and Mail · ✅ 20 sources
-https://www.theglobeandmail.com/business/article-bank-of-canada-interest-rate-decision-december-9/
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about the 2.75% rate hike are confirmed by the cited Globe and Mail article and other sources, and the general explanation is accurate.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Globe and Mail source and the explanation is a widely accepted general fact.
-  Groq Qwen: PASS - All factual claims regarding the Bank of Canada raising the rate to 2.75% are directly supported by the provided sources, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-9cb93204600c
----
-🇺🇸 US STOCKS RISE AHEAD OF FED RATE DECISION
-
-📌 The S&P 500 and Nasdaq rose while investors waited for the Fed rate decision.
-📊 S&P 500: 7,266
-💡 Central bank rates usually affect borrowing costs for everyday loans.
-
-📍 US · 📰 Coinpaper · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiowFBVV95cUxNZXhzTTVUcjJONDQwWUhVY0JsTmMyT3hpdXlaQ0t6ZHVpYzEzcDNFQnlZMlBkallldXJLQlgzUnFBV0VpbGxQaFhwdFRXWVZzZ1llSEVwWEFUQ0tiZmFBcE1NSTBUZWtCSnBSWDh4dDJtQjhYbmNiczc3SzMzRVNReFNPSVd3VFBiaGI5Nnh2eDdqWnJVRWhNVXJEbWF5ZTk2dmhZ?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim that Nasdaq rose contradicts the TradingNEWS source showing a decline and the listed source name does not match all cited sources
-  -> blocked by fact-check
----
-🌐 BITCOIN RECLAIMS $50,000 AS QUANTUM FEARS FADE
-
-📌 Bitcoin rose over 6% to $50,135 as fears about quantum computing eased.
-📊 $BTC: $50,135 (+6%)
-#Crypto
-
-📍 Global · 📰 CryptoSlate · ✅ 4 sources
-https://cryptoslate.com/bitcoins-rebound-toward-50000-is-squeezing-short-sellers/
-  written by Gemini
-  Groq GPT-OSS: PASS - All numbers, percentages, and quantum-fear context are directly confirmed by the cited CryptoSlate article and corroborating sources.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
-  Groq Qwen: PASS - All factual claims regarding the price ($50,135), percentage gain (>6%), and the cause (easing quantum fears) are directly supported by the provided sources.
-  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
----
-🌐 STOCKS MIXED AND DOLLAR DIPS BEFORE FED DECISION
-
-📌 European stocks rose while the US dollar fell before the US Fed rate decision.
-
-📍 Global · 📰 KMVU FOX 26 Medford · ✅ 3 sources
-https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeVdQbHVjeGVRY2hrbG5LTGhlcVBMbk1sSWRhUTFIQm92STBBT0xyLTdjRGN1NGdnOHowUE5wQWhpajJ2aWVYWjRfYnVaNHM0S2xUMnRMa1dFeHp5NGlrSmNVT1B4VEJSWk81VE9GLThzZGNCZTkyWUl4b1VfTEJsYlo0d3h0NklkTmpnMjMyYlFXamFCMFdpdUNhTmdjRWFWZm56cTJjVE1OYkF0bTlFSmhtdWJNdWdBeHg3UjZiYU13Y3pEc3pRQXkzSFBYS19jUk5wME53MA?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The 📍 location 'Global' does not match the source KMVU FOX 26 Medford, which is a regional outlet.
-  -> blocked by fact-check
----
-🇺🇸 US STOCKS DRIFT AHEAD OF FED INTEREST RATE DECISION
-
-📌 US stocks moved sideways as investors waited for the Fed rate decision.
-💡 Interest rate decisions can change how much people pay for loans.
-#Fed
