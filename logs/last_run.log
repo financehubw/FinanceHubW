@@ -1,3 +1,9 @@
+=== run 2026-12-12T15:01:26Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-12T13:45:58Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ re-check of earlier post: 0 fail / 4 pass
 
 📍 US · 📰 Cryptonews.net · ✅ 2 sources
 https://news.google.com/rss/articles/CBMiW0FVX3lxTE5paXdEYWkyTURrU3ptd1pKeElWZGJXSUplaWZUVHdITXJhSks3QTRRRDUyMWlRc2gwaFI0NGprc1NDVmNIOGRLUDI5XzRveFcyWGFXeW4zT1ZiZ0k?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post tags the US and Cryptonews.net, but the gold price claim is only supported by the 'Around Prague' article, not the listed source or location.
-  -> blocked by fact-check
----
-🇺🇸 US STOCKS CLOSE FLAT AFTER RECOVERING FROM FED HIKE
-
