@@ -1,3 +1,9 @@
+=== run 2026-12-12T01:03:11Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-11T23:52:41Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeVdQbHVjeGVRY2hrbG5LTGhlcVB
 📌 US stocks moved sideways as investors waited for the Fed rate decision.
 💡 Interest rate decisions can change how much people pay for loans.
 #Fed
-
-📍 US · 📰 BNN Bloomberg · ✅ 11 sources
-https://news.google.com/rss/articles/CBMiywFBVV95cUxNbzktZTBiSkw3QktVYXNHeEd5b1FNbHk3VlludlNtVWVmVDRUMk5qT2RRVmJKeUtoZkl5OWdmZXpCSUc5d0R3MThFZXNZWGJiNUZXeF9SUlJoeG03WEJIeFp4OXNHZHYwbmFMTkp0Y3NYd3RoSVhjNVF5akcyQXlTbzNDbEZ2NVdHbFk3Zm1XTmh3QWZYTmRUX0VQZzFUX2tMTnh0elhqY0RHbDhyYzd0RXJfTnVab1ZzWGNjZDBuSk5LOWdTYkFQUkhCRQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about US stocks drifting sideways ahead of the Fed decision are supported by the BNN Bloomberg source, and the general loan cost explanation is accurate.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited BNN Bloomberg article and the general explanation is accurate.
