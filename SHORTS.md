@@ -1,15 +1,15 @@
 # Shorts catalog
 
-Every Short FinanceHubW has published, newest first: 176 so far, 70,467 YouTube views in total.
+Every Short FinanceHubW has published, newest first: 176 so far, 70,462 YouTube views in total.
 Views and watch-through (the average share of the Short that people watch) come from the YouTube Data and Analytics
 APIs and refresh daily. Each video file is kept in the [`shorts` release](../../releases/tag/shorts).
 
-_Updated 12 Dec 2026, 21:42 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
+_Updated 12 Dec 2026, 22:01 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
 
 | Cover | Short | Posted | Views | Watched | Links |
 |---|---|---|--:|--:|---|
-| <a href="https://youtube.com/shorts/TqN1hisol2M"><img src="site/media/shorts/thumbs/hf2_pmc_1000.jpg" height="112" alt=""></a> | **₹1,000 from your own account. That was the limit.**<br><sub>Money lesson · Money Truth, India</sub> | 12 Dec | 13 |  | [YouTube](https://youtube.com/shorts/TqN1hisol2M) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/hf2_pmc_1000.mp4) |
-| <a href="https://youtube.com/shorts/fCcPkpvw-8U"><img src="site/media/shorts/thumbs/hf2_five_lakh.jpg" height="112" alt=""></a> | **₹10 lakh FD? Only ₹5 lakh is safe**<br><sub>Money lesson · Money Truth, India</sub> | 11 Dec | 31 |  | [YouTube](https://youtube.com/shorts/fCcPkpvw-8U) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/hf2_five_lakh.mp4) |
+| <a href="https://youtube.com/shorts/TqN1hisol2M"><img src="site/media/shorts/thumbs/hf2_pmc_1000.jpg" height="112" alt=""></a> | **₹1,000 from your own account. That was the limit.**<br><sub>Money lesson · Money Truth, India</sub> | 12 Dec | 12 |  | [YouTube](https://youtube.com/shorts/TqN1hisol2M) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/hf2_pmc_1000.mp4) |
+| <a href="https://youtube.com/shorts/fCcPkpvw-8U"><img src="site/media/shorts/thumbs/hf2_five_lakh.jpg" height="112" alt=""></a> | **₹10 lakh FD? Only ₹5 lakh is safe**<br><sub>Money lesson · Money Truth, India</sub> | 11 Dec | 27 |  | [YouTube](https://youtube.com/shorts/fCcPkpvw-8U) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/hf2_five_lakh.mp4) |
 | <a href="https://youtube.com/shorts/H72PFJb0E88"><img src="site/media/shorts/thumbs/hf2_bank_freeze.jpg" height="112" alt=""></a> | **FROZEN: your bank can lock your money overnight**<br><sub>Money lesson · Money Truth, India</sub> | 10 Dec | 23 | 43% | [YouTube](https://youtube.com/shorts/H72PFJb0E88) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/hf2_bank_freeze.mp4) |
 | <a href="https://youtube.com/shorts/RshfJjctArA"><img src="site/media/shorts/thumbs/hf_harshad.jpg" height="112" alt=""></a> | **1992: India's banks were robbed with pieces of paper**<br><sub>Money lesson · Money Truth, India</sub> | 9 Dec | 40 | 69% | [YouTube](https://youtube.com/shorts/RshfJjctArA) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/hf_harshad.mp4) |
 | <a href="https://youtube.com/shorts/R7AUQ5mwMxE"><img src="site/media/shorts/thumbs/vs_cost_tgt_2010.jpg" height="112" alt=""></a> | **Costco vs Target: $1,000 in 2010, who wins?**<br><sub>Data race · Head to Head</sub> | 9 Dec | 51 | 52% | [YouTube](https://youtube.com/shorts/R7AUQ5mwMxE) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/vs_cost_tgt_2010.mp4) |
