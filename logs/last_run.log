@@ -1,3 +1,9 @@
+=== run 2026-12-12T07:47:09Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-12T05:49:14Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://www.livemint.com/market/stock-market-news/us-fed-rate-hike-meeting-outco
 🇺🇸 BITCOIN RECLAIMS $50K AHEAD OF FED DECISION
 
 📌 Bitcoin jumped $10,000 to reclaim $50,000 as US stock indexes fell.
-📊 $BTC: $50,000
-💡 Interest rate changes usually affect borrowing costs on loans.
-
-📍 US · 📰 Cointelegraph.com News · ✅ 3 sources
-https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
-  written by Gemini
