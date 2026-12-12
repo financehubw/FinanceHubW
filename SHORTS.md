@@ -1,10 +1,10 @@
 # Shorts catalog
 
-Every Short FinanceHubW has published, newest first: 175 so far, 70,423 YouTube views in total.
+Every Short FinanceHubW has published, newest first: 175 so far, 70,424 YouTube views in total.
 Views and watch-through (the average share of the Short that people watch) come from the YouTube Data and Analytics
 APIs and refresh daily. Each video file is kept in the [`shorts` release](../../releases/tag/shorts).
 
-_Updated 12 Dec 2026, 05:03 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
+_Updated 12 Dec 2026, 05:49 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
 
 | Cover | Short | Posted | Views | Watched | Links |
 |---|---|---|--:|--:|---|
@@ -57,7 +57,7 @@ _Updated 12 Dec 2026, 05:03 UTC by [`social/archive_shorts.py`](social/archive_s
 | <a href="https://youtube.com/shorts/Dru4ZPvXqXQ"><img src="site/media/shorts/thumbs/news_20261127.jpg" height="112" alt=""></a> | **ECB says two rate hikes are not enough (today's money news)**<br><sub>Money news · Today's Money News</sub> | 27 Nov | 18 | 36% | [YouTube](https://youtube.com/shorts/Dru4ZPvXqXQ) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/news_20261127.mp4) |
 | <a href="https://youtube.com/shorts/5XhtQtBiHw0"><img src="site/media/shorts/thumbs/monthly_nvda_2010.jpg" height="112" alt=""></a> | **$100 a month into Nvidia since 2010 is now worth this**<br><sub>Data race · What If You Invested?</sub> | 27 Nov | 30 | 66% | [YouTube](https://youtube.com/shorts/5XhtQtBiHw0) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/monthly_nvda_2010.mp4) |
 | <a href="https://youtube.com/shorts/wbI_ul__OF4"><img src="site/media/shorts/thumbs/clip_thrift_1948_2.jpg" height="112" alt=""></a> | **1948 educational film: Is buying cheap products actually thrifty?**<br><sub>Real footage · Money History, in Real Footage</sub> | 27 Nov | 295 | 67% | [YouTube](https://youtube.com/shorts/wbI_ul__OF4) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_thrift_1948_2.mp4) |
-| <a href="https://youtube.com/shorts/T1i9TLYtcfw"><img src="site/media/shorts/thumbs/clip_thrift_1948_1.jpg" height="112" alt=""></a> | **1948 educational film: How did teens budget an eight-dollar weekly income?**<br><sub>Real footage · Money History, in Real Footage</sub> | 27 Nov | 38 | 62% | [YouTube](https://youtube.com/shorts/T1i9TLYtcfw) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_thrift_1948_1.mp4) |
+| <a href="https://youtube.com/shorts/T1i9TLYtcfw"><img src="site/media/shorts/thumbs/clip_thrift_1948_1.jpg" height="112" alt=""></a> | **1948 educational film: How did teens budget an eight-dollar weekly income?**<br><sub>Real footage · Money History, in Real Footage</sub> | 27 Nov | 39 | 62% | [YouTube](https://youtube.com/shorts/T1i9TLYtcfw) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_thrift_1948_1.mp4) |
 | <a href="https://youtube.com/shorts/zT3ibTk71uI"><img src="site/media/shorts/thumbs/news_20261126.jpg" height="112" alt=""></a> | **European stocks rally on easing tariff fears (today's money news)**<br><sub>Money news · Today's Money News</sub> | 26 Nov | 26 | 69% | [YouTube](https://youtube.com/shorts/zT3ibTk71uI) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/news_20261126.mp4) |
 | <a href="https://youtube.com/shorts/dp3GZxNrj8o"><img src="site/media/shorts/thumbs/whatif_mcd_1990.jpg" height="112" alt=""></a> | **$1,000 in McDonald's in 1990 is now worth this**<br><sub>Data race · What If You Invested?</sub> | 26 Nov | 30 | 52% | [YouTube](https://youtube.com/shorts/dp3GZxNrj8o) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/whatif_mcd_1990.mp4) |
 | <a href="https://youtube.com/shorts/3rRPnsNKDAw"><img src="site/media/shorts/thumbs/clip_understanding_dollar_1953_2.jpg" height="112" alt=""></a> | **1953 film: Why do wages always follow rising prices?**<br><sub>Real footage · Money History, in Real Footage</sub> | 26 Nov | 1,260 | 63% | [YouTube](https://youtube.com/shorts/3rRPnsNKDAw) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_understanding_dollar_1953_2.mp4) |
