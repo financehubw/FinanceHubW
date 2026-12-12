@@ -1,3 +1,64 @@
+=== run 2026-12-12T09:47:36Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 1277ab1a67
+daily cap: 12, room left in the last 24h: 4
+75/171 sources returned news, 639 recent items
+170 new trusted stories, posting up to 2 this run
+---
+🌐 WORLD GOLD COUNCIL RELEASES 2027 GOLD OUTLOOK
+
+📌 The council outlined three paths for gold, from a price drop to a strong recovery.
+💡 Global tensions, interest rates, and inflation often influence gold prices.
+#Gold
+
+📍 Global · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/money/personal-finance/gold-price-forecast-2027-how-stronger-dollar-us-fed-rates-geopolitical-risks-and-inflation-could-shape-your-returns-11797056354090.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about the WGC's three scenarios and influencing factors are directly supported by the Livemint article.
+  Groq GPT-OSS 20B: FAIL - The post claims two sources, but only one unique source is provided.
+  -> blocked by fact-check
+---
+🌐 BITCOIN FALLS BELOW $47,000 AFTER FED RATE HIKE
+
+📌 Bitcoin dropped below $47,000 following an interest rate hike by the Fed.
+📊 $BTC: Below $47,000
+
+📍 Global · 📰 Crypto News · ✅ 2 sources
+https://news.google.com/rss/articles/CBMifEFVX3lxTE90ZW5ZcjlLcTRaY2FXcTVOeVVRQ1VWZEtMNVpPTFV2R3NrdkpRVGxzR0haZjBkU0d6dVo3Q3BNR2JZSnFnTmZ6V0JONEt6MDE4TGFIcXk4akF4UzZUWEdPUnlmb3FIRnpheFQwTHIxeUJEZVByRGtvRl9DVDY?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim that Bitcoin fell below $47,000 specifically because of a Fed rate hike is not directly supported by the cited sources
+  -> blocked by fact-check
+skip (off-topic or nothing new): symbol__ Stock Quote Price and Forecast
+---
+🇺🇸 US DOLLAR EXTENDS RALLY TO 105.49
+
+📌 The US Dollar Index climbed to 105.493 as expectations for US central bank policy firm up.
+📊 US Dollar Index: 105.493
+
+📍 US · 📰 ActionForex · ✅ 2 sources
+https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTjJWc2hUdHJiV29NckFBNUxZUm1KSk5ZVzZCREttaVpjenpRbmhHNlI3YThpQjgyaVNFd0RkV0x4TmRaMlhQUFZuUUFCUUhqRlUtbWRoa2I3NFNjdDlJNWQ3Z0JEb0JTSTRaa1dPZ21qcU5CdEJXOUsybnZSWjN0SUdvZlRiclloakxHS3RTVndMa0s2LWlfUGdOWDVkOWxtdllkeEt0YTBLekw3Z0owenR4bV96UU5SVUI1czg3UGhhQVpqaUVuaTdXcU9SWDdYMWxPbjhudWNULUNZdTVFUUFqS0tneE0?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All numeric and contextual claims are directly supported by the ActionForex source.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited ActionForex and PrimeXBT sources.
+  Groq Qwen: PASS - All factual claims regarding the US Dollar Index value (105.493), the direction of the rally, and the attribution to ActionForex are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-61ecdad66796
+---
+🇮🇳 TATA SEEKS LEGAL ADVICE ON RBI DRAFT RULES
+
+📌 Tata Trusts and Tata Sons are consulting lawyers over proposed RBI ownership rules.
+
+📍 India · 📰 Business Standard · ✅ 4 sources
+https://news.google.com/rss/articles/CBMi1wFBVV95cUxONEFwVXphZWhNWklzczEzRUoyUjBxdUt4a1F0MDhiZ0dveUFYY0l4SXR4VWF2WUJoR1l6V1MxTHhOaDF3d18tR0c3UXpkZHRuZTN5X3prZlBfZWtyTEhSZXN5Rk5sVTJKU18zMjlhekYyb2NOZU96UDdmQTQ4Y0dNakY0c2Mtb1lKQWxOcjhJRmFVejVYUjFrdDhTbE50cnp2eVIyc2RjQllScXd5X2tfemdNNzVsLUZJYk5RX0NDel9OYXQwWjBQUW8tZEtqR1QzeThuQm1kNNIB3AFBVV95cUxQVi1LRmZIdkNWTG9SNEtzOGtYRjgtcG9EOWRIdENsaFIwbjNJT0R3Q1puTkprRU1BcU11SmlPZ0FWamMtNkJoYm9aTnZueVlwWVpGbm5JUHBESHZsbGFjeWIxLWVXSTlrUUIwV1F0UVRtcDNFVTNpNXZmd1lMTTExYmc3cFBpUmxxM2YyRlY0YU5jZG44VnN2QlQtdHVPbzBCRmVSU2piODVydS1vNE9teFhpOG9CVm9GbHR5WFM1REJtTkVONWl3anlTc3NmV3BlanBKWlQtWHVzMDNk?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about Tata Trusts and Tata Sons seeking legal advice on RBI draft ownership rules are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Business Standard source.
+  Groq Qwen: PASS - All factual claims regarding the entities (Tata Trusts, Tata Sons), the action (seeking legal advice/consulting lawyers), and the subject (RBI draft NBFC ownership rules) are directly supported by the
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-c7a51dc61de7
+done: 2 post(s) this run
 === run 2026-12-12T07:47:09Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1437,64 +1498,3 @@ re-check of earlier post: 5 fail / 0 pass
 ---
 🇺🇸 BREAKING: US FED RAISES INTEREST RATES BY 0.25%
 
-📌 The US Fed raised interest rates by 0.25% to between 4.00% and 4.25%.
-📊 Fed Rate: 4.00% to 4.25%
-
-📍 US · 📰 Cointelegraph.com News · ✅ 5 sources
-https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about the Fed's 0.25% rate hike to a 4.00‑4.25% range are directly supported by the listed sources.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the 0.25% rate hike, the new target range of 4.00%-4.25%, the location, and the source attribution are directly supported by the provided sources.
-  -> HOLD by risk gate: crypto: crypto; breaking/unconfirmed: BREAKING
----
-🇺🇸 BREAKING: US FED RAISES INTEREST RATES TO 4.25%
-
-📌 The US Fed raised its main interest rate by 0.25% to a 4.00%-4.25% range.
-📊 US Fed Rate: 4.00% - 4.25%
-
-📍 US · 📰 MarketWatch.com · ✅ 16 sources
-https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about the Fed's 0.25% hike to a 4.00‑4.25% range are confirmed by the listed sources.
-  Groq GPT-OSS 20B: FAIL - The claim that there are 16 sources is unsupported by the listed sources.
-  -> blocked by fact-check
----
-🇺🇸 FED RAISES INTEREST RATES BY A QUARTER POINT
-
-📌 The US central bank raised interest rates by a quarter point in a unanimous vote.
-💡 Higher interest rates usually make loans and debt more expensive.
-#Fed
-
-📍 US · 📰 BeInCrypto · ✅ 3 sources
-https://news.google.com/rss/articles/CBMidkFVX3lxTE51RWRWMFB3cXpBV0RkalptTGxhaWlHVko5cXQ3Nmx2QUhzODBQcm1ORkdTeHhrSlhndE4zOFBpbDkxLTlvUjZSV3A2U1M2SGVpaENhTkFFLXNrWVJMVmFZbnBCeFBQMzJ6Smp0SlFvanljYWZMQ3c?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim of a unanimous quarter‑point rate hike is not directly supported by the listed BeInCrypto source, which discusses expected hikes, not the actual decision.
-  -> blocked by fact-check
----
-🇺🇸 🔄 UPDATE: BREAKING: US FED RAISES INTEREST RATES BY 0.25%
-
-📌 The US Federal Reserve raised its main interest rate by 25 basis points (0.25%).
-📊 Rate hike: +25 bps
-
-📍 US · 📰 Al Jazeera · ✅ 27 sources
-https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim of "✅ 27 sources" is not supported by the provided source list.
-  -> blocked by fact-check
----
-🇺🇸 US FED RAISES INTEREST RATES BY 0.25%
-
-📌 The US Fed raised its key interest rate by 25 basis points (0.25%).
-📊 Fed rate hike: +0.25% (25 bps)
-
-📍 US · 📰 Mint · ✅ 10 sources
-https://www.livemint.com/market/stock-market-news/us-fed-rate-hike-meeting-outcome-announced-after-fomc-deliberations-decision-for-25-bps-what-kevin-warsh-said-11796837991597.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All stated facts (0.25% rate hike, US location, Mint source) are directly supported by the cited article.
-  Groq GPT-OSS 20B: FAIL - The claim that the post cites 10 sources is unsupported by the provided list.
-  -> blocked by fact-check
----
-🇺🇸 BITCOIN RECLAIMS $50K AHEAD OF FED DECISION
-
-📌 Bitcoin jumped $10,000 to reclaim $50,000 as US stock indexes fell.
