@@ -1,29 +1,3 @@
 /home/runner/work/FinanceHubW/FinanceHubW/magazine/daily_free.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   d = dt.datetime.utcnow().date()          # today's edition (published the same evening, Mon-Fri)
-109/171 sources returned news, 1264 recent items
-  big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  big #28 draft 2: Groq GPT-OSS: PASS - All factual statements are directly supported by the cited sources. | Groq GPT-OSS 20B: PASS - All factual claims are supported by the cited sources. | Groq Qwen: PASS - All factual claims regarding the interest rate hike magnitude, final rate level, future signals, and China's policy plans are directly supported by the provided sources.
-  big: story #28 ok in 79s
-  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  pol #30 draft 2: Groq GPT-OSS: FAIL - The slide includes a €1 million figure, which is not mentioned in the source.
-  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  pol: story #30 ok in 84s
-  biz: rejected: biz_headline must be 1-34 characters (it is 35); biz_stats note must be 1-18 characters; each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); each biz_stats value
-  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
-  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
-  biz: story #21 failed in 4s
-  biz: rejected: biz_stats needs exactly two figures
-  biz #1 draft 2: Groq GPT-OSS: PASS - All factual claims about Bitcoin dropping below $48,000, hitting $47,462, erasing a push above $50,000, and November inflation matching forecasts are directly supported by the Bitcoin Magazine source. | Groq GPT-OSS 20B: PASS - All factual claims are supported by the provided sources. | Groq Qwen: PASS - All factual claims regarding the price levels ($48,000, $47,462, $50,000), the timing (Thursday), and the cause (November inflation matching forecasts) are directly supported by the Bitcoin Magazine s
-  biz: story #1 ok in 5s
-  up #15 draft 1: Groq GPT-OSS: FAIL - The sources confirm the trade truce extension and a Trump‑Xi meeting, but do not substantiate that it is their fourth face‑to‑face meeting this year.
-  up #15 draft 2: Groq GPT-OSS: PASS - All factual statements about the trade truce extension and the scheduled Trump‑Xi meeting at the G20 are confirmed by the cited sources. | Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources. | Groq Qwen: PASS - All factual claims regarding the extension of the trade truce and the scheduled meeting between Trump and Xi at the G20 are supported by the provided sources.
-  up: story #15 ok in 6s
-  r1 #14 draft 1: Groq GPT-OSS: PASS - The source explicitly states tokenisation could add up to £33 billion a year to UK GDP by 2035. | Groq GPT-OSS 20B: PASS - The slide’s claim that tokenisation could add up to £33 billion a year to UK GDP by 2035 is directly supported by the FCA source. | Groq Qwen: PASS - The slide's claim that tokenization could add up to £33 billion a year to UK GDP by 2035 is directly supported by the source text.
-  r1: story #14 ok in 3s
-  r2 #16 draft 1: Groq GPT-OSS: PASS - The claim about Japan considering a new EV tax of around $25 a year is directly supported by the Nikkei Asia source. | Groq GPT-OSS 20B: PASS - The slide’s claim about Japan considering a new EV tax of around $25 a year is directly supported by the Nikkei Asia source. | Groq Qwen: PASS - The claim that Japan is considering a new EV tax of around $25 a year is directly supported by the Nikkei Asia source.
-  r2: story #16 ok in 3s
-  r3 #10 draft 1: Groq GPT-OSS: FAIL - Sources mention a 2% oil price drop and US political shifts, but do not specify a US vote or limit the effect to the Americas.
-  r3 #10 draft 2: Groq GPT-OSS: PASS - All claims (2% drop, political shifts in U.S. and Israel, de‑escalation hopes) are supported by the cited sources. | Groq GPT-OSS 20B: FAIL - The 2% decline is only mentioned in one source; the others do not specify the percentage.
-  r3 #10 draft 3: Groq GPT-OSS: PASS - The sources confirm a 2% oil price drop, U.S. and Israeli political shifts, and raised hopes of de‑escalation. | Groq GPT-OSS 20B: FAIL - The 2% decline is only mentioned in one source; the others do not specify the percentage.
-  r3: story #10 ok in 6s
-Draft ready for review: magazine/daily/2026-12-11/edition.json (not published)
+The Daily for 2026-12-11 already exists; nothing to do
