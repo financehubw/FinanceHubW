@@ -1,25 +1,5 @@
 [
  {
-  "id": "631d63c4da",
-  "text": "🌏 ASIAN STOCKS TUMBLE ON US RATE AND AI CONCERNS\n\n📌 Asian stock markets fell, with South Korean shares dropping over 4%.\n📊 South Korean stocks: down >4%\n\n📍 Asia · 📰 Nikkei Asia · ✅ 5 sources\nhttps://asia.nikkei.com/business/markets/asian-stocks-currencies-fall-amid-fed-hawkishness-ai-concerns",
-  "why": [
-   "fact-check only just passed (2 checkers)"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-11T04:27:03Z",
-  "approved": false
- },
- {
-  "id": "c6e37b6a38",
-  "text": "🇯🇵 JAPAN CENTRAL BANK SEES WIDER PAY RISES NEXT YEAR\n\n📌 Japan's central bank says many smaller companies will likely keep raising wages next year.\n\n📍 Japan · 📰 Miami Herald · ✅ 5 sources\nhttps://news.google.com/rss/articles/CBMicEFVX3lxTE9zUV9XZEc4aXhsaDN6bjYtRkhIYXN6eGxWSDdfVFN2N0F4ODhzempJTjhXYWlvd1lUSElYcVFFU2h0cTlFeUdlWVF5WGtEelp2YXlBMU12SlcxRWtyZlZVZFJFWkJINTJ5LU9Ob2UtTkQ?oc=5",
-  "why": [
-   "fact-check only just passed (2 checkers)"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-11T04:33:12Z",
-  "approved": false
- },
- {
   "id": "1277ab1a67",
   "text": "🇮🇳 INDIA GOVERNMENT BOND YIELDS FALL\n\n📌 India's benchmark bond yield fell 3 basis points to 7.2264%.\n📊 Benchmark yield: 7.2264% (-3 bps)\n\n📍 India · 📰 Economic Times · ✅ 3 sources\nhttps://economictimes.indiatimes.com/markets/bonds/india-bonds-ride-treasury-rally-before-new-10-year-sale/articleshow/136645142.cms",
   "why": [
@@ -47,6 +27,16 @@
   ],
   "quote_tweet_id": null,
   "held_at": "2026-12-12T03:08:57Z",
+  "approved": false
+ },
+ {
+  "id": "b41d75fe25",
+  "text": "🇮🇳 SBI SEES RUPEE AT 90-92 PER DOLLAR BY END OF FY27\n\n📌 SBI expects the rupee to trade between 90 and 92 per US dollar by the end of FY27.\n📊 Rupee target: 90-92 per dollar by FY27\n\n📍 India · 📰 Ians Live · ✅ 4 sources\nhttps://news.google.com/rss/articles/CBMiwwFBVV95cUxQTkRhaVVHd0NIWHZjNC1uRmRPREFnOXdhMEVUMG44WnRqU1ZfTVpvTVVJZ19USTZVcFlEVVlabmM1VGJfWjUzREZCdWxWVE0xckdMRkRhTjljaTJOVVM1QUs3aWV5bkZpZEs4b2VUUVhVVXk5enFHNUkxakFmbUN0LVR3aDRJd1NDcHJHcjBrOUJJbWc1cEtXVUMwbDN2aWNfN0RtVDdEdDIzUzVHYktzVjFqYWY5MXI0UkxCWmVjSjNlc3c?oc=5",
+  "why": [
+   "fact-check only just passed (2 checkers)"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-12T05:14:11Z",
   "approved": false
  }
 ]

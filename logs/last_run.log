@@ -1,3 +1,59 @@
+=== run 2026-12-12T05:15:13Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 631d63c4da
+held post expired: c6e37b6a38
+daily cap: 12, room left in the last 24h: 2
+75/171 sources returned news, 641 recent items
+re-check of earlier post: 0 fail / 4 pass
+159 new trusted stories, posting up to 1 this run
+---
+🇮🇳 SBI SEES RUPEE AT 90-92 PER DOLLAR BY END OF FY27
+
+📌 SBI expects the rupee to trade between 90 and 92 per US dollar by the end of FY27.
+📊 Rupee target: 90-92 per dollar by FY27
+
+📍 India · 📰 Ians Live · ✅ 4 sources
+https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTkRhaVVHd0NIWHZjNC1uRmRPREFnOXdhMEVUMG44WnRqU1ZfTVpvTVVJZ19USTZVcFlEVVlabmM1VGJfWjUzREZCdWxWVE0xckdMRkRhTjljaTJOVVM1QUs3aWV5bkZpZEs4b2VUUVhVVXk5enFHNUkxakFmbUN0LVR3aDRJd1NDcHJHcjBrOUJJbWc1cEtXVUMwbDN2aWNfN0RtVDdEdDIzUzVHYktzVjFqYWY5MXI0UkxCWmVjSjNlc3c?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (SBI's rupee target 90‑92 per dollar by FY27 end, location India, source IANS Live) are directly supported by the cited sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the SBI's forecast of the rupee trading between 90-92 per dollar by FY27 are directly supported by the provided sources, and the location and source attribution are correc
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🌐 GOLD REBOUNDS BUT FACES WEEKLY LOSS
+
+📌 Gold rose as the dollar fell, but is still down 1.7% this week.
+📊 Gold weekly change: -1.7%
+💡 A weaker dollar often makes gold cheaper for buyers using other currencies.
+#Gold
+
+📍 Global · 📰 Economic Times
+https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss/articleshow/136671799.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All numeric and directional claims are directly supported by the Economic Times article.
+  Groq GPT-OSS 20B: FAIL - The explanation that a weaker dollar makes gold cheaper for buyers using other currencies is incorrect.
+  -> blocked by fact-check
+---
+🇪🇺 EUROPE'S STOXX 600 HITS TWO-WEEK LOW
+
+📌 European stocks fell 0.64% on Friday, dragged down by bank and energy shares.
+📊 STOXX 600: -0.64% on Friday
+
+📍 Europe · 📰 Economic Times
+https://economictimes.indiatimes.com/markets/us-stocks/news/europes-stoxx-600-ends-at-two-week-low-as-energy-and-banks-weigh-rate-outlook-in-focus/articleshow/136671864.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All figures, percentages, and descriptions are directly supported by the Economic Times article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Economic Times article.
+  Groq Qwen: PASS - All factual claims regarding the index performance, percentage drop, day of the week, and contributing sectors are directly supported by the source text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-2f9602220b14
+done: 1 post(s) this run
 === run 2026-12-12T03:10:25Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1442,59 +1498,3 @@ https://www.euronews.com/2026/12/09/federal-reserve-raises-rates-and-signals-mor
 
 📌 Gold, silver, and platinum rose as US Treasury yields fell before the Fed rate decision.
 
-📍 US · 📰 Seeking Alpha · ✅ 2 sources
-https://news.google.com/rss/articles/CBMioAFBVV95cUxQZzF0MkpoeTNSczgyTjBMQjFaZU9jNTNId2l6aG5UZV9wdmRfOUNEeVQzQ29FdTQzcW1CeHc5SENMcEZVTjR3X1pqRzJmVFJRZkxfV1VVYjQtYUdkdnd1RlJRVmpKQTJGLVBuV2l2c0hhSUh6V3FDWEZ5U3ZQQlJYbUE4M29IVmhaQWxHb1JJaHhpRW5jZGhkZGI2VGg2YnM5?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about gold, silver, platinum rising as Treasury yields fell ahead of the Fed decision are directly supported by the two cited sources.
-  Groq GPT-OSS 20B: FAIL - Source name does not match all cited sources (only Seeking Alpha listed, but Pluang also cited).
-  -> blocked by fact-check
----
-🇺🇸 US FED EXPECTED TO RAISE RATES TO 4%-4.25%
-
-📌 The US Fed is expected to raise interest rates to 4%-4.25% today.
-📊 Fed Target Rate: 4%-4.25%
-💡 Higher rates usually make loans and borrowing more expensive.
-#Fed
-
-📍 US · 📰 Beinsure · ✅ 2 sources
-https://news.google.com/rss/articles/CBMijAFBVV95cUxONnFsNjM1bFZacnM0WWZRcXdGN1h5dDRmd2hvbllxeEtqWExQODFPM2NONHNSNFJfV3BtREJ5MmJOSzliZUdhODY0X2tONEhNckxjbTd6Q3JHY2NRdjVWdU93ZF9GZnQ3b3RnX2c0aG5PY2Y1dF9xUzkwUm5CTHU2OFpsMzh5UEdVVVZGQw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the Beinsure source and the general explanation is correct.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Beinsure source and the explanation is a general, widely accepted fact.
-  Groq Qwen: FAIL - The draft claims there are 2 sources, but only one unique source (Beinsure) is provided in the source list (News18 is not included).
-  -> blocked by fact-check
----
-🇺🇸 US FED RAISES INTEREST RATES BY 0.25%
-
-📌 The US Fed raised interest rates (cost of borrowing) by 0.25% to 4%-4.5%.
-📊 US Fed Rate: 4%-4.5% (+0.25%)
-💡 Higher interest rates usually make loans and borrowing more expensive.
-#Fed
-
-📍 US · 📰 Mint
-https://www.livemint.com/market/stock-market-news/us-fed-rate-hike-impact-us-stocks-remain-under-pressure-after-widely-expected-25-bps-rate-hike-11796837060781.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about the 0.25% rate hike to 4%-4.5% are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the source.
-  Groq Qwen: PASS - All factual claims regarding the rate hike magnitude, new rate range, and source attribution are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-96c9e1ce9e4a
-done: 1 post(s) this run
-=== run 2026-12-09T17:43:51Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 33d3f001cf
-daily cap: 12, room left in the last 24h: 2
-95/171 sources returned news, 1016 recent items
-241 new trusted stories, posting up to 2 this run
----
-🇺🇸 FED EXPECTED TO RAISE RATES DESPITE TRUMP PRESSURE
-
-📌 The US Fed is expected to hike interest rates despite pressure from Donald Trump.
-💡 Higher interest rates usually make loans and mortgages more expensive.
-#Fed
-
-📍 US · 📰 Mint · ✅ 9 sources
