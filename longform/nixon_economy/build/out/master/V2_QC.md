@@ -18,3 +18,4 @@
 | Footage drop test (scratch copy) | a still in `footage/A10/` → shot E125 re-rendered automatically, 6.20 s = slot length |
 | Voice swap test (scratch copy) | 303 external line files → `VO_EXT=… vo.py` rebuilt narration, timings and captions (305 sentences, 0 missing ids); `assemble.py --plan` re-cut to the new length with 0 gaps. No manual retiming |
 | Overwrite guard | `assemble.py --name=nixon_master` refuses to run |
+| Burned-in subtitles (Nixon address) | All 8 A01 shots (E001, E064–E070) checked on frame: placeholder slates, no subtitles. Clean WHCA source + reject rule added to pack 17 |

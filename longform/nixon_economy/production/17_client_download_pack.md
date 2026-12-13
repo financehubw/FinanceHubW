@@ -21,6 +21,12 @@ Fetch these on an open network and drop them at the exact path, then run the res
 | A06 | E033, E055, E061, E062, E063, E088, E089, E140, E141, E142 | Official portraits in VO order: Connally, Burns, Shultz, McCracken, Volcker (name files 01_..05_) | https://www.federalreserve.gov/aboutthefed/bios/board/default.htm | JPG/TIFF, largest available (≥2000 px long side) | Official US gov portraits = public domain; check each credit line | `footage/A06/01_connally.jpg` | Wikimedia Commons official portraits (check each is a US-gov work) |
 | THUMB | thumbnail A | Nixon official portrait, 1971 (White House/NARA) | https://commons.wikimedia.org/wiki/File:Richard_Nixon_presidential_portrait.jpg | JPG, ≥1500 px tall, head-and-shoulders | US federal work = public domain (verify on page) | `footage/thumb/nixon.jpg` | Nixon Library official photo (WHPO) |
 
+### ⚠ A01 Nixon address (15 Aug 1971): clean source only
+- **Reject** any copy with burned-in subtitles, captions, logos or watermarks. An archive.org copy carries burned-in Spanish subtitles: **do not use archive.org copies of this speech**.
+- Use the White House Communications Agency (WHCA) original via the National Archives catalog (search: https://catalog.archives.gov/search?q=WHCA%20Nixon%20address%20August%2015%201971) or the Richard Nixon Presidential Library audiovisual collection (https://www.nixonlibrary.gov/audiovisual). US federal work, public domain.
+- Check before you drop it in: scrub the whole clip and confirm the lower third is clean. Then save it as `build/footage/A01/01_address_19710815.mp4`.
+- Affects shots E001, E064–E070. In the V2 these are all placeholder slates, so V2 contains no subtitled footage (checked 2026-12-13).
+
 Already replaced locally (no download needed): **A13** (9 shots) → MAP02 graphic, **A15** (5 shots) → MAP05 graphic, both approved free backups.
 
 ## FRED / chart data
