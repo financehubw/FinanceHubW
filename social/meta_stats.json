@@ -1,25 +1,9 @@
 {
  "totals": {
-  "ig_views": 17772,
+  "ig_views": 17622,
   "fb_views": 0
  },
  "shorts": [
-  {
-   "file": "clip_paint47.mp4",
-   "title": "Prices in 1947: a gallon of paint cost $2.98",
-   "posted": "2026-11-10T22:33:59Z",
-   "ig": {
-    "views": 161,
-    "reach": 122,
-    "likes": 1,
-    "comments": 1,
-    "shares": 0,
-    "saved": 0
-   },
-   "fb": {
-    "views": 0
-   }
-  },
   {
    "file": "compound_2_rule72.mp4",
    "title": "The rule of 72: how fast your money doubles | Compound Interest #2",
@@ -1913,13 +1897,21 @@
    "title": "₹1,000 from your own account. That was the limit.",
    "posted": "2026-12-12T13:45:57Z",
    "ig": {
-    "views": 103,
-    "reach": 84,
+    "views": 114,
+    "reach": 95,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
+   "fb": {
+    "views": 0
+   }
+  },
+  {
+   "file": "hf2_harshad.mp4",
+   "title": "1992: one man robbed India's banks with paper",
+   "posted": "2026-12-13T15:00:57Z",
    "fb": {
     "views": 0
    }
