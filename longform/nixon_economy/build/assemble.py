@@ -56,6 +56,9 @@ def plan():
             ty, vis, ref = first if j % 2 == 0 else alt
             rows.append({"shot": f"E{len(rows) + 1:03d}", "start": round(t0 + j * seg, 3), "end": round(t0 + (j + 1) * seg, 3),
                          "chapter": ch, "type": ty, "visual": vis, "asset": ref, "excerpt": b["text"][:160]})
+    # close the small pauses between beats so picture never drifts ahead of the voice
+    for a, b in zip(rows, rows[1:]):
+        a["end"] = b["start"]
     # snap the very end to the narration length
     rows[-1]["end"] = TIM["duration"]
     with open(OUT / "edl.csv", "w", newline="") as f:
@@ -155,8 +158,8 @@ def master(rows):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(video)], check=True)
     bed = OUT / "music_bed.wav"; music_bed(TIM["duration"], bed)
     mp4 = MASTER / "nixon_master.mp4"
-    fc = ("[1:a]aformat=sample_rates=48000:channel_layouts=stereo,volume=1.0[vo];"
-          "[2:a]volume=0.55[bed];[bed][vo]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[ducked];"
+    fc = ("[1:a]aformat=sample_rates=48000:channel_layouts=stereo,volume=1.0,asplit=2[vo][sc];"
+          "[2:a]volume=0.55[bed];[bed][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[ducked];"
           "[vo][ducked]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-i", str(OUT / "vo" / "narration.wav"), "-i", str(bed),
                     "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
