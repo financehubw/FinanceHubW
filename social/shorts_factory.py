@@ -390,9 +390,33 @@ def _kokoro(text: str, mp3: Path) -> list[dict]:
     import numpy as np
     import soundfile as sf
     if _KOKORO[0] is None:
-        from kokoro import KPipeline
-        _KOKORO[0] = KPipeline(lang_code="a", repo_id="hexgrad/Kokoro-82M")
+        try:
+            from kokoro import KPipeline
+            _KOKORO[0] = KPipeline(lang_code="a", repo_id="hexgrad/Kokoro-82M")
+        except Exception:  # noqa: BLE001  no Hugging Face access: same model via kokoro-onnx (GitHub release files)
+            _KOKORO[0] = "onnx"
+    if _KOKORO[0] == "onnx":
+        return _kokoro_onnx(text, mp3, np, sf)
     return _kokoro_join(_KOKORO[0](text, voice=KOKORO_VOICE, speed=1.04), mp3, np, sf)
+
+
+def _kokoro_onnx(text: str, mp3: Path, np, sf) -> list[dict]:
+    """kokoro-onnx fallback (models in ~/.cache/kokoro). It gives no word times, so each sentence's
+    duration is spread over its words by length: close enough for caption sync."""
+    import re
+    from types import SimpleNamespace as NS
+    from kokoro_onnx import Kokoro
+    d = Path.home() / ".cache/kokoro"
+    k = Kokoro(str(d / "kokoro-v1.0.onnx"), str(d / "voices-v1.0.bin"))
+    chunks = []
+    for sent in [x for x in re.split(r"(?<=[.!?])\s+", text.strip()) if x]:
+        a, sr = k.create(sent, voice=KOKORO_VOICE, speed=1.04, lang="en-us")
+        ws = sent.split(); dur = len(a) / sr; tot = sum(len(w) + 1 for w in ws); t = 0.0; toks = []
+        for w in ws:
+            dw = dur * (len(w) + 1) / tot
+            toks.append(NS(text=w, start_ts=t, end_ts=t + dw)); t += dw
+        chunks.append(NS(audio=a, tokens=toks))
+    return _kokoro_join(chunks, mp3, np, sf)
 
 
 def _kokoro_join(chunks, mp3: Path, np, sf, sr: int = 24000) -> list[dict]:

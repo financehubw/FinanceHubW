@@ -21,3 +21,4 @@
 
 Music & sound per chapter: `../package.md` §7. The rest of `../package.md` is superseded by this folder.
 - 13_broll_picks.csv — public-domain picks per archival shot
+- 14_shorts_packaging.md — 3 Shorts: titles, descriptions, hashtags, pinned comments, end screens, CTAs (scored)
