@@ -4,8 +4,8 @@
  "thumb": "Gold: $35 in 1971 → *{price:GC=F*1}* today",
  "thumb_photo": "gold bars",
  "thumb_tag": "MONEY HISTORY",
- "caption": "On August 15, 1971, President Nixon stopped foreign governments from swapping dollars for gold at $35 an ounce. He also froze wages and prices for 90 days and put a 10% surcharge on imports.\nThe freeze didn't stop inflation, which hit about 11% in 1974. Gold trades near {price:GC=F*1} an ounce today.",
- "comment": "Should money be backed by something like gold? 👇",
+ "caption": "On August 15, 1971, President Nixon stopped foreign governments from swapping dollars for gold at $35 an ounce. He also froze wages and prices for 90 days and put a 10% surcharge on imports.\nThe freeze didn't stop inflation, which hit about 11% in 1974. Gold trades near {price:GC=F*1} an ounce today.\nWatch the full documentary on our channel.",
+ "comment": "Rescue or mistake? Full documentary on our channel 👇",
  "tags": [
   "#nixon",
   "#gold",
@@ -31,7 +31,7 @@
  },
  "scenes": [
   {
-   "say": "August fifteenth, nineteen seventy-one. A Sunday night. Nixon interrupts prime-time TV.",
+   "say": "One Sunday night in nineteen seventy-one, a President went on live TV... and cut the dollar loose from gold.",
    "photo": "vintage television",
    "clip": {
     "kicker": "Washington",
@@ -74,6 +74,12 @@
    "photo": "gold bars",
    "big": "{price:GC=F*1}",
    "sub": "gold per ounce today"
+  },
+  {
+   "say": "Was it a rescue, or a mistake we're still paying for? The full story is on our channel.",
+   "photo": "vintage television",
+   "big": "FULL STORY",
+   "sub": "Nixon's gold gamble · long video on our channel"
   }
  ]
 }
