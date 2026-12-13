@@ -2272,6 +2272,22 @@
     "Instagram": "Instagram could not process the video: Error: Media upload has failed with error code 2207052"
    },
    "format": "hf_short"
+  },
+  {
+   "file": "hf2_harshad.mp4",
+   "title": "1992: one man robbed India's banks with paper",
+   "date": "2026-12-13T15:00:57Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/b55VdgdGl_o",
+    "Facebook": "2634230530377642"
+   },
+   "failed": [
+    "Instagram"
+   ],
+   "errors": {
+    "Instagram": "Instagram could not process the video: Error: Media upload has failed with error code 2207052"
+   },
+   "format": "hf_short"
   }
  ]
 }
