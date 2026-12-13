@@ -1,3 +1,26 @@
+=== run 2026-12-13T15:17:18Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+80/171 sources returned news, 644 recent items
+re-check of earlier post: 5 fail / 0 pass
+172 new trusted stories, posting up to 1 this run
+---
+🇬🇧 BANK OF ENGLAND EXPECTED TO RAISE RATES TO 4.25%
+
+📌 Traders expect the UK central bank to lift its base rate by 0.25% to 4.25%.
+📊 Expected base rate: 4.25%
+
+📍 UK · 📰 The Guardian · ✅ 3 sources
+https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row
+  written by Gemini
+  Groq GPT-OSS: PASS - All numbers, percentages, and attributions match the Guardian article.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the Guardian source.
+  Groq Qwen: PASS - All factual claims regarding the Bank of England, the expected rate hike to 4.25%, and the source attribution are directly supported by the provided Guardian article.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-79cc962bd76a
+done: 1 post(s) this run
 === run 2026-12-13T13:16:21Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1475,26 +1498,3 @@ https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html
 🇺🇸 US INFLATION HOLDS AT 3.7%
 
 📌 US inflation stayed at 3.7% as consumer prices fell 0.1% in November.
-📊 US Inflation: 3.7%
-💡 High inflation often leads central banks to keep interest rates high.
-
-📍 US · 📰 Cointelegraph.com News · ✅ 2 sources
-https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
-  written by Gemini
-  Groq GPT-OSS: PASS - All numeric and factual claims are directly supported by the Cointelegraph article.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
-  Groq Qwen: PASS - All factual claims regarding the inflation rate, price change, and source attribution are directly supported by the provided sources.
-  -> HOLD by risk gate: crypto: crypto
----
-🇺🇸 US FED RAISES INTEREST RATES BY 0.25%
-
-📌 The US Fed (central bank) raised interest rates by 0.25%.
-📊 Fed rate hike: +0.25%
-💡 Higher rates usually make loans and credit more expensive for people.
-#Fed
-
-📍 US · 📰 Reuters · ✅ 3 sources
-https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFJ1MTFhZ3ZjeS1QbEwtZktRMWRGMWxXdy1BcGtfQ0ZfLVhPRVYydlQxRWhlWUpQQjU5VVVxY1hncnZRcXVzcUdaSHhvdnhBUk8xZ0oxdHhjb1FxYThXWExKRWE3dnJackZTZlpqaDhUeVhfdXYwWTlENGZKb25GNFBZRUdyYkdSTGZibnFIN0RUcGpsS05mVnFIZWo5aFlGd29fNDZ3S01aLWFlcFVINml3?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - Reuters confirms the Fed raised rates by 0.25% and the general explanation about higher rates is correct.
-  Groq GPT-OSS 20B: FAIL - The post claims there are 3 sources, but the list actually contains 4 sources.
