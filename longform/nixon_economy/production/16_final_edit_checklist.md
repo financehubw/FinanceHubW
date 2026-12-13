@@ -45,5 +45,5 @@ Review cut: 220 shots, of which **65 are archival placeholder slates** (plan: `1
   - Solo Burns or McCracken: name cards over the Cabinet inserts.
   - Thumbnail portrait: get the Commons file by hand.
 - [ ] Before the final render, spot-check every insert shot. The label must be legible and the date correct.
-- [ ] The thumbnail needs `footage/thumb/nixon.jpg`, the Commons 2429x2939 public-domain copy.
+- [x] Thumbnail portrait: `footage/thumb/nixon.jpg` = NARA 66394332 (4246x5363, Unrestricted). Test thumbnails built 2026-12-13.
 - [ ] The only Short to publish is the freeze Short V2, `build/out/shorts/nixon_freeze_1971_v2.mp4`, with 3.3%. The `site/media/shorts/nixon_freeze_1971.mp4` copy (3.2%) is outdated: do not publish it.
