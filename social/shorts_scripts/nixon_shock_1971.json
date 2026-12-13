@@ -1,0 +1,79 @@
+{
+ "id": "nixon_shock_1971",
+ "title": "The night Nixon cut the dollar loose from gold",
+ "thumb": "Gold: $35 in 1971 → *{price:GC=F*1}* today",
+ "thumb_photo": "gold bars",
+ "thumb_tag": "MONEY HISTORY",
+ "caption": "On August 15, 1971, President Nixon stopped foreign governments from swapping dollars for gold at $35 an ounce. He also froze wages and prices for 90 days and put a 10% surcharge on imports.\nThe freeze didn't stop inflation, which hit about 11% in 1974. Gold trades near {price:GC=F*1} an ounce today.",
+ "comment": "Should money be backed by something like gold? 👇",
+ "tags": [
+  "#nixon",
+  "#gold",
+  "#dollar",
+  "#inflation",
+  "#moneyhistory",
+  "#finance"
+ ],
+ "sources": [
+  "Federal Reserve History, 'Nixon Ends Convertibility of U.S. Dollars to Gold and Announces Wage/Price Controls' (federalreservehistory.org)",
+  "U.S. Office of the Historian, 'Nixon and the End of the Bretton Woods System, 1971–1973' (history.state.gov)",
+  "BLS CPI-U annual average change, 1970 and 1974",
+  "Gold futures (GC=F), Yahoo Finance, at render time"
+ ],
+ "_script_notes": {
+  "target": "~48 s · 118 words · voice Brian nPczCjzI2devNBz1zQrb",
+  "check": [
+   "⚠ Scene 3: 'more dollars abroad than gold to back them'. Foreign official dollar claims (~$40bn+) vs the US gold stock (~$10bn) in 1971. Confirm both figures before putting them on screen; the line itself has no numbers.",
+   "⚠ Scene 2: inflation 'about six percent'. CPI-U annual avg 1970 = 5.7%. Spoken rounded, the screen shows 5.7%.",
+   "✓ Aug 15 1971 address; $35/oz since 1934; 90-day wage/price freeze; 10% import surcharge [Fed History]",
+   "✓ Dollar floats from 1973 [Office of the Historian]; CPI 1974 = 11.0% [BLS]"
+  ]
+ },
+ "scenes": [
+  {
+   "say": "August fifteenth, nineteen seventy-one. A Sunday night. Nixon interrupts prime-time TV.",
+   "photo": "vintage television",
+   "clip": {
+    "kicker": "Washington",
+    "year": "1971",
+    "text": "The President addresses the nation on the economy"
+   }
+  },
+  {
+   "say": "America has a problem. Prices are up about six percent a year... and jobs are scarce.",
+   "photo": "grocery receipt",
+   "big": "5.7%",
+   "sub": "inflation, 1970"
+  },
+  {
+   "say": "Worse, the world holds more dollars than America has gold to back them.",
+   "photo": "gold vault",
+   "big": "$35",
+   "sub": "per ounce of gold, fixed since 1934"
+  },
+  {
+   "say": "So Nixon shuts the gold window. Dollars can no longer be swapped for gold.",
+   "photo": "closed sign",
+   "big": "CLOSED",
+   "sub": "dollar-to-gold conversion"
+  },
+  {
+   "say": "He also freezes wages and prices for ninety days, and taxes imports ten percent.",
+   "photo": "padlock",
+   "big": "90 days",
+   "sub": "wage and price freeze, plus a 10% import surcharge"
+  },
+  {
+   "say": "It didn't hold. By nineteen seventy-four, inflation hit eleven percent.",
+   "photo": "rising chart",
+   "big": "11%",
+   "sub": "inflation, 1974"
+  },
+  {
+   "say": "And gold? Thirty-five dollars then... about {price:GC=F*1} today.",
+   "photo": "gold bars",
+   "big": "{price:GC=F*1}",
+   "sub": "gold per ounce today"
+  }
+ ]
+}
