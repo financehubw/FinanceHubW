@@ -1,3 +1,76 @@
+=== run 2026-12-13T05:58:08Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: b41d75fe25
+daily cap: 12, room left in the last 24h: 4
+--- poll
+🗳️ SUNDAY POLL
+
+Where are you putting most of your savings this month?
+
+Vote below 👇
+72/171 sources returned news, 565 recent items
+146 new trusted stories, posting up to 3 this run
+skip (off-topic or nothing new): India-Canada Trade Deal: No Tariff Concessions On Dairy, Meat, Poultry And Other Farm Products
+---
+🇮🇳 GOLD DROPS 29 PERCENT FROM PEAK
+
+📌 Gold prices fell from a peak of 1.8 lakh rupees to 1.27 lakh rupees.
+📊 Peak: ₹1.8 lakh
+📊 Current: ₹1.27 lakh
+#Gold
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/market/commodities/gold-crashes-29-from-2026-peak-of-rs-1-8-lakh-to-rs-1-27-lakh-is-worst-behind-or-will-2027-bring-a-golden-comeback-11797088751453.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All numerical and factual claims are directly supported by the Livemint article.
+  Groq GPT-OSS 20B: PASS - All numerical and factual statements are directly supported by the cited Mint article.
+  Groq Qwen: PASS - All factual claims regarding the percentage drop, peak price, current price, location, and source are directly supported by the provided source text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-57bdb6f870a9
+---
+🇮🇳 INDIA STOCKS FACE NEW TESTS IN 2027
+
+📌 India's $814 billion stock market comeback faces major tests beyond AI in 2027.
+📊 Market rebound: $814 billion
+#India
+
+📍 India · 📰 Economic Times · ✅ 6 sources
+https://news.google.com/rss/articles/CBMizAFBVV95cUxNM0o4cE1ZZHdOeWMweVpxSktaTmlqaTFlb2FPSmExOWx0N3pRWmplcjUtYXVEcUdrbVdKbHBfN2sxU0RkOVQwNnhLUVRpX1E0VDZUdWVuN2RidHc5X0ZCLUplVThMWVB0SnRMcmNDSkMyVm9INVZ0TXROd19fUlZ2QVBWLXhwNF9UdmprdXFQS2FrUTZXcnlIbEZKN1lHN3JQeTRhd19mYm9ZSWVkSUo5MS1QbGFaZjNPZXRaaGx1TGwwazZzRE10NUJzSmjSAdIBQVVfeXFMTldITzZwcDNHcUF4TjllZjBIS2x5T3lUWHlkUDJ0ME9FWGtla2wwalRwdl9jbFlDcjNqVkdlNlRRSnJjV3NyT2JkWVNYQTNrbWRqR2ZWdS1NTHFGcHRqS0l3dm1VdjZEcUtxNHJld0VRX1M1R215OTJiOVBwVjVpczR0MlVUQVpxWUdublhlaGppdkNwQ0ZvY0ZuZHRCN0ZUZ0hZUFJhb0tocURfTXJDS3dtdkt1LUd1MzhIU2dXVWl2dG9xdlhiWHpuY0NvNS0yOGJ3?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (market size $814 billion, comeback, tests in 2027, India location) are directly supported by the cited Economic Times article and related sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the listed sources.
+  Groq Qwen: PASS - All factual claims regarding the $814 billion market value, the 2027 timeframe, and the 'tests beyond AI' narrative are directly supported by the provided sources, and the location and source attribut
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-3075fbc07454
+---
+🇨🇦 CANADA AND INDIA AGREE TO CUT TARIFFS
+
+📌 Canada and India finished talks to cut or remove taxes on 95% of trade.
+📊 Tariffs cut: >95% of trade
+
+📍 Canada · 📰 Daily Times Of Bangladesh · ✅ 5 sources
+https://news.google.com/rss/articles/CBMiggFBVV95cUxQclEwalROd1ZnNFNNbWNJYTFfNXRUaVEtLWRGYXIyOXVfUGpJSmlOai13bnJaZ1o1dVJjNDU5anhiTWNMVVhYempzWk85SGdydEVLNzBOeFF0YV92TzJMdDdCcFFtMjRPdy1VdEpjUnZiNldSTFdJZTB2aVBDMlViNGJn?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The location 📍 Canada does not match the source Daily Times Of Bangladesh, which is based in Bangladesh
+  -> blocked by fact-check
+---
+🇺🇸 FED SIGNALS MORE RATE HIKES IN 2027
+
+📌 The US central bank points to more interest rate (the cost of borrowing money) hikes in 2027.
+💡 Higher rates usually make loans costlier.
+#Fed
+
+📍 US · 📰 Economic Times
+https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTUcxQmlpcVN3dGNKbmVuNXgzdzd1S3NSRzgyWDJUbHF0RDFpZkZhTnpWb0VXVmtpNHZQNGduSXlDZ2RHU1FkdXN1aGdjNHVfaVVCZF9IcnpYckI5ZE5MNWlUbHhCMDExRnV5TktHV1ZaYXo0eWdhRXQxSzVEcnp3TEN1MkhHc1VWMnF6R1F6b0lZVVlqaHlBMmRJemNaQlVPa3NFcEIwc3h4aXYxbV8tRmNqaThGaWpXV0VrTTBfenBJTVFmRWY1STFsQmJONHJ3RUlrTjl3SV8tX2RybVcwT3ZOdHQ4SFljc0ZBSk5xMUrSAeoBQVVfeXFMT1pDQkVlcGg3cmhUbldIRlFrV3NNRUNlcVdUMV9JUFc2MDNkb3R1Yl9nNWR3MWZvLTE1ZGJJMFpSRGhFeGZXUVNQTUJhVVdSMGFLX05SWVJCRHdGQUpiSmRtNlA2aDVzcWhQZGhfa3JWNm1zVzBNYnNZUXBzclpEZjU0TGd2a3hWdzlid0VYakE1TkJRdVktTGs1WHRvMkRMZjQzeVNNWmtFREF6cnlWV0prVVB1cy1pYjJZLUZnV1Y4QTktT3Jzck5TdzF1ZjZGNTI0MUdlM2Q2dXRYa2pwUHV6amgtR0d3ek9n?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the Economic Times article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Economic Times article.
+  Groq Qwen: PASS - The post accurately reflects the source headline regarding the Fed signaling more rate hikes in 2027, and the general explanation of higher rates is correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-8e291f7b6450
+done: 3 post(s) this run
 === run 2026-12-13T03:58:12Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1425,76 +1498,3 @@ https://www.thehindubusinessline.com/markets/d-street-pares-gains-amid-us-fed-ra
   -> blocked by fact-check
 ---
 🇺🇸 US FED RAISES INTEREST RATES
-
-📌 The US Fed raised interest rates while investors wait for inflation data.
-💡 Higher interest rates usually make loans and debt more expensive.
-#Fed
-
-📍 US · 📰 FXStreet · ✅ 3 sources
-https://news.google.com/rss/articles/CBMikgFBVV95cUxNV1ZnRVRIOHZ2X28wdThhc1VOajhVcWZtR19RQ2dkbGNfQ0lOSlYtUDNjQjNEWERQMjRCVFN3ZjBUZTFYMlJ4X1hUaWhjcnFIQVN4c3BXMDBFTFhLNHFoNDhhQXk3WmlWMkNoc29xTjZVT0lybG1xeWNQSWdhRDRtaDQxTUZvaGctVnFNSFU3aW10QQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about the Fed raising rates and investors awaiting inflation data are supported by the cited sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - The post accurately reflects the sources' reporting on the Fed rate hike and investor anticipation of CPI data, with correct attribution and a valid general explanation.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🇬🇧 FTSE 100 SEEN FLAT AFTER FED RATE HIKE
-
-📌 London's FTSE 100 index is set to open flat near a high of 10,978.17.
-📊 FTSE 100: 10,978.17
-💡 Changes in US interest rates can affect stock markets globally.
-#UK
-
-📍 UK · 📰 London South East · ✅ 2 sources
-https://news.google.com/rss/articles/CBMisAFBVV95cUxPTUVqWHJqZjlpUHU5ZXZhQ1gwbDRnWUQ5aWN0Q1NXeXNwcDlBMEpJY21pN3Q1TFlKal9pY2prMmxFNUt4bUJJUGFFZTJoQ2NsQXRrakZjMzZLVmNNTkR5ZHA4azFBRndDNkcxeGd1N0t2ZEd1a2JJek9ubEVaaWxLWmxSOUxKMm1PN2hvQl9Rek0zekxLcjVZTjE1R0dRNHFyNm1jQVZKR28zV0tvZ3VVSw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements, numbers, and source attribution are directly supported by the cited articles.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the FTSE 100 level, the 'flat' outlook, and the context of the Fed rate hike are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-7248ab13b81d
-done: 1 post(s) this run
-=== run 2026-12-10T06:41:27Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: afa9eb81bf
-daily cap: 12, room left in the last 24h: 4
-100/171 sources returned news, 1101 recent items
-222 new trusted stories, posting up to 3 this run
----
-🇮🇳 INDIAN RUPEE RISES TO 92.46 AGAINST US DOLLAR
-
-📌 The Indian rupee rose 12 paise to 92.46 against the US dollar in early trade.
-📊 Rupee vs Dollar: 92.46 (+12 paise)
-
-📍 India · 📰 Economic Times · ✅ 6 sources
-https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-12-paise-to-92-46-against-us-dollar-in-early-trade/articleshow/136610686.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All numbers, direction, date, and source attribution are directly confirmed by the cited Economic Times article and corroborating sources.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: FAIL - The source 'Investment Guru' states the rupee 'weakens' against the US dollar, which contradicts the post's claim that it 'rises'.
-  -> blocked by fact-check
----
-🇺🇸 FED RAISES US INTEREST RATES TO 4%-4.25%
-
-📌 The US central bank raised its benchmark interest rate to 4%-4.25%.
-📊 Fed rate: 4%-4.25%
-💡 Higher rates usually make loans costlier.
-#Fed
-
-📍 US · 📰 Gulf News · ✅ 15 sources
-https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUZ0NzUwb090bDFyVmRwR1VuR0ltQ3FERmdNbmdURnlNMWp0SC1teE1DVFlDbEluYmxmVUFvVjhaM2dtNFVVS2Fka29fbWdIOEhHdXc0S1YzSl9xUE9fb25NbWRadHM5Zm9CaWJuVHZqbWlRdm16Z3piWktueThYMHhVeTNWZjRZcEF0ZlVvaGZDSk04VzRaM0tmY9IBqwFBVV95cUxQUWgxU0UzTW5ZRTJycVN0ZTdCMDA0MG1MWV94RTA5anJ2ZE55cnJDQ3EwNV9YQTlUcUFzNGZiaWZ5MUUwUXhJOWhXOTZaNFJ5WVo3bDJiNXN3R1J1WkJkUHdUa2xsWElfWU5tQUlGSEF4d3MzRUo4cGo3SU0yVFRqYkFGdHBFTW85ZzRzR3ZaX0NnUE1WX0YtQWFtaGgtd0F1UXBNVk9Gdm8zVEE?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about the Fed raising rates to 4%-4.25% and the general effect of higher rates are directly supported by the cited sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
-  Groq Qwen: FAIL - The source 'Dainik Jagran MP CG' explicitly states the decision was made in 2026, which contradicts the historical fact that the Fed raised rates to 4%-4.25% in 2023, and the post presents this as a c
-  -> blocked by fact-check
-skip (off-topic or nothing new): Fed rate hike impact on Indian stock market: How will Nifty and Bank Nifty react? Check support, resistance levels
-skip (off-topic or nothing new): Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow
----
-🇮🇳 RUPEE GAINS AS OIL PRICES FALL
-
-📌 The Indian rupee strengthened while government bonds faded on US rate signals.
