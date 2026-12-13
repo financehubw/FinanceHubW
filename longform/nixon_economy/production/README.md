@@ -1,0 +1,22 @@
+# Nixon documentary: production package
+
+"The Night Nixon Broke the Dollar (1971)" · 16:9 · ≈25:32 · English, US audience
+
+| File | What |
+|---|---|
+| 01_project_brief.md | Goal, audience, rules, constraints |
+| 02_research_dossier.md | Timeline, policy matrix, interpretive camps, bibliography |
+| 03_fact_check_table.csv | 53 claims, value, source, status |
+| 04_full_script.md | Record-ready narration with timestamps + scorecard + end screen |
+| 05_storyboard.csv | 222 shots, timecodes, VO, visual, asset |
+| 06_3d_scene_prompts.md | 6 realistic 3D scenes (Blender specs + optional AI prompts) |
+| 07_motion_graphics_plan.md | 28 graphics/maps with data sources |
+| 08_asset_manifest.csv | Assets: source, license, check, use, backup |
+| 09_titles_thumbnails.md | 10 titles, 5 thumbnails, scored |
+| 10_editing_blueprint.md | Timeline, rhythm, audio, captions, delivery |
+| 11_final_quality_check.md | QC + client report |
+| 12_seo_metadata_endscreen.md | Description, tags, end screen, pinned comment |
+| chapters.txt | Generated chapter list |
+| tools/build.py | Retime → storyboard → chapters → checks |
+
+Music & sound per chapter: `../package.md` §7. The rest of `../package.md` is superseded by this folder.

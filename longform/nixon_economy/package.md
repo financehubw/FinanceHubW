@@ -1,5 +1,7 @@
 # Nixon's Economic Mistakes: How One President Changed America, the Markets, and the World
 
+> **Superseded** by `production/` (keep for §0 storytelling principles and §7 music only).
+
 Long-form 16:9 faceless documentary · target 27–28 min · narration ≈ 3,900 words at ~145 wpm
 Voice: Brian `nPczCjzI2devNBz1zQrb` (style-bible §4) · fonts: Oswald / Inter / Courier Prime (§2 long-form)
 Markers: `[src: n]` = row in the fact table (§6) · ⚠ = verify before lock · `...` = 0.4 s breath · `[SILENCE]` = 1–1.5 s of dead air.
