@@ -1,0 +1,54 @@
+id,claim,value_or_status,verify_with,status
+1,"Nixon address ""The Challenge of Peace"", Sun Aug 15 1971, evening, prime time; ""suspend temporarily the convertibility""",✓,American Presidency Project (UCSB) speech text; Nixon Library video,SOURCED
+2,"Camp David meeting Aug 13–15 1971; Connally, Burns, Shultz, Volcker, McCracken, Safire present",✓,"Federal Reserve History ""Nixon Ends Convertibility…""; Jeffrey Garten, *Three Days at Camp David* (2021)",SOURCED
+3,$35/oz official price,"Since the Gold Reserve Act, Jan 1934",Fed History; US Treasury,SOURCED
+4,"Bretton Woods conference July 1944, 44 nations",✓,IMF history; Office of the Historian (history.state.gov),SOURCED
+5,Private gold ownership restricted 1933 (EO 6102); legal again Dec 31 1974,✓,Fed History; Public Law 93-373,SOURCED
+6,US gold stock ~$24–25bn (1949) → ~$10bn (1971); US held ~70% of world official gold (1949) ⚠,⚠ the share is ~2/3–75% depending on source,"World Gold Council historical reserves; Treasury Bulletin; Eichengreen, *Globalizing Capital*",VERIFY
+7,"Triffin dilemma, 1960 (*Gold and the Dollar Crisis*)",✓,Fed History / IMF,SOURCED
+8,Foreign dollar liabilities exceeded US gold by early 1960s; several times larger by 1971,✓ the direction; ⚠ the exact ratio,"Bordo & Eichengreen (eds.), *A Retrospective on the Bretton Woods System*; Fed History",VERIFY
+9,London Gold Pool 1961–Mar 1968; two-tier market from Mar 1968,✓,"Fed History ""London Gold Pool""; BIS",SOURCED
+10,Vietnam + Great Society spending; 1968 tax surcharge came late,✓,"CBO / Office of the Historian; Fed History ""Great Inflation""",SOURCED
+11,"CPI annual avg: 1965 1.6%, 1969 5.5%, 1970 5.7%, 1971 4.4%, 1972 3.2%, 1973 6.2%, 1974 11.0%, 1975 9.1%; Mar 1980 y/y 14.8%",✓,BLS CPI-U (FRED CPIAUCSL),SOURCED
+12,Recession Dec 1969–Nov 1970,✓,NBER business-cycle dates,SOURCED
+13,Unemployment ~3.5% (late 1969) → ~6.0% (1971); 9.0% May 1975,✓,BLS LNS14000000 (FRED UNRATE),SOURCED
+14,1971 first US merchandise trade deficit since 1893,✓ the commonly cited figure,Census Bureau historical trade; Fed History,SOURCED
+15,"West Germany floats the mark, May 1971",✓ (May 10 1971),Bundesbank history; Fed History,SOURCED
+16,Reuss subcommittee (JEC) report Aug 1971 called the dollar overvalued ⚠,⚠,"JEC Subcommittee on International Exchange and Payments, Aug 1971 report",VERIFY
+17,"UK request for gold cover of ~$3bn, Aug 11–12 1971","✓ widely reported; form disputed (conversion vs. a guarantee or ""cover"" on reserves; some say Nixon's team misread it). Keep ""reportedly asked to protect""","FRUS 1969–76 vol. III doc 168 (history.state.gov/historicaldocuments/frus1969-76v03/d168); Garten, *Three Days at Camp David* (2021); Nixon Library almanac Aug 13 1971",SOURCED
+18,Nixon blamed the 1960 loss partly on the economy/Fed,"✓ (Nixon, *Six Crises*)","Nixon, *Six Crises* (1962); Abrams 2006",SOURCED
+19,10% import surcharge; removed after the Smithsonian,✓,Speech text; Office of the Historian,SOURCED
+20,Phase I freeze Aug 15–Nov 13 1971; Phase II Pay Board/Price Commission; Phase III Jan 1973; 2nd freeze Jun 13 1973; Phase IV; controls lapse Apr 30 1974,✓,"Rockoff, *Drastic Measures* (1984); Fed History; Cost of Living Council records",SOURCED
+21,Nixon worked at the OPA (price controls) in 1942,✓,Nixon Library biography,SOURCED
+22,Polls showed broad support for the freeze ⚠,⚠ find a Gallup figure,Gallup archives; Roper Center,VERIFY
+23,"Dow +32.93 (≈+3.6%) on Aug 16 1971, the largest one-day point gain to date; record volume ⚠","✓ points; ⚠ the ""record volume"" wording",WSJ/Dow Jones historical data; NYSE fact book,VERIFY
+24,"Yen 360/$ since 1949; the July 15 1971 China announcement = the first ""Nixon shock"" in Japan",✓,Bank of Japan; Office of the Historian,SOURCED
+25,European/Japanese FX markets closed/disrupted the following week ⚠,"⚠ the Tokyo market stayed open for days, absorbing dollars",IMF Annual Report 1972,VERIFY
+26,"Connally: ""The dollar is our currency, but it's your problem"" (G10, Rome, Nov/Dec 1971)",✓ widely attributed,Volcker & Gyohten; Fed History,SOURCED
+27,"Smithsonian Agreement Dec 18 1971: gold $38, ~7.9% devaluation, yen 308, bands ±2.25%; Nixon quote ""most significant monetary agreement…""",✓,Fed History; American Presidency Project (remarks Dec 18 1971),SOURCED
+28,"1972: 49 states, ~60.7% of the popular vote",✓,National Archives / FEC,SOURCED
+29,"The household = a composite, no invented quotes",n/a,—,SOURCED
+30,30-yr mortgage ~7.3–7.5% (1971); ~9–10% (1974),✓,Freddie Mac PMMS (from Apr 1971),SOURCED
+31,Gasoline ~36¢/gal (1971) ⚠,⚠,EIA historical retail gasoline / BLS average price data,VERIFY
+32,Regulation Q capped deposit rates (~5% passbook),✓,"Fed History ""Regulation Q""",SOURCED
+33,"1972 Soviet grain purchase (""Great Grain Robbery""); farm exports boom",✓,USDA ERS; Fed History,SOURCED
+34,1973 freeze: meat shortages; poultry farmers drowned/gassed ~1m chicks as feed costs rose under capped prices,"✓ contemporary reports; ""about a million"" is the reported estimate","TIME, ""Controls: A Threat of Food Shortage"" (Jul 1973); Congressional Record 1973 (Muskie archives, ""Chicken Feed""); Yergin & Stanislaw, *The Commanding Heights*",SOURCED
+35,OAPEC embargo Oct 1973; crude ~$3 → ~$12/bbl by early 1974,✓,"Office of the Historian ""Oil Embargo 1973–74""; EIA",SOURCED
+36,Emergency Petroleum Allocation Act (Nov 1973) kept oil price/allocation controls,✓,Federal Register / EIA,SOURCED
+37,"Odd-even gas rationing in some states, 1973–74",✓,EIA; state archives,SOURCED
+38,"Dow 1,051.70 (Jan 11 1973) → 577.60 (Dec 6 1974), −45%",✓,Dow Jones historical; S&P −48% (S&P),SOURCED
+39,Nixon pressured Burns (tapes); fast money growth in 1972; debate over the cause,✓ interpretation flagged,"Burton Abrams, ""How Richard Nixon Pressured Arthur Burns"", *JEP* 2006; Fed History ""Great Inflation""",SOURCED
+40,"Firms relabeled products as ""new"" to escape controls ⚠",⚠,Rockoff 1984; the Cost of Living Council reports,VERIFY
+41,Gold ~$180–195 by Dec 1974,✓,LBMA historical PM fix,SOURCED
+42,Germany favored floating; France favored a gold role ⚠,⚠ simplify carefully,Eichengreen; Volcker & Gyohten,VERIFY
+43,Feb 12 1973 devaluation to $42.22; generalized float Mar 1973,✓,Fed History; IMF,SOURCED
+44,Jamaica Accords Jan 1976; IMF Second Amendment effective 1978,✓,IMF history,SOURCED
+45,Dollar depreciation eroded OPEC real revenue; one cause among several,✓ interpretation,Hammes & Wills (2005) *Independent Review*; IMF,SOURCED
+46,Petrodollar recycling → bank lending to LDCs → 1982 debt crisis,✓,"Fed History ""Latin American Debt Crisis""; FDIC ""History of the Eighties""",SOURCED
+47,"Currency futures launched at the CME's IMM, May 1972",✓,CME Group history,SOURCED
+48,The dollar remains the dominant reserve/trade currency,✓,"IMF COFER; Fed ""International Role of the Dollar"" (annual)",SOURCED
+49,2nd oil shock 1979 (Iranian Revolution),✓,EIA,SOURCED
+50,Volcker: Treasury Under Sec. 1969–74; Fed chair Aug 1979; fed funds peak ~20% (1981),✓,Fed History; FRED FEDFUNDS,SOURCED
+51,The gold standard deepened the Great Depression; low inflation since the 1990s,✓ mainstream view,"Eichengreen, *Golden Fetters*; Bernanke (1995); BLS",SOURCED
+52,"Friedman argued for floating rates (1953 ""The Case for Flexible Exchange Rates"")",✓,"Friedman, *Essays in Positive Economics*",SOURCED
+53,"Historians' ""middle view""",interpretation,"Irwin, ""The Nixon Shock after Forty Years"" (2013, *Journal of International Money and Finance*)",SOURCED
