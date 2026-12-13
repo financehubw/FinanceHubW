@@ -245,7 +245,7 @@ In nineteen seventy-two and seventy-three, world grain prices surged, helped by 
 **13:40** In June nineteen seventy-three, with inflation climbing again, Nixon ordered a second freeze. [src 20]
 This time it backfired fast.
 Ranchers held cattle back from market rather than sell at a loss. Meat counters emptied. [src 34]
-News reports showed poultry farmers destroying chicks they couldn't afford to raise at frozen prices. [src 34] ⚠
+News reports described poultry farmers drowning hundreds of thousands of chicks they couldn't afford to feed at frozen prices. [src 34]
 
 **14:05** Shortages are what price controls look like from the inside.
 The price tag says one thing. The shelf says another.
@@ -562,7 +562,7 @@ Legend: **ARC** archival · **MG** motion graphic · **MAP** animated map · **3
 | 14 | 1971 first US merchandise trade deficit since 1893 | ✓ the commonly cited figure | Census Bureau historical trade; Fed History |
 | 15 | West Germany floats the mark, May 1971 | ✓ (May 10 1971) | Bundesbank history; Fed History |
 | 16 | Reuss subcommittee (JEC) report Aug 1971 called the dollar overvalued ⚠ | ⚠ | JEC Subcommittee on International Exchange and Payments, Aug 1971 report |
-| 17 | UK request for cover/conversion of ~$3bn, Aug 1971 ⚠ | ⚠ disputed in the literature; keep "reportedly" | Garten 2021; Volcker & Gyohten, *Changing Fortunes* |
+| 17 | UK request for gold cover of ~$3bn, Aug 11–12 1971 | ✓ widely reported; form disputed (conversion vs. a guarantee or "cover" on reserves; some say Nixon's team misread it). Keep "reportedly asked to protect" | FRUS 1969–76 vol. III doc 168 (history.state.gov/historicaldocuments/frus1969-76v03/d168); Garten, *Three Days at Camp David* (2021); Nixon Library almanac Aug 13 1971 |
 | 18 | Nixon blamed the 1960 loss partly on the economy/Fed | ✓ (Nixon, *Six Crises*) | Nixon, *Six Crises* (1962); Abrams 2006 |
 | 19 | 10% import surcharge; removed after the Smithsonian | ✓ | Speech text; Office of the Historian |
 | 20 | Phase I freeze Aug 15–Nov 13 1971; Phase II Pay Board/Price Commission; Phase III Jan 1973; 2nd freeze Jun 13 1973; Phase IV; controls lapse Apr 30 1974 | ✓ | Rockoff, *Drastic Measures* (1984); Fed History; Cost of Living Council records |
@@ -579,7 +579,7 @@ Legend: **ARC** archival · **MG** motion graphic · **MAP** animated map · **3
 | 31 | Gasoline ~36¢/gal (1971) ⚠ | ⚠ | EIA historical retail gasoline / BLS average price data |
 | 32 | Regulation Q capped deposit rates (~5% passbook) | ✓ | Fed History "Regulation Q" |
 | 33 | 1972 Soviet grain purchase ("Great Grain Robbery"); farm exports boom | ✓ | USDA ERS; Fed History |
-| 34 | 1973 meat shortages under the freeze; reports of farmers killing chicks ⚠ | ✓ shortages; ⚠ the chicks (contemporary news reports) | Rockoff 1984; NYT/TIME archive (cite, don't reproduce) |
+| 34 | 1973 freeze: meat shortages; poultry farmers drowned/gassed ~1m chicks as feed costs rose under capped prices | ✓ contemporary reports; "about a million" is the reported estimate | TIME, "Controls: A Threat of Food Shortage" (Jul 1973); Congressional Record 1973 (Muskie archives, "Chicken Feed"); Yergin & Stanislaw, *The Commanding Heights* |
 | 35 | OAPEC embargo Oct 1973; crude ~$3 → ~$12/bbl by early 1974 | ✓ | Office of the Historian "Oil Embargo 1973–74"; EIA |
 | 36 | Emergency Petroleum Allocation Act (Nov 1973) kept oil price/allocation controls | ✓ | Federal Register / EIA |
 | 37 | Odd-even gas rationing in some states, 1973–74 | ✓ | EIA; state archives |

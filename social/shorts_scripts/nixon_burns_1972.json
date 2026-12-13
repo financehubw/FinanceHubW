@@ -1,0 +1,68 @@
+{
+ "id": "nixon_burns_1972",
+ "title": "The President who leaned on the Fed before an election",
+ "thumb": "Nixon vs. *the Fed*",
+ "thumb_photo": "federal reserve building",
+ "thumb_tag": "MONEY HISTORY",
+ "caption": "White House tapes record President Nixon pressing Fed Chairman Arthur Burns for easier money ahead of the 1972 election. Money growth was rapid that year, and Nixon won 49 states. Inflation reached 11% in 1974. Historians still debate how much Burns acted on the pressure.\nWatch the full documentary on our channel.",
+ "comment": "Should presidents be able to pressure the Fed? Full documentary on our channel 👇",
+ "tags": [
+  "#nixon",
+  "#federalreserve",
+  "#inflation",
+  "#moneyhistory",
+  "#economics",
+  "#finance"
+ ],
+ "sources": [
+  "Burton A. Abrams, 'How Richard Nixon Pressured Arthur Burns: Evidence from the Nixon Tapes', Journal of Economic Perspectives 20(4), 2006",
+  "Federal Reserve History, 'The Great Inflation'",
+  "BLS CPI-U annual averages 1972–1974",
+  "National Archives, 1972 Electoral College results"
+ ],
+ "_script_notes": {
+  "target": "~40 s · 93 words",
+  "check": [
+   "No direct tape quotes: paraphrase only unless the exact NARA transcript is cited",
+   "Say 'pressed', not 'ordered'; Burns' own role is debated"
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Secret White House tapes caught a President pushing the Federal Reserve before an election.",
+   "photo": "reel to reel tape recorder",
+   "big": "THE TAPES",
+   "sub": "Nixon White House, 1971–72"
+  },
+  {
+   "say": "The President was Richard Nixon. The Fed chairman was his own pick, Arthur Burns.",
+   "photo": "federal reserve building",
+   "big": "Burns",
+   "sub": "Fed Chairman from 1970"
+  },
+  {
+   "say": "Nixon believed a weak economy had cost him the nineteen-sixty election. He wanted easy money for seventy-two.",
+   "photo": "election ballot",
+   "big": "1972",
+   "sub": "the election Nixon would not lose"
+  },
+  {
+   "say": "Money flowed. The economy boomed. Nixon won forty-nine states.",
+   "photo": "rising chart",
+   "big": "49",
+   "sub": "states won, 1972"
+  },
+  {
+   "say": "Two years later, inflation hit eleven percent.",
+   "photo": "grocery receipt",
+   "big": "11%",
+   "sub": "U.S. inflation, 1974"
+  },
+  {
+   "say": "Did the Fed bend, or just get it wrong? The full story is on our channel.",
+   "photo": "vintage television",
+   "big": "FULL STORY",
+   "sub": "Nixon's gold gamble · long video on our channel"
+  }
+ ]
+}

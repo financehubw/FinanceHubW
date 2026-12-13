@@ -21,7 +21,7 @@
   "Gold futures (GC=F), Yahoo Finance, at render time"
  ],
  "_script_notes": {
-  "target": "~48 s · 118 words · voice Brian nPczCjzI2devNBz1zQrb",
+  "target": "~36 s · 84 words",
   "check": [
    "⚠ Scene 3: 'more dollars abroad than gold to back them'. Foreign official dollar claims (~$40bn+) vs the US gold stock (~$10bn) in 1971. Confirm both figures before putting them on screen; the line itself has no numbers.",
    "⚠ Scene 2: inflation 'about six percent'. CPI-U annual avg 1970 = 5.7%. Spoken rounded, the screen shows 5.7%.",
@@ -31,43 +31,37 @@
  },
  "scenes": [
   {
-   "say": "One Sunday night in nineteen seventy-one, a President went on live TV... and cut the dollar loose from gold.",
+   "say": "August fifteenth, nineteen seventy-one. Nixon goes on live TV... and cuts the dollar loose from gold.",
    "photo": "vintage television",
    "clip": {
     "kicker": "Washington",
     "year": "1971",
-    "text": "The President addresses the nation on the economy"
+    "text": "The President addresses the nation"
    }
   },
   {
-   "say": "America has a problem. Prices are up about six percent a year... and jobs are scarce.",
-   "photo": "grocery receipt",
-   "big": "5.7%",
-   "sub": "inflation, 1970"
-  },
-  {
-   "say": "Worse, the world holds more dollars than America has gold to back them.",
+   "say": "For twenty-seven years, thirty-five dollars bought a foreign government one ounce of American gold.",
    "photo": "gold vault",
    "big": "$35",
-   "sub": "per ounce of gold, fixed since 1934"
+   "sub": "= 1 ounce of gold, since 1934"
   },
   {
-   "say": "So Nixon shuts the gold window. Dollars can no longer be swapped for gold.",
+   "say": "But the world now held far more dollars than America had gold.",
+   "photo": "dollar bills",
+   "big": "$ > gold",
+   "sub": "foreign dollar claims vs. U.S. gold, 1971"
+  },
+  {
+   "say": "So Nixon shut the gold window, taxed imports, and froze wages and prices.",
    "photo": "closed sign",
    "big": "CLOSED",
-   "sub": "dollar-to-gold conversion"
+   "sub": "gold window · 10% import tax · 90-day freeze"
   },
   {
-   "say": "He also freezes wages and prices for ninety days, and taxes imports ten percent.",
-   "photo": "padlock",
-   "big": "90 days",
-   "sub": "wage and price freeze, plus a 10% import surcharge"
-  },
-  {
-   "say": "It didn't hold. By nineteen seventy-four, inflation hit eleven percent.",
+   "say": "By nineteen seventy-four, inflation hit eleven percent.",
    "photo": "rising chart",
    "big": "11%",
-   "sub": "inflation, 1974"
+   "sub": "U.S. inflation, 1974"
   },
   {
    "say": "And gold? Thirty-five dollars then... about {price:GC=F*1} today.",
@@ -76,7 +70,7 @@
    "sub": "gold per ounce today"
   },
   {
-   "say": "Was it a rescue, or a mistake we're still paying for? The full story is on our channel.",
+   "say": "Rescue, or a mistake we're still paying for? The full story is on our channel.",
    "photo": "vintage television",
    "big": "FULL STORY",
    "sub": "Nixon's gold gamble · long video on our channel"

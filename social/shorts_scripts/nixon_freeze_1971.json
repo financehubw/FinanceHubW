@@ -1,0 +1,69 @@
+{
+ "id": "nixon_freeze_1971",
+ "title": "When Nixon froze every price in America",
+ "thumb": "Every price *FROZEN*",
+ "thumb_photo": "empty supermarket shelves",
+ "thumb_tag": "MONEY HISTORY",
+ "caption": "On August 15, 1971, Nixon froze U.S. wages and prices for 90 days and added a 10% tax on imports. Inflation fell at first. When he froze prices again in June 1973, feed costs kept rising, and news reports described poultry farmers drowning chicks they could no longer afford to raise.\nWatch the full documentary on our channel.",
+ "comment": "Would a price freeze work today? Full documentary on our channel 👇",
+ "tags": [
+  "#nixon",
+  "#inflation",
+  "#moneyhistory",
+  "#economics",
+  "#finance",
+  "#history"
+ ],
+ "sources": [
+  "Nixon, Address to the Nation, Aug 15 1971 (American Presidency Project)",
+  "Federal Reserve History, 'Nixon Ends Convertibility of U.S. Dollars to Gold and Announces Wage/Price Controls'",
+  "BLS CPI-U annual averages 1971–1974",
+  "TIME, 'Controls: A Threat of Food Shortage' (Jul 1973); Congressional Record 1973",
+  "Rockoff, Drastic Measures (1984)"
+ ],
+ "_script_notes": {
+  "target": "~38 s · 89 words",
+  "check": [
+   "Phase I freeze Aug 15–Nov 13 1971; second freeze Jun 13 1973 (60 days)",
+   "'about a million chicks' is TIME's reported estimate: keep it on screen as 'reports', not a count"
+  ]
+ },
+ "scenes": [
+  {
+   "say": "In nineteen seventy-one, the U.S. government froze almost every price and paycheck in America.",
+   "photo": "price tags",
+   "big": "FROZEN",
+   "sub": "wages and prices, Aug 15 1971"
+  },
+  {
+   "say": "Ninety days. No raises. No price hikes. And a ten percent tax on imports.",
+   "photo": "padlock",
+   "big": "90 days",
+   "sub": "+ a 10% tax on imports"
+  },
+  {
+   "say": "At first, it seemed to work. Inflation fell to about three percent.",
+   "photo": "grocery receipt",
+   "big": "3.2%",
+   "sub": "inflation, 1972"
+  },
+  {
+   "say": "Then, in nineteen seventy-three, Nixon froze prices again. But feed costs kept climbing.",
+   "photo": "grain silo",
+   "big": "1973",
+   "sub": "second freeze, June 13"
+  },
+  {
+   "say": "Farmers couldn't sell at a profit. Some drowned chicks rather than feed them. Meat counters emptied.",
+   "photo": "empty supermarket shelves",
+   "big": "EMPTY",
+   "sub": "1973 meat and poultry shortages (news reports)"
+  },
+  {
+   "say": "Why did freezing prices make them worse? The full story is on our channel.",
+   "photo": "vintage television",
+   "big": "FULL STORY",
+   "sub": "Nixon's gold gamble · long video on our channel"
+  }
+ ]
+}
