@@ -63,3 +63,24 @@ After a FRED refresh the chart shots redraw automatically (each one is keyed to 
 export A01_OFFSET=<seconds, see A01 section> && python fetch_assets.py fred && python fetch_assets.py files && python thumbnails.py && python assemble.py --jobs 4 --name=nixon_master_final
 ```
 Shots whose source changed re-render automatically; the original `nixon_master*.mp4` files are never overwritten.
+
+## Rights research, 2026-12-13 (web search; downloads blocked from the cloud container)
+**Download status: 0 assets downloaded.** This container's network refuses catalog.archives.gov, loc.gov, commons.wikimedia.org, nixonlibrary.gov and fred.stlouisfed.org. The National Archives' own S3 bucket (`NARAprodstorage`) refuses anonymous listing, and no exact file keys are published, so nothing was guessed or substituted. Every item below must be fetched on an open network.
+
+| Group | Finding | Rights verdict | Action |
+|---|---|---|---|
+| A06 official portraits | Treasury's "official portrait" of Connally is a **1976 oil painting by Everett Kinstler**; the Treasury curator page says "All rights reserved". The Commons copy is tagged PD-USGov, but that is **not reliable for a privately painted portrait**. The same applies to painted Fed/Treasury portraits | ❌ Reject painted portraits | Use **U.S.-government photographs** instead: White House Photo Office (Nixon Library) or official Federal Reserve Board photos of Burns, Connally, Shultz, McCracken and Volcker. If none is clearly PD, use name cards (TXT) |
+| A03 Bretton Woods | NARA-credited Office of War Information photos (World Bank exhibit credits OWI/NARA; IMF Archives lists a "NARA collection"). Library of Congress Detroit Publishing photo of the Mount Washington Hotel (pre-1925, PD). Bridgeman, Getty/Hulton and LIFE copies are commercial | ✅ OWI/NARA or LOC Detroit Publishing only | Get the OWI item from catalog.archives.gov; backup: LOC Detroit Publishing hotel exterior; final fallback: MAP01 graphic |
+| A01 Nixon address | Full text: American Presidency Project and FRASER (Public Papers 1971). No NARA catalog video item surfaced in search. The Nixon Foundation embeds a YouTube copy (third-party upload; may carry logos) | ⚠ Speech is a federal work (PD), but **the copy must be clean** | Request/download the WHCA recording from the Nixon Library AV unit or NARA catalog. Don't use YouTube or archive.org copies. If no clean copy: keep the 2 sync slots as an audio-free quote card (TXT) with the transcript line |
+| A18 / A10 DOCUMERICA | NARA 555652 (supermarket) and 548170 (Portland gas station, 1973; "Unrestricted") | ✅ PD (EPA, federal) | Download from the catalog pages. NARA notes the colours may be shifted |
+| A11 / A12 LOC U.S. News & World Report | The collection's rights were dedicated to the public by the publisher; individual items can still carry restrictions | ✅ per item | Check each item's rights line |
+| A16 Fed building | LOC HABS drawings/photos of the Eccles Building | ✅ HABS = PD | — |
+| A02 Camp David, A05 LBJ/Vietnam, A08 grain | White House Photo Office, LBJ Library, DoD and USDA photos are federal works | ✅ PD if credited to a federal photographer | Avoid AP/UPI-credited prints held in the same archives |
+
+### Sources for the three hand-entered figures
+- **U.S. monetary gold stock, 1949–71:** Federal Reserve, *Banking and Monetary Statistics 1941–1970* (FRASER, fraser.stlouisfed.org/title/41), "Gold stock" tables; cross-check with the Treasury Bulletin.
+- **Official gold price:** $35.00/oz (Gold Reserve Act 1934 → Aug 1971); $38.00 (Smithsonian Agreement, Dec 1971; Par Value Modification Act 1972); $42.22 (Feb 1973; Par Value Modification Act 1973). Primary sources are the statutes; the dossier (02) and fact table (03) already cite them. The free-market London price comes from LBMA/World Gold Council (gold.org Goldhub, annual averages).
+- **USD share of allocated FX reserves:** IMF COFER (data.imf.org, "Currency Composition of Official Foreign Exchange Reserves"), annual Q4 values 1999–2024.
+
+### FRED series (blocked here; run `python fetch_assets.py fred` on an open network)
+CPIAUCSL, UNRATE, M1SL, EXJPUS, NETEXP. Direct CSVs: `https://fred.stlouisfed.org/graph/fredgraph.csv?id=<ID>`.
