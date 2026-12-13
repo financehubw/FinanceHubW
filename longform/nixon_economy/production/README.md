@@ -8,7 +8,7 @@
 - Nothing is uploaded or published without Kabir's separate authorization.
 
 
-"The Night Nixon Broke the Dollar (1971)" · 16:9 · ≈25:32 · English, US audience
+"The Night Nixon Broke the Dollar (1971)" · 16:9 · 23:58 (rendered review cut; was estimated ≈25:32) · English, US audience
 
 | File | What |
 |---|---|
@@ -33,3 +33,6 @@ Music & sound per chapter: `../package.md` §7. The rest of `../package.md` is s
 - 15_placeholder_replacement.csv — plan for the 65 archival slates
 - 16_final_edit_checklist.md — review cut → publish-ready
 - 17_client_download_pack.md — blocked footage/FRED/portrait: URLs, formats, paths, shot IDs, backups, resume command
+- 18_final_client_handoff.md — download/placement checklist, A01_OFFSET, commands, final QC
+- 19_narration_decision.md — Chatterbox vs ElevenLabs (no credits spent)
+- 20_longform_release_audit.md — public "longform" release audit (nothing changed)

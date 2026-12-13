@@ -28,6 +28,6 @@ Timing is rebuilt from the new audio, so a slower or faster voice is fine: gaps,
 ```
 VO_EXT=out/vo/final python vo.py            # new narration.wav, timings.json, captions.srt
 rm -f out/shots/*.mp4 out/shots/*.src        # the timing changed, so every shot re-cuts
-python assemble.py --name=nixon_master_final_v2
+python assemble.py --jobs 4 --name=nixon_master_final   # keep A01_OFFSET set if footage/A01 exists
 ```
 Proofread the new `captions.srt` for names (Connally, Bretton Woods, Smithsonian) and numbers.

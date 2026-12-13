@@ -18,7 +18,7 @@ ffmpeg is required.
 | 2 Scratch narration | `python vo.py` | `vo/narration.wav`, `vo/timings.json`, `vo/captions.srt` |
 | 3 3D clips | `python scenes3d.py all` (preview: `<clip> 150 10 33`; final: `<clip> 200 64 100`) | `3d/*.mp4` |
 | 4 Thumbnails | `python thumbnails.py` | `thumbs/*.png` |
-| 5 Assembly | `python assemble.py` | `shots/`, `edl.csv`, `master/nixon_master.mp4` + `.srt` |
+| 5 Assembly | `python assemble.py` | `shots/`, `edl.csv`, `master/nixon_master_final.mp4` + `.srt` (`--name=` to change; the preserved `nixon_master*.mp4` names are refused) |
 
 - **Archive footage:** drop public-domain clips into `footage/<asset_id>/`, log them in `footage/credits.csv`, delete `out/shots/`, and re-run step 5. Until then, archive shots are labeled placeholder slates.
 - **Final voice (needs approval: ElevenLabs credits):** record "Brian" per sentence using the `sentences[].id` and text in `out/vo/timings.json`. Then swap the engine in `vo.py` (one function, `_say`) and re-run steps 2 and 5. Timings, captions and the edit follow automatically.

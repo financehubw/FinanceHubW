@@ -3,7 +3,7 @@
 ## Timeline
 - 1920×1080, 24 fps (archival is often 29.97: conform, don't speed-ramp speech), Rec.709.
 - **Tracks:** V1 archival/3D · V2 MG/maps · V3 text/lower thirds/source lines · A1 VO · A2 archival sync audio · A3 music bed · A4 SFX/room tone.
-- **Runtime:** VO 24:17 (retimed in 04 by tools/build.py) + archival breathing room ~1:00 + CTA 0:15 ≈ **25:32 final**.
+- **Runtime:** VO 24:17 (retimed in 04 by tools/build.py) + archival breathing room ~1:00 + CTA 0:15 ≈ **25:32 planned**; rendered review cut runs **23:58** (Kokoro scratch voice; recheck after final voice).
 
 ## Chapter rhythm (shots from 05)
 | Ch | VO in (narration timecode) | Notes |

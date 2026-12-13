@@ -1,6 +1,6 @@
 # 14 · Nixon Shorts packaging (3 teasers → flagship)
 
-Flagship: **The Night Nixon Broke the Dollar (1971)**, 25:32. Every Short points to it. Paste its URL in place of `[LINK]` once it's live; until then the Shorts stay unposted.
+Flagship: **The Night Nixon Broke the Dollar (1971)**, ~24 min. Every Short points to it. Paste its URL in place of `[LINK]` once it's live; until then the Shorts stay unposted.
 Scores are /100 against: hook in the first 2 s, specific numbers, neutral tone, a clear reason to click through to the long video.
 
 | | (a) Gold window | (b) Wage–price freeze | (c) Pressure on the Fed |

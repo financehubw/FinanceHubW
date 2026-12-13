@@ -22,7 +22,7 @@
 - [x] The verdict gives both cases equal weight plus the attributed mainstream view.
 
 **Timing and craft**
-- [x] Narration 24:17 + edit room + end screen ≈ 25:32, inside 20–30 min (checked automatically).
+- [x] Narration 24:17 + edit room + end screen ≈ 25:32 planned; rendered 23:58, inside 20–30 min.
 - [x] Script timestamps, chapter headers, chapters.txt and the 10 blueprint all come from one build.
 - [x] 222 storyboard shots at ~6.5 s; every chapter has shots; every asset_ref exists in 06/07/08 (checked automatically). No generic placeholder shots.
 - [x] 3D = 46 shots (21%), within the 15–25% target.
@@ -44,7 +44,7 @@
 
 **Chosen title:** *The Night Nixon Broke the Dollar (1971)*, 86/100. It's short, concrete and dated, and it mirrors the cold open's first line and the three Short teasers. "Broke" refers to the dollar's link to gold, which the video states outright. Thumbnail A ("$35 → GONE", a real Nixon photo plus a cracked gold bar), 84/100. A/B test against "Why Your Dollar Stopped Being Backed by Gold".
 
-**Runtime:** ≈ **25:32** (narration 24:17 at 145 wpm + archival breathing room + 15 s end screen), inside the 20–30 min brief.
+**Runtime:** **23:58** as rendered (V1/V2, Kokoro scratch voice; planning estimate was ≈ 25:32) (narration 24:17 at 145 wpm + archival breathing room + 15 s end screen), inside the 20–30 min brief.
 
 **Conclusion the film reaches:** closing the gold window was close to inevitable. The system had more dollar claims than gold since about 1960, and floating rates had serious advocates. The avoidable mistakes were the wage-price controls, which caused shortages and stored up inflation that burst in 1974, and the election-year pressure on the Fed. Nixon didn't cause the oil shock or all of the 1970s inflation. He changed who keeps the dollar's promise: from a metal to people.
 

@@ -60,6 +60,6 @@ After a FRED refresh the chart shots redraw automatically (each one is keyed to 
 ## Resume (one line, from `longform/nixon_economy/build/`)
 
 ```
-python fetch_assets.py fred && python fetch_assets.py files && python thumbnails.py && python assemble.py --jobs 4 --name=nixon_master_final
+export A01_OFFSET=<seconds, see A01 section> && python fetch_assets.py fred && python fetch_assets.py files && python thumbnails.py && python assemble.py --jobs 4 --name=nixon_master_final
 ```
 Shots whose source changed re-render automatically; the original `nixon_master*.mp4` files are never overwritten.
