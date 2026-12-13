@@ -39,5 +39,59 @@
   "quote_tweet_id": null,
   "held_at": "2026-12-12T11:54:58Z",
   "approved": false
+ },
+ {
+  "id": "e2d38af481",
+  "text": "🇺🇸 FED'S WALLER SAYS MORE RATE HIKES MAY BE NEEDED\n\n📌 Fed official Waller says interest rates may need to rise further to fight inflation.\n\n📍 US · 📰 Crypto Briefing · ✅ 2 sources\nhttps://news.google.com/rss/articles/CBMigAFBVV95cUxOU2hCN214bF9XVFhlLVpXY2haR0h2bENhM09TTXJZZHN5elY3a1F0dUpWQTllVnpVRkVxVnJVSzJvN1RjT05RdTZjeEVXT3h1cnM2ZkFqS2RzZW1HZTlTbG5MYVV0elpkaHN4ZmdQbUJCcFprcGJmbUVGSDRzMzYxVw?oc=5",
+  "why": [
+   "crypto: Crypto"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-13T02:00:35Z",
+  "approved": false
+ },
+ {
+  "id": "a133b1ec22",
+  "text": "🌐 ETHER RISES TO $1,467 BUT LAGS BITCOIN\n\n📌 Ether rose 1.8% to $1,467, behind Bitcoin's 2.8% gain.\n📊 $ETH: $1,467 (+1.8%)\n📊 $BTC: +2.8%\n#Crypto\n\n📍 Global · 📰 CryptoTicker.io · ✅ 2 sources\nhttps://news.google.com/rss/articles/CBMidkFVX3lxTE54cjFKZnZyUEpyWU5HNXZuZFZ2TFQ4MkxfbW4zNW5QUDBNa19UWGFkcEdlcFM2Q1ludnkzcVZDUlJmdlhwaWV0THU3U0ZqTlA3c0dseGw4VlYyS0VMZGIzamVBZmd4SXBsRmlrSUFnU1hmaUQtbmc?oc=5",
+  "why": [
+   "crypto: BITCOIN",
+   "single stock: $ETH"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-13T02:03:24Z",
+  "approved": false
+ },
+ {
+  "id": "8966a55f70",
+  "text": "🌐 BLACKROCK WARNS BITCOIN AND GOLD MAY NOT PROTECT IN CRASHES\n\n📌 BlackRock says $BTC and gold may give less protection during market sell-offs.\n\n📍 Global · 📰 www.tokenpost.com · ✅ 2 sources\nhttps://news.google.com/rss/articles/CBMiWkFVX3lxTE9iSEptZzcyeHZSUFFOcG9iNXdkWmhkMmtZOGJKWjR0VU1idHM5TU1zai1wTnNuZ1AxcTdWbEV3VDFrWm9mX1R5OVI3eTBzRDN6dnJkejRMVGhPQQ?oc=5",
+  "why": [
+   "crypto: BITCOIN",
+   "single stock: $BTC",
+   "fact-check only just passed (2 checkers)"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-13T02:08:49Z",
+  "approved": false
+ },
+ {
+  "id": "240aeed8b4",
+  "text": "🇪🇺 EU SEEKS EXPERTS TO SET DIGITAL ASSET STANDARDS\n\n📌 EU authorities asked experts to join a group to set shared rules for digital finance.\n#EU\n\n📍 Europe · 📰 ESMA · 🏛️ Official\nhttps://www.esma.europa.eu/press-news/esma-news/eu-seeks-nominations-stakeholder-group-tokenisation-standards-finance",
+  "why": [
+   "fact-check only just passed (2 checkers)"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-13T02:14:11Z",
+  "approved": false
+ },
+ {
+  "id": "da9a15109f",
+  "text": "🌐 OVER 6,300 BITCOIN ORDINALS MOVED FROM 109 WALLETS\n\n📌 Over 6,300 Bitcoin Ordinals were moved from 109 crypto wallets.\n📊 $BTC Ordinals: 6,300 moved\n💡 Weak wallet security can put digital assets at risk.\n\n📍 Global · 📰 www.tokenpost.com · ✅ 2 sources\nhttps://news.google.com/rss/articles/CBMiW0FVX3lxTE90a2liT0Y0WFBBcDRvcGQtNXE2WTVVNWYtYzUyT3pGSEQ0a09wRWVWcFpwa3o3UGJETnplTU9HMWpPd0RtTTk1RWhQUzd6SGo4S3dwTXpoTUVuLXc?oc=5",
+  "why": [
+   "crypto: BITCOIN",
+   "single stock: $BTC"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-13T02:14:24Z",
+  "approved": false
  }
 ]
