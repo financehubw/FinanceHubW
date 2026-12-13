@@ -109,6 +109,9 @@ def render(job):
     # re-render a cached shot when its source changes (e.g. footage dropped into footage/<asset>/)
     fsrc = footage_for(row["asset"], k) if row["type"] == "ARC" else None
     key = str(fsrc) if fsrc else ("gfx:" + GFX_SUB[row["asset"]] if row["type"] == "ARC" and row["asset"] in GFX_SUB else "default")
+    if row["type"] in ("MG", "MAP"):   # charts redraw when the data file changes (after fetch_assets.py fred)
+        import hashlib
+        key = "data:" + hashlib.sha1((HERE / "data" / "series.json").read_bytes()).hexdigest()[:10]
     keyf = out.with_suffix(".src")
     if out.exists() and out.stat().st_size > 0 and (keyf.read_text() if keyf.exists() else "default") == key:
         return str(out)

@@ -24,3 +24,4 @@ Music & sound per chapter: `../package.md` §7. The rest of `../package.md` is s
 - 14_shorts_packaging.md — 3 Shorts: titles, descriptions, hashtags, pinned comments, end screens, CTAs (scored)
 - 15_placeholder_replacement.csv — plan for the 65 archival slates
 - 16_final_edit_checklist.md — review cut → publish-ready
+- 17_client_download_pack.md — blocked footage/FRED/portrait: URLs, formats, paths, shot IDs, backups, resume command

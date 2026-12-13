@@ -1,0 +1,52 @@
+# 17 · Client download pack (items this container's network blocks)
+
+Fetch these on an open network and drop them at the exact path, then run the resume command at the bottom. Every footage row maps to shot IDs in `15_placeholder_replacement.csv` (EDL ids `E###`). Downloads are logged automatically to `build/footage/credits.csv`.
+⚠ **Direct links:** only A18 #1 and A10 have exact item pages (NARA NAID 555652, 548170). The rest are catalog searches: pick one item, check its rights line, and paste its download link into `direct_url` in `build/fetch_list.csv` (or just save the file at the target path).
+
+## Footage and photos
+
+| Asset | Replaces shots | What | Source URL | Format | License | Save as (under `build/`) | Backup source |
+|---|---|---|---|---|---|---|---|
+| A18 | E024, E041, E043, E045, E047, E072, E081, E091, E093, E096, E125, E130, E132 | Grocery shopping, Washington DC supermarket (DOCUMERICA 412-DA-13200) | https://catalog.archives.gov/id/555652 | JPG/TIFF, largest available (≥2000 px long side) | Public domain (EPA DOCUMERICA) | `footage/A18/01_supermarket_555652.jpg` | Library of Congress U.S. News coll. street/store frames (loc.gov, co=usnwr) |
+| A18 | (extra frames, same shots) | More 1970s street/store frames: search DOCUMERICA 'supermarket' 'shopping' 'street' 1972-74 (add 3-5) | https://catalog.archives.gov/search?q=documerica%20supermarket | JPG/TIFF, largest available (≥2000 px long side) | Public domain (DOCUMERICA; check each) | `footage/A18/02_documerica.jpg` | Library of Congress U.S. News coll. street/store frames (loc.gov, co=usnwr) |
+| A10 | E118, E119, E120 | Portland-area service station with gasoline-shortage signs, Jun 1973 | https://catalog.archives.gov/id/548170 | JPG/TIFF, largest available (≥2000 px long side) | Public domain; NARA use: Unrestricted | `footage/A10/01_gas_548170.jpg` | DocsTeach 'Odd-Even Plan Reduced Lines…' (NARA EPA photo, Feb 1974) |
+| A11 | E135, E201 | NYSE trading floor (U.S. News & World Report coll.; prefer 1970s frame) | https://www.loc.gov/pictures/search/?q=stock%20exchange&co=usnwr | JPG/TIFF, largest available (≥2000 px long side) | U.S. News dedicated rights to public; check item | `footage/A11/01_nyse.jpg` | Prelinger Archives business films marked PD (archive.org) |
+| A12 | E145 | 1970s office / typing pool (U.S. News & World Report coll.) | https://www.loc.gov/pictures/search/?q=office%20workers&co=usnwr | JPG/TIFF, largest available (≥2000 px long side) | As A11 | `footage/A12/01_office.jpg` | Prelinger Archives office films (PD-marked) |
+| A16 | E100, E200, E218 | Federal Reserve Eccles Building exterior (HABS/LOC) | https://www.loc.gov/pictures/search/?q=Federal%20Reserve%20Board%20Building | JPG/TIFF, largest available (≥2000 px long side) | HABS = public domain | `footage/A16/01_fed.jpg` | Federal Reserve Board photo gallery (federalreserve.gov, US gov) |
+| A08 | E109 | USDA grain elevator / grain export, early 1970s | https://catalog.archives.gov/search?q=grain%20elevator%201972 | JPG/TIFF, largest available (≥2000 px long side) | Public domain (USDA/NARA) | `footage/A08/01_grain.jpg` | USDA National Agricultural Library photo collection |
+| A01 | E001, E064, E065, E066, E068, E069, E070 | Nixon Address to the Nation, 15 Aug 1971 (video; trim to quoted lines) | https://catalog.archives.gov/search?q=Nixon%20address%20new%20economic%20policy%201971 | MP4 H.264 ≥1280×720 (1080p preferred), original audio | Public domain (WHCA/NARA) | `footage/A01/01_address_19710815.mp4` | Nixon Library YouTube/AV page for the 15 Aug 1971 address (WHCA, PD) |
+| A02 | E007, E009, E032, E059, E186 | Camp David / Marine One, Nixon White House Photo Office, 1971 | https://catalog.archives.gov/search?q=Camp%20David%201971%20Nixon | JPG/TIFF, largest available (≥2000 px long side) | Public domain (WHPO) | `footage/A02/01_campdavid.jpg` | Nixon Library photo search 'Camp David' |
+| A03 | E010, E012, E165, E167 | Bretton Woods conference, Mount Washington Hotel, July 1944 | https://catalog.archives.gov/search?q=Bretton%20Woods%20conference%201944 | JPG/TIFF, largest available (≥2000 px long side) | Public domain (US gov) — avoid IMF-copyright copies | `footage/A03/01_brettonwoods.jpg` | IMF Archives photos (use only if no-© copy; else keep MAP01 graphic) |
+| A05 | E035, E037 | Vietnam 1968 (DoD) and LBJ Medicare signing 1965 (LBJ Library) | https://catalog.archives.gov/search?q=Johnson%20signs%20Medicare%201965 | JPG/TIFF, largest available (≥2000 px long side) | Public domain | `footage/A05/01_lbj.jpg` | LBJ Library photo archive (PD White House photos) |
+| A06 | E033, E055, E061, E062, E063, E088, E089, E140, E141, E142 | Official portraits in VO order: Connally, Burns, Shultz, McCracken, Volcker (name files 01_..05_) | https://www.federalreserve.gov/aboutthefed/bios/board/default.htm | JPG/TIFF, largest available (≥2000 px long side) | Official US gov portraits = public domain; check each credit line | `footage/A06/01_connally.jpg` | Wikimedia Commons official portraits (check each is a US-gov work) |
+| THUMB | thumbnail A | Nixon official portrait, 1971 (White House/NARA) | https://commons.wikimedia.org/wiki/File:Richard_Nixon_presidential_portrait.jpg | JPG, ≥1500 px tall, head-and-shoulders | US federal work = public domain (verify on page) | `footage/thumb/nixon.jpg` | Nixon Library official photo (WHPO) |
+
+Already replaced locally (no download needed): **A13** (9 shots) → MAP02 graphic, **A15** (5 shots) → MAP05 graphic, both approved free backups.
+
+## FRED / chart data
+
+Run `python fetch_assets.py fred` (it writes `build/data/series.json`, sets verified:true, and pulls from `https://fred.stlouisfed.org/graph/fredgraph.csv?id=<ID>`).
+
+| Chart series | FRED ID | Direct CSV | Used by |
+|---|---|---|---|
+| CPI inflation % | CPIAUCSL | https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL | MG02/MG07 inflation charts |
+| Unemployment % | UNRATE | https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE | MG unemployment chart |
+| M1 growth % | M1SL | https://fred.stlouisfed.org/graph/fredgraph.csv?id=M1SL | MG Fed/money chart (ch.6) |
+| Yen per dollar | EXJPUS | https://fred.stlouisfed.org/graph/fredgraph.csv?id=EXJPUS | MG floating-rates chart (ch.7) |
+| Trade balance (net exports, $bn) | NETEXP | https://fred.stlouisfed.org/graph/fredgraph.csv?id=NETEXP | MG trade-deficit chart (ch.3) |
+| 1971 dollar today (cents) | CPIAUCSL | https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL | closing purchasing-power card |
+
+Not on FRED (edit `build/data/series.json` by hand, then set `verified: true`):
+
+- **gold_stock**: US monetary gold stock, $bn at official price, 1949-71. Source: https://fraser.stlouisfed.org/title/banking-monetary-statistics-1941-1970-41 (PD/fact)
+- **gold_price**: London gold price annual avg 1968-75. Source: https://www.gold.org/goldhub/data/gold-prices (Facts; cite LBMA/WGC)
+- **fx_usd_share**: USD share of allocated FX reserves 1999-2024. Source: https://data.imf.org/?sk=E6A5F467-C14B-4AA8-9F6D-5A09EC4E62A4 (IMF data terms (facts; cite))
+
+After a FRED refresh the chart shots redraw automatically (each one is keyed to the data file).
+
+## Resume (one line, from `longform/nixon_economy/build/`)
+
+```
+python fetch_assets.py fred && python fetch_assets.py files && python thumbnails.py && python assemble.py --jobs 4 --name=nixon_master_final
+```
+Shots whose source changed re-render automatically; the original `nixon_master*.mp4` files are never overwritten.
