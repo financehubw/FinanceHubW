@@ -274,13 +274,18 @@ def _deep_reference() -> str:
     import numpy as np
     import soundfile as sf
     from kokoro import KPipeline
-    ref = Path(tempfile.gettempdir()) / "narrator_ref.wav"
+    import os
+    voice = os.environ.get("NARRATOR_VOICE", "bm_george")      # a film can pick its narrator (script NARRATOR)
+    ref = Path(tempfile.gettempdir()) / f"narrator_ref_{voice}.wav"
     if not ref.exists():
         line = ("This is a story about money, power, and the people who were trusted with both. "
                 "It begins in Bombay, more than a hundred years ago, with a young clerk and a simple idea. "
-                "What happened next would take a century to unfold.")
-        pipe = KPipeline(lang_code="b")
-        chunks = [np.asarray(a) for _, _, a in pipe(line, voice="bm_george", speed=1.0)]
+                "What happened next would take a century to unfold.") if voice == "bm_george" else (
+                "This is a story about money, power, and the people who were trusted with both. "
+                "It begins with a simple promise, made a long time ago, by people who meant to keep it. "
+                "What happened next would take decades to unfold.")
+        pipe = KPipeline(lang_code="a" if voice.startswith("a") else "b")
+        chunks = [np.asarray(a) for _, _, a in pipe(line, voice=voice, speed=1.0)]
         sf.write(str(ref), np.concatenate(chunks), 24000)
     return str(ref)
 
@@ -325,6 +330,8 @@ def speak_chatterbox(say: str, mp3: Path) -> list[dict]:
                     "atempo=1.08,highpass=f=60,equalizer=f=140:t=q:w=1.1:g=3,equalizer=f=3500:t=q:w=1.5:g=-1.5,acompressor=threshold=-20dB:ratio=2.5:attack=15:release=200,loudnorm=I=-16:TP=-1.5:LRA=9",
                     "-ar", "44100", "-b:a", "192k", str(mp3)], check=True)
     wav.unlink(missing_ok=True)
+    for w in words:                     # the master speeds speech up 8% (atempo=1.08): keep subtitles in step
+        w["t"] /= 1.08; w["d"] /= 1.08
     return words
 
 

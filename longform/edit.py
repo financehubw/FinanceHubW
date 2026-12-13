@@ -365,7 +365,66 @@ def photo3d(i: int, dest: Path, query: str = "") -> Path | None:
     return None
 
 
-def get_footage(i: int, query: str, work: Path, photo: str | None = None, hero: str | None = None) -> str | None:
+import threading
+_AV_LOCK: dict = {}
+
+
+def av_file(key: str, spec: dict, work: Path) -> Path | None:
+    """A named archival source for the whole film (script AV): a public-domain or credited film, downloaded once
+    and kept with its sound, so scenes can cut exact moments from it (CLIPS) and play real soundbites (BITES).
+    spec: {"archive": identifier, "file": name} | {"commons": "File title.webm"} | {"local": "path in film folder"},
+    plus "credit"."""
+    dest = work / f"av_{key}.mp4"
+    lock = _AV_LOCK.setdefault(key, threading.Lock())
+    with lock:
+        if dest.exists() and dest.stat().st_size > 100_000:
+            return dest
+        hdr = {"User-Agent": "FinanceHubW/1.0 (documentary; financehubw@gmail.com)"}
+        raw = work / f"av_{key}.src"
+        try:
+            if "local" in spec:
+                raw = HERE / FILM["name"] / spec["local"]
+            else:
+                if "archive" in spec:
+                    meta = json.loads(urllib.request.urlopen(urllib.request.Request(
+                        f"https://archive.org/metadata/{spec['archive']}", headers=hdr), timeout=60).read())
+                    files = [f for f in meta.get("files", []) if f["name"].lower().endswith((".mp4", ".mpeg", ".mpg", ".ogv"))]
+                    f = next((f for f in files if f["name"] == spec.get("file")), None) or max(
+                        (f for f in files if int(f.get("size", 0) or 0) < 1.5e9), key=lambda f: int(f.get("size", 0) or 0))
+                    url = f"https://archive.org/download/{spec['archive']}/{urllib.parse.quote(f['name'])}"
+                else:
+                    r = json.loads(urllib.request.urlopen(urllib.request.Request("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(
+                        {"action": "query", "titles": "File:" + spec["commons"].removeprefix("File:"), "prop": "imageinfo",
+                         "iiprop": "url", "format": "json"}), headers=hdr), timeout=60).read())
+                    url = next(iter(r["query"]["pages"].values()))["imageinfo"][0]["url"]
+                for attempt in range(4):
+                    try:
+                        with urllib.request.urlopen(urllib.request.Request(url, headers=hdr), timeout=600) as resp, open(raw, "wb") as o:
+                            shutil.copyfileobj(resp, o, 1 << 20)
+                        break
+                    except Exception as e:
+                        print("  av retry", key, e)
+            # one even, constant-frame-rate H.264 file with sound, so exact seeks land where the transcript says
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(raw), "-vf", f"scale=-2:'min(1080,ih)',fps={FPS}",
+                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-c:a", "aac", "-b:a", "192k",
+                            "-ar", "48000", str(dest)], check=True)
+            if raw.suffix == ".src":
+                raw.unlink(missing_ok=True)
+            print("  av source:", key, flush=True)
+            return dest
+        except Exception as e:
+            print("  av source failed:", key, e, flush=True)
+            return None
+
+
+def get_footage(i: int, query: str, work: Path, photo: str | None = None, hero: str | None = None,
+                av: tuple | None = None) -> str | None:
+    if av:                                   # (key, spec): an exact moment of a named archival source
+        got = av_file(av[0], av[1], work)
+        if got:
+            if av[1].get("credit") and av[1]["credit"] not in CREDITS:
+                CREDITS.append(av[1]["credit"])
+            return str(got)
     # Key the cached clip by what it shows, so changing a scene's hero/photo/query never reuses a stale clip.
     import hashlib
     key = hashlib.md5(f"{hero}|{photo}|{query}".encode()).hexdigest()[:8]
@@ -411,17 +470,25 @@ def probe_len(p):
         return 0.0
 
 
-def footage_frames(clip: str | None, dur: float, seed: int, archive_look: bool):
-    """Yield graded 1920x1080 float frames of the clip (looped), or of a moving paper/ink texture if none."""
+def footage_frames(clip: str | None, dur: float, seed: int, archive_look: bool, cstart: float | None = None,
+                   fit: bool = False):
+    """Yield graded 1920x1080 float frames of the clip (looped), or of a moving paper/ink texture if none.
+    cstart: an exact start second (a soundbite or a chosen moment). fit: keep the whole 4:3 frame (a speaker's head
+    is never cropped), with a blurred copy of the picture filling the sides."""
     n = int(dur * FPS) + 1
     if clip:
         L = probe_len(clip)
-        start = random.Random(seed).uniform(0, max(0.0, L - dur - 1)) if L > dur + 2 else 0
+        start = cstart if cstart is not None else (random.Random(seed).uniform(0, max(0.0, L - dur - 1)) if L > dur + 2 else 0)
         grade = "eq=saturation=0.0:contrast=1.15" if archive_look else "eq=saturation=0.72:contrast=1.08:brightness=-0.02"
-        vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},{grade},"
-              f"zoompan=z='1.0+0.05*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS}")
+        if fit:
+            vf = (f"fps={FPS},{grade},split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+                  f"gblur=sigma=28,eq=brightness=-0.12[bg];[b]scale=-2:{H}[fg];[bg][fg]overlay=(W-w)/2:0,"
+                  f"zoompan=z='1.0+0.03*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS}")
+        else:
+            vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},{grade},"
+                  f"zoompan=z='1.0+0.05*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS}")
         p = subprocess.Popen(["ffmpeg", "-v", "error", "-stream_loop", "-1", "-ss", f"{start:.2f}", "-i", clip, "-t",
-                              f"{dur + 0.2:.2f}", "-vf", vf, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                              f"{dur + 0.2:.2f}", "-filter_complex" if fit else "-vf", vf, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
                              stdout=subprocess.PIPE)
         sz, k = W * H * 3, 0
         last = None
@@ -542,7 +609,7 @@ def paper_doc(head, lines, stamp, seed, news=None):
     a = np.asarray(im).astype(np.float32); a[..., :3] += noise; im = Image.fromarray(a.clip(0, 255).astype(np.uint8))
     d = ImageDraw.Draw(im)
     d.rectangle((0, 0, dw - 1, dh - 1), outline=(200, 194, 180), width=3)
-    put(d, (70, 60), "CASE FILE  ·  CENTRAL BANK OF INDIA", font("type_b", 26), (90, 86, 78))
+    put(d, (70, 60), FILM.get("doc_header", "CASE FILE  ·  CENTRAL BANK OF INDIA"), font("type_b", 26), (90, 86, 78))
     d.line((70, 104, dw - 70, 104), fill=(170, 165, 150), width=2)
     hf = font("type_b", 52)
     y = 140
@@ -596,7 +663,7 @@ def map_frame(origin, dests, places, t, dur):
         d.line([P(x, -80), P(x, 85)], fill=(28, 30, 35), width=1)
     for y in range(-80, 86, 10):
         d.line([P(-180, y), P(180, y)], fill=(28, 30, 35), width=1)
-    hot = {"India", "United Kingdom", "Myanmar", "Tanzania", "Nigeria", "Sudan"}
+    hot = FILM.get("hot") or {"India", "United Kingdom", "Myanmar", "Tanzania", "Nigeria", "Sudan"}
     for ft in world():
         g = ft["geometry"]; name = ft["properties"].get("NAME", "")
         polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
@@ -666,7 +733,8 @@ def chart_img(title, labels, values, note, p):
         put(d, (bx + bw * 0.32, zero + 14 if v >= 0 else zero - 50), lab, lf, (200, 200, 200), True)
         if e > 0.95:
             vf = font("head", 34)
-            put(d, (bx + bw * 0.32, zero - h - 46 if v >= 0 else zero - h + 10), f"{v:,.0f}", vf, WHITE, True)
+            vt = f"{v:,.0f}" if all(float(x).is_integer() for x in vals) else f"{v:,.1f}"
+            put(d, (bx + bw * 0.32, zero - h - 46 if v >= 0 else zero - h + 10), vt, vf, WHITE, True)
     if note:
         put(d, (110, 980), note, font("body", 28), (170, 170, 170))
     return arr(im)
@@ -733,7 +801,13 @@ def render_scene(job):
     doc = job.get("doc")
     if job.get("news") and doc is None:
         doc = ""
-    if kind == "card" and doc is None:
+    if kind == "bite":                       # a real soundbite: the speaker at full brightness, a name strap, no text
+        mode = "bite"
+        dim = (0.97 * vign).astype(np.float32)
+        layers = []
+        if not job.get("label"):
+            job["label"] = args[0]
+    elif kind == "card" and doc is None:
         mode = "lower"
         dim = np.clip(0.55 + 0.45 * (1 - np.clip((y + 0.2) / 1.0, 0, 1)), 0, 1)[..., None] * vign
         dim = (0.95 * dim).astype(np.float32)          # let the picture breathe
@@ -792,9 +866,10 @@ def render_scene(job):
     n = len(layers)
     starts = [0.2 + k * min(1.3, max(0.6, dur * 0.55 / max(1, n))) for k in range(n)]
     frames = int(dur * FPS) + 1
-    bg_iter = None if is_map or kind == "chart" else footage_frames(job["clip"], dur, i, job["archive"])
+    bg_iter = None if is_map or kind == "chart" else footage_frames(job["clip"], dur, i, job["archive"], job.get("cstart"),
+                                                                     job.get("fit", False))
     if kind == "chart":
-        bg_iter = footage_frames(job["clip"], dur, i, job["archive"])
+        bg_iter = footage_frames(job["clip"], dur, i, job["archive"], job.get("cstart"))
         dim = (0.22 * vign).astype(np.float32)
     proc = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                              "-r", str(FPS), "-i", "-", "-i", job["mp3"], "-filter_complex",
@@ -809,6 +884,28 @@ def render_scene(job):
         d_.rectangle((40, H - 78, 40 + tw + 28, H - 36), fill=(0, 0, 0, 170))
         d_.text((54, H - 74), job["label"].upper(), font=f_, fill=(230, 226, 218, 255))
         lab = arr(im_)
+    caps, cap_cache = [], {}
+    if kind == "bite":                       # burned-in captions for archival speech (old recordings can be hard to hear)
+        try:
+            ws = json.loads(Path(job["mp3"]).with_suffix(".json").read_text())
+            grp = []
+            for w in ws:
+                grp.append(w)
+                if len(grp) >= 7 or w["w"].endswith((".", "?", "!", ",")) and len(grp) >= 4:
+                    caps.append((grp[0]["t"], grp[-1]["t"] + grp[-1]["d"] + 0.25, " ".join(g["w"] for g in grp))); grp = []
+            if grp:
+                caps.append((grp[0]["t"], grp[-1]["t"] + grp[-1]["d"] + 0.4, " ".join(g["w"] for g in grp)))
+        except Exception as e:
+            print("  bite captions skipped:", e)
+
+    def cap_layer(txt):
+        if txt not in cap_cache:
+            im_, d_ = rgba(); f_ = font("body_b", 50)
+            w_ = int(d_.textlength(txt, font=f_))
+            d_.rectangle(((W - w_) // 2 - 22, H - 196, (W + w_) // 2 + 22, H - 124), fill=(0, 0, 0, 175))
+            put(d_, ((W - w_) // 2, H - 190), txt, f_, WHITE)
+            cap_cache[txt] = arr(im_)
+        return cap_cache[txt]
     for fno in range(frames):
         t = fno / FPS
         sfade = 0.0
@@ -816,7 +913,7 @@ def render_scene(job):
             frame = map_frame(is_map[0], is_map[1], job["places"], t, dur)
         else:
             fr = next(bg_iter)
-            if dur > 16 and not is_map and kind not in ("chart",):
+            if dur > 16 and not is_map and kind not in ("chart", "bite"):
                 seg = int(t // 11)            # punch in on every new 11 s segment: a visual change without a new shot
                 if seg % 2 == 1:
                     zz = 1.14
@@ -828,6 +925,10 @@ def render_scene(job):
             frame = fr * (dim * (1 - sfade) + (0.95 * vign) * sfade) if sfade else fr * dim
         if lab is not None:
             frame = comp(frame, lab)
+        if caps:
+            cur = next((c for c in caps if c[0] <= t < c[1]), None)
+            if cur:
+                frame = comp(frame, cap_layer(cur[2]))
         if mode == "lower":
             for k, (style, L, *_r) in enumerate(layers):
                 e = ease((t - starts[k]) / 0.55)
@@ -930,7 +1031,15 @@ def main(name):
     pk, pn = (int(x) for x in part.split("/")) if part else (0, 1)
     mine = lambda i: i % pn == pk
     heroes = getattr(mod, "HERO3D", {})
-    futs = [pool.submit(get_footage, i, mod.BROLL[i], work, photos.get(i), heroes.get(i)) if (mine(i) and not stage and not join) else None
+    AV, CLIPS, BITES = getattr(mod, "AV", {}), getattr(mod, "CLIPS", {}), getattr(mod, "BITES", {})
+    if getattr(mod, "DOC_HEADER", None):
+        FILM["doc_header"] = mod.DOC_HEADER
+    if getattr(mod, "MAP_HOT", None):
+        FILM["hot"] = set(mod.MAP_HOT)
+    if getattr(mod, "NARRATOR", None):
+        os.environ["NARRATOR_VOICE"] = mod.NARRATOR
+    avof = lambda i: (lambda k: (k, AV[k]))(BITES[i][0] if i in BITES else CLIPS[i][0]) if (i in BITES or i in CLIPS) else None
+    futs = [pool.submit(get_footage, i, mod.BROLL[i], work, photos.get(i), heroes.get(i), avof(i)) if (mine(i) and not stage and not join) else None
             for i in range(len(mod.SCENES))]
     jobs, chapter, chapters, t0, cues, spans = [], "", [], 0.0, [], []
     for i, (vis, say) in enumerate(mod.SCENES):
@@ -942,6 +1051,19 @@ def main(name):
         mp3, js = work / f"{i:03}.mp3", work / f"{i:03}.json"
         if stage == "voice" and part and not mine(i):
             continue
+        if i in BITES and not (mp3.exists() and js.exists()):
+            # a real soundbite: the speaker's own words, cut from the archival source to the second
+            k_, a_, b_, said = BITES[i]
+            src = av_file(k_, AV[k_], work)
+            d_ = b_ - a_
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{a_:.2f}", "-t", f"{d_:.2f}", "-i", str(src), "-vn",
+                            "-af", f"highpass=f=70,afade=t=in:d=0.04,afade=t=out:st={max(0, d_ - 0.15):.2f}:d=0.15,"
+                            "loudnorm=I=-16:TP=-1.5:LRA=9", "-ac", "1", "-ar", "44100", "-b:a", "192k", str(mp3)], check=True)
+            toks = said.split(); tot = sum(len(t_) + 1 for t_ in toks) or 1; t_ = 0.1; words = []
+            for tk in toks:
+                dd = (d_ - 0.3) * (len(tk) + 1) / tot
+                words.append({"t": t_, "d": dd * 0.9, "w": tk}); t_ += dd
+            js.write_text(json.dumps(words))
         if not (mp3.exists() and js.exists()):
             try:
                 words = (R.speak_chatterbox if os.environ.get("VOICE_ENGINE") == "chatterbox" else R.speak_kokoro)(say, mp3)
@@ -961,7 +1083,10 @@ def main(name):
                      "mp3": str(mp3), "out": str(work / f"{i:03}.mp4"), "doc": mod.DOCS.get(i), "news": getattr(mod, "NEWS", {}).get(i),
                      "map": mod.MAPS.get(i), "places": mod.PLACES, "label": getattr(mod, "LABELS", {}).get(i),
                      "plate": str(HERE / name / "hf" / f"scene_{i:02d}.mp4") if (HERE / name / "hf" / f"scene_{i:02d}.mp4").exists() else None,
-                     "archive": mod.BROLL[i].startswith("archive:") or i in getattr(mod, "PHOTOS", {})})
+                     "cstart": (BITES[i][1] if i in BITES else CLIPS[i][1]) if (i in BITES or i in CLIPS) else None,
+                     "fit": bool((i in BITES or i in CLIPS) and AV[(BITES.get(i) or CLIPS.get(i))[0]].get("fit")),
+                     "archive": (mod.BROLL[i].startswith("archive:") or i in getattr(mod, "PHOTOS", {}))
+                                and not (i in BITES or (i in CLIPS and AV[CLIPS[i][0]].get("color")))})
         if words:
             spans.append((t0 + words[0]["t"], t0 + words[-1]["t"] + words[-1]["d"]))
         else:
@@ -1056,20 +1181,25 @@ def main(name):
     (out / f"{name}.srt").write_text("".join(f"{k + 1}\n{R.srt_time(a)} --> {R.srt_time(b)}\n{t}\n\n"
                                              for k, (a, b, t) in enumerate(cues)), encoding="utf-8")
     stamp = lambda t: f"{int(t // 60)}:{int(t % 60):02}"
-    desc = (f"{mod.TITLE}\n\nThe full story of India's first fully Indian-owned bank: founded in 1911, nationalised in "
-            "1969, then record losses, five years of RBI restrictions, fraud cases and repeated fines. Every claim is "
-            "sourced below; allegations are labelled as allegations.\n\nChapters\n"
+    intro = getattr(mod, "DESC_INTRO", "The full story of India's first fully Indian-owned bank: founded in 1911, nationalised in "
+                    "1969, then record losses, five years of RBI restrictions, fraud cases and repeated fines. Every claim is "
+                    "sourced below; allegations are labelled as allegations.")
+    desc = (f"{getattr(mod, 'YT_TITLE', mod.TITLE)}\n\n{intro}\n\nChapters\n"
             + "\n".join(f"{stamp(t)} {c}" for t, c in chapters) + "\n\nSources\n" + "\n".join(mod.SOURCES)
-            + "\n\nFootage: Pexels and Pixabay (free licences), Wikimedia Commons and public-domain films from the Internet Archive.\n"
+            + "\n\n" + getattr(mod, "FOOTAGE_NOTE", "Footage: Pexels and Pixabay (free licences), Wikimedia Commons and public-domain films from the Internet Archive.") + "\n"
             + ("Photos: " + "; ".join(dict.fromkeys(CREDITS)) + "\n" if CREDITS else "")
             + ("Music: " + ", ".join(f'"{m}"' for m in dict.fromkeys(MUSIC_CREDITS)) + " by Kevin MacLeod (incompetech.com), "
                "licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)\n"
                if MUSIC_CREDITS else "")
+            + getattr(mod, "DISCLOSURE", "")
             + "This video is for education and information only, not financial advice. If anything here is wrong, "
-              "tell us in the comments and we will correct it.\n\n#CentralBankOfIndia #Banking #IndianEconomy #RBI")
+              "tell us in the comments and we will correct it.\n\n"
+            + getattr(mod, "HASHTAGS", "#CentralBankOfIndia #Banking #IndianEconomy #RBI"))
     (out / f"{name}_description.txt").write_text(desc, encoding="utf-8")
     if (HERE / name / "thumb.jpg").exists():          # a hand-picked thumbnail beats the generated one
         shutil.copy(HERE / name / "thumb.jpg", out / f"{name}_thumb.jpg")
+    elif getattr(mod, "THUMB", None):
+        thumb_spec(mod.THUMB, mod.AV, work, out / f"{name}_thumb.jpg")
     else:
         thumb(work, out / f"{name}_thumb.jpg")
     print("done", final, f"{t0 / 60:.1f} min")
@@ -1134,6 +1264,48 @@ def soundtrack(work, chapters, total):
     subprocess.run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", ";".join(filt), "-map", "[o]",
                     "-c:a", "aac", "-b:a", "192k", str(out)], check=True)
     return out
+
+
+def thumb_spec(spec, av, work, path):
+    """Packaging for a 45+ audience on phones: one real archival frame, the date huge, three or four words."""
+    key, t = spec["frame"]
+    src = av_file(key, av[key], work)
+    fr = work / "thumb_frame.jpg"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{t:.2f}", "-i", str(src), "-frames:v", "1", "-vf",
+                    "scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720", str(fr)], check=True)
+    im = Image.open(fr).convert("RGB")
+    if spec.get("frame_right"):              # keep the speaker whole on the right; a dark blurred copy on the left
+        sub = subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{t:.2f}", "-i", str(src), "-frames:v", "1", "-vf",
+                              "scale=-2:720", str(fr)], check=True)
+        face = Image.open(fr).convert("RGB")
+        bg = face.resize((1280, int(1280 * face.height / face.width))).crop((0, 0, 1280, 720))
+        bg = Image.eval(bg.filter(__import__("PIL.ImageFilter", fromlist=["x"]).GaussianBlur(24)), lambda v: int(v * 0.35))
+        bg.paste(face, (1280 - face.width + spec.get("frame_dx", 0), 0))
+        im = bg
+    im = Image.eval(im, lambda v: int(v * 0.82))
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0)); sd = ImageDraw.Draw(sh)
+    for x in range(0, 760):                       # dark gradient on the text side so the words read at thumb size
+        sd.line([(x, 0), (x, 720)], fill=(8, 8, 10, int(235 * max(0.0, 1 - x / 760) ** 0.8)))
+    im = Image.alpha_composite(im.convert("RGBA"), sh).convert("RGB")
+    d = ImageDraw.Draw(im)
+    y = 70
+    for txt, size, col in spec["lines"]:
+        f = font("head", size)
+        if col == "box":
+            w_ = tw(d, txt, f)
+            d.rectangle((52, y - 6, 52 + w_ + 40, y + size + 8), fill=RED)
+            put(d, (72, y - 4), txt, f, WHITE)
+        else:
+            put(d, (60, y), txt, f, {"gold": (240, 190, 60), "white": WHITE, "paper": PAPER}[col])
+        y += int(size * 1.08) + 14
+    if spec.get("stamp"):                         # a red rubber stamp across the gold window
+        st = Image.new("RGBA", (560, 170), (0, 0, 0, 0)); s_ = ImageDraw.Draw(st)
+        s_.rounded_rectangle((6, 6, 554, 164), 14, outline=(214, 30, 40, 255), width=12)
+        f = font("head", 120); w_ = tw(s_, spec["stamp"], f)
+        put(s_, ((560 - w_) // 2, 12), spec["stamp"], f, (214, 30, 40))
+        st = st.rotate(-12, expand=True, resample=Image.BICUBIC)
+        im.paste(st, (spec.get("stamp_x", 690), spec.get("stamp_y", 470)), st)
+    im.save(path, quality=92)
 
 
 def thumb(work, path):
