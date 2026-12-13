@@ -6,7 +6,7 @@ Scores are /100 against: hook in the first 2 s, specific numbers, neutral tone, 
 | | (a) Gold window | (b) Wage–price freeze | (c) Pressure on the Fed |
 |---|---|---|---|
 | Script | `social/shorts_scripts/nixon_shock_1971.json` | `…/nixon_freeze_1971.json` | `…/nixon_burns_1972.json` |
-| Render | **BLOCKED**: needs the live gold price (Yahoo Finance is refused by this container's network) | `site/media/shorts/nixon_freeze_1971.mp4` (33.4 s, free Kokoro voice) | `site/media/shorts/nixon_burns_1972.mp4` (30.1 s, free Kokoro voice) |
+| Render | `site/media/shorts/nixon_shock_1971.mp4` (37.0 s, free Kokoro voice; live price removed) | `site/media/shorts/nixon_freeze_1971.mp4` (33.4 s, free Kokoro voice) | `site/media/shorts/nixon_burns_1972.mp4` (30.1 s, free Kokoro voice) |
 
 ## (a) Dollar-to-gold conversion ends
 - **Title (88):** The Night Nixon Cut the Dollar Loose From Gold
@@ -35,5 +35,4 @@ Scores are /100 against: hook in the first 2 s, specific numbers, neutral tone, 
 ## Before posting (owner's yes required)
 - Swap `[LINK]` for the flagship URL, and set the Short's "Related video" to the flagship.
 - Re-render (b) and (c) with the final voice if it changes from Kokoro.
-- Render (a) on a machine that can reach Yahoo Finance: `python social/shorts_factory.py nixon_shock_1971`. It fills in today's gold price.
 - Fill each script's `related_long_video.youtube_id`.
