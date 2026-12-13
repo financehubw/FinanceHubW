@@ -75,7 +75,7 @@ def thumb_a():
     photo = ROOT / "longform" / "nixon_economy" / "build" / "footage" / "thumb" / "nixon.jpg"
     if photo.exists():
         p = Image.open(photo).convert("L").convert("RGB")
-        p = p.resize((int(p.width * H / p.height), H)); im.paste(p.crop((0, 0, min(p.width, 600), H)), (0, 0))
+        p = p.resize((int(p.width * H / p.height), H)); cx = p.width // 2; im.paste(p.crop((max(0, cx - 300), 0, max(0, cx - 300) + min(p.width, 600), H)), (0, 0))   # centre the face
         name = "thumb_A_35_gone.png"
     else:
         d = ImageDraw.Draw(im)

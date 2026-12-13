@@ -80,8 +80,14 @@ def clip_for(row, k):
     return OUT / "3d" / f"{name}.mp4"
 
 
+GFX_SUB = {"A13": "MAP02", "A15": "MAP05"}   # approved free backups (08/15): these slates become graphics
+NAME = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--name=")), "nixon_master_final")
+assert NAME not in ("nixon_master", "nixon_master_release", "nixon_master_share"), "never overwrite the preserved review masters"
+
+
 def footage_for(asset, k):
-    files = sorted((FOOT / asset).glob("*.mp4")) if (FOOT / asset).exists() else []
+    d = FOOT / asset
+    files = sorted(f for f in d.iterdir() if f.suffix.lower() in (".mp4", ".mov", ".jpg", ".jpeg", ".png", ".tif")) if d.exists() else []
     return files[k % len(files)] if files else None
 
 
@@ -100,7 +106,11 @@ def overlay_png(row, first_in_chapter):
 def render(job):
     i, row, first_in_chapter, k = job
     out = SHOTS / f"{row['shot']}.mp4"
-    if out.exists() and out.stat().st_size > 0:
+    # re-render a cached shot when its source changes (e.g. footage dropped into footage/<asset>/)
+    fsrc = footage_for(row["asset"], k) if row["type"] == "ARC" else None
+    key = str(fsrc) if fsrc else ("gfx:" + GFX_SUB[row["asset"]] if row["type"] == "ARC" and row["asset"] in GFX_SUB else "default")
+    keyf = out.with_suffix(".src")
+    if out.exists() and out.stat().st_size > 0 and (keyf.read_text() if keyf.exists() else "default") == key:
         return str(out)
     dur = row["end"] - row["start"]
     tmp = out.with_suffix(".tmp.mp4")
@@ -109,7 +119,14 @@ def render(job):
         src = clip_for(row, k)
     if row["type"] == "ARC" or (row["asset"].startswith("A") and row["asset"][1:].isdigit()):
         src = footage_for(row["asset"], k)
-    if src is not None and Path(src).exists():
+    if src is None and row["type"] == "ARC" and row["asset"] in GFX_SUB:
+        G.render_shot(tmp, GFX_SUB[row["asset"]], row["chapter"], row["visual"], row["excerpt"], dur, k)
+    elif src is not None and Path(src).suffix.lower() in (".jpg", ".jpeg", ".png", ".tif"):
+        n = max(1, round(dur * 25))   # still photo: slow push-in, letterboxed onto navy
+        vf = (f"scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=0x0A1A33,"
+              f"scale=3840:2160,zoompan=z='1+0.06*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s=1920x1080:fps=25,format=yuv420p")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(src), "-t", f"{dur:.3f}", "-vf", vf, "-an", *ENC, str(tmp)], check=True)
+    elif src is not None and Path(src).exists():
         length = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(src)],
                                       capture_output=True, text=True).stdout or 8)
         off = (k * 2.3) % max(0.1, length - min(dur, length) - 0.05) if length > dur else 0
@@ -127,6 +144,7 @@ def render(job):
         tmp.unlink(); png.unlink()
     else:
         tmp.rename(out)
+    keyf.write_text(key)
     return str(out)
 
 
@@ -157,14 +175,14 @@ def master(rows):
     video = OUT / "video_only.mp4"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(video)], check=True)
     bed = OUT / "music_bed.wav"; music_bed(TIM["duration"], bed)
-    mp4 = MASTER / "nixon_master.mp4"
+    mp4 = MASTER / f"{NAME}.mp4"
     fc = ("[1:a]aformat=sample_rates=48000:channel_layouts=stereo,volume=1.0,asplit=2[vo][sc];"
           "[2:a]volume=0.55[bed];[bed][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[ducked];"
-          "[vo][ducked]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+          "[vo][ducked]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.79:level=false:attack=2:release=50,aresample=48000[a]")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-i", str(OUT / "vo" / "narration.wav"), "-i", str(bed),
                     "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
                     "-movflags", "+faststart", "-shortest", str(mp4)], check=True)
-    (MASTER / "nixon_master.srt").write_text((OUT / "vo" / "captions.srt").read_text())
+    (MASTER / f"{NAME}.srt").write_text((OUT / "vo" / "captions.srt").read_text())
     return mp4
 
 

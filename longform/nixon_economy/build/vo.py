@@ -13,6 +13,7 @@ Brian per sentence with the same ids (sentences[].id) and run this script with V
 import json
 import os
 import re
+import sys
 from pathlib import Path
 
 import numpy as np
@@ -61,13 +62,38 @@ def parse():
     return events
 
 
+def line_id(text):
+    import hashlib
+    return hashlib.sha1(text.encode()).hexdigest()[:12]
+
+
+def export_lines(path):
+    """Every narrated sentence once, in order: id<TAB>text. Final-voice tools read this."""
+    seen, rows = set(), []
+    for kind, val in parse():
+        if kind == "say" and val not in seen:
+            seen.add(val); rows.append(f"{line_id(val)}\t{val}")
+    Path(path).write_text("\n".join(rows) + "\n"); print(len(rows), "lines ->", path)
+
+
 def tts():
     from kokoro_onnx import Kokoro
     home = Path.home() / ".cache" / "kokoro"
     k = Kokoro(str(home / "kokoro-v1.0.onnx"), str(home / "voices-v1.0.bin"))
     cache = OUT / "cache"; cache.mkdir(exist_ok=True)
     import hashlib
+    ext = Path(os.environ["VO_EXT"]) if os.environ.get("VO_EXT") else None   # final voice: one wav per line, named by line_id()
     def say(text):
+        if ext is not None:
+            f = ext / f"{line_id(text)}.wav"
+            if not f.exists():
+                raise SystemExit(f"missing final-voice line {f.name}: {text[:60]}")
+            import soundfile as sf
+            a, sr = sf.read(str(f), dtype="float32", always_2d=True); a = a.mean(1)
+            if sr != SR:
+                idx = np.round(np.arange(0, len(a), sr / SR)).astype(int); a = a[idx[idx < len(a)]]
+            nz = np.where(np.abs(a) > 0.01)[0]
+            return a[max(nz[0] - 480, 0): nz[-1] + 960] if len(nz) else a
         key = cache / (hashlib.sha1(f"{VOICE}{SPEED}{text}".encode()).hexdigest()[:16] + ".npy")
         if key.exists():
             return np.load(key)
@@ -152,4 +178,4 @@ def srt(sents, slots):
 
 
 if __name__ == "__main__":
-    main()
+    export_lines(sys.argv[2]) if sys.argv[1:2] == ["--export-lines"] else main()
