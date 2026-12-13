@@ -4,7 +4,7 @@
  "thumb": "Every price *FROZEN*",
  "thumb_photo": "empty supermarket shelves",
  "thumb_tag": "MONEY HISTORY",
- "caption": "On August 15, 1971, Nixon froze U.S. wages and prices for 90 days and added a 10% tax on imports. Inflation fell at first. When he froze prices again in June 1973, feed costs kept rising, and news reports described poultry farmers drowning chicks they could no longer afford to raise.\nWatch the full documentary on our channel.",
+ "caption": "On August 15, 1971, Nixon froze U.S. wages and prices for 90 days and added a 10% tax on imports. Inflation fell at first. When he froze prices again in June 1973, feed costs kept rising, and news reports described poultry farmers drowning chicks they could no longer afford to raise.\nFull documentary on our channel: \"The Night Nixon Broke the Dollar (1971)\".",
  "comment": "Would a price freeze work today? Full documentary on our channel 👇",
  "tags": [
   "#nixon",
@@ -65,5 +65,10 @@
    "big": "FULL STORY",
    "sub": "Nixon's gold gamble · long video on our channel"
   }
- ]
+ ],
+ "related_long_video": {
+  "title": "The Night Nixon Broke the Dollar (1971)",
+  "youtube_id": null,
+  "note": "Fill youtube_id after upload; set as the Short's related video and pin a comment linking it."
+ }
 }

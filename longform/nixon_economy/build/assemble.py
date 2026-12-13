@@ -1,0 +1,185 @@
+"""Assemble the Nixon documentary from the timed narration, the storyboard rules, graphics and 3D clips.
+
+    python longform/nixon_economy/build/assemble.py            # all shots (cached), then the master
+    python longform/nixon_economy/build/assemble.py --plan     # write the real-time shot list only
+
+Inputs : out/vo/timings.json + narration.wav (vo.py), out/3d/*.mp4 (scenes3d.py), graphics.py, data/series.json
+Outputs: out/shots/*.mp4, out/edl.csv (real-time edit decision list), out/music_bed.wav,
+         out/master/nixon_master.mp4 (+ .srt). Archive shots are placeholder slates until PD footage is dropped
+         into footage/<asset_id>/ (any .mp4 there is used automatically, in order).
+"""
+import csv
+import json
+import math
+import re
+import subprocess
+import sys
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+
+import numpy as np
+import soundfile as sf
+from PIL import Image, ImageDraw
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE)); sys.path.insert(0, str(HERE.parent / "production" / "tools"))
+import graphics as G  # noqa: E402
+from visual_map import K, FALLBACK  # noqa: E402
+
+OUT = HERE / "out"; SHOTS = OUT / "shots"; MASTER = OUT / "master"; FOOT = HERE / "footage"
+for p in (SHOTS, MASTER, FOOT):
+    p.mkdir(parents=True, exist_ok=True)
+TIM = json.loads((OUT / "vo" / "timings.json").read_text())
+SHOT_LEN = 6.5
+CHAPTER_NAMES = {"CH1": "Sunday Night, August 15, 1971", "CH2": "The Promise of $35 Gold", "CH3": "The Crisis Nixon Inherited",
+                 "CH4": "The Nixon Shock", "CH5": "Life Under the Freeze", "CH6": "Markets on a Rollercoaster",
+                 "CH7": "The World Lets Go", "CH8": "The Long Shadow", "CH9": "Rescue or Mistake? The Verdict"}
+ENC = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-r", "25"]
+
+
+def plan():
+    beats = TIM["beats"]; rows = []
+    arch = TIM["archival"]
+    for i, b in enumerate(beats):
+        t0, t1 = b["start"], b["end"]
+        if t1 - t0 < 0.3:
+            continue
+        probe = b["text"] + (" ARCHIVAL" if any(t0 - 0.01 <= a["start"] < t1 for a in arch) else "")
+        hit = next((k for k in K if re.search(k[0], probe)), None)
+        ch = b["ch"] if b["ch"] != "END" else "CH9"
+        first = (hit[1], hit[2], hit[3]) if hit else FALLBACK[ch]
+        alt = (hit[5], hit[4], hit[6]) if hit else FALLBACK[ch]
+        if b["ch"] == "END":
+            first = alt = ("3D", "Night globe, end screen (3D-02)", "3D02")
+        n = max(1, round((t1 - t0) / SHOT_LEN)); seg = (t1 - t0) / n
+        for j in range(n):
+            ty, vis, ref = first if j % 2 == 0 else alt
+            rows.append({"shot": f"E{len(rows) + 1:03d}", "start": round(t0 + j * seg, 3), "end": round(t0 + (j + 1) * seg, 3),
+                         "chapter": ch, "type": ty, "visual": vis, "asset": ref, "excerpt": b["text"][:160]})
+    # snap the very end to the narration length
+    rows[-1]["end"] = TIM["duration"]
+    with open(OUT / "edl.csv", "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
+    return rows
+
+
+CLIPS3D = {"3D01": ["vault_aisle", "bar_macro"], "3D02": ["globe_steady", "globe_float"], "3D03": ["window"], "3D04": ["chain"],
+           "3D05": ["kitchen_1971", "kitchen_1974"], "3D06": ["livingroom"]}
+
+
+def clip_for(row, k):
+    v = row["visual"] + " " + row["excerpt"]
+    a = row["asset"]
+    if a == "3D01": name = "bar_macro" if re.search(r"macro|Gloved|stamped|raking|Gold bar", v) else "vault_aisle"
+    elif a == "3D02": name = "globe_float" if re.search(r"stutter|jitter|float|Riyadh|snap|thicken", v) else "globe_steady"
+    elif a == "3D05": name = "kitchen_1974" if re.search(r"1974|jumps|ticks|thin|empt|fridge|forward", v) else "kitchen_1971"
+    else: name = CLIPS3D[a][0]
+    return OUT / "3d" / f"{name}.mp4"
+
+
+def footage_for(asset, k):
+    files = sorted((FOOT / asset).glob("*.mp4")) if (FOOT / asset).exists() else []
+    return files[k % len(files)] if files else None
+
+
+def overlay_png(row, first_in_chapter):
+    im = Image.new("RGBA", (1920, 1080), (0, 0, 0, 0)); d = ImageDraw.Draw(im); used = False
+    if first_in_chapter and row["chapter"] in CHAPTER_NAMES and row["start"] > 1:
+        n = int(row["chapter"][2:])
+        d.rectangle((80, 820, 1100, 980), fill=(10, 26, 51, 215))
+        d.text((110, 840), f"CHAPTER {n}", font=G.F("inter", 30), fill=G.GOLD)
+        d.text((110, 880), CHAPTER_NAMES[row["chapter"]].upper(), font=G.F("oswald", 60), fill=G.WHITE); used = True
+    if row["asset"] == "3D06" or "Reconstruction" in row["visual"]:
+        d.text((60, 1020), "RECONSTRUCTION", font=G.F("inter", 26), fill=(230, 225, 215, 200)); used = True
+    return im if used else None
+
+
+def render(job):
+    i, row, first_in_chapter, k = job
+    out = SHOTS / f"{row['shot']}.mp4"
+    if out.exists() and out.stat().st_size > 0:
+        return str(out)
+    dur = row["end"] - row["start"]
+    tmp = out.with_suffix(".tmp.mp4")
+    src = None
+    if row["type"] == "3D":
+        src = clip_for(row, k)
+    if row["type"] == "ARC" or (row["asset"].startswith("A") and row["asset"][1:].isdigit()):
+        src = footage_for(row["asset"], k)
+    if src is not None and Path(src).exists():
+        length = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(src)],
+                                      capture_output=True, text=True).stdout or 8)
+        off = (k * 2.3) % max(0.1, length - min(dur, length) - 0.05) if length > dur else 0
+        speed = min(1.0, length / dur) if length < dur else 1.0
+        z = 1.0 + 0.05 * (k % 3)
+        vf = f"setpts={1 / speed:.4f}*PTS,scale={int(1920 * z)}:{int(1080 * z)},crop=1920:1080,fps=25,format=yuv420p"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{off:.2f}", "-i", str(src), "-t", f"{dur:.3f}", "-vf", vf, "-an", *ENC, str(tmp)], check=True)
+    else:
+        G.render_shot(tmp, row["asset"], row["chapter"], row["visual"], row["excerpt"], dur, k)
+    ov = overlay_png(row, first_in_chapter)
+    if ov is not None:
+        png = out.with_suffix(".png"); ov.save(png)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp), "-i", str(png), "-filter_complex",
+                        "[0][1]overlay=enable='between(t,0,3.5)'", *ENC, str(out)], check=True)
+        tmp.unlink(); png.unlink()
+    else:
+        tmp.rename(out)
+    return str(out)
+
+
+# ------------------------------------------------------------------ music
+def music_bed(total, path):
+    sr = 48000; t = np.arange(int(total * sr)) / sr
+    out = np.zeros_like(t)
+    chords = {"CH1": [55, 82.4, 130.8], "CH2": [65.4, 98, 164.8], "CH3": [55, 82.4, 130.8], "CH4": [49, 73.4, 116.5],
+              "CH5": [58.3, 87.3, 138.6], "CH6": [55, 82.4, 123.5], "CH7": [61.7, 92.5, 146.8], "CH8": [55, 82.4, 130.8], "CH9": [65.4, 98, 155.6], "END": [65.4, 98, 164.8]}
+    marks = sorted(TIM["chapters"].items(), key=lambda kv: kv[1]) + [("_", total)]
+    for (ch, st), (_, en) in zip(marks, marks[1:]):
+        a, b = int(st * sr), int(en * sr); seg = t[a:b] - st
+        sig = sum(np.sin(2 * math.pi * f * seg + 0.3 * np.sin(2 * math.pi * 0.07 * seg)) / (i + 1) for i, f in enumerate(chords.get(ch, chords["CH1"])))
+        sig *= 0.6 + 0.4 * np.sin(2 * math.pi * 0.05 * seg) ** 2
+        if ch in ("CH3", "CH4", "CH6"):
+            sig += 0.5 * np.sin(2 * math.pi * 41.2 * seg) * (np.sin(2 * math.pi * 1.0 * seg) > 0.6)
+        fade = np.minimum(1, np.minimum(seg / 2.0, (en - st - seg) / 2.0))
+        out[a:b] += sig * fade
+    for a in TIM["archival"]:                       # music out under the archival soundbite
+        i0, i1 = int(a["start"] * sr), int(a["end"] * sr); out[i0:i1] *= 0.0
+    out = out / np.abs(out).max() * 0.25
+    sf.write(path, np.stack([out, out], 1).astype(np.float32), sr)
+
+
+def master(rows):
+    lst = OUT / "concat.txt"
+    lst.write_text("".join(f"file '{SHOTS / (r['shot'] + '.mp4')}'\n" for r in rows))
+    video = OUT / "video_only.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(video)], check=True)
+    bed = OUT / "music_bed.wav"; music_bed(TIM["duration"], bed)
+    mp4 = MASTER / "nixon_master.mp4"
+    fc = ("[1:a]aformat=sample_rates=48000:channel_layouts=stereo,volume=1.0[vo];"
+          "[2:a]volume=0.55[bed];[bed][vo]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[ducked];"
+          "[vo][ducked]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-i", str(OUT / "vo" / "narration.wav"), "-i", str(bed),
+                    "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+                    "-movflags", "+faststart", "-shortest", str(mp4)], check=True)
+    (MASTER / "nixon_master.srt").write_text((OUT / "vo" / "captions.srt").read_text())
+    return mp4
+
+
+def main():
+    rows = plan()
+    if "--plan" in sys.argv:
+        print(len(rows), "shots"); return
+    seen, jobs, counter = set(), [], {}
+    for i, r in enumerate(rows):
+        first = r["chapter"] not in seen; seen.add(r["chapter"])
+        counter[r["asset"]] = counter.get(r["asset"], -1) + 1
+        jobs.append((i, r, first, counter[r["asset"]]))
+    with ProcessPoolExecutor(int(sys.argv[sys.argv.index("--jobs") + 1]) if "--jobs" in sys.argv else 3) as ex:
+        for n, p in enumerate(ex.map(render, jobs)):
+            if n % 20 == 0:
+                print(f"{n}/{len(jobs)} {Path(p).name}", flush=True)
+    print("master:", master(rows))
+
+
+if __name__ == "__main__":
+    main()

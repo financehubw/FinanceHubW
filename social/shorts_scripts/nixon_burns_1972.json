@@ -4,7 +4,7 @@
  "thumb": "Nixon vs. *the Fed*",
  "thumb_photo": "federal reserve building",
  "thumb_tag": "MONEY HISTORY",
- "caption": "White House tapes record President Nixon pressing Fed Chairman Arthur Burns for easier money ahead of the 1972 election. Money growth was rapid that year, and Nixon won 49 states. Inflation reached 11% in 1974. Historians still debate how much Burns acted on the pressure.\nWatch the full documentary on our channel.",
+ "caption": "White House tapes record President Nixon pressing Fed Chairman Arthur Burns for easier money ahead of the 1972 election. Money growth was rapid that year, and Nixon won 49 states. Inflation reached 11% in 1974. Historians still debate how much Burns acted on the pressure.\nFull documentary on our channel: \"The Night Nixon Broke the Dollar (1971)\".",
  "comment": "Should presidents be able to pressure the Fed? Full documentary on our channel 👇",
  "tags": [
   "#nixon",
@@ -64,5 +64,10 @@
    "big": "FULL STORY",
    "sub": "Nixon's gold gamble · long video on our channel"
   }
- ]
+ ],
+ "related_long_video": {
+  "title": "The Night Nixon Broke the Dollar (1971)",
+  "youtube_id": null,
+  "note": "Fill youtube_id after upload; set as the Short's related video and pin a comment linking it."
+ }
 }

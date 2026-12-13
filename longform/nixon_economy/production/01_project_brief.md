@@ -32,3 +32,7 @@ A separate task is rendering a ~16-min Nixon gold-standard documentary. This pac
 
 ## Deliverables (this folder)
 01 brief · 02 research dossier · 03 fact table (CSV) · 04 full script · 05 storyboard (CSV) · 06 3D prompts · 07 motion-graphics plan · 08 asset manifest (CSV) · 09 titles/thumbnails · 10 editing blueprint · 11 final QC + client report.
+
+## Decision log
+- 2026-12-13 (Kabir): this 25:32 package is the **primary** Nixon long video. It **replaces** the separate 16-min cut, which should not be published. Title and packaging stay distinct from that cut. The three Shorts point to this video once it is live (`related_long_video` in each Shorts script).
+- Not authorized yet: publishing/upload, paid licenses, ElevenLabs credits. The review cut uses the free local Kokoro voice ("am_michael") as a scratch narration.
