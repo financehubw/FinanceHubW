@@ -477,8 +477,8 @@ def mg11():
         x0, y0 = cx - L * math.cos(ang), cy - L * math.sin(ang) * -1
         x1, y1 = cx + L * math.cos(ang), cy - L * math.sin(ang)
         d.line((x0, y0, x1, y1), fill=WHITE, width=12)
-        d.text((x1, y1 - 40), "INTEREST RATES ↑", font=F("oswald", 56), fill=RED, anchor="mb")
-        d.text((x0, y0 - 40), "BOND PRICES ↓", font=F("oswald", 56), fill=GOLD, anchor="mb")
+        d.text((x1, y1 - 40), "INTEREST RATES UP", font=F("oswald", 56), fill=RED, anchor="mb")
+        d.text((x0, y0 - 40), "BOND PRICES DOWN", font=F("oswald", 56), fill=GOLD, anchor="mb")
         d.text((W // 2, 180), "WHEN INFLATION IS EXPECTED", font=F("oswald", 70), fill=WHITE, anchor="mm")
         d.text((W // 2, 260), "lenders demand more, and existing bonds lose value", font=F("inter", 34), fill=SLATE, anchor="mm")
         return im

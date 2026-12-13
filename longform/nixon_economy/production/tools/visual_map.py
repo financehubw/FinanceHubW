@@ -19,7 +19,7 @@ K = [
  (r"[Uu]nemployment|jobs disappearing|scarce", "MG", "Unemployment line + recession shading (MG05)", "MG05", "1970 unemployment office queue", "ARC", "A18"),
  (r"Germany and Japan|cars, steel", "MAP", "Export arrows into US ports (MAP02)", "MAP02", "Imported cars on a 1970 dock", "ARC", "A18"),
  (r"trade deficit|eighteen ninety-three", "MG", "Trade balance below zero, 1971 (MG06)", "MG06", "Definition card: trade deficit", "TXT", "DEF"),
- (r"mark|subcommittee|Britain", "TXT", "Recreated headline cards (TXT01)", "TXT01", "Bank of England / Bundesbank exterior still", "ARC", "A13"),
+ (r"mark|subcommittee|Britain", "TXT", "Recreated headline: 'West Germany lets the mark float' (TXT01)", "TXT01", "Bank of England / Bundesbank exterior still", "ARC", "A13"),
  (r"gold stock|ten billion", "MG", "Gold stock bars $25bn → $10bn (MG07)", "MG07", "Vault shelves thinning, match cut (3D-01)", "3D", "3D01"),
  (r"lost the nineteen-sixty|election was fifteen", "ARC", "Nixon 1968 campaign still", "A06", "Calendar to Nov 1972 (MG)", "MG", "LT"),
  (r"Connally|Burns|Shultz|Volcker|Remember", "ARC", "Official portraits row (A06)", "A06", "Volcker portrait held, name lower third", "ARC", "A06"),
