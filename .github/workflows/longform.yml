@@ -155,7 +155,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release view longform >/dev/null 2>&1 || gh release create longform --title "Long-form videos" --notes "Rendered documentaries, for review before upload." --latest=false
+          gh release view longform >/dev/null 2>&1 || gh release create longform --title "Long-form videos" --notes "Rendered documentaries, for review before upload." --latest=false --draft
           n="${{ inputs.name }}"
           # Release assets must be under 2 GB: re-encode at a YouTube-friendly ~6 Mbps (YouTube re-compresses anyway)
           if [ $(stat -c%s longform/out/$n.mp4) -gt 1900000000 ]; then
