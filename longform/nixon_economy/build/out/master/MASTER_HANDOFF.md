@@ -8,6 +8,9 @@
 | nixon_master_release.mp4 (same picture, 6 Mb/s) | 551,508,079 | 23:57.6 | same audio | a34c3d2dc4ddd9c8a2f2d7b1cc4a9240dcbda32cad513b249b0ac56e1340d6ef |
 | nixon_master.srt (captions, also in git) | 35,144 | — | — | — |
 
+**Delivered to Kabir in the session chat (2026-12-13):** `nixon_master.srt` and the 4 Mb/s review copy in two parts, `nixon_master_share_part0.mp4` (0:00–12:04, 198,886,500 B) and `nixon_master_share_part1.mp4` (12:04–23:58, 228,265,782 B). The chat's file limit is 400 MiB, so the full 2.1 GB master and the 552 MB copy were not delivered. They are still container-only.
+Rejoin the parts: `ffmpeg -f concat -safe 0 -i <(printf "file '%s'\n" $PWD/nixon_master_share_part0.mp4 $PWD/nixon_master_share_part1.mp4) -c copy nixon_master_share.mp4`
+
 Checksums: `SHA256SUMS.txt` (same folder, in git).
 
 ## Download (do this before the session goes idle and the container is recycled)
