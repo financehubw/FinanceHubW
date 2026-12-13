@@ -32,7 +32,7 @@ Shortcut: paste each item's direct download link into the `direct_url` column of
 4. The editor cuts the picture there and lays Nixon's own voice under both sync slots (0:00 and 6:58). Check both slots by ear in the final render.
 
 ## 3. Chart data
-- `python fetch_assets.py fred` refreshes CPIAUCSL, UNRATE, M1SL, EXJPUS and NETEXP from FRED, plus the 1971-dollar value.
+- `python fetch_assets.py fred` refreshes CPIAUCNS, UNRATE, M1SL and EXJPUS from FRED (trade is manual), plus the 1971-dollar value.
 - By hand in `data/series.json` (set `"verified": true` for each), using the sources in pack 17:
   - `gold_stock` (US gold stock 1949–71, $bn);
   - `gold_price` (London price, annual average 1968–75);

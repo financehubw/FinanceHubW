@@ -31,9 +31,9 @@ def annual_mean(s):
 def refresh_fred():
     p = HERE / "data/series.json"; S = json.loads(p.read_text())
     today = dt.date.today().isoformat()
-    cpi = annual_mean(fred("CPIAUCSL"))
+    cpi = annual_mean(fred("CPIAUCNS"))   # NSA = what BLS publishes for annual averages
     S["cpi"]["data"] = {y: round(100 * (cpi[y] / cpi[str(int(y) - 1)] - 1), 1) for y in S["cpi"]["data"] if str(int(y) - 1) in cpi}
-    S["cpi"].update(source=f"FRED CPIAUCSL (BLS CPI-U), annual avg % change, pulled {today}", verified=True)
+    S["cpi"].update(source=f"FRED CPIAUCNS (BLS CPI-U, NSA), annual avg % change, pulled {today}", verified=True)
     un = annual_mean(fred("UNRATE"))
     S["unrate"]["data"] = {y: round(un[y], 1) for y in S["unrate"]["data"] if y in un}
     S["unrate"].update(source=f"FRED UNRATE (BLS), annual avg %, pulled {today}", verified=True)
@@ -44,13 +44,11 @@ def refresh_fred():
     jp = annual_mean(fred("EXJPUS"))   # starts Jan 1971; 1949 = 360 fixed by the Dodge Line (keep)
     S["usdjpy"]["data"] = {y: (round(jp[y]) if y in jp and y != "1949" else v) for y, v in S["usdjpy"]["data"].items()}
     S["usdjpy"].update(source=f"FRED EXJPUS annual avg (1949: official 360 parity), pulled {today}", verified=True)
-    nx = annual_mean(fred("NETEXP"))   # quarterly SAAR $bn, goods AND services
-    S["trade"]["data"] = {y: round(nx[y], 1) for y in S["trade"]["data"] if y in nx}
-    S["trade"].update(source=f"FRED NETEXP (BEA net exports of goods & services, $bn SAAR, annual avg), pulled {today}", verified=True)
+    # trade: no FRED goods-only balance before 1992 (NETEXP includes services and shows a 1971 surplus) -> manual
     last = max(cpi); S["purchasing_power_cents"].update(value=round(100 * cpi["1971"] / cpi[last]),
-        source=f"FRED CPIAUCSL: 1971 avg / {last} avg", verified=True)
+        source=f"FRED CPIAUCNS: 1971 avg / {last} avg", verified=True)
     S["_note"] = f"FRED-backed series refreshed {today}. gold_stock, gold_price and fx_usd_share are not on FRED: check them by hand (see fetch_list.csv rows DATA-*)."
-    p.write_text(json.dumps(S, indent=1, ensure_ascii=False)); print("series.json updated: cpi unrate m1 usdjpy trade purchasing_power")
+    p.write_text(json.dumps(S, indent=1, ensure_ascii=False)); print("series.json updated: cpi unrate m1 usdjpy purchasing_power")
     print("now: delete out/shots/E*.mp4 for MG shots (or all MG*) and re-run assemble.py")
 
 def files():

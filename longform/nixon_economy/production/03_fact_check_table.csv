@@ -9,7 +9,7 @@ id,claim,value_or_status,verify_with,status
 8,Foreign dollar liabilities exceeded US gold by early 1960s; several times larger by 1971,Direction ✓; script avoids a ratio ('far larger'),Bordo & Eichengreen; Fed History,SOURCED
 9,London Gold Pool 1961–Mar 1968; two-tier market from Mar 1968,✓,"Fed History ""London Gold Pool""; BIS",SOURCED
 10,Vietnam + Great Society spending; 1968 tax surcharge came late,✓,"CBO / Office of the Historian; Fed History ""Great Inflation""",SOURCED
-11,"CPI annual avg: 1965 1.6%, 1969 5.5%, 1970 5.7%, 1971 4.4%, 1972 3.2%, 1973 6.2%, 1974 11.0%, 1975 9.1%; Mar 1980 y/y 14.8%",✓,BLS CPI-U (FRED CPIAUCSL),SOURCED
+11,"CPI annual avg (BLS CPI-U NSA, via FRED CPIAUCNS, pulled 2026-12-13): 1965 1.6%, 1969 5.5%, 1970 5.8%, 1971 4.3%, 1972 3.3%, 1973 6.2%, 1974 11.1%, 1975 9.1%; Mar 1980 y/y 14.8%",✓,FRED CPIAUCNS,SOURCED
 12,Recession Dec 1969–Nov 1970,✓,NBER business-cycle dates,SOURCED
 13,Unemployment ~3.5% (late 1969) → ~6.0% (1971); 9.0% May 1975,✓,BLS LNS14000000 (FRED UNRATE),SOURCED
 14,1971 first US merchandise trade deficit since 1893,✓ the commonly cited figure,Census Bureau historical trade; Fed History,SOURCED

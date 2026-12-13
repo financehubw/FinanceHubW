@@ -42,12 +42,12 @@ Run `python fetch_assets.py fred` (it writes `build/data/series.json`, sets veri
 
 | Chart series | FRED ID | Direct CSV | Used by |
 |---|---|---|---|
-| CPI inflation % | CPIAUCSL | https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL | MG02/MG07 inflation charts |
+| CPI inflation % | CPIAUCNS | https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCNS | MG02/MG07 inflation charts |
 | Unemployment % | UNRATE | https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE | MG unemployment chart |
 | M1 growth % | M1SL | https://fred.stlouisfed.org/graph/fredgraph.csv?id=M1SL | MG Fed/money chart (ch.6) |
 | Yen per dollar | EXJPUS | https://fred.stlouisfed.org/graph/fredgraph.csv?id=EXJPUS | MG floating-rates chart (ch.7) |
-| Trade balance (net exports, $bn) | NETEXP | https://fred.stlouisfed.org/graph/fredgraph.csv?id=NETEXP | MG trade-deficit chart (ch.3) |
-| 1971 dollar today (cents) | CPIAUCSL | https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL | closing purchasing-power card |
+| Trade balance (merchandise, $bn) | manual (no FRED goods-only series before 1992; NETEXP includes services) | Economic Report of the President 1976, FRASER | MG trade-deficit chart; FRED fetched 2026-12-13 |
+| 1971 dollar today (cents) | CPIAUCNS | https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCNS | closing purchasing-power card |
 
 Not on FRED (edit `build/data/series.json` by hand, then set `verified: true`):
 
@@ -83,4 +83,13 @@ Shots whose source changed re-render automatically; the original `nixon_master*.
 - **USD share of allocated FX reserves:** IMF COFER (data.imf.org, "Currency Composition of Official Foreign Exchange Reserves"), annual Q4 values 1999–2024.
 
 ### FRED series (blocked here; run `python fetch_assets.py fred` on an open network)
-CPIAUCSL, UNRATE, M1SL, EXJPUS, NETEXP. Direct CSVs: `https://fred.stlouisfed.org/graph/fredgraph.csv?id=<ID>`.
+CPIAUCNS, UNRATE, M1SL, EXJPUS. Trade is manual (see table). Direct CSVs: `https://fred.stlouisfed.org/graph/fredgraph.csv?id=<ID>`.
+
+## Acquisition run 2026-12-13
+- What was downloaded, rights, resolution, blocked items and fallbacks: `21_asset_acquisition.csv`. Per-file credits: `build/footage/credits.csv`.
+- FRED was refreshed on 2026-12-13 (CPIAUCNS, UNRATE, M1SL, EXJPUS, verified). CPI 1972 = 3.3%, so the script and docs were corrected from 3.2%.
+- Still manual and unverified in `build/data/series.json`:
+  - gold_stock: Federal Reserve "Banking and Monetary Statistics 1941–1970" (FRASER), plus the Treasury Bulletin for 1971.
+  - gold_price: LBMA / World Gold Council annual averages (gold.org).
+  - fx_usd_share: IMF COFER (data.imf.org).
+- Low-res items (600px or less) are flagged DOWNLOADED-LOWRES. Use them only as insets.

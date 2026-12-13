@@ -50,7 +50,7 @@
 
 **3 key facts:**
 1. 15 Aug 1971: Nixon suspended dollar–gold convertibility at $35/oz (in place since 1934), added a 10% import surcharge, and froze wages and prices for 90 days. (Fed History; American Presidency Project)
-2. Inflation fell to 3.2% in 1972, then reached 11.0% in 1974 after the controls ended and the oil shock hit. (BLS)
+2. Inflation fell to 3.3% in 1972, then reached 11.1% in 1974 after the controls ended and the oil shock hit. (BLS)
 3. The Dow rose 32.93 points the day after the speech, then fell about 45% from Jan 1973 to Dec 1974. (Dow Jones historical)
 
 **Assets that need paid licensing (or the free backup):**
