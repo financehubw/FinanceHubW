@@ -1,3 +1,33 @@
+=== run 2026-12-13T03:58:12Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 2d474cbc5e
+daily cap: 12, room left in the last 24h: 4
+--- special
+📊 Tweets give you the headline. YouTube gives you the why.
+
+Subscribe to FinanceHubW for daily market explainers 👇
+https://www.youtube.com/@FinanceHubW
+published to: website, Instagram Story
+70/171 sources returned news, 522 recent items
+122 new trusted stories, posting up to 1 this run
+---
+🇪🇺 ECB SET TO DELIVER THIRD RATE HIKE OF THE YEAR
+
+📌 The European Central Bank is set to raise interest rates for a third time this year.
+💡 Higher rates usually make loans and mortgages more expensive.
+#ECB
+
+📍 Europe · 📰 France 24 · ✅ 4 sources
+https://news.google.com/rss/articles/CBMiogFBVV95cUxQc3ZPTmNIaUFfN05YUkNVR0tkVWVSZ2t3WkxqcDdyOFlnOWFlMXRvcDBFMDVWOTJYZzR4VW1XNnlFRkNTTVhBUUFTLUlvWnR5R3ptdFU1WmRPWXJFM1Zjb28zOHE0b21lMTlSYld1OWk3RE84dXE4Z0VtcU1lNVNVcEhmY0xjbnYtSXh4X0c4TnhfSTdSTHJHVWNrblA1RGJoVmc?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims are directly supported by the cited France 24 source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - The post accurately reflects the source headlines regarding the ECB's third rate hike of the year, and the general explanation of higher rates is correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-b746a757441a
+done: 2 post(s) this run
 === run 2026-12-13T02:14:47Z
 
 🟢 up · 🔴 down · vs previous close
@@ -1468,33 +1498,3 @@ skip (off-topic or nothing new): Modi heads to Europe, Canada for mega trade dea
 🇮🇳 RUPEE GAINS AS OIL PRICES FALL
 
 📌 The Indian rupee strengthened while government bonds faded on US rate signals.
-💡 Lower oil prices can reduce import costs for the country.
-#Rupee
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/market/rupee-gains-bond-rally-fades-as-markets-weigh-us-fed-s-hawkish-signals-11796881128976.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about rupee strengthening, bond fading, US rate signals, and oil price impact are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Mint article and the general explanation is a widely accepted economic principle.
-  Groq Qwen: PASS - All factual claims regarding the rupee's strength, bond market movement, and the impact of oil prices and US Fed signals are directly supported by the source text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-eb2b6df55f05
----
-🇮🇳 STOCKS OPEN FLAT ON FED RATE HIKES
-
-📌 Indian stock markets opened flat after hints of more interest rate hikes.
-📊 Sensex: Flat
-📊 Nifty: Flat
-💡 Higher interest rates usually make loans costlier.
-#Nifty
-
-📍 India · 📰 DD News · ✅ 2 sources
-https://news.google.com/rss/articles/CBMijwFBVV95cUxNOFJVN2gzZXVaMWpzWEEyUE01c2xJbUdmQUQxa3pPRjBhQi1teWh5c1Q4Q1kxYnM0UlNKWmtjRjV5Wl9LYmF3WXJjc2ItdWVwOXVGLXk0MFBtWnFqQ2haX0FIX01tYmF3NXptLW1PZzRzLUJ1NVpIM2pid3hLci1HQlNRd0twZ2NOc3JYZExCRQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about flat opening, Sensex/Nifty status, and Fed hike hints are supported by the DD News source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited DD News article and the general explanation is accurate.
-  Groq Qwen: PASS - All factual claims regarding the flat opening of Sensex and Nifty, the attribution to Fed rate hike signals, and the source details are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-385a3330f586
-skip (off-topic or nothing new): FTSE 100 Live: UK stocks to open flat after Fed hikes interest rates
----
