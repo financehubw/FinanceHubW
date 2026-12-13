@@ -602,7 +602,7 @@ def drawer(asset, chapter, visual, excerpt, idx=0):
     if asset == "MG04":
         if chapter == "CH3": return line_chart(cpi, (1960, 1970), "Inflation", "Consumer prices, % change per year", "BLS CPI-U", RED, ("1970", "5.7%"), ymax=8)
         if chapter == "CH8": return line_chart(cpi, (1960, 1982), "Inflation", "Consumer prices, % change per year", "BLS CPI-U (annual; Mar 1980 peak 14.8% y/y)", RED, ("1980", "13.5%"), ymax=16)
-        if chapter == "CH4": return line_chart(cpi, (1966, 1973), "Inflation", "Consumer prices, % change per year", "BLS CPI-U", RED, ("1972", "3.2%"), ymax=8)
+        if chapter == "CH4": return line_chart(cpi, (1966, 1973), "Inflation", "Consumer prices, % change per year", "BLS CPI-U (FRED CPIAUCNS)", RED, ("1972", "3.3%"), ymax=8)
         return line_chart(cpi, (1966, 1976), "Inflation", "Consumer prices, % change per year", "BLS CPI-U", RED, ("1974", "11.0%"), ymax=12)
     if asset == "MG05":
         return line_chart(DATA["unrate"]["data"], (1968, 1976), "Unemployment", "% of the labor force, annual average", "BLS; NBER recession dates",
@@ -620,10 +620,10 @@ def drawer(asset, chapter, visual, excerpt, idx=0):
     if asset == "MG12": return mg12()
     if asset == "MG13":
         return line_chart(DATA["gold_price"]["data"], (1968, 1980), "Gold, free market", "$ per ounce, annual average (Jan 1980 peak $850)",
-                          "LBMA / London market (approx.; verify)", GOLD, ("1974", "≈$159 (1974 avg)"), ymax=700, label_fmt="{:.0f}")
+                          "London market annual avg (LBMA compilations)", GOLD, ("1974", "≈$159 (1974 avg)"), ymax=700, label_fmt="{:.0f}")
     if asset == "MG14":
         return line_chart(DATA["fx_usd_share"]["data"], (1999, 2024), "The dollar's share of world reserves", "% of allocated FX reserves",
-                          "IMF COFER (approx.)", GOLD, ("2024", "≈58%"), ymax=100, label_fmt="{:.0f}")
+                          "IMF COFER (1999, 2020, 2024)", GOLD, ("2024", "57.8%"), ymax=100, label_fmt="{:.0f}")
     if asset == "MG15": return mg15()
     if asset == "MG16": return mg16(visual, excerpt)
     if asset.startswith("MAP"): return map_shot(asset, excerpt)

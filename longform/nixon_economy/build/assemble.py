@@ -91,9 +91,28 @@ NAME = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--name=")), "
 assert NAME not in ("nixon_master", "nixon_master_release", "nixon_master_share"), "never overwrite the preserved review masters"
 
 
+import csv as _csv
+POLICY = {r["file"]: r for r in _csv.DictReader(open(HERE / "data" / "still_policy.csv"))} if (HERE / "data" / "still_policy.csv").exists() else {}
+
+
+def policy(f):
+    return POLICY.get(f"{f.parent.name}/{f.name}", {"class": "full", "label": ""})
+
+
+def insert_card(src, label, out):
+    """Low-res archival still: shown at native size (never upscaled) as a framed card on navy, with its date label."""
+    im = Image.open(src).convert("RGB"); s = min(1.0, 900 / im.height, 1500 / im.width)
+    if s < 1: im = im.resize((round(im.width * s), round(im.height * s)))
+    c = Image.new("RGB", (1920, 1080), (10, 26, 51)); x, y = (1920 - im.width) // 2, (1000 - im.height) // 2
+    ImageDraw.Draw(c).rectangle((x - 8, y - 8, x + im.width + 7, y + im.height + 7), fill=(235, 230, 220)); c.paste(im, (x, y))
+    if label: ImageDraw.Draw(c).text((x, y + im.height + 22), label, font=G.F("inter", 30), fill=G.GOLD)
+    c.save(out); return out
+
+
 def footage_for(asset, k):
     d = FOOT / asset
     files = sorted(f for f in d.iterdir() if f.suffix.lower() in (".mp4", ".mov", ".jpg", ".jpeg", ".png", ".tif")) if d.exists() else []
+    files = [f for f in files if policy(f)["class"] != "reject"]
     return files[k % len(files)] if files else None
 
 
@@ -131,6 +150,9 @@ def render(job):
     if src is None and row["type"] == "ARC" and row["asset"] in GFX_SUB:
         G.render_shot(tmp, GFX_SUB[row["asset"]], row["chapter"], row["visual"], row["excerpt"], dur, k)
     elif src is not None and Path(src).suffix.lower() in (".jpg", ".jpeg", ".png", ".tif"):
+        pol = policy(Path(src))
+        if pol["class"] == "insert":
+            src = insert_card(src, pol["label"], out.with_suffix(".card.png"))
         n = max(1, round(dur * 25))   # still photo: slow push-in, letterboxed onto navy
         vf = (f"scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=0x0A1A33,"
               f"scale=3840:2160,zoompan=z='1+0.06*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s=1920x1080:fps=25,format=yuv420p")

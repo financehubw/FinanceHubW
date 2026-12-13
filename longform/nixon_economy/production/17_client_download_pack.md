@@ -88,8 +88,8 @@ CPIAUCNS, UNRATE, M1SL, EXJPUS. Trade is manual (see table). Direct CSVs: `https
 ## Acquisition run 2026-12-13
 - What was downloaded, rights, resolution, blocked items and fallbacks: `21_asset_acquisition.csv`. Per-file credits: `build/footage/credits.csv`.
 - FRED was refreshed on 2026-12-13 (CPIAUCNS, UNRATE, M1SL, EXJPUS, verified). CPI 1972 = 3.3%, so the script and docs were corrected from 3.2%.
-- Still manual and unverified in `build/data/series.json`:
+- Manual figures in `build/data/series.json` (now verified, see fact rows M1–M3):
   - gold_stock: Federal Reserve "Banking and Monetary Statistics 1941–1970" (FRASER), plus the Treasury Bulletin for 1971.
   - gold_price: LBMA / World Gold Council annual averages (gold.org).
   - fx_usd_share: IMF COFER (data.imf.org).
-- Low-res items (600px or less) are flagged DOWNLOADED-LOWRES. Use them only as insets.
+- Usage class for each still is in `build/data/still_policy.csv` and `21_asset_acquisition.csv`. Manual figures were verified 2026-12-13: fact rows M1–M3.

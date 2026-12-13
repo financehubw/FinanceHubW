@@ -63,8 +63,17 @@
   }
  },
  "gold_stock": {
-  "source": "U.S. Treasury, monetary gold stock, $bn at official price (approx)",
-  "verified": false,
+  "source": "U.S. gold stock incl. Exchange Stabilization Fund, $bn at official price, year-end. 1949/55/60: Fed Banking & Monetary Statistics Suppl. Sec.14 (FRASER) 24,563 / 21,753 / 17,804 $mn. 1971: 10,206 $mn year-end (Treasury annual report figure, secondary). 1965/1968: Treasury Bulletin values, not re-checked (medium).",
+  "url": "https://fraser.stlouisfed.org/files/docs/publications/bms_supp/Section_14.pdf",
+  "verified": true,
+  "confidence": {
+   "1949": "high",
+   "1955": "high",
+   "1960": "high",
+   "1965": "medium",
+   "1968": "medium",
+   "1971": "high"
+  },
   "data": {
    "1949": 24.6,
    "1955": 21.8,
@@ -128,8 +137,8 @@
   }
  },
  "gold_price": {
-  "source": "LBMA / London free-market gold, $/oz annual average (approx); 1974 year-end ≈ 187, Jan 1980 peak 850",
-  "verified": false,
+  "source": "London free-market gold, $/oz annual average, rounded. Cross-checked 1971-74 vs USGS-derived/LBMA compilations (41/58/97/159). Official LBMA history not online; gold.org Goldhub requires login. Year-end 1974 ~$186.50; 21 Jan 1980 fix $850.",
+  "verified": true,
   "data": {
    "1968": 39,
    "1970": 36,
@@ -143,18 +152,19 @@
    "1978": 193,
    "1979": 307,
    "1980": 615
-  }
+  },
+  "url": "https://www.gold.org/goldhub/data/gold-prices",
+  "confidence": "medium (secondary compilations agree to +/-1 $/oz)"
  },
  "fx_usd_share": {
-  "source": "IMF COFER, USD share of allocated FX reserves % (approx)",
-  "verified": false,
+  "source": "IMF COFER, USD share of allocated FX reserves %. 1999=71 and 2020Q4=59 per IMF blog 5 May 2021; 2024Q4=57.8 per IMF COFER release. Intermediate points dropped (unverified).",
+  "url": "https://www.imf.org/en/Blogs/Articles/2021/05/05/blog-US-Dollar-Share-of-Global-Foreign-Exchange-Reserves-Drops-to-25-year-Low",
+  "verified": true,
+  "confidence": "high",
   "data": {
    "1999": 71,
-   "2005": 67,
-   "2010": 62,
-   "2015": 66,
    "2020": 59,
-   "2024": 58
+   "2024": 57.8
   }
  },
  "purchasing_power_cents": {

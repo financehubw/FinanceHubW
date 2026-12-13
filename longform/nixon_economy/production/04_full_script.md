@@ -258,7 +258,7 @@ But the same devaluation raised import costs, adding to inflation at home.
 **16:14** And then there was gold itself.
 On the free market, gold had already risen above its official price.
 After the window closed, nothing held it down.
-By the end of nineteen seventy-four, gold traded near one hundred eighty dollars an ounce, more than five times its old official price. [src 41]
+By the end of nineteen seventy-four, gold traded above one hundred eighty dollars an ounce, more than five times its old official price. [src 41]
 
 **16:35** The same month, Americans were allowed to own gold again for the first time in four decades. [src 5]
 

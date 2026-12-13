@@ -27,3 +27,23 @@ Review cut: 220 shots, of which **65 are archival placeholder slates** (plan: `1
 - [ ] 1920×1080, 25 fps, H.264 High, CRF 18 or 12–16 Mb/s, yuv420p, AAC 320 kb/s 48 kHz, `+faststart`.
 - [ ] Chapter timecodes from `build/out/vo/timings.json` go in the description (first chapter at 0:00).
 - [ ] Upload only after Kabir's yes; turn on the YouTube altered/synthetic-content setting for the 3D reconstructions and AI voice.
+
+## Still-image audit (2026-12-13)
+- `build/data/still_policy.csv` controls use. `assemble.py` enforces it:
+  - `reject` files are never picked.
+  - `insert` files render at native size as a framed, dated card on navy. No AI upscaling, and no scaling beyond the 6% push-in.
+- Full-screen: A18 supermarket, A03 Mount Washington Hotel, A08 grain, A02/01 Camp David (Dec 1971, E186 only).
+- Crop only: A02/02 Camp David (portrait), A16 Fed building (portrait).
+- Insert only: A02/03, A05 LBJ, A06 Connally and the two Cabinet photos, A10 gas x2, A11 NYSE x2.
+- Do not use:
+  - A06 Volcker, a 1979 photo.
+  - The NARA thumbnail portrait, 508px.
+- Still blocked:
+  - A01 video: transcript quote cards over Camp David.
+  - Vietnam 1968: map plus spending graphic, or the LBJ card only.
+  - A12 office: a 3D desk render or a graphic card.
+  - Solo Burns or McCracken: name cards over the Cabinet inserts.
+  - Thumbnail portrait: get the Commons file by hand.
+- [ ] Before the final render, spot-check every insert shot. The label must be legible and the date correct.
+- [ ] The thumbnail needs `footage/thumb/nixon.jpg`, the Commons 2429x2939 public-domain copy.
+- [ ] The only Short to publish is the freeze Short V2, `build/out/shorts/nixon_freeze_1971_v2.mp4`, with 3.3%. The `site/media/shorts/nixon_freeze_1971.mp4` copy (3.2%) is outdated: do not publish it.
