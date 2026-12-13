@@ -460,9 +460,12 @@ def mg09(excerpt):
             source(d, "Dow Jones historical data; Nixon Library, Aug 16 1971")
             return im
         return draw
-    series = {p[0]: p[1] for p in pts}
+    import datetime as _dt
+    def dy(s):
+        d = _dt.date.fromisoformat(s); return f"{d.year + (d.timetuple().tm_yday - 1) / 365:.4f}"
+    series = {dy(p[0]): p[1] for p in pts}
     return line_chart(series, (1971, 1975), "The Dow, 1971–1974", "Index points, selected closes", "Dow Jones historical data", GOLD,
-                      ("1974-12-06", "577.60  (−45%)"), ymax=1200, ymin=400, label_fmt="{:.0f}")
+                      (dy("1974-12-06"), "577.60  (−45%)"), ymax=1200, ymin=400, label_fmt="{:.0f}")
 
 
 def mg11():
