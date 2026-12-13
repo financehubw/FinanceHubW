@@ -10,6 +10,7 @@ Outputs: out/shots/*.mp4, out/edl.csv (real-time edit decision list), out/music_
 """
 import csv
 import json
+import os
 import math
 import re
 import subprocess
@@ -80,6 +81,11 @@ def clip_for(row, k):
     return OUT / "3d" / f"{name}.mp4"
 
 
+# Nixon address sync slots: the Connally line, 582.85 s into the reference copy timed in the archived 17-min cut
+# (nixon_speech_clips.csv NX..). A clean WHCA/Nixon Library copy may start earlier/later: set A01_OFFSET (seconds)
+# so that A01_REF + A01_OFFSET is where "I have directed Secretary Connally..." begins in YOUR file.
+A01_REF = 582.85
+A01_OFFSET = float(os.environ.get("A01_OFFSET", "0"))
 GFX_SUB = {"A13": "MAP02", "A15": "MAP05"}   # approved free backups (08/15): these slates become graphics
 NAME = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--name=")), "nixon_master_final")
 assert NAME not in ("nixon_master", "nixon_master_release", "nixon_master_share"), "never overwrite the preserved review masters"
@@ -129,6 +135,11 @@ def render(job):
         vf = (f"scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=0x0A1A33,"
               f"scale=3840:2160,zoompan=z='1+0.06*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s=1920x1080:fps=25,format=yuv420p")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(src), "-t", f"{dur:.3f}", "-vf", vf, "-an", *ENC, str(tmp)], check=True)
+    elif src is not None and row["asset"] == "A01" and src.suffix.lower() in (".mp4", ".mov") and slot_for(row):
+        sl = slot_for(row)   # sync slot: cut the speech at the exact line, picture only (sound is laid by sync_track)
+        off = max(0.0, A01_REF + A01_OFFSET + (row["start"] - sl["start"]))
+        vf = "scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,fps=25,format=yuv420p"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{off:.3f}", "-i", str(src), "-t", f"{dur:.3f}", "-vf", vf, "-an", *ENC, str(tmp)], check=True)
     elif src is not None and Path(src).exists():
         length = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(src)],
                                       capture_output=True, text=True).stdout or 8)
@@ -172,6 +183,29 @@ def music_bed(total, path):
     sf.write(path, np.stack([out, out], 1).astype(np.float32), sr)
 
 
+def slot_for(row):
+    for a in TIM["archival"]:
+        if row["start"] < a["end"] and row["end"] > a["start"]:
+            return a
+    return None
+
+
+def sync_track():
+    """The President's own voice under each archival slot, from footage/A01 (None until that footage exists)."""
+    src = footage_for("A01", 0)
+    if src is None or src.suffix.lower() not in (".mp4", ".mov"):
+        return None
+    sr = 48000; full = np.zeros(int(TIM["duration"] * sr) + sr, np.float32)
+    for a in TIM["archival"]:
+        n = int((a["end"] - a["start"]) * sr)
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", f"{A01_REF + A01_OFFSET:.3f}", "-i", str(src), "-t", f"{a['end'] - a['start']:.3f}",
+                              "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"], capture_output=True, check=True).stdout
+        seg = np.frombuffer(raw, np.float32)[:n].copy()
+        fade = min(len(seg), int(0.05 * sr)); seg[:fade] *= np.linspace(0, 1, fade); seg[len(seg) - fade:] *= np.linspace(1, 0, fade)
+        i = int(a["start"] * sr); full[i:i + len(seg)] += seg
+    path = OUT / "sync_nixon.wav"; import soundfile as sf; sf.write(str(path), full, sr); return path
+
+
 def master(rows):
     lst = OUT / "concat.txt"
     lst.write_text("".join(f"file '{SHOTS / (r['shot'] + '.mp4')}'\n" for r in rows))
@@ -179,11 +213,13 @@ def master(rows):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(video)], check=True)
     bed = OUT / "music_bed.wav"; music_bed(TIM["duration"], bed)
     mp4 = MASTER / f"{NAME}.mp4"
-    fc = ("[1:a]aformat=sample_rates=48000:channel_layouts=stereo,volume=1.0,asplit=2[vo][sc];"
+    sync = sync_track()
+    pre = "[1:a][3:a]amix=inputs=2:duration=first:normalize=0," if sync else "[1:a]"
+    fc = (pre + "aformat=sample_rates=48000:channel_layouts=stereo,volume=1.0,asplit=2[vo][sc];"
           "[2:a]volume=0.55[bed];[bed][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[ducked];"
           "[vo][ducked]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.79:level=false:attack=2:release=50,aresample=48000[a]")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-i", str(OUT / "vo" / "narration.wav"), "-i", str(bed),
-                    "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+                    *(["-i", str(sync)] if sync else []), "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
                     "-movflags", "+faststart", "-shortest", str(mp4)], check=True)
     (MASTER / f"{NAME}.srt").write_text((OUT / "vo" / "captions.srt").read_text())
     return mp4

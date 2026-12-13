@@ -27,6 +27,13 @@ Fetch these on an open network and drop them at the exact path, then run the res
 - Check before you drop it in: scrub the whole clip and confirm the lower third is clean. Then save it as `build/footage/A01/01_address_19710815.mp4`.
 - Affects shots E001, E064–E070. In the V2 these are all placeholder slates, so V2 contains no subtitled footage (checked 2026-12-13).
 
+### Nixon speech clips (timings reused from the archived 17-min cut; its video is not reused)
+- All 13 Nixon soundbites are listed in `build/nixon_speech_clips.csv` (NX01–NX13): reference in/out seconds, the words, and how the flagship uses each one.
+- The flagship plays **NX12**, "I have directed Secretary Connally to suspend temporarily the convertibility of the dollar into gold", in both sync slots: 0:00 (shots E001) and 6:58 (E066–E067). The other 12 are alternates.
+- **One download covers every clip:** the full address as one file, from a clean WHCA/NARA or Nixon Library copy (rules above), saved as `build/footage/A01/01_address_19710815.mp4`.
+- The reference timings come from a copy whose picture we rejected. Line them up: find where "I have directed Secretary Connally…" starts in your clean file, then set `A01_OFFSET = that time − 582.85` (e.g. `export A01_OFFSET=-3.2`) before `assemble.py`. The editor cuts the picture at that second and lays the President's own audio under both slots. Tested with a synthetic file: it cut at 582 s, with audio only inside the slots.
+- Check each line word for word against the official transcript (American Presidency Project or the Nixon Library).
+
 Already replaced locally (no download needed): **A13** (9 shots) → MAP02 graphic, **A15** (5 shots) → MAP05 graphic, both approved free backups.
 
 ## FRED / chart data

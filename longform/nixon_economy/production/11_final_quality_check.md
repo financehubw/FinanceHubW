@@ -1,5 +1,13 @@
 # 11 · Final quality check + client report
 
+## Release status (decided 2026-12-13)
+- **The 25-min flagship, "The Night Nixon Broke the Dollar (1971)", is the only Nixon long-form release.**
+- **The 3 Shorts point only to the flagship, and only once it is published.** `[LINK]` stays until it has a real YouTube URL.
+- **The 17-min cut (branch `claude/project-thread-db8cni`) is archived:** it overlaps materially with the flagship. Only its Nixon clip timings were reused (`build/nixon_speech_clips.csv`); its rendered video is not.
+- **V2 (`build/out/master/nixon_master_v2_review.mp4`) is a review cut, not publish-ready,** until the archival footage (pack 17), the FRED data refresh and the final narration are done.
+- Nothing is uploaded or published without Kabir's separate authorization.
+
+
 ## A. QC checklist (run `python tools/build.py`: it must print CHECKS: PASS)
 **Accuracy**
 - [x] 53 claims in 03: 52 SOURCED, 1 CUT (row 40, product relabeling, removed from the script). No ⚠ left in the script (checked automatically).
