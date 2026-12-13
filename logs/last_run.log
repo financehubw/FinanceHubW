@@ -1,3 +1,23 @@
+=== run 2026-12-13T13:16:21Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 52ced391a0
+daily cap: 12, room left in the last 24h: 1
+--- special
+🧾 OUR WEEK, IN THE OPEN
+
+🔎 Stories scanned: 29,245
+✅ Confirmed by 2+ sources or official: 5,924
+🛑 Blocked by our fact-check: 92
+📢 Posted: 69
+⚠️ Corrections issued: 0
+
+We'd rather be right than first. Every correction is public.
+published to: website, Instagram Story
+66/171 sources returned news, 514 recent items
+151 new trusted stories, posting up to 0 this run
+done: 1 post(s) this run
 === run 2026-12-13T11:54:14Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1478,23 +1498,3 @@ https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFJ1MTFhZ3ZjeS1QbEwtZktRMWR
   written by Gemini
   Groq GPT-OSS: PASS - Reuters confirms the Fed raised rates by 0.25% and the general explanation about higher rates is correct.
   Groq GPT-OSS 20B: FAIL - The post claims there are 3 sources, but the list actually contains 4 sources.
-  -> blocked by fact-check
----
-🇺🇸 FED FINALIZES NEW BANK RULES IN WIN FOR WALL ST
-
-📌 US regulators finalized rules requiring big banks to hold less cash in reserve.
-💡 Lower reserve rules usually let banks lend more to people and businesses.
-#Fed
-
-📍 US · 📰 Reuters · ✅ 7 sources
-https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaEtaTnB4VFpDR3d1OTZ5emREVWpBc1FPMFlISGRURkwzU0U3RElKZ1F1NU1VNW5sN2stNmRFQUNILVJ1NC1xbGFpTkI0YVE0NTlEV0E5a3hIRXZfaWIzaUFhMlRDLTltaUd6ZWRsN2FXS0hQTk9ab3gxRVpCcnMyMUhlNHdiV1R0TFpHaS11N25ZcXp2eFRaTWVKUmI2WnYzZnZUbFRSS3BRcHFLTTFXeHdxc3pjMm1FQm1J?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The source discusses capital rule changes, not a reduction in cash reserve requirements
-  -> blocked by fact-check
----
-🇺🇸 US FED RAISES INTEREST RATES
-
-📌 The Fed (US central bank) raised interest rates.
-💡 Higher rates usually make credit cards and loans more expensive.
-#Fed
-
