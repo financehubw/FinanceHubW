@@ -52,7 +52,7 @@ rm -f out/shots/*.mp4 out/shots/*.src    # the timing changed, so every shot re-
 
 ## 6. Render the final master
 ```
-export A01_OFFSET=<from step 2> && python fetch_assets.py fred && python thumbnails.py && python assemble.py --jobs 4 --name=nixon_master_final
+export A01_OFFSET=<from step 2> && python fetch_assets.py fred && python fetch_assets.py files && python thumbnails.py && python assemble.py --jobs 4 --name=nixon_master_final
 ```
 Output: `out/master/nixon_master_final.mp4` + `nixon_master_final.srt`. The preserved `nixon_master*.mp4` files are never overwritten.
 
