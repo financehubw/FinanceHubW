@@ -26,6 +26,9 @@
 
 **Rights**
 - [x] Every asset in 08 has a source, license, use and backup. Paid items are flagged, each with a free backup.
+- [x] Paid assets A04/A09/A11/A14/A15 replaced by free backups (08). Only paid item left: A25 ElevenLabs (scratch Kokoro used meanwhile).
+- [x] 13_broll_picks.csv: 33 generic archival shots mapped to PD sources (2 IDs confirmed; rest = named LOC/NARA collection search, verify item rights on download).
+- [x] Title "The Night Nixon Broke the Dollar (1971)" reserved for this flagship; 16-min cut retitled by other session.
 - [ ] At download: confirm each NARA/LOC item's rights statement and log the URL (external, needs the files).
 - [ ] AI narration disclosed (the description text is ready; set the YouTube altered-content toggle at upload).
 

@@ -20,3 +20,4 @@
 | tools/build.py | Retime → storyboard → chapters → checks |
 
 Music & sound per chapter: `../package.md` §7. The rest of `../package.md` is superseded by this folder.
+- 13_broll_picks.csv — public-domain picks per archival shot
