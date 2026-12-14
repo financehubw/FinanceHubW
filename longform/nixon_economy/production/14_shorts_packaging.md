@@ -1,6 +1,6 @@
 # 14 · Nixon Shorts packaging (3 teasers → flagship)
 
-Flagship: **The Night Nixon Broke the Dollar (1971)**, ~24 min. Every Short points to it. Paste its URL in place of `[LINK]` once it's live; until then the Shorts stay unposted.
+Flagship: **The Night Nixon Broke the Dollar (1971)**, ~22 min. Every Short points to it. Paste its URL in place of `[LINK]` once it's live; until then the Shorts stay unposted.
 Scores are /100 against: hook in the first 2 s, specific numbers, neutral tone, a clear reason to click through to the long video.
 
 | | (a) Gold window | (b) Wage–price freeze | (c) Pressure on the Fed |
@@ -10,11 +10,11 @@ Scores are /100 against: hook in the first 2 s, specific numbers, neutral tone, 
 
 ## (a) Dollar-to-gold conversion ends
 - **Title (88):** The Night Nixon Cut the Dollar Loose From Gold
-- **Description (84):** On August 15, 1971, Nixon stopped foreign governments swapping dollars for gold at $35 an ounce. The full story of what came next, and who paid for it, is in our 25-minute documentary: [LINK]
+- **Description (84):** On August 15, 1971, Nixon stopped foreign governments swapping dollars for gold at $35 an ounce. The full story of what came next, and who paid for it, is in our 22-minute documentary: [LINK]
 - **Hashtags (80):** #Nixon #GoldStandard #History #Economics #Shorts
 - **Pinned comment (82):** Was closing the gold window a rescue or a mistake? We look at both sides in the full documentary 👉 [LINK]
 - **End screen / last card (85):** "FULL STORY ↓ The Night Nixon Broke the Dollar"
-- **CTA (84):** "Watch the full 25-minute story: link above."
+- **CTA (84):** "Watch the full 22-minute story: link above."
 
 ## (b) Wage and price freeze
 - **Title (87):** When Nixon Froze Every Price in America
