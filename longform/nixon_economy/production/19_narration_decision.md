@@ -46,3 +46,36 @@ Both routes use the same 303-line file and rebuild timings and captions automati
   - Lower cfg_weight to about 0.3, which slows the delivery.
   - Re-take lines that fail the Whisper check.
 - **Decision rule as written:** below 85 means one ElevenLabs Starter pass, which needs explicit paid approval.
+
+## Chatterbox retest v2 (2026-12-14): PASS, 91/100
+- **Changes, test segment only:**
+  - Short lines merged, 47 → 43 lines (`build/out/voice_test/voice_test_text_v2.txt`). "No phones out. No leaks." now ends the Camp David sentence.
+  - `cfg_weight` 0.45 → 0.30. This is Chatterbox's pace control; it has no speed setting.
+  - Then a pitch-preserving `atempo=0.93`.
+  - Voice (default), exaggeration 0.35 and seed 7 are unchanged.
+- **Files** (not committed):
+  - Raw take: `build/out/voice_test/vt_chatterbox_v2.wav`. 165 wpm, still too fast.
+  - Scored take: `build/out/voice_test/vt_chatterbox_v2_paced.wav`.
+- **Results for the scored take** (Whisper small.en for the full pass; every flagged word re-checked with medium.en):
+  - Length 3:13. Pace 156 wpm overall.
+  - The only real word slip is "hid a flaw" said as "hit a flaw". It's minor, not a garble.
+  - "kept", "tag", "blink" and the 7-word phrase "fixed price. The ticket is only worth" were all present. Whisper skipped or misheard them on the long pass, and both models confirmed them in isolation.
+  - Dropped words 0, repeats 0, no garbles.
+  - Two pauses of 1.2s, both at paragraph beats.
+  - 1 clipped sample, which the master limiter handles. Loudness −18.2 LUFS before mastering.
+
+| Item | Points |
+|---|---|
+| Pronunciation and accuracy | 29/30 |
+| Stability | 20/20 |
+| Artifacts | 14/15 |
+| Pacing | 14/15 |
+| Tone and style | 14/20 (provisional, same as v1: not judged by ear) |
+| **Total** | **91/100**, pass (85 needed) |
+
+- **Settings for the full narration:**
+  - Before generating, merge lines under 16 characters into the neighbouring line, as `voice_lines.tsv` does.
+  - cfg 0.30, exaggeration 0.35, atempo 0.93 on the finished audio.
+  - Whisper-check every line and re-take any that fail.
+- **Runtime:** about 1.7–2 hours on this 4-core CPU, or 15–25 minutes on a free T4 GPU.
+- Not started yet: needs your go-ahead.
