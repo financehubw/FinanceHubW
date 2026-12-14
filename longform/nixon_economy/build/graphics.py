@@ -608,6 +608,8 @@ def address_card(excerpt, idx=0):
     ex = (excerpt or "").lower()
     keys = [("gold window", "gold"), ("gold run", "gold"), ("freeze", "freeze"), ("surcharge", "surcharge"), ("import", "surcharge")]
     key = next((v for k, v in keys if k in ex), ADDRESS[idx % len(ADDRESS)][0])
+    if idx >= 3:   # later slots in the same passage: move through the address instead of repeating one line
+        key = ["dollar", "surcharge", "freeze"][(idx - 3) % 3]
     lines = dict(ADDRESS)[key]
     bgf = HERE / "footage" / "A02" / "02_campdavid_34929664.jpg"   # only non-holiday Camp David still; blurred, dated label
     bg = None
@@ -666,6 +668,13 @@ def drawer(asset, chapter, visual, excerpt, idx=0):
     if asset == "MG16": return mg16(visual, excerpt)
     if asset.startswith("MAP"): return map_shot(asset, excerpt)
     if asset == "QA01": return address_card(excerpt, idx)
+    if asset == "QBLK":   # the hard cut to black: one beat of silence-on-screen
+        def blk(t, dur):
+            im = Image.new("RGB", (W, H), (0, 0, 0)); d = ImageDraw.Draw(im)
+            if t > 0.8:
+                d.text((W // 2, H // 2), "August 15, 1971  ·  9:00 p.m. Eastern", font=F("inter", 34), fill=(200, 196, 186), anchor="mm")
+            return im
+        return blk
     if asset == "QA12":
         return card(["PRICE COMMISSION", "PAY BOARD"], "Phase II, 1971–73: firms needed approval to raise prices", "callout")
     if asset == "TXT02":

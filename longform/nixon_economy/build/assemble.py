@@ -62,9 +62,38 @@ def plan():
         a["end"] = b["start"]
     # snap the very end to the narration length
     rows[-1]["end"] = TIM["duration"]
+    upgrade_pass(rows)
     with open(OUT / "edl.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
     return rows
+
+
+# v2 upgrade: repeated text cards and over-used graphics give way to real archival stills from the chapter's pool
+STYLE = "v2"
+GRADE = "vignette=angle=PI/5:mode=forward,noise=c0s=7:c0f=t+u,eq=contrast=1.04:saturation=0.93:gamma=0.98,format=yuv420p"
+POOL = {"CH1": ["A02", "A06"], "CH2": ["A03", "A11", "A06"], "CH3": ["A18", "A06", "A05"], "CH4": ["A06", "A02"],
+        "CH5": ["A18", "A12", "A06"], "CH6": ["A11", "A18", "A12"], "CH7": ["A06", "A11", "A19"], "CH8": ["A10", "A19", "A18", "A11"], "CH9": ["A06", "A11", "A18"]}
+CAP = {"TXT": 1, "DEF": 1, "MG": 3, "MAP": 2, "3D": 8}
+
+
+def upgrade_pass(rows):
+    seen = {}
+    for r in rows:
+        if r["type"] == "TXT" and r["asset"] == "A01":
+            r["asset"] = "QBLK"
+    for r in rows:
+        if r["chapter"] == "CH9" and r["start"] > TIM["duration"] - 20:
+            continue
+        kind = "DEF" if r["asset"] == "DEF" else r["type"]
+        if kind not in CAP or r["asset"] in ("QA01", "A01"):
+            continue
+        key = (r["asset"], r["visual"]) if kind in ("TXT", "DEF") else r["asset"]
+        seen[key] = seen.get(key, 0) + 1
+        if seen[key] > CAP[kind]:
+            pool = [f for f in POOL.get(r["chapter"], []) if (FOOT / f).exists() and any(policy(x)["class"] in ("full", "crop") for x in (FOOT / f).iterdir())]
+            if pool:   # spread reuse: the folder whose stills have been seen least, per still
+                n = lambda f: sum(x["asset"] == f for x in rows if x["type"] == "ARC") / max(1, sum(policy(y)["class"] in ("full", "crop") for y in (FOOT / f).iterdir()))
+                r.update(type="ARC", asset=min(pool, key=n), visual="Archival still (v2 upgrade)")
 
 
 CLIPS3D = {"3D01": ["vault_aisle", "bar_macro"], "3D02": ["globe_steady", "globe_float"], "3D03": ["window"], "3D04": ["chain"],
@@ -112,7 +141,9 @@ def insert_card(src, label, out):
 def footage_for(asset, k):
     d = FOOT / asset
     files = sorted(f for f in d.iterdir() if f.suffix.lower() in (".mp4", ".mov", ".jpg", ".jpeg", ".png", ".tif")) if d.exists() else []
-    files = [f for f in files if policy(f)["class"] != "reject"]
+    files = [f for f in files if policy(f)["class"] != "reject" and "27580115" not in f.name]
+    good = [f for f in files if policy(f)["class"] in ("full", "crop")]
+    files = good or files
     return files[k % len(files)] if files else None
 
 
@@ -137,6 +168,7 @@ def render(job):
     if row["type"] in ("MG", "MAP"):   # charts redraw when the data file changes (after fetch_assets.py fred)
         import hashlib
         key = "data:" + hashlib.sha1((HERE / "data" / "series.json").read_bytes()).hexdigest()[:10]
+    key = STYLE + ":" + key
     keyf = out.with_suffix(".src")
     if out.exists() and out.stat().st_size > 0 and (keyf.read_text() if keyf.exists() else "default") == key:
         return str(out)
@@ -154,9 +186,24 @@ def render(job):
         if pol["class"] == "insert":
             src = insert_card(src, pol["label"], out.with_suffix(".card.png"))
         n = max(1, round(dur * 25))   # still photo: slow push-in, letterboxed onto navy
-        vf = (f"scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=0x0A1A33,"
-              f"scale=3840:2160,zoompan=z='1+0.06*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s=1920x1080:fps=25,format=yuv420p")
+        if pol["class"] == "insert":
+            base = "scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=0x0A1A33"
+        else:   # full/crop: fill the frame (no letterbox), then a Ken Burns move that varies shot to shot
+            base = "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080"
+        mv = [("1.04+0.08*on/{n}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),
+              ("1.12", "(iw-iw/zoom)*on/{n}", "ih/2-(ih/zoom/2)"),
+              ("1.12-0.08*on/{n}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),
+              ("1.12", "(iw-iw/zoom)*(1-on/{n})", "(ih-ih/zoom)*0.4")][k % 4]
+        z, x, y = (s.format(n=n) for s in mv)
+        vf = f"{base},scale=3840:2160,zoompan=z='{z}':x='{x}':y='{y}':d={n}:s=1920x1080:fps=25,format=yuv420p"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(src), "-t", f"{dur:.3f}", "-vf", vf, "-an", *ENC, str(tmp)], check=True)
+        if pol["class"] != "insert" and pol.get("label"):
+            lab = Image.new("RGBA", (1920, 1080), (0, 0, 0, 0)); ld = ImageDraw.Draw(lab)
+            ld.rectangle((48, 1000, 60 + 15 * len(pol["label"]), 1048), fill=(10, 26, 51, 170))
+            ld.text((60, 1008), pol["label"], font=G.F("inter", 28), fill=G.WHITE)
+            lp = out.with_suffix(".lab.png"); lab.save(lp); t2 = out.with_suffix(".t2.mp4")
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp), "-i", str(lp), "-filter_complex", "[0][1]overlay", *ENC, str(t2)], check=True)
+            t2.replace(tmp); lp.unlink()
     elif src is not None and row["asset"] == "A01" and src.suffix.lower() in (".mp4", ".mov") and slot_for(row):
         sl = slot_for(row)   # sync slot: cut the speech at the exact line, picture only (sound is laid by sync_track)
         off = max(0.0, A01_REF + A01_OFFSET + (row["start"] - sl["start"]))
@@ -172,6 +219,11 @@ def render(job):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{off:.2f}", "-i", str(src), "-t", f"{dur:.3f}", "-vf", vf, "-an", *ENC, str(tmp)], check=True)
     else:
         G.render_shot(tmp, row["asset"], row["chapter"], row["visual"], row["excerpt"], dur, k)
+    if row["type"] in ("MG", "MAP", "TXT") or (row["type"] == "ARC" and src is None):
+        t3 = out.with_suffix(".t3.mp4")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp), "-vf",
+                        f"scale=w='trunc(1920*(1+0.045*t/{dur:.2f})/2)*2':h='trunc(1080*(1+0.045*t/{dur:.2f})/2)*2':eval=frame,crop=1920:1080,setsar=1", *ENC, str(t3)], check=True)
+        t3.replace(tmp)
     ov = overlay_png(row, first_in_chapter)
     if ov is not None:
         png = out.with_suffix(".png"); ov.save(png)
@@ -185,7 +237,7 @@ def render(job):
 
 
 # ------------------------------------------------------------------ music
-def music_bed(total, path):
+def music_bed(total, path, rows=None):
     sr = 48000; t = np.arange(int(total * sr)) / sr
     out = np.zeros_like(t)
     chords = {"CH1": [55, 82.4, 130.8], "CH2": [65.4, 98, 164.8], "CH3": [55, 82.4, 130.8], "CH4": [49, 73.4, 116.5],
@@ -202,7 +254,41 @@ def music_bed(total, path):
     for a in TIM["archival"]:                       # music out under the archival soundbite
         i0, i1 = int(a["start"] * sr), int(a["end"] * sr); out[i0:i1] *= 0.0
     out = out / np.abs(out).max() * 0.25
+    out = out + sound_design(total, sr, rows)
     sf.write(path, np.stack([out, out], 1).astype(np.float32), sr)
+
+
+def sound_design(total, sr, rows=None):
+    """Procedural (royalty-free) documentary atmosphere: room tone, a low tension drone under the secret Camp David
+    weekend (CH4 opening), soft shutter clicks on archival still cuts, whoosh + riser into each chapter."""
+    rng = np.random.default_rng(1971)
+    n = int(total * sr); out = np.zeros(n)
+    w = rng.standard_normal(n); b = np.cumsum(w); b -= np.convolve(b, np.ones(4800) / 4800, "same")   # brown-ish
+    out += 0.0025 * b / (np.abs(b).max() + 1e-9)                                                       # room tone ~ -52 dBFS
+    t = np.arange(n) / sr
+    ch4 = TIM["chapters"].get("CH4", 0); ch5 = TIM["chapters"].get("CH5", ch4 + 120)
+    a, z = int(max(0, ch4 - 2) * sr), int(min(ch5, ch4 + 150) * sr)
+    seg = t[a:z] - t[a]; env = np.minimum(1, np.minimum(seg / 6, (seg[-1] - seg) / 6))
+    drone = (np.sin(2 * math.pi * 36.7 * seg) + 0.6 * np.sin(2 * math.pi * 55.1 * seg + 0.4 * np.sin(2 * math.pi * 0.11 * seg))
+             + 0.25 * np.sin(2 * math.pi * 110.0 * seg) * (0.5 + 0.5 * np.sin(2 * math.pi * 0.05 * seg)))
+    out[a:z] += 0.05 * drone * env
+    def place(sig, at, gain):
+        i = int(at * sr); j = min(n, i + len(sig))
+        if 0 <= i < n: out[i:j] += gain * sig[:j - i]
+    k = int(0.09 * sr); click = rng.standard_normal(k) * np.exp(-np.arange(k) / (0.006 * sr))
+    click[int(0.035 * sr):] += rng.standard_normal(k - int(0.035 * sr)) * 0.6 * np.exp(-np.arange(k - int(0.035 * sr)) / (0.01 * sr))
+    click = np.diff(click, prepend=0)                     # high-passed shutter/projector tick
+    for r in (rows or []):
+        if r["type"] == "ARC" and r["start"] > 0.5:
+            place(click, r["start"], 0.035)
+    m = int(1.6 * sr); s = np.arange(m) / sr
+    noise = rng.standard_normal(m); sweep = np.convolve(noise, np.ones(24) / 24, "same")
+    whoosh = sweep * np.sin(np.pi * s / s[-1]) ** 2
+    riser = np.sin(2 * math.pi * (180 * s + 140 * s ** 2)) * (s / s[-1]) ** 2 * 0.3
+    for ch, st in TIM["chapters"].items():
+        if st > 2:
+            place(whoosh + riser, st - 1.2, 0.06)
+    return out
 
 
 def slot_for(row):
@@ -232,8 +318,8 @@ def master(rows):
     lst = OUT / "concat.txt"
     lst.write_text("".join(f"file '{SHOTS / (r['shot'] + '.mp4')}'\n" for r in rows))
     video = OUT / "video_only.mp4"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(video)], check=True)
-    bed = OUT / "music_bed.wav"; music_bed(TIM["duration"], bed)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-vf", GRADE, *ENC, str(video)], check=True)
+    bed = OUT / "music_bed.wav"; music_bed(TIM["duration"], bed, rows)
     mp4 = MASTER / f"{NAME}.mp4"
     sync = sync_track()
     pre = "[1:a][3:a]amix=inputs=2:duration=first:normalize=0," if sync else "[1:a]"
@@ -251,7 +337,31 @@ def main():
     rows = plan()
     if "--plan" in sys.argv:
         print(len(rows), "shots"); return
+    test = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--test=")), None)   # --test=START,DUR : short QC clip only
+    if test:
+        t0, d = map(float, test.split(","))
+        sel = [r for r in rows if r["end"] > t0 and r["start"] < t0 + d]
     seen, jobs, counter = set(), [], {}
+    if test:
+        for i, r in enumerate(rows):
+            first = r["chapter"] not in seen; seen.add(r["chapter"])
+            counter[r["asset"]] = counter.get(r["asset"], -1) + 1
+            if r in sel:
+                jobs.append((i, r, first, counter[r["asset"]]))
+        with ProcessPoolExecutor(4) as ex:
+            list(ex.map(render, jobs))
+        lst = OUT / "test_concat.txt"; lst.write_text("".join(f"file '{SHOTS / (r['shot'] + '.mp4')}'\n" for r in sel))
+        vid = OUT / "test_video.mp4"; off = t0 - sel[0]["start"]
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-ss", f"{off:.3f}", "-t", f"{d:.3f}", "-vf", GRADE, *ENC, str(vid)], check=True)
+        bed = OUT / "music_bed.wav"; music_bed(TIM["duration"], bed, rows)
+        mp4 = MASTER / f"test_upgrade_{int(d)}s.mp4"
+        fc = ("[1:a]aformat=sample_rates=48000:channel_layouts=stereo,asplit=2[vo][sc];[2:a]volume=0.55[bed];"
+              "[bed][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[ducked];"
+              "[vo][ducked]amix=inputs=2:duration=first:normalize=0,aresample=192000,loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.80:level=false,aresample=48000[a]")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(vid), "-ss", f"{t0:.3f}", "-t", f"{d:.3f}", "-i", str(OUT / "vo" / "narration.wav"),
+                        "-ss", f"{t0:.3f}", "-t", f"{d:.3f}", "-i", str(bed), "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "copy",
+                        "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", str(mp4)], check=True)
+        print("test:", mp4); return
     for i, r in enumerate(rows):
         first = r["chapter"] not in seen; seen.add(r["chapter"])
         counter[r["asset"]] = counter.get(r["asset"], -1) + 1
