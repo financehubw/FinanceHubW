@@ -86,7 +86,7 @@ def clip_for(row, k):
 # so that A01_REF + A01_OFFSET is where "I have directed Secretary Connally..." begins in YOUR file.
 A01_REF = 582.85
 A01_OFFSET = float(os.environ.get("A01_OFFSET", "0"))
-GFX_SUB = {"A13": "MAP02", "A15": "MAP05"}   # approved free backups (08/15): these slates become graphics
+GFX_SUB = {"A13": "MAP02", "A15": "MAP05", "A01": "QA01", "A12": "QA12"}   # approved free backups (08/15): these slates become graphics
 NAME = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--name=")), "nixon_master_final")
 assert NAME not in ("nixon_master", "nixon_master_release", "nixon_master_share"), "never overwrite the preserved review masters"
 

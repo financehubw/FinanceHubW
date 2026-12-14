@@ -594,6 +594,44 @@ def pick(table, *texts):
 
 
 # ------------------------------------------------------------------ dispatcher
+# Aug 15 1971 address, verbatim (Public Papers of the Presidents 1971, p.886-891; American Presidency Project)
+ADDRESS = [
+    ("gold", ["I have directed Secretary Connally", "to suspend temporarily the", "convertibility of the dollar", "into gold or other reserve assets …"]),
+    ("freeze", ["I am today ordering a freeze", "on all prices and wages", "throughout the United States", "for a period of 90 days."]),
+    ("surcharge", ["I am today imposing an additional tax", "of 10 percent on goods imported", "into the United States."]),
+    ("dollar", ["We must protect the position", "of the American dollar as a pillar", "of monetary stability", "around the world."]),
+]
+
+
+def address_card(excerpt, idx=0):
+    """A01 fallback (approved): transcript quote over a cleared Camp David still (NARA)."""
+    ex = (excerpt or "").lower()
+    keys = [("gold window", "gold"), ("gold run", "gold"), ("freeze", "freeze"), ("surcharge", "surcharge"), ("import", "surcharge")]
+    key = next((v for k, v in keys if k in ex), ADDRESS[idx % len(ADDRESS)][0])
+    lines = dict(ADDRESS)[key]
+    bgf = HERE / "footage" / "A02" / "02_campdavid_34929664.jpg"   # only non-holiday Camp David still; blurred, dated label
+    bg = None
+    if bgf.exists():
+        from PIL import ImageFilter
+        bg = Image.open(bgf).convert("RGB").filter(ImageFilter.GaussianBlur(18))
+        s = max(W / bg.width, H / bg.height); bg = bg.resize((round(bg.width * s), round(bg.height * s)))
+        bg = bg.crop(((bg.width - W) // 2, (bg.height - H) // 2, (bg.width - W) // 2 + W, (bg.height - H) // 2 + H))
+        bg = Image.blend(bg, Image.new("RGB", (W, H), NAVY), 0.72)
+    def draw(t, dur):
+        im = bg.copy() if bg is not None else ground(); d = ImageDraw.Draw(im)
+        z = 1 + 0.04 * t / max(dur, 0.1)
+        if bg is not None and z > 1:
+            cw, ch = round(W / z), round(H / z); im = im.crop(((W - cw) // 2, (H - ch) // 2, (W - cw) // 2 + cw, (H - ch) // 2 + ch)).resize((W, H)); d = ImageDraw.Draw(im)
+        d.text((150, 180), "“", font=F("oswald", 220), fill=GOLD)
+        y = 360
+        for ln in lines:
+            d.text((240, y), ln, font=F("courierb", 64), fill=WHITE); y += 88
+        d.text((240, y + 40), "President Richard Nixon · Address to the Nation · August 15, 1971", font=F("inter", 32), fill=GOLD)
+        d.text((60, 1020), "Background: Camp David grounds, Dec 1971 (National Archives 34929664)", font=F("inter", 24), fill=SLATE)
+        return im
+    return draw
+
+
 def drawer(asset, chapter, visual, excerpt, idx=0):
     cpi = DATA["cpi"]["data"]
     if asset == "MG01": return mg01()
@@ -627,6 +665,9 @@ def drawer(asset, chapter, visual, excerpt, idx=0):
     if asset == "MG15": return mg15()
     if asset == "MG16": return mg16(visual, excerpt)
     if asset.startswith("MAP"): return map_shot(asset, excerpt)
+    if asset == "QA01": return address_card(excerpt, idx)
+    if asset == "QA12":
+        return card(["PRICE COMMISSION", "PAY BOARD"], "Phase II, 1971–73: firms needed approval to raise prices", "callout")
     if asset == "TXT02":
         return card(["The dollar is our currency,", "but it's your problem."], "John Connally, U.S. Treasury Secretary · G10 meeting, Rome, 1971", "quote")
     if asset == "TXT03":
