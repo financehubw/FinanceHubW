@@ -1,3 +1,68 @@
+=== run 2026-12-14T11:52:16Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 71eb2c372b
+daily cap: 12, room left in the last 24h: 1
+107/171 sources returned news, 1225 recent items
+298 new trusted stories, posting up to 1 this run
+---
+🌐 US FUTURES AND ASIAN STOCKS RISE AHEAD OF RATE DECISIONS
+
+📌 Stock futures in the US and Asian shares climbed ahead of central bank meetings.
+
+📍 Global · 📰 Yahoo Finance · ✅ 5 sources
+https://news.google.com/rss/articles/CBMimwFBVV95cUxPUGtGcDZLcEhYMXY3MU9rdWJPLXZpNjBrY0Z3VU1IcG54Y0w0R3Z5cUhhMkhLNVVjcmJWVklmdWpaU21YTFM1OG53Q0t2Y0Z0LXRaVXF4aDFHVnZhcFFMYkNQamtGaEZ1eDA2NU44N092M0pmYlhvNnpEZHpVaDJ4bUhpV0JGV2NaZmVTZk9HbEIxY2hCbDVFT3MwNA?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post lists Yahoo Finance as the sole source and claims 5 sources, but the cited references include Goa Chronicle and duplicate entries, causing a mismatch.
+  -> blocked by fact-check
+---
+🇮🇳 RUPEE HITS TWO-WEEK HIGH
+
+📌 The Indian rupee rose 0.26% to close at 92.18 against the US dollar.
+📊 Rupee: 92.18 per dollar (+0.26%)
+#Rupee
+
+📍 India · 📰 Economic Times · ✅ 3 sources
+https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar/articleshow/136724407.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All numbers, percentages, and statements are directly supported by the cited Economic Times article.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the rupee's closing rate, percentage change, and the two-week high are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇵🇰 PAKISTAN KEEPS INTEREST RATE AT 12%
+
+📌 The central bank left the main interest rate steady at 12% in its final meeting of 2026.
+📊 Interest rate: 12%
+
+📍 Pakistan · 📰 Dawn · ✅ 7 sources
+https://news.google.com/rss/articles/CBMilwFBVV95cUxPaUJlejhzMjVYajdNTWZYQlNIYTFSaXF3cmVPWTdRZ1R0SDZNcFRiU19YT2hrRlpBXzJIRllmN2JIanhPR0F6RDJQTDdvbUltNjZBVWNRaFk1MkxhLTBmekVpYTNsbm0xeUg0bTl6SEJ0dGkxRFZNM255dm9ST1d1TUMxRE1qa3NObXdVZnhxUVB6aUw4NVIw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about Pakistan's central bank keeping the policy rate at 12% in its final 2026 meeting are directly supported by the Dawn article and the other listed sources.
+  Groq GPT-OSS 20B: FAIL - The claim that the meeting was the final meeting of 2026 is not directly supported by the listed sources.
+  -> blocked by fact-check
+---
+🇮🇳 NBFCs RAISE FD RATES
+
+📌 Non-bank lenders raised fixed deposit (FD) interest rates after a central bank rate hike.
+📊 Repo rate: 6.00% (+0.50%)
+💡 Higher rates usually mean better returns on your savings.
+#RBI
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/money/nbfcs-hike-fd-rates-after-rbi-repo-rate-increase-bajaj-finance-shriram-finance-offer-up-to-8-95-check-latest-offers-11797243825293.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about NBFCs raising FD rates, the repo rate level and increase, and the general explanation are directly supported by the Livemint source.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the sources.
+  Groq Qwen: PASS - All factual claims regarding the repo rate increase to 6.00%, the 50 basis point hike, and the subsequent NBFC FD rate hikes are directly supported by the source text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-0545751671b9
+done: 1 post(s) this run
 === run 2026-12-14T10:15:02Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1433,68 +1498,3 @@ daily cap: 12, room left in the last 24h: 3
 
 📌 Sensex and Nifty 50 traded lower, with broader markets also facing selling pressure.
 💡 Falling market prices can lower the value of stock and mutual fund investments.
-
-📍 India · 📰 RBI · 🏛️ Official
-https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64175
-  written by Gemini
-  Groq GPT-OSS: FAIL - The stock market claims are sourced from Kotak Neo, not the RBI press release cited
-  -> blocked by fact-check
----
-🌐 S&P 500 FALLS 2.9% AS AI FEARS AND RATE HIKE HIT MARKETS
-
-📌 The S&P 500 fell 2.9% and Bitcoin dropped below $47,000 amid AI funding concerns.
-📊 S&P 500: -2.9%
-
-📍 Global · 📰 Cointelegraph.com News · ✅ 2 sources
-https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
-  written by Gemini
-  Groq GPT-OSS: FAIL - The S&P 500 decline claim is sourced from PrimeXBT, but only Cointelegraph is listed as the source
-  -> blocked by fact-check
----
-🇮🇳 INDIA GOVERNMENT BOND YIELDS FALL
-
-📌 India's benchmark bond yield fell 3 basis points to 7.2264%.
-📊 Benchmark yield: 7.2264% (-3 bps)
-
-📍 India · 📰 Economic Times · ✅ 3 sources
-https://economictimes.indiatimes.com/markets/bonds/india-bonds-ride-treasury-rally-before-new-10-year-sale/articleshow/136645142.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All stated figures and details are directly supported by the Economic Times article.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the yield drop (3 bps), the specific rate (7.2264%), the country, and the source attribution are directly supported by the provided sources.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🇮🇳 RBI RAISES RS 34,000 CRORE VIA NEW 2036 BOND
-
-📌 RBI sold new 2036 government bonds worth ₹34,000 crore at a 7.21% yield.
-📊 Amount raised: ₹34,000 crore
-
-📍 India · 📰 RBI · 🏛️ Official
-https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64178
-  written by Gemini
-  Groq GPT-OSS: PASS - All numbers, yield, amount, and source details match the RBI press release.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the RBI press release.
-  Groq Qwen: PASS - All factual claims regarding the bond amount, yield, maturity, and issuing entity are directly supported by the RBI press release source.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-b36a3d1d581a
----
-🇺🇸 US FED RAISES INTEREST RATES DESPITE TRUMP PRESSURE
-
-📌 The US central bank raised interest rates, ignoring pushback from Donald Trump.
-💡 Higher interest rates usually make loans and borrowing more expensive.
-
-📍 US · 📰 The Japan News · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiggFBVV95cUxNcnMzcGZ0bDFSNXFtQzFqaVlFelRDN3NFTFRESHFVaWlXcmRVbDRrbHRycUFTM3VXWENGR3dOYUhFZ19SbTRXXzRHYVdmd0tlbDhvOHVnclF0ejFZUjJGN01KSk04QXFaNHZPQzF2UE9QdFdwd29PRjI3Q21JYTh4c2tR?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly backed by the cited articles and the general explanation is correct.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources and the explanation is accurate.
-  Groq Qwen: FAIL - The source title 'Fed Raises Interest Rate' is ambiguous and does not explicitly confirm a recent rate hike (as opposed to a hold or cut), and the second source discusses a stock plunge blamed on poli
-  -> blocked by fact-check
----
-🌐 OIL PRICES DROP 3% AS SUPPLY CONCERNS EASE
-
-📌 Crude oil prices fell 3% as Middle East supply concerns eased.
-📊 Brent crude: $88.07
-💡 Lower oil prices usually lead to cheaper fuel for consumers.
