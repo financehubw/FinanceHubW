@@ -22,7 +22,7 @@ Gold would be worth five times as much. [src 41]
 **0:33** So did Richard Nixon save the American economy... or break it?
 
 **0:38** [TITLE CARD] For three days before that broadcast, Nixon and a handful of advisers had been hidden at Camp David. [src 2]
-No phones out. No leaks.
+No phones out. Nothing leaked.
 What they decided would touch every paycheck in America, every price tag, and every central bank on Earth.
 
 **0:59** He called it a new prosperity. Critics called it the start of half a century of inflation.
@@ -370,7 +370,7 @@ And when the controls came off, the inflation they had hidden arrived all at onc
 **23:46** Most economic historians today land somewhere between: closing the gold window was probably inevitable; the controls and the pressure on the Fed were the mistakes. [src 53]
 
 **23:57** Perhaps the deepest lesson is this:
-Money feels like a fact of nature. It isn't.
+Money feels like a fact of nature. It is not.
 It's a promise. And promises can be rewritten... on a Sunday night, in eighteen minutes of television.
 
 [SILENCE]

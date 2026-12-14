@@ -65,7 +65,7 @@ Rules: a real archival photo of Nixon (public-domain White House/NARA), Poppins 
 Across America, families are waiting for *Bonanza*. Instead, the President appears.
 
 **0:10** For three days, Richard Nixon and a handful of advisers have been hidden at Camp David. [src 2]
-No phones out. No leaks. Even the speechwriter wasn't told the full plan until he arrived.
+No phones out. Nothing leaked. Even the speechwriter wasn't told the full plan until he arrived.
 
 **0:22** What Nixon is about to announce will touch every paycheck in America... every price tag... and every central bank on Earth.
 
@@ -423,7 +423,7 @@ And when the controls came off, the inflation they had hidden arrived all at onc
 **27:55** Most economic historians today land somewhere between: closing the gold window was probably inevitable; the controls and the pressure on the Fed were the mistakes. [src 53]
 
 **28:08** Perhaps the deepest lesson is this:
-Money feels like a fact of nature. It isn't.
+Money feels like a fact of nature. It is not.
 It's a promise. And promises can be rewritten... on a Sunday night, in eighteen minutes of television.
 
 [SILENCE]

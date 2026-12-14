@@ -8,7 +8,7 @@
 - Nothing is uploaded or published without Kabir's separate authorization.
 
 
-"The Night Nixon Broke the Dollar (1971)" · 16:9 · 23:58 (rendered review cut; was estimated ≈25:32) · English, US audience
+"The Night Nixon Broke the Dollar (1971)" · 16:9 · ≈21:38 with final am_onyx voice; 23:58 in the rendered review cut; was estimated ≈25:32) · English, US audience
 
 | File | What |
 |---|---|

@@ -142,7 +142,7 @@ def main():
     wav = np.concatenate(audio)
     wav = wav / max(1e-6, np.abs(wav).max()) * 0.89
     sf.write(OUT / "narration.wav", wav, SR)
-    json.dump({"voice": f"kokoro:{VOICE}@{SPEED}", "duration": round(t, 2), "chapters": chapters, "beats": beats,
+    json.dump({"voice": (f"ext:{os.environ['VO_EXT']}" if os.environ.get("VO_EXT") else f"kokoro:{VOICE}@{SPEED}"), "duration": round(t, 2), "chapters": chapters, "beats": beats,
                "sentences": sents, "archival": slots}, open(OUT / "timings.json", "w"), indent=1)
     srt(sents, slots)
     print("duration", round(t, 1))

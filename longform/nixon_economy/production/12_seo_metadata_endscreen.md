@@ -34,7 +34,7 @@ nixon shock, nixon gold standard, 1971 gold standard, end of gold standard, bret
 ## Chapter rule
 `chapters.txt` (made by `tools/build.py`) gives the **narration** timecodes. After the edit, re-read each chapter card's real in-point from the timeline and paste those. The first chapter must be 0:00, with at least 3 chapters, each ≥10 s.
 
-## End screen (last 15 s, ≈23:43–23:58 in the review cut; re-check after the final voice)
+## End screen (last 15 s, ≈21:23–21:38 with the am_onyx narration; re-check on the final render)
 - **VO:** "If you want to know how the next promise was made, and kept, watch how Paul Volcker crushed inflation, right here. And subscribe: we explain how money really works, one decision at a time."
 - **Layout:** the globe continues behind. Left: a "Best for viewer" video element (or the Volcker video if published; fallback: a Fed Watch playlist). Right: the subscribe element. No text over the elements.
 - If no Volcker video exists at publish: change the VO to "watch this next" and use the Best-for-viewer element.
@@ -47,5 +47,5 @@ Set the long video as the "Related video" on `nixon_shock_1971`, `nixon_freeze_1
 
 ## Assumptions recorded
 - English, US audience; narrator Brian (ElevenLabs) or a free voice fallback. A voice change doesn't change the script.
-- Runtime 23:58 (review cut) sits inside the 20–30 min brief; no padding was added to reach 28.
+- Runtime ≈21:38 with the final am_onyx narration (review cut was 23:58 with the scratch voice). It sits inside the 20–30 min brief; no padding was added.
 - The relation to the parallel 16-min cut is undecided (see 11): the title is chosen so it won't collide if both exist, but Kabir decides.
