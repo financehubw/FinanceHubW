@@ -93,3 +93,15 @@ Both routes use the same 303-line file and rebuild timings and captions automati
 
   - Both had no repeats; a flagged "the the" in the 0.20 take was a Whisper error, confirmed with medium.en. No clipping in either.
 - **Owner's ear decides.** If neither works, the next step is the ElevenLabs Starter pass, which needs paid approval.
+
+## Kokoro-82M test (2026-12-14). Chatterbox dropped; $0 budget, so no ElevenLabs
+- **Setup:** same 60-second text (13 merged lines). Kokoro v1.0 ONNX, already installed locally and used for the review master. Built-in synthetic voices, no cloning. 0.45s gap between lines.
+
+| Voice | File | Speed | Length | Pace | Pace while speaking | Pauses over 1.2s | Loudness |
+|---|---|---|---|---|---|---|---|
+| am_onyx (US) | `build/out/voice_test/vt_kokoro_am_onyx_60s.wav` | 0.956 | 66.4s | 147 wpm | 185 | 6 (uneven: quick lines, long gaps) | −22.6 LUFS |
+| bm_george (UK) | `build/out/voice_test/vt_kokoro_bm_george_60s.wav` | 1.046 | 66.0s | 147 wpm | 168 | none (most even) | −21.6 LUFS |
+
+- Both: 0 word errors, 0 repeats, no clipping (Whisper small.en).
+- Kokoro is fast on CPU: each sample took seconds. The full narration would take a few minutes, not hours.
+- **Owner's ear decides.**
