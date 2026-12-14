@@ -7,18 +7,18 @@
  },
  "analytics": "ok",
  "traffic_sources": {
-  "SHORTS": 66602,
-  "YT_SEARCH": 2197,
-  "YT_OTHER_PAGE": 1307,
+  "SHORTS": 66633,
+  "YT_SEARCH": 2212,
+  "YT_OTHER_PAGE": 1308,
   "YT_CHANNEL": 257,
   "SUBSCRIBER": 30,
   "EXT_URL": 28,
   "HASHTAGS": 7,
   "SOUND_PAGE": 4,
   "RELATED_VIDEO": 3,
+  "NOTIFICATION": 3,
   "NO_LINK_OTHER": 2,
-  "PLAYLIST": 2,
-  "NOTIFICATION": 1
+  "PLAYLIST": 2
  },
  "countries": {
   "US": 49437,
@@ -464,7 +464,7 @@
    "posted": "2026-11-03T18:38:45Z",
    "title": "Reagan shows what inflation did to the dollar (1981) #Shorts",
    "duration": "PT29S",
-   "views": 4285,
+   "views": 4286,
    "likes": 61,
    "comments": 2,
    "avg_view_pct": 100.7,
@@ -635,7 +635,7 @@
    "views": 1876,
    "likes": 9,
    "comments": 1,
-   "avg_view_pct": 89.0,
+   "avg_view_pct": 88.9,
    "avg_view_sec": 16,
    "subs_gained": 1,
    "shares": 1
@@ -772,7 +772,7 @@
    "posted": "2026-11-10T09:32:11Z",
    "title": "Reagan explains inflation in 14 seconds (1981) #Shorts",
    "duration": "PT15S",
-   "views": 1130,
+   "views": 1131,
    "likes": 9,
    "comments": 2,
    "avg_view_pct": 87.2,
@@ -901,7 +901,7 @@
    "views": 1373,
    "likes": 17,
    "comments": 2,
-   "avg_view_pct": 84.8,
+   "avg_view_pct": 84.9,
    "avg_view_sec": 16,
    "subs_gained": 0,
    "shares": 3
@@ -1108,7 +1108,7 @@
    "posted": "2026-11-15T18:32:28Z",
    "title": "Powell, Jun 2022: Failing to lower inflation is not an option #Shorts",
    "duration": "PT35S",
-   "views": 991,
+   "views": 992,
    "likes": 6,
    "comments": 1,
    "avg_view_pct": 38.4,
@@ -2298,7 +2298,7 @@
    "posted": "2026-12-06T17:20:34Z",
    "title": "1947 educational film: What gives paper currency its value? #Shorts",
    "duration": "PT34S",
-   "views": 923,
+   "views": 924,
    "likes": 17,
    "comments": 4,
    "avg_view_pct": 51.0,
@@ -2483,8 +2483,8 @@
    "views": 37,
    "likes": 0,
    "comments": 0,
-   "avg_view_pct": 28.0,
-   "avg_view_sec": 5,
+   "avg_view_pct": 34.7,
+   "avg_view_sec": 6,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2496,7 +2496,11 @@
    "duration": "PT21S",
    "views": 26,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "avg_view_pct": 47.3,
+   "avg_view_sec": 9,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "b55VdgdGl_o",
@@ -2514,7 +2518,7 @@
    "posted": "2026-12-14T17:44:04Z",
    "title": "The government bank that lost \u20b96,430 crore in one year #Shorts",
    "duration": "PT29S",
-   "views": 4,
+   "views": 37,
    "likes": 0,
    "comments": 0
   }
