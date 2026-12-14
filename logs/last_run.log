@@ -1,3 +1,75 @@
+=== run 2026-12-14T15:45:42Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+98/171 sources returned news, 1143 recent items
+re-check of earlier post: 0 fail / 4 pass
+256 new trusted stories, posting up to 1 this run
+---
+🇺🇸 FED OFFICIAL SEES MORE RATE HIKES
+
+📌 A US central bank official says the economy can handle a few more interest rate hikes.
+💡 Higher rates usually make loans costlier.
+#Fed
+
+📍 US · 📰 CNBC · ✅ 10 sources
+https://news.google.com/rss/articles/CBMijwFBVV95cUxORExKdlN4dC14R1I4VjA1blNHQTE5VHBINVNKN0pZaENRZk5OT3lfNWdBZDh2Q3c1SDhFMGV5OUtIaS00NDc0TVNTcmFzNlV4dGRhcVhFMGlnRnJwNWVNZHdkYWJTdDZOSEFQUDM1Y2wtUWhoTXBKaXpTY1VVOER0YkwzSFBMWkdOTTUyYTJrVdIBlAFBVV95cUxQWXBDd1pQVEV6alBsdXFaaHdzUUNtV3lPcDBEeE1pdWVUM3ZpQzVkajJsV0ZvaTQ0UG80X3VjWHhGWUZoc1FiTExfS0xrU3FSNzZVbE9nUW5BaTFONjRXRVN4Zy1sUWNibGNFZGJsS09YLVJaMW1iSXlNUkkyLVpQZkozUHRaRjFWYUlCd2ZzRzhBaEIx?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post attributes statements to a non‑existent Fed official (St. Louis Fed President Musalem), which is not supported by any credible source
+  -> blocked by fact-check
+---
+🇺🇸 US STOCKS RISE AFTER RECENT LOSSES
+
+📌 US stock markets went up led by the Nasdaq jumping 1.21% and S&P 500 gaining 0.74%.
+📊 Nasdaq: +1.21%
+
+📍 US · 📰 Economic Times · ✅ 6 sources
+https://news.google.com/rss/articles/CBMivAJBVV95cUxNNUtUbWhCaVBqdHVYWDJNRW8wZ0FScnU3UVFfZTlyZ0them5JVFJzRVZGTlc2T0duU1l0UUY0MldpOHd1bnNMQ2pfTzhES3JwTlZIbmhIdGFrcFE0VnZ6QkhYeUtMeU1GSmFERFdhOE5kTGF5NnFxMi1MRFA5cWRfTEN0dXFsY0RMeHA5VnhacGJ4WmUxazd5Q25odmtuZl84TFdIV2dyQTB6VFRObXd0SXJxbFJXX3hfZmlucWVQam9Ma2FmUWRNem5DenpSVk9XeUY5S1dzcGpNXzFqYURzMDNNYkJFLUMwNGlrS2VfRmNCbFMtWjVKUktIdDQxVVFyTnRpeHVEQWlGZzdERkQtWXJnTnpBUnNZVGlfdnBnLXRYa1hYczRYbEI1M3N1T0lGUE8zbHhqSDQ4MXFx0gHCAkFVX3lxTE5mN0o5dGV6b2NjRVRRYnd0Nm1VTGNHYUtpR2tXbF9XSnNJWmd5ZzNZUzk1M2ZhdlVOa3N0N3loQkllczBoNHhTdjB1MXhicnhPOTIyVTBHY1dCOXpPbm92ZHdUaEQzQzd0anNKUzduSDNnamZkN3Z3UnI1SFQ5cmpCOE9UNnlMd3pyc0U2cXR0Y05kSEc2MVU1SDhrYzVnbEdtRTlIblY4eHBEU2EyTkU3ZG9sZEZJUXZLbmZ2QWdiVU9OQzdLZ29fU1UyMGhTQzBUVjI5RHJWbXpwQ093RXYzY2xLa0tqcUJ4TmRHbmZmejAxUVZLYWh4QzkwcXJTWXpLOEtqV2hiTFdxUVk0Y28zRlM5ZlRtVVJqeC14cnI2a2hSOTJteG1wT0Y5RWJNU09YX19RRGtsOV9JMzk3TzNMUmc?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All numbers and statements are directly confirmed by the Economic Times source
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited Economic Times article.
+  Groq Qwen: FAIL - The source name 'Economic Times' does not match the provided source list which includes 'CNBC TV18', 'Benzinga', etc., and the specific percentage for S&P 500 (0.74%) is not supported by the visible s
+  -> blocked by fact-check
+---
+🇺🇸 NASDAQ OPENS HIGHER
+
+📌 US stock markets opened with the Nasdaq gaining ground as tech earnings approach.
+📊 Nasdaq: Up
+📊 Dow Jones: Steady
+#StockMarket
+
+📍 US · 📰 Dailyhunt · ✅ 4 sources
+https://news.google.com/rss/articles/CBMimwJBVV95cUxQOTRMVnZ5Ym00NEl1MjNxbGtldks3SG5GMVhYS2dnT2xMLUpRaEo4aV9UdnZFZk52OWtVNVFuaEZabHM1NFRLQkZfRU9wV1RnYXdNWGZGWDROSThsVkh4V3JycTV2SXJTeHZOUkRzdUtFUlpGMDlsRE5vT01iaGt3by14MGhFMkpHVWN1N0tOZVRFQzI5RFhYUEp3elZ6UkNMRXhpUlRZU3BzNXhfSUdkMlI5RlgxcXNzN010NXJuUHJGQ0JZcHJtSHN5MXBrWW1yRVhKSEJHNmVWVDBfLUpBaWJzZjNhMWZtSjFkZGVHckZkM2VJdmFldWlycVU5Mjdfc2tJbEIyYU50YmFqNVFocW9ybjN6QkR4RTZr?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - Sources describe the Dow Jones as positive/open, not steady
+  -> blocked by fact-check
+---
+🇺🇸 US STOCK FUTURES RISE
+
+📌 US stock futures ticked up as tech stocks recovered ahead of economic data.
+💡 Market movements reflect investor expectations for upcoming economic data.
+#WallStreet
+
+📍 US · 📰 Yahoo Finance · ✅ 5 sources
+https://news.google.com/rss/articles/CBMinAFBVV95cUxPVl81T0VGSmpCWmNvNV9ld2xPOWVLTDR2bGV5T1h5X0FnNXBIZFhNYmQ4cTQ1SDRsUzJrb0wxTklhbVJ0UE83YXJtQTRieUpGakxCaFhpRm1tcVVTOGx6Wm9FTXJOUzBhNHF3NkVoRUF2QnFaak1kb01PTGNmN25ibXR0VHdvUVBqNUFiVXFhbTlVbFI1emdPRndLa2I?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims "✅ 5 sources" but the listed sources total six entries, so the source count is unsupported
+  -> blocked by fact-check
+---
+🇮🇳 SEBI PLANS RULES FOR PRE-IPO TRADING
+
+📌 India's market watchdog is drafting rules for a regulated platform to trade shares before they list.
+
+📍 India · 📰 Economic Times · ✅ 5 sources
+https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-weighs-rules-for-pre-ipo-trading-platform-to-ensure-they-dont-become-substitute-for-listing/articleshow/136729115.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the cited Economic Times article and related sources
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding SEBI's drafting of rules for a pre-IPO trading platform are supported by the sources, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-72b267df686c
+done: 1 post(s) this run
 === run 2026-12-14T13:44:20Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1426,75 +1498,3 @@ https://news.google.com/rss/articles/CBMiywFBVV95cUxOVU1iYndSNmRDWGw3TjRLeUVUSUp
 🇮🇳 RBI RAISES BANK RATE TO 6.25%
 
 📌 The RBI raised its bank rate by 50 basis points, from 5.75% to 6.25%.
-📊 Bank Rate: 6.25% (+0.50%)
-💡 Higher central bank rates usually make borrowing more expensive for banks.
-#RBI
-
-📍 India · 📰 RBI · 🏛️ Official
-http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0
-  written by Gemini
-  Groq GPT-OSS: PASS - All numerical and factual statements are directly supported by the RBI notification.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the RBI source.
-  Groq Qwen: PASS - All factual claims regarding the rate increase, magnitude, and direction are directly supported by the source text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-8ac65ba12555
----
-🇮🇳 RBI RAISES REPO RATE TO 6%
-
-📌 The RBI raised its repo rate (rate banks borrow at) to 6%.
-📊 Repo rate: 6%
-💡 Higher interest rates usually make loans costlier.
-#RBI
-
-📍 India · 📰 Mint
-https://www.livemint.com/economy/rbi-governor-sanjay-malhotra-announces-next-mpc-meeting-date-dec-2026-policy-review-minutes-to-be-published-on-dec-18-11796363026865.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about the RBI raising the repo rate to 6% are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source.
-  Groq Qwen: PASS - All factual claims regarding the rate increase to 6%, the entity (RBI), the location (India), and the source (Mint) are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-d7578fbec46b
-done: 2 post(s) this run
-=== run 2026-12-11T17:06:28Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-11T15:07:23Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-11T13:08:29Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-11T11:09:03Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-11T09:14:05Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: f6dfd93f19
-held post expired: 7d1f4e74c8
-daily cap: 12, room left in the last 24h: 1
-103/171 sources returned news, 1215 recent items
-re-check of earlier post: 1 fail / 3 pass
-260 new trusted stories, posting up to 1 this run
-skip (off-topic or nothing new): US inflation concerns rattle Indian markets; Sensex falls 292 points, Nifty slips 129 points at open
----
-🇮🇳 RBI HIKES KEY INTEREST RATE TO 6.00%
-
-📌 RBI raised its repo rate (the rate banks borrow at) by 50 bps from 5.50% to 6.00%.
-📊 Repo rate: 6.00% (+50 bps)
-💡 Higher rates usually make bank loans costlier for borrowers.
-
-📍 India · 📰 RBI · 🏛️ Official
