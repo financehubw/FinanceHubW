@@ -608,7 +608,7 @@ def drawer(asset, chapter, visual, excerpt, idx=0):
         return line_chart(DATA["unrate"]["data"], (1968, 1976), "Unemployment", "% of the labor force, annual average", "BLS; NBER recession dates",
                           SLATE, ("1975", "8.5% (May: 9.0%)") if chapter in ("CH5", "CH6") else ("1971", "5.9%"), ymax=10)
     if asset == "MG06":
-        return line_chart(DATA["trade"]["data"], (1960, 1975), "U.S. trade balance", "Merchandise, $ billions (approx.)", "U.S. Census Bureau", GOLD,
+        return line_chart(DATA["trade"]["data"], (1960, 1974), "U.S. trade balance", "Merchandise, $ billions", "Economic Report of the President 1976, Table B-89", GOLD,
                           ("1971", "First deficit since 1893"), ymax=10, ymin=-8)
     if asset == "MG07": return mg07()
     if asset == "MG08": return mg08("Phase" in visual or "bar ends" in visual)

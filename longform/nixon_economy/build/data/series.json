@@ -45,8 +45,10 @@
   }
  },
  "trade": {
-  "source": "U.S. Census merchandise trade balance, $bn (approx). NOT FRED NETEXP: that series includes services and shows a 1971 surplus. Verify by hand: Economic Report of the President 1976, merchandise trade table (FRASER)",
-  "verified": false,
+  "source": "U.S. merchandise trade balance, balance-of-payments basis, $bn: Economic Report of the President 1976, Table B-89 (FRASER). 1971 = -2,268 $mn (Census basis, Table B-90: -2,014). 1975 not in B-89 annual rows: dropped.",
+  "url": "https://fraser.stlouisfed.org/files/docs/publications/ERP/1976/ERP_1976.pdf",
+  "verified": true,
+  "confidence": "high",
   "data": {
    "1960": 4.9,
    "1962": 4.5,
@@ -57,23 +59,15 @@
    "1970": 2.6,
    "1971": -2.3,
    "1972": -6.4,
-   "1973": 0.9,
-   "1974": -5.5,
-   "1975": 8.9
+   "1973": 1.0,
+   "1974": -5.3
   }
  },
  "gold_stock": {
-  "source": "U.S. gold stock incl. Exchange Stabilization Fund, $bn at official price, year-end. 1949/55/60: Fed Banking & Monetary Statistics Suppl. Sec.14 (FRASER) 24,563 / 21,753 / 17,804 $mn. 1971: 10,206 $mn year-end (Treasury annual report figure, secondary). 1965/1968: Treasury Bulletin values, not re-checked (medium).",
-  "url": "https://fraser.stlouisfed.org/files/docs/publications/bms_supp/Section_14.pdf",
+  "source": "U.S. gold stock (total incl. ESF), end of year, $bn at official price: Economic Report of the President 1972, Table B-92 (FRASER) - 1949 24,563; 1955 21,753; 1960 17,804; 1965 13,806; 1968 10,892; 1971 10,206 $mn. Cross-checked 1949-60 with Fed Banking & Monetary Statistics Suppl. Sec.14.",
+  "url": "https://fraser.stlouisfed.org/files/docs/publications/ERP/1972/ERP_1972.pdf",
   "verified": true,
-  "confidence": {
-   "1949": "high",
-   "1955": "high",
-   "1960": "high",
-   "1965": "medium",
-   "1968": "medium",
-   "1971": "high"
-  },
+  "confidence": "high (all years, primary table)",
   "data": {
    "1949": 24.6,
    "1955": 21.8,

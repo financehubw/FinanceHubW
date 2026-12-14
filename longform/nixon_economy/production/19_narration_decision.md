@@ -79,3 +79,17 @@ Both routes use the same 303-line file and rebuild timings and captions automati
   - Whisper-check every line and re-take any that fail.
 - **Runtime:** about 1.7–2 hours on this 4-core CPU, or 15–25 minutes on a free T4 GPU.
 - Not started yet: needs your go-ahead.
+
+## 60-second tone test (2026-12-14)
+- **Why:** the owner rejected the tone of v2 (exaggeration 0.35) by ear.
+- **Test:** 13 merged lines, 163 words. cfg 0.30 and atempo 0.93, as before. Default voice.
+  - No voice cloning: archival recordings belong to real, identifiable people, so cloning them raises consent and impersonation problems.
+- **Results:**
+
+| Take | File | Length | Pace | Word errors | Loudness |
+|---|---|---|---|---|---|
+| Exaggeration 0.20 | `build/out/voice_test/vt_tone_ex20_60s.wav` | 61.7s | 152 wpm | 0 | −18.6 LUFS |
+| Exaggeration 0.10 | `build/out/voice_test/vt_tone_ex10_60s.wav` | 61.1s | 159 wpm | 0 | −18.8 LUFS |
+
+  - Both had no repeats; a flagged "the the" in the 0.20 take was a Whisper error, confirmed with medium.en. No clipping in either.
+- **Owner's ear decides.** If neither works, the next step is the ElevenLabs Starter pass, which needs paid approval.
