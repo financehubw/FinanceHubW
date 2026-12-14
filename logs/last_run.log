@@ -1,3 +1,135 @@
+=== run 2026-12-14T05:28:07Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+85/171 sources returned news, 905 recent items
+206 new trusted stories, posting up to 2 this run
+---
+🌐 GOLD FALLS AFTER 150% RALLY AS US DOLLAR STRENGTHENS
+
+📌 Gold prices dropped sharply after gaining 150% from 2023 to 2025 as the dollar grew stronger.
+📊 Gold rally (2023-2025): +150%
+
+📍 Global · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/money/gold-prices-impact-of-past-fed-interest-rate-decisions-indicate-how-yellow-metal-could-fare-in-future-check-outlook-11797215383508.html
+  written by Gemini
+  Groq GPT-OSS: FAIL - The source does not substantiate a 150% gold rally from 2023 to 2025 or a subsequent sharp fall tied to dollar strength.
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN STOCKS OPEN HIGHER THEN GIVE UP GAINS
+
+📌 Sensex and Nifty opened higher but erased early gains to turn negative.
+📊 $SUNPHARMA: ₹1,979.60 (+2.73%)
+#Sensex
+
+📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 5 sources
+https://www.thehindubusinessline.com/markets/nifty-sensex-open-higher-gave-up-gains/article71812803.ece
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (market direction, Sun Pharma price and % change) are directly supported by the cited article.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding market direction, specific stock performance (Sun Pharma), location, and source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-eca17cccc442
+---
+🌐 SILVER FALLS BELOW $43.50 AS US DOLLAR STRENGTHENS
+
+📌 Silver dropped below $43.50 and gold fell as the US dollar grew stronger.
+📊 Silver: Below $43.50
+
+📍 Global · 📰 FXStreet · ✅ 7 sources
+https://news.google.com/rss/articles/CBMitAFBVV95cUxOd2tOcjY5OXJfNmVmRmdHZUR0U1pKQmo5OEpjbE1IRi1oY1N4OVN5QzNNNW8zelJ2R3NYdHZlZ19IdDhTMUZwbTNLbEwzMnd2RVZlNGU4ZmFPQ3IwM1FDLVRoamUyWVdIYWNPYkVTZkNzejEwd29NQ2p6dlU5RVc4eDdLbzZlSkdKUnlwMjBtbTVjX2V4UG4wVGtpTnctN2lXVUhMcmhvY1cwdDJMTmQwVFlOc3Q?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly backed by the cited sources
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding silver falling below $43.50, gold falling, and the strengthening US dollar are directly supported by the provided sources, and the location and source attribution are corr
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇮🇳 INDIAN RUPEE RISES AGAINST THE US DOLLAR
+
+📌 The Indian rupee gained value against the US dollar in morning trade.
+💡 A stronger currency usually makes importing goods cheaper.
+#Rupee
+
+📍 India · 📰 Moneycontrol.com · ✅ 11 sources
+https://news.google.com/rss/articles/CBMi7wFBVV95cUxQd3hyVmYxbkZXUWxHeTJqdXVvbjJKTWxibFpJOWNBNzU3SUVBaDM1RGtrTWRjQzk2WDliNkJPRExpMGIxUHNXd3V6RXJob3dkX21WNjZxZGd3SEpPeFBwT19BTzRzUlczWm5ESFYxRU5ROVJDc2N1Y0pzUk44LUVJSmJWaHZzeUMwdlJvODl0Z0VYbldwRWkxWkVRaTc1MmhDWHpnb2xvNHhvZ09VZmdobzdfUUxTVzg0VjdMUm1fMVJ5NXo2dUN2YTVydTRWczNHaWNEYmx3RWxweGN6ZVltNk9hM0tDeXF3NnRMSjJhUdIB9AFBVV95cUxPTHYwTUpCdVZYOEtZcTlhTmZWNEN4WXJTUUdYSm91dmdyODVTZW9IMXdpNXhITWpnZ1ROMWFER0xuUWt0R05wRVlOQmZsVTk0Yy02NHBoVk9zZEZUM0lkbHRsNFI1Nm5kMmZPczJWSUloMGlJV3Z3SklDSjZXeTI4UWZteTlYN04wV01rMF9LcDQ0amduQklCWWRpU0RZdlVDS1l6UGNhY3lKNXpVZ1ZUTzlxSXcwN2t1N2ZVT0JVcTlxQ256eXhZTGM5ZllsYTl2blhreU93TGhoalIwQVMwT3B1STQ1bl9Ldmgtc1YwWXN1al9m?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims "✅ 11 sources" but only 6 sources are provided, so the source count is unsupported.
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN STOCKS OPEN HIGHER
+
+📌 Indian shares opened higher as investors tracked crude oil and inflation data.
+💡 Higher stock prices usually boost the value of investment funds.
+#Nifty
+
+📍 India · 📰 The Business Times · ✅ 5 sources
+https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeF9Qc3FGZ18zZGtvaHZHMlZnRnh3cWNlVUZuVG9oczVDYnhSaUpndWw3NVNkU0ljRndYX1oxVlhWeFMtYUJpUERZRERRS0pSYkxDY041MzZZenE0Zmp4NkttaURtbnRqZzVLal9BcllCNmFMVHNPdmF3eTltY0JRR2JoaHZfdndfeF9IZTFWTGlGZWo5TklGXzgyeDJVVjU5RHFHY2loWDlpbE5EcEYxRHd3UGxmQnd2?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post attributes the stock‑rise claim to The Business Times, but that source discusses gold, not Indian shares.
+  -> blocked by fact-check
+---
+🇺🇸 US STOCK FUTURES RISE AFTER WEEKLY LOSS
+
+📌 US stock futures went up overnight as investors wait for new inflation data.
+💡 Futures reflect how investors expect stock markets to open.
+#Stocks
+
+📍 US · 📰 Yahoo Finance · ✅ 2 sources
+https://news.google.com/rss/articles/CBMikwFBVV95cUxNRXJLN0Z0blNpWTB5WnE0WGFZTWNXaWVmTEVFazZkYVVhRFBLbTc2cmJIeGpYVWtqd0VzdWFDYVFaWlQ2RGJpRHdSYkV5R1laREtsZ2t1b1pTbWFCX3FZRmJ4RFlEbXZIOFFnVXRNSDBtZmEyRzE0aHdPYnY5ZW9TZlpVME1fZ0d0Nm9RbnJZUWozVzQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about futures rising after a weekly loss and awaiting inflation data are supported by the Yahoo Finance source.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: SKIP - unavailable (HTTP 404: {"error":{"message":"The model `qwen/qwen3-32b` does not exist or you do not have access to it.","type":"invalid_request_error","code":"mode)
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  only 1 checker(s) passed, need 2
+  -> blocked by fact-check
+---
+🇯🇵 JAPAN'S NIKKEI INDEX JUMPS 2%
+
+📌 Japan's Nikkei (main stock market) jumped 2% as tech shares rallied.
+📊 Nikkei: +2%
+💡 Strong business confidence usually shows a growing economy.
+#Nikkei
+
+📍 Japan · 📰 Economic Times · ✅ 5 sources
+https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSVpxS3VTbmRHWjU3UHpUYUg3ZmtqQ0VyZUVJZVQ2dGxLazMtcDg3RzB4XzI5aUNsM3RSdE9fcGFmaFFfWlRydDhzOTdWVXNFeXlMUjVhXzNnTDFoNUw5Nk9pSDdHZ29CdkpVaTJSaTBfOFpVNEFlaHdmQ0JOTnhHNk42cGlpYkFFTEtmSzhWMVc2Q1Q3Y2ZCYUVwVDFxbWFaLVVsMUZ6NTNjYi1sZUtkek1yR0t6d05kOHJFV1dzaUFRQzlDV0hQSHBXZnFPY1kwTHE3MzVWYkpUZGV4STdNaEg4eGV1djJ3WUtrVEFwY0IyQzU5UlHSAfsBQVVfeXFMUHVCdEw0MEVNR0Q4N3d4OWVUYzY2RFhPQXV2NUd4blVSQ19LR1RUQ0s5YTVDUi12eUN1aXptbVVaZ0t5ZUw0NDV3aTBSSGNkTzBHeDZfajVyend5RWRFRHBDSXcyMnFsWlVycGVwN25VcXBMNnNwSGlTT3p1MDBKNGIxZE1tMHZkYkdCUHlIa2ZIdGhpUkpOR0NFeFh0QjZJSWxORG83N2I4emN5NjZDZEFpS1JNZzBTWThDS3dBZWh3WF84ZDNWcXM1Z1hGUFRUVng5YnhIU1lPRl9GeFhMdi1Kc3EzVEMyWDFoc2ZyUW51cTgxYXJKbXJBdmM?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - Sources say "nearly 2%" not exactly "2%", so the percentage claim is not directly supported
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN STOCKS FALL AS INVESTORS TAKE PROFITS
+
+📌 Indian stock indexes fell as investors sold shares to lock in profits.
+💡 Selling shares to secure profits can lower overall market prices.
+#Sensex
+
+📍 India · 📰 ETV Bharat · ✅ 2 sources
+https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRW9vSDlYNW9SdVRnSzdUTy1XeGQwakZxS2xRb3Y4eHU0dWZiRzlXeUh2YVZMU29xc0ZobXRkMENKVE5ZTzVvdW1VRWl3NEoyZ043bjkxaUxXWEh5Y2Q0U2hRc1Rldi1LTkY1eGdBczFUSS10VE1KUWlleEljdng0YWxHLWp4RWRrT21yaUZ2WTB5bmJNeEVMaTJaN1dXdm90UjhSY3dDejlxZkU5U19OUGtjdGxfYVdYaW82a29leThYTVVLTzRlWE45SndiU1BQRjY2bnhHMnjSAd4BQVVfeXFMTVBzdmtLVTB1bHhYNWhkVkUxd2M0MFJBZGYxdGUyRFptcU1HY2dtajIxX2NLUEYzUWdlWVhrbjRpTHRUZksyWGJuSzFKaG1JVmNkSWRnRkNvYTExTlE5bl8tbDZReEV4OHZIS2UxbVNyMEt2NmZkWmJ6Q2JGbmtic1dZUExuQXViWDQyb1JnTG9UczY3YURxWVY4LW0xWFY2NC1rdFFFVk1yQzZCWGRNNWhlbHFrRmRvV1Vpd2dxRTNnN294YmkzVW5INWZYRFEtUEtaa2htelVaX0dmTEln?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about Indian indexes falling due to profit‑taking are confirmed by the cited sources, and the general explanation is accurate.
+  Groq GPT-OSS 20B: FAIL - The post claims there are 2 sources, but the provided list contains three, making that statement unsupported.
+  -> blocked by fact-check
+---
+🇮🇳 OIL HELPS INDIAN RUPEE BUT STRONG DOLLAR HOLDS IT BACK
+
+📌 Oil supports the Indian rupee, but a strong US dollar acts as a challenge.
+💡 A weaker rupee usually makes imported goods more expensive.
+
+📍 India · 📰 marketscreener.com · ✅ 4 sources
+https://news.google.com/rss/articles/CBMiywFBVV95cUxONDVXUDVvS2ZmdGh3dmVpbVhwU042dUFCVGp3cTN4cFgzWk9VSlNQQXoyemJwa3Iyc0RJNDM4WXV5aUh1d0s5cEM4YUpEY0o0bFlSVEFHWi1iTkR0YzFuUVZCcXpNQ1RxX0J2VXU3T3EzY1JacTlyMnMtMURmUTFOMFE4b1N0WjdVbzZkZ296NFhudnMxcktxUXRhdzJMa0FMVjZRdS1ma3pFRU52T2lBQ0JyMUtkWkFjd2pUNUczaWxna0NNak01b0ZRdw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about oil supporting the rupee and dollar strength being a headwind are directly supported by the cited sources, and the general explanation about a weaker rupee is accurate.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source and the general explanation is accurate.
+  Groq Qwen: PASS - The post accurately reflects the source headlines regarding oil supporting the rupee and dollar strength acting as a headwind, with the general explanation in the 💡 line being factually correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-4c3ea1a6c942
+done: 2 post(s) this run
 === run 2026-12-14T03:28:43Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1366,135 +1498,3 @@ https://news.google.com/rss/articles/CBMiugFBVV95cUxQU3kxd2VnWDVwRUxXNU94QTNlRmx
   written by Gemini
   Groq GPT-OSS: PASS - All claims about the Australian dollar weakening after the budget update are directly supported by the FXStreet sources, and the general explanation is accurate.
   Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited FXStreet source.
-  Groq Qwen: PASS - The post accurately reflects the sources which report the Australian dollar softened/eased/weakens following the mid-year budget update, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-a85aa1475168
-done: 2 post(s) this run
-=== run 2026-12-11T02:28:31Z
-daily cap: 12, room left in the last 24h: 2
-95/171 sources returned news, 895 recent items
-re-check of earlier post: 5 fail / 0 pass
-219 new trusted stories, posting up to 2 this run
----
-🇮🇳 GIFT NIFTY DROPS 380 POINTS SIGNALING WEAK START
-
-📌 GIFT Nifty fell 380 points, signaling a weak opening for Indian stock markets.
-📊 GIFT Nifty: -380 points
-
-📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 3 sources
-https://www.thehindubusinessline.com/markets/nifty-may-see-a-gap-down-opening-of-over-200-points/article71802541.ece
-  written by Gemini
-  Groq GPT-OSS: FAIL - The source name shown (📰 Latest Share Market News, Sensex, Nifty) does not directly match the cited sources (News18, BusinessLine).
-  -> blocked by fact-check
----
-🇺🇸 US DOLLAR SOARS TO 21-MONTH HIGH
-
-📌 The US dollar hit a 21-month high, rising over 7% this year as global stocks fall.
-📊 US Dollar: 21-month high
-
-📍 US · 📰 Economic Times · ✅ 4 sources
-https://economictimes.indiatimes.com/markets/forex/forex-news/king-dollar-reigns-as-ai-trade-turns-sour/articleshow/136640124.cms
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims "✅ 4 sources" but the listed sources total five, making the source count inaccurate.
-  -> blocked by fact-check
----
-🇺🇸 NEW 3X BITCOIN ETF DROPS 16.5% ON FIRST DAY
-
-📌 A new 3x Bitcoin ETF (a traded fund) fell 16.5% on its first trading day.
-📊 $BTC 3x ETF: -16.5%
-
-📍 US · 📰 Cointelegraph.com News · ✅ 4 sources
-https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about the 3x Bitcoin ETF dropping 16.5% on its first trading day are directly supported by the Cointelegraph source.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: SKIP - unavailable (HTTP 404: {"error":{"message":"The model `qwen/qwen3-32b` does not exist or you do not have access to it.","type":"invalid_request_error","code":"mode)
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  only 1 checker(s) passed, need 2
-  -> blocked by fact-check
----
-🌐 🔄 UPDATE: GOLD HOLDS DECLINE AFTER BIGGEST DROP SINCE SEPT
-
-📌 Gold stayed down after its biggest one-day fall since September.
-💡 Higher interest rates usually make gold less attractive.
-#Gold
-
-📍 Global · 📰 Mint · ✅ 4 sources
-https://www.livemint.com/market/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets-11796947129856.html
-  written by Gemini
-  Groq GPT-OSS: FAIL - The 📍 location 'Global' does not match the Mint source, which is an Indian outlet
-  -> blocked by fact-check
-skip (off-topic or nothing new): The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high
----
-🇯🇵 BREAKING: JAPAN SAYS EXCESSIVE YEN MOVES WILL BE CORRECTED
-
-📌 Japan's currency chief says markets overreacted and yen moves will naturally correct.
-#Yen
-
-📍 Japan · 📰 Bloomberg · ✅ 5 sources
-https://news.google.com/rss/articles/CBMitAFBVV95cUxOM2s5VUNzT2dQdVo1M1RvcnRRN3cweUdHV3d2NERXR0hzX09KYmtGWHgzSFJSbU00cmpBRUE3R0VnSmp2TTFRa1dVWFN1V3Q3MzBwTWY5eTBoTHR2WkwwdlpYM1pEbUZFN1NYcG5GM1MteW1nNXNhTmJKV0VfRXc4R1NtTnFWdFIweE9pbURwUy1pbTg5OWNGZEtuV0RhN3FzZmczTnBESmlvdUJhekg4cmtiZVc?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about the official’s statement and correction of yen moves are directly supported by the listed Bloomberg and related sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Bloomberg and other sources.
-  Groq Qwen: PASS - All factual claims regarding the speaker (Mimura), the message (excessive moves will be corrected, markets overreacted), and the source attribution are directly supported by the provided sources.
-  -> HOLD by risk gate: breaking/unconfirmed: BREAKING
----
-🇺🇸 TRUMP SLAMS FED RATE HIKES AFTER US STOCKS DROP 3%
-
-📌 Trump criticized Fed rates, saying a point cut saves $660B after stocks fell 3%.
-📊 New York stocks: -3%
-
-📍 US · 📰 NDTV Profit · ✅ 2 sources
-https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTHlwZlhyakRubTJZZzVubko3T2xtRnBHQWFPZmFfZktGeTZHdEJ0U1ptZU5PMllTamViNnJOcjdQenFVOU45NHdFNFFIdmNRd01hRkdVUnJGVVRyM0FpVHVWNk5HemFySWdreE1abkxQczFhYTFpcG10eGlpbzFnWlA5bl9ZTEczLWFMODJ1Mi1SR0ZuZ2NHMFJQenRkNVR5VjA5d0NGX0RKUHAzVUZpQVoxbWhqUWEtOHFpYlZQSEh3YTZiQkxkM1ZNalpMd096QkZCenNRVDVNMEXSAeMBQVVfeXFMUC05ODNiOE9KR25vXzNXYTFqZUpvaXYxS05iQkNMVExidVlTdmFCdzhSZnRTYlBXekhaaEFhMTNZSy1xSU5EaGRjVVZRQ19oaHNvODI5Q0RjZnZOZk0tNm1VSlBKY0Q2Ym1jd2pnNzAzMS1vM2xPNzFIYnNJckxnNURVTUFENkwyQkUxTXdGU0xIaXdoSWd6c3VLdklQSmkwa2x1WVVlaHhKVmlEU0pCcHRDX3BnbFZfdlNOY2o0X0hOc3E0azZsZXc4N2N2Zjh5bHpuUGNBQ3BPa0p0SU5KeXQ5dTQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (Trump's criticism, $660 B per point, 3% NY stock drop) are directly confirmed by the NDTV Profit and bloomingbit articles.
-  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
-  Groq Qwen: FAIL - The post claims the source is NDTV Profit, but the provided sources include Bloomingbit, and the specific claim about the 3% stock drop is attributed to Bloomingbit in the source list, not NDTV Profit
-  -> blocked by fact-check
----
-🇺🇸 🔄 UPDATE: US STOCKS DROP ON AI COST AND FED RATE HIKE FEARS
-
-📌 S&P 500 and Nasdaq fell on fears over AI costs and Fed (US central bank) rate hikes.
-
-📍 US · 📰 NDTV Profit
-https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVJuRWJocWNScE9yLUZISEV2aG1ZZFBINXFNbTU3R2ZnRm9BOXlYZFNFd3VNb2UwZS1qV0diSU55TmVSRkFtWVVTS1NxSl9Bc05oNWxwMVoyUVdlYUNfUnktenVtTnBWc0ltYTFodGRwRkQzM25icDB2OHBSN0I5Q1hoWVZDa2dMcGl0R3dpQWhaS0luZlBKbHRNNHB0Y0J4d0VnU2dqQ21nT3pGOF95NWJhYzN3VHFjV0NtZUJ4VTdId9IBygFBVV95cUxOUEVrdVVxYUdTRWZiakxucFZaUk9DbG5Dd1RGbzJXcmYwcUNUNVlncG5OT254TjB0azJUYTZDdWVERVZFSXA5cG84VUFnQ0lKLUIzTUFaZnVYaGRCWFlpNUdzZEtRU0c3UVFpZUFHWTVad284MUh5dnRUMWZnMENVLWhpbUE0V0RwWVZqbkNscTBtM1BCN0hQYnFxc3oxb3lPbnlJbGVxdS1ETTdyRlVzbTNmUGFIWG5Kdy1tZVg5T0xKMjBKZkFvRE5n?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about US stocks falling due to AI cost and Fed‑rate‑hike fears are supported by the NDTV Profit article.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
-  Groq Qwen: PASS - The post accurately reflects the source headline regarding S&P 500 and Nasdaq falling due to AI funding fears and Fed-hike wagers, with correct location and source attribution.
----
-🇮🇳 FIVE FACTORS TO WATCH FOR INDIAN STOCKS TODAY
-
-📌 Global tech stock falls and gold prices will guide Indian markets today.
-💡 Global market trends often affect local stock prices.
-#Nifty
-
-📍 India · 📰 NDTV Profit
-https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRW94cXRQdkVUMnk4OWVjSjNPQjd6dXVzdXRqbmh3ZktKNk45VWE1bkNvTVZETHZzaUswSU1TTHltYTlodTNJeFlwZ1JkT1laVG0tNk9lYjRQQXRGbmtoYWhLbVNyLU5xVXd6R2xpOFQyLXBFa2RidkNNTW1MbmQ5TEQ5Q0pTZ0JDclhmN3E2NXFOWS16d1lQSl9FTWQtbzh3SGVfN3EwOXc4UjM4Q1BPZ1g1RGhnVkN1S2FDa1FFUGdNYktwWjZjTU5vR2tWbEFFVmpiaHVsaDM1TklTdllTUU9ib0VWQnRuQmpNQ3BkckxJbE9oR1NtaDRRc9IBgwJBVV95cUxNNHY4NVFQaDhxMTh0Vl82NkRsZVBKSGJBTW5sV1ZVbWc1a2Yxb3dqb0FyRFh5dGU2Uk83eHZjeVN1bEJ4N3RvQlhFVUg4enhPMzB5OE5BTHZLemdNRHhUTnBPTmlFN0ZSU05LQ0dxZ2xYVXZYQlBJdktaMTR0NWFJcEhDQm5PeWxJWGJUMy1KeUc0UkRtWTRyUHhFbjNGSnlaQ1BxakthWUFBUUpONGVGTVJXbVI1UWd2MDJaamJRQ0piVTc4Nk5fazgxeTZmSDFuQm55LUVXbXNsLVBNbjg3VkdPVV9zMGhYclJaNWFzaDBfWm9KX1FCTmljSzYzR2o2ODVN?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about five factors, tech stock falls, gold prices influencing Indian markets, and source details are directly supported by the NDTV Profit article.
-  Groq GPT-OSS 20B: FAIL - The post includes predictions and claims not directly supported by the source.
-  -> blocked by fact-check
----
-🇺🇸 BREAKING: US TO EXTEND CHINA TRADE TRUCE
-
-📌 Donald Trump said the US will extend its trade truce with China.
-💡 Trade pauses usually help prevent sudden new taxes on imported goods.
-#USChina
-
-📍 US · 📰 Nikkei Asia · ✅ 6 sources
-https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly backed by the cited sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding Trump's statement to extend the trade truce are directly supported by the provided sources, and the location and source attribution are correct.
-  -> HOLD by risk gate: breaking/unconfirmed: BREAKING
----
-🇯🇵 BANK OF JAPAN TO RAISE RATE TO 1.5%
-
-📌 Japan's central bank plans to raise its main interest rate to 1.5%.
-📊 BOJ Rate: 1.5%
-💡 Higher rates usually make borrowing money more expensive.
-#BOJ
-
