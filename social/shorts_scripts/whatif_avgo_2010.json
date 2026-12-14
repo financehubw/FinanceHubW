@@ -1,0 +1,51 @@
+{
+ "id": "whatif_avgo_2010",
+ "title": "$1,000 in Broadcom in 2010 is now worth this",
+ "thumb": "$1,000 in Broadcom 2010 = *{growth:AVGO:2010-01-04}*",
+ "thumb_photo": "circuit board",
+ "thumb_tag": "WHAT IF",
+ "caption": "In 2010, Broadcom was a chip company.\n$1,000 in it then would be worth about {growth:AVGO:2010-01-04} today (price growth only, no dividends).",
+ "comment": "What would you have done with Broadcom in 2010? 👇",
+ "tags": [
+  "#investing",
+  "#stocks",
+  "#money",
+  "#whatif",
+  "#finance",
+  "#compounding"
+ ],
+ "sources": [
+  "Broadcom price history, Yahoo Finance (split-adjusted), at render time"
+ ],
+ "scenes": [
+  {
+   "say": "In 2010, Broadcom was a chip company.",
+   "photo": "circuit board",
+   "clip": {
+    "kicker": "San Jose",
+    "year": "2010",
+    "text": "Broadcom: a chip company"
+   }
+  },
+  {
+   "say": "Say you put in one thousand dollars.",
+   "photo": "dollar bills",
+   "big": "$1,000",
+   "sub": "2010"
+  },
+  {
+   "say": "Watch what it turns into. Today, it would be worth about {growth:AVGO:2010-01-04}.",
+   "growth": {
+    "tick": "AVGO",
+    "name": "Broadcom",
+    "start": "2010-01-04"
+   }
+  },
+  {
+   "say": "Time in the market does the heavy lifting.",
+   "photo": "hourglass",
+   "big": "Time",
+   "sub": "the real ingredient"
+  }
+ ]
+}

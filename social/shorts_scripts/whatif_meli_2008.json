@@ -1,0 +1,51 @@
+{
+ "id": "whatif_meli_2008",
+ "title": "$1,000 in MercadoLibre in 2008 is now worth this",
+ "thumb": "$1,000 in MercadoLibre 2008 = *{growth:MELI:2008-01-02}*",
+ "thumb_photo": "online shopping",
+ "thumb_tag": "WHAT IF",
+ "caption": "In 2008, MercadoLibre was Latin America's eBay.\n$1,000 in it then would be worth about {growth:MELI:2008-01-02} today (price growth only, no dividends).",
+ "comment": "What would you have done with MercadoLibre in 2008? 👇",
+ "tags": [
+  "#investing",
+  "#stocks",
+  "#money",
+  "#whatif",
+  "#finance",
+  "#compounding"
+ ],
+ "sources": [
+  "MercadoLibre price history, Yahoo Finance (split-adjusted), at render time"
+ ],
+ "scenes": [
+  {
+   "say": "In 2008, MercadoLibre was Latin America's eBay.",
+   "photo": "online shopping",
+   "clip": {
+    "kicker": "Buenos Aires",
+    "year": "2008",
+    "text": "MercadoLibre: Latin America's eBay"
+   }
+  },
+  {
+   "say": "Say you put in one thousand dollars.",
+   "photo": "dollar bills",
+   "big": "$1,000",
+   "sub": "2008"
+  },
+  {
+   "say": "Watch what it turns into. Today, it would be worth about {growth:MELI:2008-01-02}.",
+   "growth": {
+    "tick": "MELI",
+    "name": "MercadoLibre",
+    "start": "2008-01-02"
+   }
+  },
+  {
+   "say": "Time in the market does the heavy lifting.",
+   "photo": "hourglass",
+   "big": "Time",
+   "sub": "the real ingredient"
+  }
+ ]
+}

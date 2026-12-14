@@ -6323,6 +6323,75 @@
    "series": "Documentary",
    "not_before": "2026-12-11T12:30:00Z",
    "priority": true
+  },
+  {
+   "file": "whatif_avgo_2010.mp4",
+   "title": "$1,000 in Broadcom in 2010 is now worth this",
+   "caption": "In 2010, Broadcom was a chip company.\n$1,000 in it then would be worth about $184,687 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Broadcom in 2010? 👇",
+   "thumb": "$1,000 in Broadcom 2010 = *$184,687*",
+   "thumb_photo": "circuit board",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-14",
+   "sources": [
+    "Broadcom price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_meli_2008.mp4",
+   "title": "$1,000 in MercadoLibre in 2008 is now worth this",
+   "caption": "In 2008, MercadoLibre was Latin America's eBay.\n$1,000 in it then would be worth about $20,312 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with MercadoLibre in 2008? 👇",
+   "thumb": "$1,000 in MercadoLibre 2008 = *$20,312*",
+   "thumb_photo": "online shopping",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-14",
+   "sources": [
+    "MercadoLibre price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_shop_2015.mp4",
+   "title": "$1,000 in Shopify in 2015 is now worth this",
+   "caption": "In 2015, Shopify was helping small shops sell online.\n$1,000 in it then would be worth about $63,951 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Shopify in 2015? 👇",
+   "thumb": "$1,000 in Shopify 2015 = *$63,951*",
+   "thumb_photo": "online shop",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-14",
+   "sources": [
+    "Shopify price history, Yahoo Finance (split-adjusted), at render time"
+   ]
   }
  ]
 }
