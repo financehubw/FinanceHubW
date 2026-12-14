@@ -1,3 +1,28 @@
+=== run 2026-12-14T10:15:02Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: c2c9b56371
+daily cap: 12, room left in the last 24h: 1
+102/171 sources returned news, 1221 recent items
+re-check of earlier post: 5 fail / 0 pass
+277 new trusted stories, posting up to 1 this run
+skip (off-topic or nothing new): Week ahead: BoE, ECB and BoJ to set rates against hawkish Fed backdrop
+---
+🇮🇳 INDIA BONDS FLAT AHEAD OF INFLATION DATA
+
+📌 Indian bond yields were steady as markets awaited November inflation data.
+📊 Expected Nov inflation: 6.30%
+
+📍 India · 📰 Economic Times
+https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-as-market-awaits-cpi-data/articleshow/136720944.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about bond yields, expected inflation, location, and source are directly supported.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the source.
+  Groq Qwen: PASS - All factual claims regarding bond yields, expected inflation figures, and source attribution are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-acf334e80bf2
+done: 1 post(s) this run
 === run 2026-12-14T09:45:13Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1473,28 +1498,3 @@ https://news.google.com/rss/articles/CBMiggFBVV95cUxNcnMzcGZ0bDFSNXFtQzFqaVlFelR
 📌 Crude oil prices fell 3% as Middle East supply concerns eased.
 📊 Brent crude: $88.07
 💡 Lower oil prices usually lead to cheaper fuel for consumers.
-#Oil
-
-📍 Global · 📰 Forbes Middle East · ✅ 7 sources
-https://news.google.com/rss/articles/CBMirAFBVV95cUxNVFg3cWpOSkEwTl9taVhZeUVrSnM2QzNTeWlxM2QyX2VnekE0YVNOQjJJdl9uYUdDaGFoNkpOQ1ZKWmRkaUoyUjZOeGl3QUJNNml4OUZ4YlZwLW45U2wxcGdITmNuYlduRXJSdGNCM1VfMjJOUlV0c2hkREYxUjRzd3pYcnEtZFBiNmNQY2RSaXI4WGRHaDRHX1R3NFlLQ01FSVpqYXVza0NvRGFQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited Forbes Middle East and Oilprice.com sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Forbes Middle East article and corroborated by Oilprice.com.
-  Groq Qwen: PASS - All factual claims regarding the 3% drop, Brent price of $88.07, and the cause (easing Middle East supply concerns) are directly supported by the sources, and the location and source attribution are c
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-38d1557719ad
----
-🇺🇸 DOW FUTURES FALL AS TECH STOCKS DROP
-
-📌 Dow futures (bets on market prices) fell due to rate and AI worries.
-💡 Falling stock markets can reduce the value of retirement savings.
-#DowJones
-
-📍 US · 📰 FXStreet · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiygFBVV95cUxOQm1EOC1xdUZGMmp6TXAyVWRTVnJtdTdSM0hUZDF4YWNWeHNTWDEwMEVVS1ZrQXhsRTZqMGlSZkFmOUdNdkRCZVB3N0F2VUlGTGx2S0ZqOGk2N0lYRGpwanAwSFM3Um1DMGxyS2xhbzhLWEtKX0Y1QmtYX0VxVnZyOWZ4NUcxLXh2VWpzUmJtS0hqNnI1SV9maHdrdG9TUzd0bDB4SC1RMllURVFFaVU1cllvQ1BKNFJib3NUdWZFa3BqVHNhTXlBbjd3?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about Dow futures falling, rate and AI concerns, tech selloff, and US context are confirmed by the FXStreet source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the FXStreet article and the general statement about retirement savings is widely accepted.
-  Groq Qwen: PASS - All factual claims regarding the fall in Dow futures, the causes (rate and AI worries), and the source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-f7456fea20a8
