@@ -2289,6 +2289,22 @@
     "Instagram": "Instagram could not process the video: Error: Media upload has failed with error code 2207052"
    },
    "format": "hf_short"
+  },
+  {
+   "file": "cboi_teaser.mp4",
+   "title": "The government bank that lost ₹6,430 crore in one year",
+   "date": "2026-12-14T17:44:04Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/gnFW9YhqWso",
+    "Facebook": "1883697679313298"
+   },
+   "failed": [
+    "Instagram"
+   ],
+   "errors": {
+    "Instagram": "Instagram could not process the video: Error: Media upload has failed with error code 2207052"
+   },
+   "format": "teaser"
   }
  ]
 }
