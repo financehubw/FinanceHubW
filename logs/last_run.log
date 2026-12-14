@@ -1,3 +1,83 @@
+=== run 2026-12-14T07:54:04Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+--- special
+📚 FINANCE WORD OF THE DAY
+
+🔤 GDP
+💬 The total value of everything a country produces in a year.
+🧠 GDP growing means the economy is getting bigger.
+
+#LearnFinance #FinanceHubW
+published to: website, Instagram Story
+79/171 sources returned news, 932 recent items
+re-check of earlier post: 0 fail / 3 pass
+203 new trusted stories, posting up to 1 this run
+---
+🇺🇸 US BITCOIN ETFS GET $571M INFLOWS, ENDING 6-WEEK DROP
+
+📌 US spot Bitcoin funds drew $571M, ending a six-week streak of investor withdrawals.
+📊 $BTC ETF weekly inflows: $571 million
+
+📍 US · 📰 Cointelegraph.com News · ✅ 3 sources
+https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  written by Gemini
+  Groq GPT-OSS: PASS - All numeric and factual claims about $571 M inflows and ending a six‑week outflow streak are directly supported by the cited Cointelegraph article and its re‑publishers.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: FAIL - The post claims the inflows ended a '6-week drop' (implying price decline), but the sources state they ended a 'six-week outflow streak' (investor withdrawals) and the third source mentions a 'weekly 
+  -> blocked by fact-check
+---
+🇮🇳 INDIA WHOLESALE INFLATION SLOWS TO 11.92% IN NOVEMBER
+
+📌 Wholesale price inflation cooled to 11.92% in November from 12.29% in October.
+📊 Nov wholesale inflation: 11.92%
+
+📍 India · 📰 Fortune India · ✅ 7 sources
+https://news.google.com/rss/articles/CBMirgFBVV95cUxNbVVsVnhRVEM5SGpYT3dfeVVyejA5ZGlRYVBfdVFER0FFQWlMVmxkT2J0WjVIWExWdk5VZ2stakl2eVZ6cU1BaURnRlJmeGpZTUY4VGQ2WDB2eG1oMlJYZU4tZkllaDRLMmgwMWg3NGNWaGtDQVJRWnBNQzFsd0UtTGh5dzBqNjBHemNwWE9iX1piWGpKemh3N0lpSkd6RXFmNkRsTDd4NWgybFJrUUHSAbsBQVVfeXFMTTBoVF8tRWtrREVpbmNBX29nbWFIZThKYjFDRDFETUIwUFl0MnNmQkp4NWlnQ2tkNjh6blJwX0loRmMwUmFOLTNhcnRUR2dfM0p5bk02a0w4cE9rMW5jTk1vQ1Z5dnNLLXVYM3o2TlgyX0pWYUg3ZW9WRS1adGJJdkYzeEVLd0VneDZYTzFzWngwdlNDX0E5dktscFlCZDlOR3hyMk9PcVBzV1EyVXR0bFZHOUUzYi1NUVgwSQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All figures and statements are directly supported by the cited Fortune India article and corroborating sources.
+  Groq GPT-OSS 20B: FAIL - The post claims there are 7 sources, but only six are listed, so that claim is unsupported.
+  -> blocked by fact-check
+---
+🇸🇦 OIL PRICES RISE AFTER ATTACKS ON SAUDI ENERGY SITES
+
+📌 Brent oil rose to $85.71 after reports of attacks on Saudi energy sites.
+📊 Brent crude: $85.71/barrel
+
+📍 Saudi Arabia · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 6 sources
+https://www.thehindubusinessline.com/markets/commodities/crude-oil-prices-rise-as-reports-of-attacks-on-saudi-energy-targets-emerge/article71812764.ece
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about Brent price $85.71 and attacks on Saudi energy sites are directly supported by the cited sources.
+  Groq GPT-OSS 20B: FAIL - Source name and location do not match the cited article (The Hindu Business Line, India), so the post’s attribution is incorrect.
+  -> blocked by fact-check
+---
+🇮🇳 CARLSBERG INDIA SETS ₹3,673 CR IPO PRICE AT ₹404-425
+
+📌 Carlsberg India will open a ₹3,673 crore IPO (first share sale) on Dec 17.
+📊 IPO size: ₹3,673 crore
+
+📍 India · 📰 Fortune India · ✅ 6 sources
+https://news.google.com/rss/articles/CBMizgFBVV95cUxPeVJRdjBWanoyZFRlS243eTV5aVRKbXR3eEEzTURodXJ5WDhEQ1ZwRkN1ZWpMV0FyWkVGZDVLVFVWSEw4YVhkd3dxVWg3ZEpyNWF4bjdYTGlOS2ZReVBVejNUTDMzX19jS0hMdUtRU0pyUml5QzFvdEo5SmtoMVBGdTYxTC1laXhQZ3J6XzNSMkViUXh4Y3dCOUo1N0o1WFFTTVJXSUlOb2JVOWt4V19jbXdtMENSZGhUeGZmMDRuMTVrQW5WUi0tcjV4SmkxQdIB2wFBVV95cUxPd1d3Q0pQNkhjZUZBTVJuREVGdEpnQktZc2IwbDhDeVBVTTRzMThFWHlmdk9vX2xHbVRCUEU4OHVMM2FtWXdzcFBXajM2a1NWbl9XSElLd0dhMXptOGVqUEJGQmZ2dm4xQWVqWVFLTmo2Q0NBdDJLcDctVUJxeGRXLTE0ZVRDbDFNNUR5ckNsSnUzMGtpd2k0aHY1OXExc2szZ1QxYXAtVmVjLUE4TlJwWVNqUmI1RWNvLTlGWWxtNWVZWENFbERVUWlLVGg5ZkhTanAyWlNSd2NWbGM?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim that it is the "first share sale" is not directly supported by the cited sources
+  -> blocked by fact-check
+---
+🇺🇸 US DOLLAR HOLDS NEAR 21-MONTH HIGH
+
+📌 The US dollar stayed near a 21-month high as global currencies weakened.
+📊 US Dollar: 21-month high
+
+📍 US · 📰 Investing.com UK · ✅ 5 sources
+https://news.google.com/rss/articles/CBMipgFBVV95cUxQb1MtbENiRXNGWTdhYzZobDFjNkVpYm1tb2tjWDY2TDNzWHV6RnRMVVgtQU9UblZZd00tVVF2bUpnZ1hJdGRtQ2JMVXRiVms2dGFtU00tNG1LUWNqeHhaX0RlQktRTklBRWRLclBVRUZGbXhtVkpEbmhCbGVkaDJzcDRNaTdCSjVyVHQ5NkZBOTFYRlZSenB3RjhTQV9aR0didGdJbmpB?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about the dollar near a 21‑month high and weakened global currencies are directly supported by the Investing.com UK source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the US dollar's position near a 21-month high and the weakening of global currencies are directly supported by the provided sources, and the location and source attributio
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-7fff12f48200
+done: 2 post(s) this run
 === run 2026-12-14T07:20:25Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1418,83 +1498,3 @@ done: 3 post(s) this run
   now, keep, n = dt.datetime.utcnow(), [], 0
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
 daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-11T06:05:30Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-11T04:33:17Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-92/171 sources returned news, 926 recent items
-224 new trusted stories, posting up to 2 this run
----
-🇺🇸 DOW DROPS 1,586 POINTS AS TECH SELLOFF DEEPENS
-
-📌 US stock futures fell further led by tech stocks after the Dow lost 1,586 points.
-📊 Dow: -1,586 points
-
-📍 US · 📰 Yahoo Finance · ✅ 3 sources
-https://news.google.com/rss/articles/CBMikwFBVV95cUxOWmhWeHBvV2JMYlFzUzBqX3N6MUc5T1p1eWdGZzc2NDZDdnEyZnJFMWo2NWlPTXp4c0hselN5NXBZNTBRS3d5ejRsbHp0dy03M1lGTXVBVGl0VGdGZTZuaGhfWkVLTUFvdDlUUFg0YWRPTU1ORFB2bU1nWFRzUF9IMkxxS1ctTF9hR2F4UnkzclMyZUE?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim that the Dow dropped 1,586 points is not directly supported by the cited Yahoo Finance source, which discusses futures rather than an actual Dow decline of that magnitude.
-  -> blocked by fact-check
----
-🇮🇳 GOLD AND SILVER PRICES DROP SHARPLY IN INDIA
-
-📌 Gold fell over ₹2,000 and silver fell nearly ₹5,000 in early trading in India.
-📊 Gold (MCX): Down over ₹2,000
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/market/stock-market-news/gold-silver-rates-today-india-11-december-test-for-mcx-prices-as-soft-inflation-fails-to-ease-us-fed-rate-hike-buzz-11796956795916.html
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim of two supporting sources is false; the second source does not verify the gold and silver price drops
-  -> blocked by fact-check
----
-🇺🇸 US STOCKS CRASH AS NASDAQ AND S&P 500 DROP 4%
-
-📌 US stock markets dropped sharply, wiping out $2.3 trillion in value.
-📊 Nasdaq & S&P 500: -4%
-💡 Market drops can reduce the value of retirement savings.
-#USMarkets
-
-📍 US · 📰 Kotak Neo · ✅ 2 sources
-https://news.google.com/rss/articles/CBMigAJBVV95cUxPWnBpb3Y3MVpfMzRaMlU0NDJFZ1Y0akYxR1hEMjNlQ2pLbzk3WWFKTFJWU3lHX29CUWVkTU9hS1E1eVJaNDZqYkV4YW5aNFpsaUdKYkhlQXUtRG1nSmVOQW5nQVV4eXV4STRQVlZ3QVo1VWE0ZXNFU2V1X0Y2Q1Bfam54VGlKLXowYkdNQnlMNXBSbGdKbEp2cUhkYlpKU0JPcnlHcTA2UVR2YjBVYTY1bGQ3WEUzZDFXeEpsVkRvLUl5elk4b3RFZXBSNmhTRF9iMlVFZ1NpVjdRUHd6TEFYLW9CdUJwQmJPQlU0RnRqanFTUi00LWd4VGJuR09FRWlS?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All numerical and factual claims are directly supported by the cited Kotak Neo and Goodreturns articles.
-  Groq GPT-OSS 20B: FAIL - Source name does not match the source of the facts.
-  -> blocked by fact-check
----
-🌐 GOLD HEADS FOR WEEKLY LOSS AS US FED SIGNALS RATE HIKES
-
-📌 Spot gold fell 0.8% to $3,650.79 an ounce after the US Fed raised rates.
-📊 Gold: $3,650.79 (-0.8%)
-
-📍 Global · 📰 Economic Times · ✅ 3 sources
-https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-weekly-drop-as-fed-signals-more-rate-hikes/articleshow/136640780.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All numerical and factual statements are directly supported by the Economic Times article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Economic Times article.
-  Groq Qwen: FAIL - The post title claims the Fed 'signals rate hikes' (plural/future), whereas the source states the Fed 'signals more rate hikes' following a recent hike, and the post body incorrectly states the Fed 'r
-  -> blocked by fact-check
----
-🇺🇸 🔄 UPDATE: WALL STREET TUMBLES ON AI AND FED RATE CONCERNS
-
-📌 US markets dropped over worries about AI funding and interest rate hikes.
-💡 Higher interest rates usually make loans costlier.
-#WallStreet
-
-📍 US · 📰 Bloomberg.com · ✅ 8 sources
-https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0FkNHhVQXlTWEZIQmUzNWttSk9oOHk5MDNTZkF3MEhOd0Y0WERESmplR1k1cE5kWUViQ3B6Q1J1eGptaHVHeWlGWkFHbm5Fa2Z0aXNxNjhwYjVXeDVDemVudWllY3dzRG00YTc4RzYyUVUxTTJGMm82ZlJ3R1Bpa1JzQnBOOFhXZ2NkbDdRSlo2Vkg4ZVNQYWozS3RTOEdMZlRZWVNPeXhvNTVsZDRxYw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about US market decline due to AI funding and Fed rate concerns are directly supported by the Bloomberg source, and the general explanation about higher rates is accurate.
-  Groq GPT-OSS 20B: FAIL - The post claims there are 8 sources, but only six are listed, which is unsupported by the provided sources.
-  -> blocked by fact-check
----
-🇮🇳 INDIAN STOCKS SET TO OPEN LOWER AFTER SHARP FALL
