@@ -1,25 +1,9 @@
 {
  "totals": {
-  "ig_views": 17777,
+  "ig_views": 17663,
   "fb_views": 0
  },
  "shorts": [
-  {
-   "file": "compound_2_rule72.mp4",
-   "title": "The rule of 72: how fast your money doubles | Compound Interest #2",
-   "posted": "2026-11-11T09:32:22Z",
-   "ig": {
-    "views": 114,
-    "reach": 102,
-    "likes": 1,
-    "comments": 1,
-    "shares": 0,
-    "saved": 1
-   },
-   "fb": {
-    "views": 0
-   }
-  },
   {
    "file": "news_20261111.mp4",
    "title": "OPEC oil output nears pre-war level (today's money news)",
@@ -1920,6 +1904,14 @@
     "shares": 1,
     "saved": 0
    },
+   "fb": {
+    "views": 0
+   }
+  },
+  {
+   "file": "cboi_teaser.mp4",
+   "title": "The government bank that lost ₹6,430 crore in one year",
+   "posted": "2026-12-14T17:44:04Z",
    "fb": {
     "views": 0
    }
