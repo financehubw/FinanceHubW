@@ -1,23 +1,24 @@
 /home/runner/work/FinanceHubW/FinanceHubW/social/compile_long.py:156: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   since = (dt.datetime.utcnow() - dt.timedelta(days=8)).strftime("%Y-%m-%d")
-Money History in Real Footage: 6 Moments That Shaped Your Money 3.0 min
+Money History in Real Footage: 6 Moments That Shaped Your Money 3.5 min
 Money History in Real Footage: 6 Moments That Shaped Your Money. 6 moments from real footage, in the speakers' own words.
 
 0:00 Intro
-0:04 1. Chairman Bernanke: Two broad missions of central banks
-0:26 2. Chairman Bernanke: How the lender of last resort works
-0:47 3. Powell, Sep 2022: There is no painless way to lower inflation
-1:12 4. Powell, Sep 2022: Higher rates and slower growth cause economic pain
-1:55 5. Powell, Nov 2022: Very premature to think about pausing rate hikes
-2:33 6. Powell, Nov 2022: Path to a soft landing has narrowed
-2:52 More every week
+0:04 1. Bernanke, Apr 2011: Fed can't create more oil to lower gas prices
+0:39 2. Bernanke, Apr 2011: We will end $600B purchases without tapering
+1:08 3. FDR, 1933: U.S. will control the gold value of the dollar
+1:45 4. FDR, 1933: Restoring price levels to stabilize dollar purchasing power
+2:15 5. President Roosevelt: Relief rolls are declining in 1935
+2:51 6. President Roosevelt: Social Security will prevent unemployment in 1935
+3:26 More every week
 
 Subscribe for a new money story every day: @FinanceHubW
 Educational content, not financial advice.
 
 Sources:
-- Footage: Federal Reserve Board (public domain), via Wikimedia Commons.
 - Footage: Federal Reserve Board (public domain).
+- Footage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1933-10-23_President_Outlines_Recovery_Progress
+- Footage: Universal Newsreel (public domain), National Archives via Internet Archive. https://archive.org/details/1935-04-29_FDR_Sees_Fear_Vanishing
 
 #money #finance #history #investing
-long video: https://youtu.be/xQiSDNLFbgA
+long video: https://youtu.be/6tMRXw-wN8c
