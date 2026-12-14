@@ -1,3 +1,9 @@
+=== run 2026-12-14T19:41:13Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-14T17:41:55Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoi
 🇺🇸 FED COULD HIKE RATES BY 50 BPS IN 2027: REPORT
 
 📌 Stubborn US inflation could lead to 50 bps in Fed rate hikes in early 2027.
-📊 Expected hike: 50 bps in H1 2027
-
-📍 US · 📰 Big News Network.com · ✅ 3 sources
-https://news.google.com/rss/articles/CBMiywFBVV95cUxOVU1iYndSNmRDWGw3TjRLeUVUSUpIT29icER6dTl3UTJENVNWU0RvcHdULVVMT3hUbU9aZlBaczhXLW1JU1JyT0tVRW5WWmN3bUNXOUlkQTdvajJUWjNtWmg1VS1JVkpVcGdOdHBGOEJnbC14aVl1MzQxTndLNmlpaVBUbGhBRmFvUEIyM3lhSnZ4b3BYWmNxbl9wWDRqTXYwcy04cl9WMDMwSk1jSHBDRi1CV1A1aXVFRW9TNzdVMk5FVFhrVkVHSFZXUQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about a 50 bps Fed hike in H1 2027 due to stubborn US inflation are directly supported by the cited Big News Network article.
