@@ -35,10 +35,10 @@
   - 0:00 Sunday Night, August 15, 1971
   - 1:03 The Promise of $35 Gold
   - 3:21 The Crisis Nixon Inherited
-  - 5:51 The Nixon Shock
-  - 9:35 Life Under the Freeze
+  - 5:52 The Nixon Shock
+  - 9:36 Life Under the Freeze
   - 12:32 Markets on a Rollercoaster
-  - 15:11 The World Lets Go
+  - 15:12 The World Lets Go
   - 18:01 The Long Shadow
   - 20:10 Rescue or Mistake? The Verdict
 
