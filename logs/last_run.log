@@ -1,3 +1,9 @@
+=== run 2026-12-15T21:55:48Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-15T19:56:34Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://news.google.com/rss/articles/CBMidkFVX3lxTE54cjFKZnZyUEpyWU5HNXZuZFZ2TFQ
 📍 Global · 📰 www.tokenpost.com · ✅ 2 sources
 https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iSEptZzcyeHZSUFFOcG9iNXdkWmhkMmtZOGJKWjR0VU1idHM5TU1zai1wTnNuZ1AxcTdWbEV3VDFrWm9mX1R5OVI3eTBzRDN6dnJkejRMVGhPQQ?oc=5
   written by Gemini
-  Groq GPT-OSS: PASS - All claims about BlackRock's warning that Bitcoin and gold may provide less protection in market sell‑offs are directly supported by the cited sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - The post accurately reflects the source headlines regarding BlackRock's outlook on Bitcoin and gold providing less protection/diversification during market sell-offs, with matching location and source
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC; fact-check only just passed (2 checkers)
