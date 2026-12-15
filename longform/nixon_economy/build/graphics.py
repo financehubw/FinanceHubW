@@ -21,8 +21,9 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 FONTS = ROOT / "longform" / "fonts"
 W, H, FPS = 1920, 1080, 25
-NAVY, NAVY2, SLATE, WHITE = (10, 26, 51), (15, 43, 85), (159, 179, 204), (244, 241, 234)
-GOLD, RED, GREEN, MUTED = (242, 178, 51), (250, 91, 60), (24, 201, 139), (120, 134, 156)
+# v3 palette "1970s film": deep teal-black, faded teal, cream paper, burnt amber, rust, sage (names kept for the drawers)
+NAVY, NAVY2, SLATE, WHITE = (17, 34, 36), (28, 70, 72), (176, 192, 180), (241, 231, 210)
+GOLD, RED, GREEN, MUTED = (228, 138, 44), (196, 70, 42), (92, 168, 146), (138, 146, 134)
 DATA = json.loads((HERE / "data" / "series.json").read_text())
 
 

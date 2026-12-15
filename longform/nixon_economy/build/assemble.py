@@ -228,7 +228,7 @@ def prep_still(src, out_png, focus=0.5, fill=False):
     if im.width / im.height < 1.3 and not fill:
         s = max(1920 / im.width, 1080 / im.height); bg = im.resize((round(im.width * s), round(im.height * s)))
         bg = bg.crop(((bg.width - 1920) // 2, (bg.height - 1080) // 2, (bg.width - 1920) // 2 + 1920, (bg.height - 1080) // 2 + 1080))
-        bg = Image.blend(bg.filter(ImageFilter.GaussianBlur(30)), Image.new("RGB", (1920, 1080), (10, 26, 51)), 0.55)
+        bg = Image.blend(bg.filter(ImageFilter.GaussianBlur(30)), Image.new("RGB", (1920, 1080), (17, 34, 36)), 0.55)
         s = 1000 / im.height; fg = im.resize((round(im.width * s), 1000), Image.LANCZOS); x = (1920 - fg.width) // 2
         ImageDraw.Draw(bg).rectangle((x - 6, 34, x + fg.width + 5, 1045), fill=(235, 230, 220)); bg.paste(fg, (x, 40))
         bg.save(out_png); return out_png, True
@@ -273,7 +273,7 @@ def insert_card(src, label, out):
     """Low-res archival still: shown at native size (never upscaled) as a framed card on navy, with its date label."""
     im = Image.open(src).convert("RGB"); s = min(1.0, 900 / im.height, 1500 / im.width)
     if s < 1: im = im.resize((round(im.width * s), round(im.height * s)))
-    c = Image.new("RGB", (1920, 1080), (10, 26, 51)); x, y = (1920 - im.width) // 2, (1000 - im.height) // 2
+    c = Image.new("RGB", (1920, 1080), (17, 34, 36)); x, y = (1920 - im.width) // 2, (1000 - im.height) // 2
     ImageDraw.Draw(c).rectangle((x - 8, y - 8, x + im.width + 7, y + im.height + 7), fill=(235, 230, 220)); c.paste(im, (x, y))
     if label: ImageDraw.Draw(c).text((x, y + im.height + 22), label, font=G.F("inter", 30), fill=G.GOLD)
     c.save(out); return out
@@ -292,7 +292,7 @@ def overlay_png(row, first_in_chapter):
     im = Image.new("RGBA", (1920, 1080), (0, 0, 0, 0)); d = ImageDraw.Draw(im); used = False
     if first_in_chapter and row["chapter"] in CHAPTER_NAMES and row["start"] > 1:
         n = int(row["chapter"][2:])
-        d.rectangle((80, 820, 1100, 980), fill=(10, 26, 51, 215))
+        d.rectangle((80, 820, 1100, 980), fill=(17, 34, 36, 215))
         d.text((110, 840), f"CHAPTER {n}", font=G.F("inter", 30), fill=G.GOLD)
         d.text((110, 880), CHAPTER_NAMES[row["chapter"]].upper(), font=G.F("oswald", 60), fill=G.WHITE); used = True
     if row["asset"] == "3D06" or "Reconstruction" in row["visual"]:
@@ -337,7 +337,7 @@ def render(job):
         n = max(1, round(dur * 25))   # still photo: slow push-in, letterboxed onto navy
         pillar = False
         if pol["class"] == "insert":
-            base = "scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=0x0A1A33"
+            base = "scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=0x112224"
         else:   # full/crop: borders trimmed, framed (portraits whole on a blurred fill), then a Ken Burns move
             fy = float(TAGS.get(f"{Path(src).parent.name}/{Path(src).name}", {}).get("focus_y") or 0.5)
             src, pillar = prep_still(src, out.with_suffix(".still.png"), fy, fill=pol["class"] == "crop")
@@ -353,7 +353,7 @@ def render(job):
             Path(src).unlink()
         if pol["class"] != "insert" and pol.get("label"):
             lab = Image.new("RGBA", (1920, 1080), (0, 0, 0, 0)); ld = ImageDraw.Draw(lab)
-            ld.rectangle((48, 1000, 60 + 15 * len(pol["label"]), 1048), fill=(10, 26, 51, 170))
+            ld.rectangle((48, 1000, 60 + 15 * len(pol["label"]), 1048), fill=(17, 34, 36, 170))
             ld.text((60, 1008), pol["label"], font=G.F("inter", 28), fill=G.WHITE)
             lp = out.with_suffix(".lab.png"); lab.save(lp); t2 = out.with_suffix(".t2.mp4")
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp), "-i", str(lp), "-filter_complex", "[0][1]overlay", *ENC, str(t2)], check=True)
