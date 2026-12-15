@@ -1,14 +1,14 @@
 # Shorts catalog
 
-Every Short FinanceHubW has published, newest first: 178 so far, 70,633 YouTube views in total.
+Every Short FinanceHubW has published, newest first: 178 so far, 70,634 YouTube views in total.
 Views and watch-through (the average share of the Short that people watch) come from the YouTube Data and Analytics
 APIs and refresh daily. Each video file is kept in the [`shorts` release](../../releases/tag/shorts).
 
-_Updated 15 Dec 2026, 17:07 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
+_Updated 15 Dec 2026, 17:58 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
 
 | Cover | Short | Posted | Views | Watched | Links |
 |---|---|---|--:|--:|---|
-| <a href="https://youtube.com/shorts/gnFW9YhqWso"><img src="site/media/shorts/thumbs/cboi_teaser.jpg" height="112" alt=""></a> | **The government bank that lost ₹6,430 crore in one year**<br><sub>Money lesson · Documentary</sub> | 14 Dec | 54 |  | [YouTube](https://youtube.com/shorts/gnFW9YhqWso) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/cboi_teaser.mp4) |
+| <a href="https://youtube.com/shorts/gnFW9YhqWso"><img src="site/media/shorts/thumbs/cboi_teaser.jpg" height="112" alt=""></a> | **The government bank that lost ₹6,430 crore in one year**<br><sub>Money lesson · Documentary</sub> | 14 Dec | 55 |  | [YouTube](https://youtube.com/shorts/gnFW9YhqWso) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/cboi_teaser.mp4) |
 | <a href="https://youtube.com/shorts/b55VdgdGl_o"><img src="site/media/shorts/thumbs/hf2_harshad.jpg" height="112" alt=""></a> | **1992: one man robbed India's banks with paper**<br><sub>Money lesson · Money Truth, India</sub> | 13 Dec | 52 |  | [YouTube](https://youtube.com/shorts/b55VdgdGl_o) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/hf2_harshad.mp4) |
 | <a href="https://youtube.com/shorts/TqN1hisol2M"><img src="site/media/shorts/thumbs/hf2_pmc_1000.jpg" height="112" alt=""></a> | **₹1,000 from your own account. That was the limit.**<br><sub>Money lesson · Money Truth, India</sub> | 12 Dec | 26 | 47% | [YouTube](https://youtube.com/shorts/TqN1hisol2M) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/hf2_pmc_1000.mp4) |
 | <a href="https://youtube.com/shorts/fCcPkpvw-8U"><img src="site/media/shorts/thumbs/hf2_five_lakh.jpg" height="112" alt=""></a> | **₹10 lakh FD? Only ₹5 lakh is safe**<br><sub>Money lesson · Money Truth, India</sub> | 11 Dec | 37 | 35% | [YouTube](https://youtube.com/shorts/fCcPkpvw-8U) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/hf2_five_lakh.mp4) |
