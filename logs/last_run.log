@@ -1,3 +1,9 @@
+=== run 2026-12-15T17:57:40Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-15T16:10:21Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iSEptZzcyeHZSUFFOcG9iNXdkWmh
 📌 UK regulator found errors that may change average car loan payouts by under £10.
 📊 Average payout change: < £10
 
-📍 UK · 📰 FCA · 🏛️ Official
-https://www.fca.org.uk/news/statements/motor-finance-compensation-scheme-calculation
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims errors affect average car loan payouts, but the FCA source discusses average compensation amounts, not loan payouts.
-  -> blocked by fact-check
----
