@@ -1,3 +1,112 @@
+=== run 2026-12-15T08:11:46Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+99/171 sources returned news, 1189 recent items
+re-check of earlier post: 1 fail / 3 pass
+267 new trusted stories, posting up to 1 this run
+---
+🇨🇳 CHINA YUAN DROPS TO TWO-MONTH LOW AGAINST DOLLAR
+
+📌 China's yuan fell to a two-month low against the US dollar following weak economic data.
+📊 Yuan: 2-month low
+
+📍 China · 📰 Economic Times · ✅ 5 sources
+https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMnNJQnhic1p1U21IUzZnSDNFRHNxdFVsNkdEd2ZfNVhzUGlSMG9RUV9OMXM4azU3OVhkNWNfSXdyRzZJUXB6V0tzQm9ISUF3QVpsLVhWaHg5ZWMtOFZoTVNGVWNDYzlqNk5KbFByclh5cnZFNWhkQkh1ZEIyRGlxdmxtZW44QzJMVmFpc3F2ajRLN3NvdkkxUEp0Z3hYNDZ3TlMzSGEyaWhxQy1IZkpuTUdwZlFWVUhhVFdVZ3d6MlVVcFgyVUttWENuVEh0SEVyUVVRcdIB2gFBVV95cUxQS0RIWHJ2U2FuaVZVQWc2LUFhZU1UbEVUX2psS0xxNGp2X1dMc2UtSHQxNDIySHRjWDBscGlNdlpJaVFMcTY4OTNPMDVFWXBhdWtqTEU3amx4YWFKaVJrOFU4UVJDNVBuNlJxSW5zR0RrcGwzaFlUV1IxNk5mY1d0Y25IaGNTa3lRUVB0UDU3VFhTM2k5bXRMaXE3S01sbmY5QUhsbjYzM3gtUEVrUDkwZHU5aGJsV0dpeE9UcnZ0dXlGNHVHN3d5Y3Z4VTBrek9DWHZ0N0RYVzY5QQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about the yuan reaching a two‑month low on weak Chinese data are directly supported by the Economic Times source.
+  Groq GPT-OSS 20B: FAIL - The claim of exactly 5 sources is unsupported; the provided sources list contains 6 items.
+  -> blocked by fact-check
+---
+🇺🇸 US DOLLAR HITS HIGH AS BITCOIN DROPS OVER 7%
+
+📌 The US dollar index hit a high while Bitcoin fell more than 7%.
+📊 $BTC: Down over 7%
+💡 A stronger dollar often puts downward pressure on crypto prices.
+#Bitcoin
+
+📍 US · 📰 www.tmgm.com · ✅ 4 sources
+https://news.google.com/rss/articles/CBMigwJBVV95cUxOclY5eDQyQTRIOVBvVE1BcHU3WHJUN0tWenhzamhKLTRvV1N0YWc1VWtWVUhrOUZPWVlYcGpIdWZoRE9heEhZbEMySTNtdkFRYkY4TUR4QlN3Q2Y4MHNycnZnbHRiWTJoV3duSGpTRk56ZHRzZ3RKcmdTOUpVYzdQVEd2RlNyNUUwZ1JKVnZBYktyTkluYmxIWU0wdGxXVmJqc1NKTzNWYmpTYk5QX0ZjeFRuMFU1NVAtaURzeDNuWWw2M196Vk1VUlNXS3EtLUpFSDJIRnlCY0RXWnYtckhIdno5Q21WWFZVQzc0YXYyTTRtdndMeC1pZnRicVR6QXl4Rlo4?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about the dollar index high and Bitcoin falling >7% are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the US Dollar Index hitting a high and Bitcoin falling over 7% are directly supported by the provided sources, and the location and source attribution are correct.
+  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
+---
+🇬🇧 UK WAGE GROWTH FAILS TO BEAT INFLATION
+
+📌 UK regular pay growth slowed to 3.4% in the three months to October.
+📊 UK Pay Growth: 3.4%
+💡 When pay grows at the same rate as prices, buying power stays flat.
+
+📍 UK · 📰 BBC News · ✅ 4 sources
+https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims are directly supported by the BBC source and the general explanation is correct.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the 3.4% pay growth rate, the time period, and the relationship to inflation are directly supported by the sources, and the metadata matches.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇮🇳 NEW TRADE DEAL AGREED AFTER TARIFF TROUBLES
+
+📌 A trade deal was reached after tariff issues hit Indian stock markets.
+💡 Trade deals can lower tariffs and make business easier.
+#Sensex
+
+📍 India · 📰 Economic Times
+https://news.google.com/rss/articles/CBMi9wFBVV95cUxNOFBlWEdXWWNRemp1V21YY3Q5QTFQTW5Gb3dpUzFBTUp6d3BiOHpWcEtEY0t5V1NMT09BU3VBRWgtSUcwNXdPc0JaNkVrQ2dFVjUtNExUTklhbUZ4c0lLamFFNG5KcVRTRm1GVTh4YWhmVktWN29iVHA3WGVlaEplTy1Meldsekc5Uk5QWFZiSVIyRTVRVHBYd2ltZ2ladF9taDdLNnZ0RjQ5c2d4UjB3SjFRS0YyUXNRbmo2dEdkdElzRWtiWVZCRm1taEotS01kbHZEZ2w2ZjhtNjdsYlJySTRfWnVoUnVzSzdadktUanV2bDEzTXJ30gH8AUFVX3lxTE8tejBrVXNmNjhIS0RrVjc4Q2FuVzZMVUVybFR4TXlfNlpPa1VPaXlIQy1NR24yWFBuQ213UXgxZEdSSWtPRi11bkpuX085c0FSUloyRW1hd2tTMV9QWGNZbnVoRWRILXFBcGtOdTN0SUFmZkhPc1ZhU2ZTckJqRGs1U0U1TldsbzFvZU9CNzVfSjNTcUl5WURKQVpjZDNwSUZqcVdBWVBXb1EzOFNob0lJVnJxU3EwdTdnbHRaRDUxdmhYSUhrc3QwR244NzhfNzhKd0s0dEJ2XzVWWEVaRlptRmJuQl8xWkxhVWNiY2dfNDdsYjMxS2pSVUxCVg?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The source does not clearly confirm that a trade deal was actually reached after tariff issues hit Indian markets
+  -> blocked by fact-check
+---
+🌐 VITALIK PROPOSES 160-BIT SECURITY FOR ETHEREUM
+
+📌 Vitalik Buterin proposed a 160-bit security target to keep Ethereum safe from AI.
+💡 Stronger security helps protect digital networks from future tech risks.
+
+📍 Global · 📰 The Block · ✅ 5 sources
+https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims are directly supported by the cited The Block article and related sources.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the listed sources.
+  Groq Qwen: PASS - All factual claims regarding Vitalik Buterin's proposal for a 160-bit security target to counter AI threats are directly supported by the provided sources, and the metadata matches.
+  -> HOLD by risk gate: crypto: ETHEREUM
+---
+🇮🇳 INDIAN STOCKS SLIP AS SENSEX DROPS 267 POINTS
+
+📌 India's Sensex fell 267 points while Nifty dropped below 25,900.
+📊 $SENSEX: -267 pts
+
+📍 India · 📰 Dalal Street Investment Journal · ✅ 3 sources
+https://news.google.com/rss/articles/CBMiugFBVV95cUxPWVRQM2pXNmF0QmI0a3NzTldYUzlLZDdROXN4eXo0MnNFLTJtUEVFZERiMVRQN1JBbGE2MTJXanpSVzVXa2N6ZkU2Ykw5YkxkeG01NDQzZEhWalNUV2NtcEF0cEVnbkJtZUZac1I1Ym0welI2V2syUVZ0SGNKT21WRl80OXE3QjgzdmJvbUphdmZfNFlMb1VMN1dzLVdsMmVISVExTF9SYlh6eEJyY2FxaE05ZklyLTEwWlE?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All numerical and location claims are directly confirmed by the cited Dalal Street, Upstox, and FlipItMoney articles.
+  Groq GPT-OSS 20B: FAIL - The post claims Sensex fell 267 points, but one source (Upstox) reports a 200‑point drop, contradicting the stated figure.
+  -> blocked by fact-check
+skip (off-topic or nothing new): Indian Rupee: Sticky inflation limits scope for RBI pause - Commerzbank
+---
+🇦🇺 AUSTRALIA SELLS HALF ITS GOLD
+
+📌 Australia's central bank sold almost half its gold reserves, worth $7.2 billion.
+📊 Gold sold: $7.2B
+#Gold
+
+📍 Australia · 📰 Markets · ✅ 5 sources
+https://www.ft.com/content/e19a5cff-e247-4a2f-abde-8952abe9addb?syn-25a6b1a6=1
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (half of reserves sold, $7.2 billion value, Australia location, source section) are directly supported by the cited sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the entity, action, amount, and source attribution are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: PASS - All factual claims, including the entity, amount, and proportion, are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-e61b8400b4ae
+done: 1 post(s) this run
 === run 2026-12-15T07:46:14Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1387,114 +1496,5 @@ daily cap: 12, room left in the last 24h: 4
 
 📌 The council outlined three paths for gold, from a price drop to a strong recovery.
 💡 Global tensions, interest rates, and inflation often influence gold prices.
-#Gold
-
-📍 Global · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/money/personal-finance/gold-price-forecast-2027-how-stronger-dollar-us-fed-rates-geopolitical-risks-and-inflation-could-shape-your-returns-11797056354090.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about the WGC's three scenarios and influencing factors are directly supported by the Livemint article.
-  Groq GPT-OSS 20B: FAIL - The post claims two sources, but only one unique source is provided.
-  -> blocked by fact-check
----
-🌐 BITCOIN FALLS BELOW $47,000 AFTER FED RATE HIKE
-
-📌 Bitcoin dropped below $47,000 following an interest rate hike by the Fed.
-📊 $BTC: Below $47,000
-
-📍 Global · 📰 Crypto News · ✅ 2 sources
-https://news.google.com/rss/articles/CBMifEFVX3lxTE90ZW5ZcjlLcTRaY2FXcTVOeVVRQ1VWZEtMNVpPTFV2R3NrdkpRVGxzR0haZjBkU0d6dVo3Q3BNR2JZSnFnTmZ6V0JONEt6MDE4TGFIcXk4akF4UzZUWEdPUnlmb3FIRnpheFQwTHIxeUJEZVByRGtvRl9DVDY?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim that Bitcoin fell below $47,000 specifically because of a Fed rate hike is not directly supported by the cited sources
-  -> blocked by fact-check
-skip (off-topic or nothing new): symbol__ Stock Quote Price and Forecast
----
-🇺🇸 US DOLLAR EXTENDS RALLY TO 105.49
-
-📌 The US Dollar Index climbed to 105.493 as expectations for US central bank policy firm up.
-📊 US Dollar Index: 105.493
-
-📍 US · 📰 ActionForex · ✅ 2 sources
-https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTjJWc2hUdHJiV29NckFBNUxZUm1KSk5ZVzZCREttaVpjenpRbmhHNlI3YThpQjgyaVNFd0RkV0x4TmRaMlhQUFZuUUFCUUhqRlUtbWRoa2I3NFNjdDlJNWQ3Z0JEb0JTSTRaa1dPZ21qcU5CdEJXOUsybnZSWjN0SUdvZlRiclloakxHS3RTVndMa0s2LWlfUGdOWDVkOWxtdllkeEt0YTBLekw3Z0owenR4bV96UU5SVUI1czg3UGhhQVpqaUVuaTdXcU9SWDdYMWxPbjhudWNULUNZdTVFUUFqS0tneE0?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All numeric and contextual claims are directly supported by the ActionForex source.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited ActionForex and PrimeXBT sources.
-  Groq Qwen: PASS - All factual claims regarding the US Dollar Index value (105.493), the direction of the rally, and the attribution to ActionForex are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-61ecdad66796
----
-🇮🇳 TATA SEEKS LEGAL ADVICE ON RBI DRAFT RULES
-
-📌 Tata Trusts and Tata Sons are consulting lawyers over proposed RBI ownership rules.
-
-📍 India · 📰 Business Standard · ✅ 4 sources
-https://news.google.com/rss/articles/CBMi1wFBVV95cUxONEFwVXphZWhNWklzczEzRUoyUjBxdUt4a1F0MDhiZ0dveUFYY0l4SXR4VWF2WUJoR1l6V1MxTHhOaDF3d18tR0c3UXpkZHRuZTN5X3prZlBfZWtyTEhSZXN5Rk5sVTJKU18zMjlhekYyb2NOZU96UDdmQTQ4Y0dNakY0c2Mtb1lKQWxOcjhJRmFVejVYUjFrdDhTbE50cnp2eVIyc2RjQllScXd5X2tfemdNNzVsLUZJYk5RX0NDel9OYXQwWjBQUW8tZEtqR1QzeThuQm1kNNIB3AFBVV95cUxQVi1LRmZIdkNWTG9SNEtzOGtYRjgtcG9EOWRIdENsaFIwbjNJT0R3Q1puTkprRU1BcU11SmlPZ0FWamMtNkJoYm9aTnZueVlwWVpGbm5JUHBESHZsbGFjeWIxLWVXSTlrUUIwV1F0UVRtcDNFVTNpNXZmd1lMTTExYmc3cFBpUmxxM2YyRlY0YU5jZG44VnN2QlQtdHVPbzBCRmVSU2piODVydS1vNE9teFhpOG9CVm9GbHR5WFM1REJtTkVONWl3anlTc3NmV3BlanBKWlQtWHVzMDNk?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about Tata Trusts and Tata Sons seeking legal advice on RBI draft ownership rules are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Business Standard source.
-  Groq Qwen: PASS - All factual claims regarding the entities (Tata Trusts, Tata Sons), the action (seeking legal advice/consulting lawyers), and the subject (RBI draft NBFC ownership rules) are directly supported by the
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-c7a51dc61de7
-done: 2 post(s) this run
-=== run 2026-12-12T07:47:09Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-12T05:49:14Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-78/171 sources returned news, 722 recent items
-175 new trusted stories, posting up to 1 this run
----
-🇺🇸 US STOCKS FALL AS DOW DROPS 1,816 POINTS
-
-📌 US stocks fell this week. Dow Jones dropped 1,816 points and S&P 500 fell 3%.
-📊 Dow Jones: -1,816 pts
-
-📍 US · 📰 Goodreturns · ✅ 2 sources
-https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeTNBbjBBaHpKLW12dERqRXhUeW04QzZwUGZ5OW4tZkhMM05UN1NtY09EeWxMUTk3Q3ZwTmlPcU9hdlk2aE1wNzcyVUlyY1R1anRKQ1plLVd2LVZwRUdUNTdlNWJVN01CaG85a0hESW1PQXV0WE5ULWRDZlYzeHBWanFJQi1aMVV1SmoyMTJ0c0tXeXpsZEtwOHllRVZWa3NVWE03dEJvblNaTm5GTFZ2RmRVZU1kLU9wbnpadVdkR2V1Z1pzUUdWSFN3VzNTQnB4cFBfY29GQ1B0XzlvdUE?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All numerical and factual claims (Dow down 1,816 points, S&P down 3%) are directly stated in the Goodreturns source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Goodreturns source.
-  Groq Qwen: PASS - The factual claims regarding the Dow Jones drop of 1,816 points and the S&P 500 fall of 3% are directly supported by the Goodreturns source, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-296002785cba
-done: 1 post(s) this run
-=== run 2026-12-12T05:15:13Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 631d63c4da
-held post expired: c6e37b6a38
-daily cap: 12, room left in the last 24h: 2
-75/171 sources returned news, 641 recent items
-re-check of earlier post: 0 fail / 4 pass
-159 new trusted stories, posting up to 1 this run
----
-🇮🇳 SBI SEES RUPEE AT 90-92 PER DOLLAR BY END OF FY27
-
-📌 SBI expects the rupee to trade between 90 and 92 per US dollar by the end of FY27.
-📊 Rupee target: 90-92 per dollar by FY27
-
-📍 India · 📰 Ians Live · ✅ 4 sources
-https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTkRhaVVHd0NIWHZjNC1uRmRPREFnOXdhMEVUMG44WnRqU1ZfTVpvTVVJZ19USTZVcFlEVVlabmM1VGJfWjUzREZCdWxWVE0xckdMRkRhTjljaTJOVVM1QUs3aWV5bkZpZEs4b2VUUVhVVXk5enFHNUkxakFmbUN0LVR3aDRJd1NDcHJHcjBrOUJJbWc1cEtXVUMwbDN2aWNfN0RtVDdEdDIzUzVHYktzVjFqYWY5MXI0UkxCWmVjSjNlc3c?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (SBI's rupee target 90‑92 per dollar by FY27 end, location India, source IANS Live) are directly supported by the cited sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the SBI's forecast of the rupee trading between 90-92 per dollar by FY27 are directly supported by the provided sources, and the location and source attribution are correc
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🌐 GOLD REBOUNDS BUT FACES WEEKLY LOSS
-
-📌 Gold rose as the dollar fell, but is still down 1.7% this week.
-📊 Gold weekly change: -1.7%
-💡 A weaker dollar often makes gold cheaper for buyers using other currencies.
 #Gold
 
