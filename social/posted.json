@@ -2306,6 +2306,19 @@
     "Instagram": "Instagram could not process the video: Error: Media upload has failed with error code 2207052"
    },
    "format": "teaser"
+  },
+  {
+   "file": "clip_fomc_20261209_2.mp4",
+   "title": "Fed Chair Vice: Main Street needs stable money over cheap money",
+   "date": "2026-12-15T18:01:28Z",
+   "results": {
+    "YouTube": "https://youtube.com/shorts/uXxxVx4iegM",
+    "Instagram": "18150117589581743",
+    "Facebook": "1024496634052521"
+   },
+   "failed": [],
+   "errors": {},
+   "format": "clip"
   }
  ]
 }
