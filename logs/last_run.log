@@ -1,3 +1,41 @@
+=== run 2026-12-15T14:02:56Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+102/171 sources returned news, 1168 recent items
+273 new trusted stories, posting up to 1 this run
+---
+🌐 BITCOIN PRICE FALLS AS US DOLLAR RISES
+
+📌 Bitcoin dropped below $44,000 as the US dollar index neared 106.
+📊 $BTC: Below $44,000
+💡 A stronger US dollar often puts downward pressure on crypto prices.
+#Crypto
+
+📍 Global · 📰 Altcoin Buzz · ✅ 2 sources
+https://news.google.com/rss/articles/CBMihgFBVV95cUxQNmhITHN2RkpyRjFhM3ZWUVdWRmNBQnFGcE15TG9sTVBPaE5QVVlhZkZ4MzZGZEJZSGYyLUZLOWh2a0ZIcU0wZF81S2UyOUVmd1lkZTVhU1ppUS1WTkdsYXpfNUZNSm11dmdmdFlfRW9WV1poSFJQTWZ1cWZkcGtVSzBrQU03Zw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about Bitcoin price, dollar index level, and source attribution are directly supported by the cited articles.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: FAIL - The post attributes the report to 'Altcoin Buzz' and claims 2 sources, but the provided source list includes 'Cryptonews.net' which reports the specific $44,000 figure, while the 'Altcoin Buzz' source
+  -> blocked by fact-check
+---
+🇺🇸 US FED RAISES INTEREST RATES BY 0.25%
+
+📌 The US Fed raised interest rates by 0.25% and signalled two more increases in 2027.
+📊 Fed Rate Hike: +0.25%
+💡 Higher interest rates usually make loans and mortgages more expensive.
+
+📍 US · 📰 Economic Times
+https://economictimes.indiatimes.com/markets/stocks/news/fed-rate-hike-casts-a-shadow-on-commodities-what-it-means-for-commodities-in-2027/articleshow/136759615.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly confirmed by the Economic Times article.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the source.
+  Groq Qwen: PASS - All factual claims regarding the 0.25% rate hike, the signal for two more increases in 2027, and the source attribution are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-5f7729ab38d1
+done: 1 post(s) this run
 === run 2026-12-15T12:08:06Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1460,41 +1498,3 @@ https://news.google.com/rss/articles/CBMiW0FVX3lxTE90a2liT0Y0WFBBcDRvcGQtNXE2WTV
 ---
 🇵🇭 PHILIPPINES SIGNS 40B PESO LOAN DEALS WITH JAPAN
 
-📌 The Philippines signed 40 billion pesos in loan deals with Japan's JICA.
-📊 DOF-JICA loans: P40 billion
-
-📍 Philippines · 📰 Vietnam.vn · ✅ 3 sources
-https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0lweFpKM3BfTU5oUTJkekd1elhWSi1PaWRFZ3dXeEVNdmI0eDhIcTdsSV9YZUs4OHJrR0tvbXlPY3U3NjU4MTJzdzZkLXhibXRoVzNSLVVUOHhQWHg1YTg2RVNEODNzaUl0WUpjRjltREZTQWRtMHg5MnY0RGlrRFl0dDVPeFI5QmFMek9GY2YtcUN0WUNJ?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post attributes the loan deal to Vietnam.vn, which does not report it, and the cited source does not match the claim.
-  -> blocked by fact-check
----
-🇮🇳 INDIAN STOCKS REBOUND 1,200 POINTS FROM DAY LOW
-
-📌 India's Sensex index jumped 1,200 points from its lowest point today.
-📊 $SENSEX: +1,200 pts from low
-
-📍 India · 📰 Moneycontrol.com
-https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EdUlaR3hsWmM0NzRsdTdYd1VvWVYzakIwV01LRU9SU01mUXBQR3hLbkoxdU9jRE5IX3dzZENhT3A2SW02d0pN?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (1,200‑point Sensex rebound, source, location) are directly supported by the cited Moneycontrol article.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
-  Groq Qwen: PASS - The post accurately reflects the source headline regarding the Sensex rebounding 1,200 points from the day's low, with correct location and source attribution.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-484926f3c7ab
-done: 2 post(s) this run
-=== run 2026-12-12T23:59:50Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 4
-65/171 sources returned news, 455 recent items
-111 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-12T22:00:37Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 3
-70/171 sources returned news, 479 recent items
-110 new trusted stories, posting up to 0 this run
