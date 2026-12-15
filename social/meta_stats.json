@@ -1,25 +1,9 @@
 {
  "totals": {
-  "ig_views": 17787,
+  "ig_views": 17727,
   "fb_views": 0
  },
  "shorts": [
-  {
-   "file": "news_20261111.mp4",
-   "title": "OPEC oil output nears pre-war level (today's money news)",
-   "posted": "2026-11-11T22:32:20Z",
-   "ig": {
-    "views": 64,
-    "reach": 60,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "saved": 0
-   },
-   "fb": {
-    "views": 0
-   }
-  },
   {
    "file": "clip_reagan82_markets.mp4",
    "title": "Reagan, 1982: \"Markets will go up and they will come down\"",
@@ -1919,6 +1903,22 @@
     "comments": 0,
     "shares": 0,
     "saved": 1
+   },
+   "fb": {
+    "views": 0
+   }
+  },
+  {
+   "file": "clip_fomc_20261209_2.mp4",
+   "title": "Fed Chair Vice: Main Street needs stable money over cheap money",
+   "posted": "2026-12-15T18:01:28Z",
+   "ig": {
+    "views": 4,
+    "reach": 2,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
    },
    "fb": {
     "views": 0

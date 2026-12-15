@@ -1,23 +1,23 @@
 {
  "channel": {
-  "viewCount": "70608",
+  "viewCount": "70645",
   "subscriberCount": "38",
   "hiddenSubscriberCount": false,
-  "videoCount": "186"
+  "videoCount": "187"
  },
  "analytics": "ok",
  "traffic_sources": {
-  "SHORTS": 66633,
-  "YT_SEARCH": 2212,
-  "YT_OTHER_PAGE": 1308,
+  "SHORTS": 66681,
+  "YT_SEARCH": 2231,
+  "YT_OTHER_PAGE": 1309,
   "YT_CHANNEL": 257,
   "SUBSCRIBER": 30,
   "EXT_URL": 28,
   "HASHTAGS": 7,
+  "NO_LINK_OTHER": 5,
   "SOUND_PAGE": 4,
   "RELATED_VIDEO": 3,
   "NOTIFICATION": 3,
-  "NO_LINK_OTHER": 2,
   "PLAYLIST": 2
  },
  "countries": {
@@ -660,7 +660,7 @@
    "posted": "2026-11-08T14:03:04Z",
    "title": "Reagan warned about a $1 trillion US debt in 1982 #Shorts",
    "duration": "PT17S",
-   "views": 9734,
+   "views": 9735,
    "likes": 63,
    "comments": 20,
    "avg_view_pct": 110.4,
@@ -1363,7 +1363,7 @@
    "views": 1395,
    "likes": 17,
    "comments": 5,
-   "avg_view_pct": 76.4,
+   "avg_view_pct": 76.5,
    "avg_view_sec": 17,
    "subs_gained": 1,
    "shares": 1
@@ -1573,7 +1573,7 @@
    "views": 205,
    "likes": 0,
    "comments": 1,
-   "avg_view_pct": 40.2,
+   "avg_view_pct": 39.9,
    "avg_view_sec": 14,
    "subs_gained": 0,
    "shares": 0
@@ -2063,8 +2063,8 @@
    "views": 79,
    "likes": 0,
    "comments": 1,
-   "avg_view_pct": 60.5,
-   "avg_view_sec": 12,
+   "avg_view_pct": 62.7,
+   "avg_view_sec": 13,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2340,7 +2340,7 @@
    "posted": "2026-12-07T06:23:41Z",
    "title": "1947 Film: How entrepreneurs secured business loans in 1947 #Shorts",
    "duration": "PT41S",
-   "views": 2219,
+   "views": 2221,
    "likes": 32,
    "comments": 1,
    "avg_view_pct": 74.1,
@@ -2385,8 +2385,8 @@
    "views": 28,
    "likes": 0,
    "comments": 1,
-   "avg_view_pct": 40.6,
-   "avg_view_sec": 6,
+   "avg_view_pct": 42.2,
+   "avg_view_sec": 7,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2425,7 +2425,7 @@
    "title": "Fed Vice Chair Barr: Why Silicon Valley Bank failed #Shorts",
    "duration": "PT16S",
    "views": 403,
-   "likes": 2,
+   "likes": 3,
    "comments": 1,
    "avg_view_pct": 60.2,
    "avg_view_sec": 9,
@@ -2483,7 +2483,7 @@
    "views": 37,
    "likes": 0,
    "comments": 0,
-   "avg_view_pct": 34.7,
+   "avg_view_pct": 36.3,
    "avg_view_sec": 6,
    "subs_gained": 0,
    "shares": 0
@@ -2510,7 +2510,11 @@
    "duration": "PT23S",
    "views": 52,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "avg_view_pct": 49.6,
+   "avg_view_sec": 11,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "gnFW9YhqWso",
@@ -2521,6 +2525,16 @@
    "views": 55,
    "likes": 0,
    "comments": 0
+  },
+  {
+   "id": "uXxxVx4iegM",
+   "file": "clip_fomc_20261209_2.mp4",
+   "posted": "2026-12-15T18:01:28Z",
+   "title": "Fed Chair Vice: Main Street needs stable money over cheap money #Shorts",
+   "duration": "PT34S",
+   "views": 688,
+   "likes": 12,
+   "comments": 1
   }
  ]
 }
