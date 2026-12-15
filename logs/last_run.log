@@ -1,3 +1,9 @@
+=== run 2026-12-15T01:39:00Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-14T23:39:32Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://news.google.com/rss/articles/CBMikAFBVV95cUxPVXNaOFlmTVhrb255SVZJcFRpMXd
   Groq GPT-OSS: FAIL - The post calls Goolsbee the "Chief," but sources refer to him as the Chicago Fed President.
   -> blocked by fact-check
 ---
-🇺🇸 GOLDMAN SACHS DROPS PLANS FOR BITCOIN INCOME ETF
-
-📌 The bank asked the SEC to cancel its Bitcoin income ETF after buying manager NEOS.
-📊 Delays before withdrawal: 7
-📊 Days after NEOS deal closed: 8
-#Crypto
