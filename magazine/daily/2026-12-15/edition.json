@@ -1,0 +1,127 @@
+{
+ "writer": "Gemini",
+ "regions": [
+  {
+   "name": "THE AMERICAS",
+   "text": "National home sales fell 4.4 per cent in November, and Toronto sales dropped 9%."
+  },
+  {
+   "name": "MIDDLE EAST",
+   "text": "At least four oil tankers have resumed their journeys to pick-up spots offshore Oman and the UAE."
+  },
+  {
+   "name": "EUROPE",
+   "text": "The ECB picked design H for new euro banknotes, featuring rivers and birds, coming in the 2030s."
+  }
+ ],
+ "story_ids": [
+  2,
+  6,
+  11,
+  5,
+  12,
+  40,
+  18
+ ],
+ "review": [
+  {
+   "slot": "big",
+   "story": 2,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "pol",
+   "story": 6,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "biz",
+   "story": 11,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "up",
+   "story": 5,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r1",
+   "story": 12,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r2",
+   "story": 40,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r3",
+   "story": 18,
+   "free_checkers": "passed"
+  }
+ ],
+ "cover_title": "Bitcoin falls",
+ "cover_dek": "Investors withdrew US$527 million from US spot Bitcoin funds.",
+ "big_headline": "Bitcoin falls below US$44,000 as investors pull money from funds.",
+ "big_body": "Investors withdrew US$527 million from US spot Bitcoin funds over three trading sessions as fears deepened the crypto sell-off.",
+ "big_stat": "$44,000",
+ "big_stat_l1": "Bitcoin fell below this",
+ "big_stat_l2": "price in a crypto sell-off",
+ "pol_headline": "Australia sells gold",
+ "pol_body": "Australia's central bank sold almost half its gold reserves for A$7.2 billion. The Australian dollar slipped below 84 Singapore cents.",
+ "pol_stat": "$6.04bn",
+ "pol_stat_l1": "raised from gold sales by",
+ "pol_stat_l2": "Australia's central bank",
+ "biz_headline": "FCA drops motor finance scheme",
+ "biz_body": "The UK watchdog abandoned its £9.1bn motor finance compensation scheme after finding data errors in its calculations.",
+ "biz_stats": [
+  {
+   "value": "£9.1bn",
+   "name": "Scheme value",
+   "note": "abandoned by FCA"
+  },
+  {
+   "value": "17%",
+   "name": "APR adjustment",
+   "note": "has data errors"
+  }
+ ],
+ "up_headline": "UK pay growth slows and jobs cool",
+ "up_body": "Total wage growth including bonuses fell to 3.3% in the three months to October, down from 3.6%, as unemployment rose.",
+ "cover_photo": "dollars",
+ "big_photo": "fed",
+ "pol_photo": "gold",
+ "biz_photo": "factory",
+ "up_photo": "boe",
+ "sources_used": [
+  "Bloomberg.com",
+  "City AM",
+  "Coinpedia",
+  "Cointelegraph.com News",
+  "Crisis Monitor",
+  "Crude Oil Prices Today",
+  "Daily Voice Of Asia",
+  "FCA"
+ ],
+ "market": {
+  "title": "Shares, gold, bitcoin",
+  "rows": [
+   {
+    "chg": "−1.2%",
+    "color": "#B4280E",
+    "text": "<strong>US shares</strong> (the S&amp;P 500) last closed at 6,985."
+   },
+   {
+    "chg": "+1.1%",
+    "color": "#0B6B3A",
+    "text": "<strong>Gold</strong> rose to about $3,729 an ounce."
+   },
+   {
+    "chg": "−1.4%",
+    "color": "#B4280E",
+    "text": "<strong>Bitcoin</strong> trades at about $45,077."
+   }
+  ]
+ },
+ "status": "published"
+}

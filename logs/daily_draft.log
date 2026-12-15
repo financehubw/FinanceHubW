@@ -1,3 +1,23 @@
 /home/runner/work/FinanceHubW/FinanceHubW/magazine/daily_free.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   d = dt.datetime.utcnow().date()          # today's edition (published the same evening, Mon-Fri)
-The Daily for 2026-12-11 already exists; nothing to do
+113/171 sources returned news, 1484 recent items
+  big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count); these numbers are not in the source: 0
+  big: story #9 failed in 326s
+  big #2 draft 1: Groq GPT-OSS: PASS - All factual statements are directly supported by the cited sources. | Groq GPT-OSS 20B: PASS - All factual claims are supported by the cited sources. | Groq Qwen: PASS - The slide's claims regarding the US$527 million withdrawal from US spot Bitcoin funds over three trading sessions and Bitcoin falling below US$44,000 are directly supported by The Straits Times and Co
+  big: story #2 ok in 297s
+  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  pol #6 draft 2: Groq GPT-OSS: PASS - All factual statements are directly supported by the cited sources. | Groq GPT-OSS 20B: PASS - All factual claims are supported by the provided sources. | Groq Qwen: PASS - All factual claims regarding the sale amount, currency, and exchange rate are supported by the provided sources.
+  pol: story #6 ok in 109s
+  biz #11 draft 1: Groq GPT-OSS: PASS - All factual statements (abandonment, £9.1bn value, data errors, 17% APR) are supported by the cited sources. | Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources. | Groq Qwen: PASS - All factual claims regarding the FCA abandoning the £9.1bn scheme due to data errors in the 17% APR adjustment are supported by the provided sources.
+  biz: story #11 ok in 108s
+  up #5 draft 1: Groq GPT-OSS: PASS - All numbers and statements are directly supported by the cited Guardian article. | Groq GPT-OSS 20B: PASS - All numerical and factual statements are directly supported by the cited sources. | Groq Qwen: PASS - All factual claims regarding wage growth figures (3.3% down from 3.6%), the time period (three months to October), and the rise in unemployment are directly supported by the provided sources.
+  up: story #5 ok in 98s
+  r1 #12 draft 1: Groq GPT-OSS: PASS - Globe and Mail article confirms national sales down 4.4% and Toronto sales down 9% in November. | Groq GPT-OSS 20B: PASS - All numerical claims are directly supported by the Globe and Mail source. | Groq Qwen: PASS - The slide's claims regarding the 4.4% national drop and 9% Toronto drop are directly supported by the first source.
+  r1: story #12 ok in 3s
+  r2 #40 draft 1: Groq GPT-OSS: PASS - The source explicitly states that at least four tankers have resumed journeys to offshore pick‑up spots in Oman and the UAE. | Groq GPT-OSS 20B: PASS - All claims are supported by the sources. | Groq Qwen: PASS - The claim that at least four oil tankers have resumed journeys to pick-up spots offshore Oman and the UAE is directly supported by the Oilprice.com source.
+  r2: story #40 ok in 24s
+  r3 #18 draft 1: Groq GPT-OSS: PASS - All factual statements (design H selection, rivers and birds motif, rollout in the 2030s) are confirmed by the provided sources. | Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources. | Groq Qwen: PASS - All factual claims regarding the design choice (H), features (rivers and birds), and timeline (2030s) are supported by the provided sources.
+  r3: story #18 ok in 3s
+Draft ready for review: magazine/daily/2026-12-15/edition.json (not published)
