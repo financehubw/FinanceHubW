@@ -51,5 +51,26 @@
   "quote_tweet_id": null,
   "held_at": "2026-12-15T08:08:17Z",
   "approved": false
+ },
+ {
+  "id": "a629d1b330",
+  "text": "🌐 BITCOIN DROPS BELOW $44,000 IN CRYPTO SELL-OFF\n\n📌 Bitcoin fell below $44,000 as investors pulled $527 million from US funds.\n📊 $BTC: Below $44,000\n\n📍 Global · 📰 The Straits Times World News · ✅ 5 sources\nhttps://www.straitstimes.com/business/bitcoin-falls-below-us44000-as-rate-and-growth-fears-deepen-crypto-sell-off",
+  "why": [
+   "crypto: BITCOIN",
+   "single stock: $BTC"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-15T09:40:41Z",
+  "approved": false
+ },
+ {
+  "id": "6b2b38acca",
+  "text": "🇮🇳 INDIAN STOCKS FLAT AS NIFTY STAYS BELOW 26,000\n\n📌 India's Nifty stayed below 26,000 as oil and gas stocks pulled down early gains.\n📊 Nifty: Below 26,000\n#Nifty\n\n📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 3 sources\nhttps://www.thehindubusinessline.com/markets/nifty-capped-below-26000-as-autos-insurers-rise-oil-gas-drags/article71817190.ece",
+  "why": [
+   "fact-check only just passed (2 checkers)"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-15T09:45:32Z",
+  "approved": false
  }
 ]
