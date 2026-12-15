@@ -1,3 +1,45 @@
+=== run 2026-12-15T16:10:21Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+99/171 sources returned news, 1129 recent items
+re-check of earlier post: 0 fail / 4 pass
+257 new trusted stories, posting up to 1 this run
+---
+🇺🇸 US STOCKS OPEN HIGHER ON ORACLE RESULTS
+
+📌 US stocks rose at the opening bell after Oracle shared a strong revenue forecast.
+📊 Nasdaq: +0.6%
+💡 Stronger tech earnings can lift major stock market indexes.
+
+📍 US · 📰 Economic Times · ✅ 6 sources
+https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-as-oracle-results-rekindle-ai-trade/articleshow/136762815.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (stock rise, revenue forecast, Nasdaq +0.6%) are directly supported by the cited sources
+  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
+  Groq Qwen: SKIP - unavailable (HTTP 404: {"error":{"message":"The model `qwen/qwen3-32b` does not exist or you do not have access to it.","type":"invalid_request_error","code":"mode)
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇺🇸 US STOCKS RISE ON TECH REBOUND
+
+📌 US stock indexes move up as technology shares gain after inflation data.
+📊 Nasdaq: +1%
+#Stocks
+
+📍 US · 📰 NDTV Profit · ✅ 5 sources
+https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNzVSb255ZjVubERHNzJjWXVHQUY4cGxiYlJMOE5QekIzS09uZ1lIRS1LUEVVWFhOMjY5UmhnSGNHcmVneGMyMjQ4REl5TmZFZ2gzT0ViX2Jwbk94UnVyMDdoOGhoX1RiY3VIWW9YYWZrNFdPdDd2d2JneXF4Yjdyd3pFN19Cb0RKcGdKWGJMcjFqbUJBMWJWUF9rX3EyX1VUN0pqRUIxb3lOTUFMdWVGSTNJWkctNjhKVFNwcWpSOGdrM2Q5TjMtMVBwek5PWXJlR0tDMHhhUjJHcUVTaGfSAeYBQVVfeXFMTTUtdE5xeUxsYUtzYjNxYV9Tdy1YR3YxUk1Wak51VUVhazdTd0N5V1VnYm82c1JLR3BMOFlvWk14SUpyZGpQY2VfSmlJU0wwVzJab3dpdmpvdVpnUnJMbVFWYTlrWVdfbHpfY1c4YW9QTXBzNHBWODRLcWdoblBWS2tCZ1FndXdJS0k2OGxPa3hOWkQ5bmFDbXA0cklCOUtWTEhocmkwSDVQVHpybGlUVFRjNnhTOUZWUC1wYlJBY3hENjhkaWF3cnB0d1VJdElpc1dTZm9fM0ktTlc4dTBUcEVmY3RUQVE?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the NDTV Profit source
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the NDTV Profit source.
+  Groq Qwen: PASS - The post's claims about US stocks rising, the Nasdaq gaining 1%, and the tech rebound following inflation data are directly supported by the NDTV Profit source and corroborated by other sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-db5fec72bf6d
+done: 1 post(s) this run
 === run 2026-12-15T14:02:56Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1456,45 +1498,3 @@ https://www.fca.org.uk/news/statements/motor-finance-compensation-scheme-calcula
   Groq GPT-OSS: FAIL - The post claims errors affect average car loan payouts, but the FCA source discusses average compensation amounts, not loan payouts.
   -> blocked by fact-check
 ---
-🇪🇺 EU SEEKS EXPERTS TO SET DIGITAL ASSET STANDARDS
-
-📌 EU authorities asked experts to join a group to set shared rules for digital finance.
-#EU
-
-📍 Europe · 📰 ESMA · 🏛️ Official
-https://www.esma.europa.eu/press-news/esma-news/eu-seeks-nominations-stakeholder-group-tokenisation-standards-finance
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about EU authorities seeking experts for a tokenisation standards group are directly supported by the ESMA source.
-  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
-  Groq Qwen: PASS - The post accurately summarizes the source's announcement that EU authorities (ECB, Commission, ESMA) are seeking nominations for a stakeholder group to develop common standards for tokenized finance, 
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🇰🇷 SOUTH KOREA HOUSEHOLD DEBT HITS 10-YEAR LOW
-
-📌 South Korea's household debt-to-GDP ratio fell to a 10-year low of 80%.
-📊 Debt-to-GDP ratio: 80%
-
-📍 South Korea · 📰 news.sbs.co.kr · ✅ 2 sources
-https://news.google.com/rss/articles/CBMibkFVX3lxTFBScE8yWDZwSkF1MVI1RjBIUzJMRWFKSXI4RDNwdDFPM0h5WUFNdjF4RU1VZFlDTnFTRl9KWFVvQ3RvMFIyWHBYT2pyUVQxRjY3dVpCSml5a2RfVEJuNklvOWc0eGNNbTdPaVNON213?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The sources do not clearly confirm that the household debt-to-GDP ratio fell to a 10‑year low of exactly 80%
-  -> blocked by fact-check
----
-🌐 OVER 6,300 BITCOIN ORDINALS MOVED FROM 109 WALLETS
-
-📌 Over 6,300 Bitcoin Ordinals were moved from 109 crypto wallets.
-📊 $BTC Ordinals: 6,300 moved
-💡 Weak wallet security can put digital assets at risk.
-
-📍 Global · 📰 www.tokenpost.com · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiW0FVX3lxTE90a2liT0Y0WFBBcDRvcGQtNXE2WTVVNWYtYzUyT3pGSEQ0a09wRWVWcFpwa3o3UGJETnplTU9HMWpPd0RtTTk1RWhQUzd6SGo4S3dwTXpoTUVuLXc?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All numeric and factual claims (6,300 ordinals, 109 wallets) are directly supported by the cited sources, and the general security note is accurate.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - The factual claims regarding the number of ordinals (6,300) and wallets (109) are directly supported by the sources, and the general explanation about security risks is accurate.
-  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
----
-🇵🇭 PHILIPPINES SIGNS 40B PESO LOAN DEALS WITH JAPAN
-
