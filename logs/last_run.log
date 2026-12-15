@@ -1,3 +1,75 @@
+=== run 2026-12-15T07:46:14Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 20585bceaf
+daily cap: 12, room left in the last 24h: 3
+--- special
+📚 FINANCE WORD OF THE DAY
+
+🔤 Stock
+💬 A small piece of ownership in a company.
+🧠 Own 1 share of a company and you own a tiny part of it.
+
+#LearnFinance #FinanceHubW
+published to: website, Instagram Story
+103/171 sources returned news, 1263 recent items
+re-check of earlier post: 1 fail / 3 pass
+272 new trusted stories, posting up to 2 this run
+---
+🇺🇸 US DOLLAR HITS 21-MONTH HIGH ABOVE 106
+
+📌 The US dollar rose past 106 to reach its highest level in 21 months.
+📊 US Dollar: >106
+💡 A stronger dollar usually makes foreign goods cheaper for US buyers.
+
+📍 US · 📰 Yonhap News Agency · ✅ 6 sources
+https://news.google.com/rss/articles/CBMiWkFVX3lxTE94ZkNBZXRHWUk3WEN2Rk81LWE5d3ZVWGtCd1FvMUV6eFVFSXI1YWhsQVZzWEl2c2RtelVDUi0xWjc3a2JYY2dZSVp0RUEwRERsZG1OblRnS1JiQQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim that the US dollar rose above 106 to a 21‑month high is not supported by the cited Yonhap News Agency source, which covers mortgage rates, and the source does not match the US location.
+  -> blocked by fact-check
+---
+🇮🇳 BREAKING: US AND INDIA SIGN $500B TRADE DEAL
+
+📌 India and the US signed a $500B trade deal, lifting the Indian rupee.
+📊 Trade deal: $500 billion
+
+📍 India · 📰 Economic Times · ✅ 15 sources
+https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-climbs-to-two-week-high-on-us-india-trade-deal-boost/articleshow/136745695.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (trade deal amount, signing, rupee lift, source attribution) are directly supported by the listed sources.
+  Groq GPT-OSS 20B: FAIL - The Economic Times article cited does not state a $500 billion trade deal, and the post claims 15 sources while only five are listed.
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN RUPEE GAINS ON INDIA-US TRADE DEAL NEWS
+
+📌 The Indian rupee rose to 92 per dollar after progress on an India-US trade deal.
+📊 Rupee: 92 per USD
+
+📍 India · 📰 Mint · ✅ 4 sources
+https://www.livemint.com/market/rupee-vs-dollar-india-us-trade-deal-bond-yields-crude-oil-inflation-11797311600403.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about the rupee reaching 92 per dollar and being linked to the India‑US trade deal are directly supported by the Mint article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint source.
+  Groq Qwen: PASS - All factual claims regarding the rupee's movement to 92 per dollar, the cause (India-US trade deal), and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-de5fbd026c3f
+---
+🌐 GOLD PRICES RISE AS OIL DROPS
+
+📌 Gold prices rose as lower oil prices eased inflation (rising prices) fears.
+💡 Lower inflation usually helps keep everyday living costs steady.
+#Gold
+
+📍 Global · 📰 Investing.com Canada · ✅ 2 sources
+https://news.google.com/rss/articles/CBMixgFBVV95cUxOdmxLVk1BS0pTeUFmVGNtLTRYcWUxWnZfb1dnSWhiX0xRcWpvOGpIYjlkcHN4aW94V2RncmlfU1VuZXRzajc1UjQ0SnVrVll4eGo0NGYzMFZIWlpQOTFoYXcyT0pGN1o5ZUVxZ0Y0S0pENmNsckF6YWpkVngxWUJIWkZwQTR2VVdpNkRLdE1ObXdyTUx1RkptTWxmMndkN010a3NDS2Uwc1JnSjdpdUdjYzRYcGlEejNNaEk5Q21XRzJXcC1LMlE?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about gold rising, oil falling, and eased inflation concerns are directly supported by the cited source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source and the general explanation is accurate.
+  Groq Qwen: PASS - The factual claims regarding gold rising and oil dropping to ease inflation fears are directly supported by the source headlines, and the location and source attribution are accurate.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-5b112223baa1
+done: 3 post(s) this run
 === run 2026-12-15T05:44:38Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1426,75 +1498,3 @@ https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTkRhaVVHd0NIWHZjNC1uRmRPREF
 💡 A weaker dollar often makes gold cheaper for buyers using other currencies.
 #Gold
 
-📍 Global · 📰 Economic Times
-https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss/articleshow/136671799.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All numeric and directional claims are directly supported by the Economic Times article.
-  Groq GPT-OSS 20B: FAIL - The explanation that a weaker dollar makes gold cheaper for buyers using other currencies is incorrect.
-  -> blocked by fact-check
----
-🇪🇺 EUROPE'S STOXX 600 HITS TWO-WEEK LOW
-
-📌 European stocks fell 0.64% on Friday, dragged down by bank and energy shares.
-📊 STOXX 600: -0.64% on Friday
-
-📍 Europe · 📰 Economic Times
-https://economictimes.indiatimes.com/markets/us-stocks/news/europes-stoxx-600-ends-at-two-week-low-as-energy-and-banks-weigh-rate-outlook-in-focus/articleshow/136671864.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All figures, percentages, and descriptions are directly supported by the Economic Times article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Economic Times article.
-  Groq Qwen: PASS - All factual claims regarding the index performance, percentage drop, day of the week, and contributing sectors are directly supported by the source text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-2f9602220b14
-done: 1 post(s) this run
-=== run 2026-12-12T03:10:25Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 22638c627b
-held post expired: 2c79519f50
-daily cap: 12, room left in the last 24h: 2
---- special
-🌅 MORNING BRIEF | 3 things to know today
-
-1️⃣ 🇺🇸 US FED SEES TWO TO THREE MORE INTEREST RATE HIKES
-2️⃣ 🇺🇸 FED'S WALLER SAYS HE DELETED TRUMP EMAIL ON RATES
-3️⃣ 🇮🇳 RBI RAISES BANK RATE TO 6.25%
-
-Verified finance news, explained simply. Follow @FinanceHubW
-published to: website, Instagram Story
-64/171 sources returned news, 581 recent items
-141 new trusted stories, posting up to 1 this run
----
-🌐 GOLD REBOUNDS AS OIL PLUNGES AND DOLLAR WEAKENS
-
-📌 Gold prices bounced back as falling oil prices pulled down the dollar and bond yields.
-
-📍 Global · 📰 NDTV Profit · ✅ 2 sources
-https://news.google.com/rss/articles/CBMipAFBVV95cUxOczNObkpBa1NXcVNlOFdrUGtwblJVY3VOcy1uS1pzcFhGUjFON0ttX1A5T0pxY1M0dFZNNTNfUTZoUmpaSnFNUDhwOWt4c2lZaG1ldmxGdF9uSGl5V2V4V2NrODdhX1FxOU9haTZ4OGFjakhkcXlUTWhHVnZVbzVFMWlidEgxYW5EMjVlWHM1WURsNzhiaTdBMEItZVBVTHBHUnpxQ9IBrAFBVV95cUxQRnBGOHpiMWV1ek05ckRTRXVoM3NMQXE1a0VJcjhBRnJpanNFc2JwVi1lMVlZMnBMS19ncW1QcVVQUXhDMFlMZTJhNlA3YV82UGw5dFpNb3o4UVFfdVdJYzlqZXB1OWlhSW1kXzZkZEJVak40U1pxVWtSSWlOaTRWUF85S2VDTkduaElWWVF6NWVjb2MwM1g0LWlDb3pPd0xaYmtuaWdqM3B6RjBI?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited NDTV Profit article.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - The factual claims regarding gold rebounding due to falling oil prices, bond yields, and the dollar are directly supported by the source headlines, and the location and source attribution are correct.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🌐 GLOBAL GOLD PRICES SURGE
-
-📌 World gold prices moved higher as the global market recovered.
-💡 Higher gold prices can make buying jewelry more expensive.
-#Gold
-
-📍 Global · 📰 Vietnam.vn · ✅ 3 sources
-https://news.google.com/rss/articles/CBMimAFBVV95cUxOZnhObUt3TUpIWElYekdCX2pkbzYtZ1hwc2hYWGhtbV80ZzRwVDdTYTNNUGhtZ3lCU1BmN2lmV0dJLUNnTlgtWVV1RG9xT0NLRUhuc29COGhDR2xISV9ManBLVkhjQUZDVzUxMnNndEwyVTY0RV9IMkgyT0RwNTF0WG9VaGlab3hHbDVkSnpLSHdxZGdUVVpBTw?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The location tag (📍 Global) does not match the source (Vietnam.vn), violating the required place‑source consistency
-  -> blocked by fact-check
----
-🇮🇳 GOLD AND SILVER RATES UPDATED ACROSS INDIA
-
-📌 Retail rates for gold and silver were updated across major Indian cities on Dec 12.
-💡 Local retail rates determine what buyers pay for physical gold and silver.
