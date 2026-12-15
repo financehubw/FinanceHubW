@@ -20,7 +20,8 @@ from pathlib import Path
 
 import numpy as np
 import soundfile as sf
-from PIL import Image, ImageDraw
+import zlib
+from PIL import Image, ImageDraw, ImageFilter
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE)); sys.path.insert(0, str(HERE.parent / "production" / "tools"))
@@ -32,6 +33,7 @@ for p in (SHOTS, MASTER, FOOT):
     p.mkdir(parents=True, exist_ok=True)
 TIM = json.loads((OUT / "vo" / "timings.json").read_text())
 SHOT_LEN = 6.5
+MAX_SHOT = 6.0   # v2 pacing: a new picture at least every 6 s (every shot also moves: push-in, pan or animation)
 CHAPTER_NAMES = {"CH1": "Sunday Night, August 15, 1971", "CH2": "The Promise of $35 Gold", "CH3": "The Crisis Nixon Inherited",
                  "CH4": "The Nixon Shock", "CH5": "Life Under the Freeze", "CH6": "Markets on a Rollercoaster",
                  "CH7": "The World Lets Go", "CH8": "The Long Shadow", "CH9": "Rescue or Mistake? The Verdict"}
@@ -52,7 +54,8 @@ def plan():
         alt = (hit[5], hit[4], hit[6]) if hit else FALLBACK[ch]
         if b["ch"] == "END":
             first = alt = ("3D", "Night globe, end screen (3D-02)", "3D02")
-        n = max(1, round((t1 - t0) / SHOT_LEN)); seg = (t1 - t0) / n
+        n = max(1, math.ceil((t1 - t0) / MAX_SHOT - 0.05)) if b["text"].strip() else 1   # the President's own words: one unbroken shot
+        seg = (t1 - t0) / n
         for j in range(n):
             ty, vis, ref = first if j % 2 == 0 else alt
             rows.append({"shot": f"E{len(rows) + 1:03d}", "start": round(t0 + j * seg, 3), "end": round(t0 + (j + 1) * seg, 3),
@@ -63,7 +66,9 @@ def plan():
     # snap the very end to the narration length
     rows[-1]["end"] = TIM["duration"]
     upgrade_pass(rows)
-    with open(OUT / "edl.csv", "w", newline="") as f:
+    pick_sources(rows)
+    preview = any(a.startswith(("--test", "--plan")) for a in sys.argv)   # previews never touch the delivered EDL
+    with open(OUT / ("edl_preview.csv" if preview else "edl.csv"), "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
     return rows
 
@@ -71,29 +76,165 @@ def plan():
 # v2 upgrade: repeated text cards and over-used graphics give way to real archival stills from the chapter's pool
 STYLE = "v2"
 GRADE = "vignette=angle=PI/5:mode=forward,noise=c0s=7:c0f=t+u,eq=contrast=1.04:saturation=0.93:gamma=0.98,format=yuv420p"
-POOL = {"CH1": ["A02", "A06"], "CH2": ["A03", "A11", "A06"], "CH3": ["A18", "A06", "A05"], "CH4": ["A06", "A02"],
-        "CH5": ["A18", "A12", "A06"], "CH6": ["A11", "A18", "A12"], "CH7": ["A06", "A11", "A19"], "CH8": ["A10", "A19", "A18", "A11"], "CH9": ["A06", "A11", "A18"]}
-CAP = {"TXT": 1, "DEF": 1, "MG": 3, "MAP": 2, "3D": 8}
+POOL = {"CH1": ["A21", "A20", "A06"], "CH2": ["A03", "A23", "A11"], "CH3": ["A05", "A23", "A18", "A06", "A11", "A12"], "CH4": ["A20", "A21", "A06"],
+        "CH5": ["A22", "A18", "A12", "A10"], "CH6": ["A11", "A18", "A16", "A12", "A24"], "CH7": ["A06", "A11", "A19", "A24"], "CH8": ["A19", "A18", "A11", "A16"],
+        "CH9": ["A21", "A20", "A11", "A18", "A06"]}
+# latest photo year each chapter may show: no picture from after the moment the story is in
+CH_MAX = {"CH1": 1971, "CH2": 1966, "CH3": 1971, "CH4": 1971, "CH5": 1971, "CH6": 1971, "CH7": 1971, "CH8": 1980, "CH9": 2100}   # where each chapter starts; story_years() moves it on
+CAP = {"TXT": 1, "DEF": 1, "MG": 3, "MAP": 1, "3D": 8}
+CAP_ASSET = {"MAP01": 2}   # the Bretton Woods chain map builds over two shots
+_TENS = {"twenty": 20, "thirty": 30, "forty": 40, "fifty": 50, "sixty": 60, "seventy": 70, "eighty": 80, "ninety": 90}
+_ONES = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9}
+_YEAR = re.compile(r"\b(?:nineteen[\s-]+(" + "|".join(_TENS) + r")(?:[\s-]+(" + "|".join(_ONES) + r"))?|(19[4-9]\d))\b", re.I)
+
+
+def story_years(rows):
+    """The latest year each shot may show: the chapter's era (CH_MAX), or later once the narration itself has reached a
+    later year in that chapter ("In June nineteen seventy-three ...", "By nineteen seventy-five ..."). A photo never
+    post-dates the moment the story is in."""
+    out, cur = {}, {}
+    for r in rows:
+        ch = r["chapter"]; y = cur.get(ch, CH_MAX.get(ch, 2100))
+        for m in _YEAR.finditer(r["excerpt"] or ""):
+            y = max(y, int(m.group(3)) if m.group(3) else 1900 + _TENS[m.group(1).lower()] + _ONES.get((m.group(2) or "").lower(), 0))
+        cur[ch] = y; out[r["shot"]] = y
+    return out
 
 
 def upgrade_pass(rows):
-    seen = {}
+    seen = {}; ylim = story_years(rows)
     for r in rows:
         if r["type"] == "TXT" and r["asset"] == "A01":
             r["asset"] = "QBLK"
+    blk = next((r["start"] for r in rows if r["asset"] == "QBLK" and r["chapter"] == "CH4"), None)
+    for r in rows:
+        if blk and r["asset"] == "A01" and r["chapter"] == "CH4" and r["start"] < blk and slot_for(r) is None:
+            r.update(asset="A20", visual="Camp David weekend, Aug 13-15, 1971 (v2)")
     for r in rows:
         if r["chapter"] == "CH9" and r["start"] > TIM["duration"] - 20:
             continue
         kind = "DEF" if r["asset"] == "DEF" else r["type"]
-        if kind not in CAP or r["asset"] in ("QA01", "A01"):
+        if kind not in CAP or r["asset"] in ("QA01", "A01", "QBLK"):
             continue
         key = (r["asset"], r["visual"]) if kind in ("TXT", "DEF") else r["asset"]
         seen[key] = seen.get(key, 0) + 1
-        if seen[key] > CAP[kind]:
+        if seen[key] > CAP_ASSET.get(r["asset"], CAP[kind]):
             pool = [f for f in POOL.get(r["chapter"], []) if (FOOT / f).exists() and any(policy(x)["class"] in ("full", "crop") for x in (FOOT / f).iterdir())]
-            if pool:   # spread reuse: the folder whose stills have been seen least, per still
+            era = [x for x in stills() if x.parent.name in pool and policy(x)["class"] != "insert" and year(x) <= ylim[r["shot"]]]
+            if len(era) < 4:    # too few period photos (1944-66): the gold-vault 3D scene instead of repeating them
+                r.update(type="3D", asset="3D01", visual="Gold vault / bars (3D01), v2 upgrade")
+            else:   # spread reuse: the folder whose stills have been seen least, per still
                 n = lambda f: sum(x["asset"] == f for x in rows if x["type"] == "ARC") / max(1, sum(policy(y)["class"] in ("full", "crop") for y in (FOOT / f).iterdir()))
                 r.update(type="ARC", asset=min(pool, key=n), visual="Archival still (v2 upgrade)")
+
+
+TAGS = {r["file"]: r for r in csv.DictReader(open(HERE / "data" / "still_tags.csv"))} if (HERE / "data" / "still_tags.csv").exists() else {}
+
+
+def year(f):
+    return int(TAGS.get(f"{f.parent.name}/{f.name}", {}).get("year") or 0)
+
+
+def stills():
+    """Every usable archival still: curated, rights-checked, not a contact sheet, not rejected."""
+    out = []
+    for d in sorted(FOOT.iterdir()):
+        if not d.is_dir() or not re.fullmatch(r"A\d\d", d.name) or d.name == "A01":
+            continue
+        for f in sorted(d.iterdir()):
+            key = f"{d.name}/{f.name}"
+            if f.suffix.lower() not in (".jpg", ".jpeg", ".png", ".tif") or re.search(r"_d?cs\.", f.name):
+                continue
+            if f.name.startswith("whpo_") and key not in POLICY:   # contact-sheet frames: only the curated ones
+                continue
+            if policy(f)["class"] in ("full", "crop", "insert"):
+                out.append(f)
+    return out
+
+
+_WORDS = {}
+
+
+def _word(w):
+    if w not in _WORDS:
+        _WORDS[w] = re.compile(r"\b" + re.escape(w) + r"(?:s|es)?\b")
+    return _WORDS[w]
+
+
+def pick_sources(rows):
+    """v2: choose each archival still by what the narration says (data/still_tags.csv), the chapter's era (never a photo
+    from after the moment the story is in) and how recently it was shown. Written to the EDL 'source' column."""
+    files = stills(); last = {}; uses = {}; chap = {}; prev = ""; ylim = story_years(rows)
+    for r in rows:
+        r.setdefault("source", "")
+    for r in rows:
+        if r["type"] != "ARC" or not re.fullmatch(r"A\d\d", r["asset"]) or r["asset"] == "A01":
+            continue
+        own = FOOT / r["asset"]
+        if r["asset"] in GFX_SUB and not any(f.parent == own for f in files):
+            continue   # approved graphic backup (maps, cards) stays
+        ex = (r["excerpt"] + " " + r["visual"]).lower(); ch = r["chapter"]; best = None
+        for f in files:
+            key = f"{f.parent.name}/{f.name}"; tg = TAGS.get(key, {})
+            hits = sum(1 for w in (tg.get("tags") or "").split("|") if w and _word(w).search(ex))   # whole words: "mark" is not "market"
+            infolder, inpool = f.parent == own, f.parent.name in POOL.get(ch, [])
+            if not (infolder or inpool or hits >= 2) or (year(f) and year(f) > ylim[r["shot"]] + (hits >= 2)):   # a year's grace only when the photo shows what the line describes (the winter 1973-74 gas lines)
+                continue
+            if f.parent.name in ("A20", "A21", "A22") and hits < 2 and ylim[r["shot"]] > 1972 and ch != "CH9":
+                continue   # the Aug 15-16, 1971 rolls only where the line is about those days, the story is still in 1971-72, or the verdict
+            sc = 2 * infolder + 1 * inpool + 4 * min(3, hits) - 2.5 * (policy(f)["class"] == "insert") - 1.5 * uses.get(key, 0)
+            sc -= 2 * (hits == 0 and not infolder)                          # a photo that matches the line beats a fresh one that does not
+            sc -= 12 * (r["start"] - last.get(key, -999) < 75)             # never the same photo twice within 75 s
+            sc -= 0.6 * chap.get((ch, f.parent.name), 0)                    # spread a chapter across its sources
+            if prev and key.startswith("A2") and prev.rsplit("_f", 1)[0] == key.rsplit("_f", 1)[0]:
+                sc -= 2   # not two frames of one roll back to back
+            sc += (zlib.crc32(f"{r['shot']}{key}".encode()) % 100) / 1000   # stable tie-break
+            if best is None or sc > best[0]:
+                best = (sc, key)
+        if best:
+            k_ = best[1]; r["source"] = k_; uses[k_] = uses.get(k_, 0) + 1; last[k_] = r["start"]; prev = k_
+            chap[(ch, k_.split("/")[0])] = chap.get((ch, k_.split("/")[0]), 0) + 1
+
+
+def border_box(g):
+    """Pixels to trim from each side (l, t, r, b): bands of plain paper margin (>= 232) or film rebate (<= 40) that are
+    even across the picture (low spread), plus the short grey ramps between them. Dark or bright picture content has
+    texture or fades in, so it is not mistaken for a border."""
+    h, w = g.shape; mid_r, mid_c = g[int(h * .2):int(h * .8)], g[:, int(w * .2):int(w * .8)]   # profiles across the picture, not the margins
+    def edge(prof, sd):
+        lim, ramp, i, end = int(len(prof) * 0.08), max(12, int(len(prof) * 0.006)), 0, 0
+        while i < lim:
+            if (prof[i] >= 232 or prof[i] <= 40) and sd[i] < 12:
+                i += 1; end = i
+            elif end and i - end < ramp:
+                i += 1
+            else:
+                break
+        if not end: return 0
+        j = min(len(prof), end + 2 * ramp)   # a real border ends in a clear step into the picture; dark or bright picture content fades
+        if np.abs(prof[end:j] - prof[end - 1]).max() < 25 and sd[end:j].max() < sd[end - 1] + 15: return 0
+        return end + 3 + int(len(prof) * 0.004)
+    rm, rs, cm, cs = mid_c.mean(1), mid_c.std(1), mid_r.mean(0), mid_r.std(0)
+    return edge(cm, cs), edge(rm, rs), edge(cm[::-1], cs[::-1]), edge(rm[::-1], rs[::-1])
+
+
+def prep_still(src, out_png, focus=0.5, fill=False):
+    """Trim film rebate / scanner borders; landscape (and any still classed "crop") fills the frame, cropped around focus_y;
+    other portrait and square photos are shown whole on a blurred, darkened copy of themselves. Ordinary resampling only:
+    no AI upscaling."""
+    im = Image.open(src).convert("RGB"); g = np.asarray(im.convert("L"), dtype=np.float32)
+    l, t, r, b = border_box(g)
+    im = im.crop((l, t, im.width - r, im.height - b))
+    if im.width / im.height < 1.3 and not fill:
+        s = max(1920 / im.width, 1080 / im.height); bg = im.resize((round(im.width * s), round(im.height * s)))
+        bg = bg.crop(((bg.width - 1920) // 2, (bg.height - 1080) // 2, (bg.width - 1920) // 2 + 1920, (bg.height - 1080) // 2 + 1080))
+        bg = Image.blend(bg.filter(ImageFilter.GaussianBlur(30)), Image.new("RGB", (1920, 1080), (10, 26, 51)), 0.55)
+        s = 1000 / im.height; fg = im.resize((round(im.width * s), 1000), Image.LANCZOS); x = (1920 - fg.width) // 2
+        ImageDraw.Draw(bg).rectangle((x - 6, 34, x + fg.width + 5, 1045), fill=(235, 230, 220)); bg.paste(fg, (x, 40))
+        bg.save(out_png); return out_png, True
+    s = max(1920 / im.width, 1080 / im.height); im = im.resize((max(1920, round(im.width * s)), max(1080, round(im.height * s))), Image.LANCZOS)
+    y = int((im.height - 1080) * focus); x = (im.width - 1920) // 2
+    im.crop((x, y, x + 1920, y + 1080)).save(out_png); return out_png, False
 
 
 CLIPS3D = {"3D01": ["vault_aisle", "bar_macro"], "3D02": ["globe_steady", "globe_float"], "3D03": ["window"], "3D04": ["chain"],
@@ -163,12 +304,20 @@ def render(job):
     i, row, first_in_chapter, k = job
     out = SHOTS / f"{row['shot']}.mp4"
     # re-render a cached shot when its source changes (e.g. footage dropped into footage/<asset>/)
-    fsrc = footage_for(row["asset"], k) if row["type"] == "ARC" else None
+    fsrc = (FOOT / row["source"]) if row.get("source") else (footage_for(row["asset"], k) if row["type"] == "ARC" else None)
     key = str(fsrc) if fsrc else ("gfx:" + GFX_SUB[row["asset"]] if row["type"] == "ARC" and row["asset"] in GFX_SUB else "default")
     if row["type"] in ("MG", "MAP"):   # charts redraw when the data file changes (after fetch_assets.py fred)
         import hashlib
         key = "data:" + hashlib.sha1((HERE / "data" / "series.json").read_bytes()).hexdigest()[:10]
-    key = STYLE + ":" + key
+    import hashlib, inspect
+    # only the code that draws a shot invalidates it (an audio or picker edit does not); the still's label, class and
+    # focus point are part of the shot too, so a change in still_policy.csv or still_tags.csv re-renders it
+    code = hashlib.sha1((HERE / "graphics.py").read_bytes() + "".join(inspect.getsource(f) for f in (render, prep_still, border_box, insert_card, footage_for)).encode()).hexdigest()[:8]
+    look = ""
+    if fsrc and fsrc.suffix.lower() in (".jpg", ".jpeg", ".png", ".tif"):
+        look = repr((policy(fsrc), TAGS.get(f"{fsrc.parent.name}/{fsrc.name}", {}).get("focus_y", "")))
+    spec = "|".join([row["type"], row["asset"], row["visual"], row["excerpt"], f"{row['end'] - row['start']:.3f}", str(k), str(first_in_chapter), code, look])
+    key = STYLE + ":" + key + ":" + hashlib.sha1(spec.encode()).hexdigest()[:12]   # a cached shot is reused only if identical
     keyf = out.with_suffix(".src")
     if out.exists() and out.stat().st_size > 0 and (keyf.read_text() if keyf.exists() else "default") == key:
         return str(out)
@@ -178,7 +327,7 @@ def render(job):
     if row["type"] == "3D":
         src = clip_for(row, k)
     if row["type"] == "ARC" or (row["asset"].startswith("A") and row["asset"][1:].isdigit()):
-        src = footage_for(row["asset"], k)
+        src = (FOOT / row["source"]) if row.get("source") else footage_for(row["asset"], k)
     if src is None and row["type"] == "ARC" and row["asset"] in GFX_SUB:
         G.render_shot(tmp, GFX_SUB[row["asset"]], row["chapter"], row["visual"], row["excerpt"], dur, k)
     elif src is not None and Path(src).suffix.lower() in (".jpg", ".jpeg", ".png", ".tif"):
@@ -186,17 +335,22 @@ def render(job):
         if pol["class"] == "insert":
             src = insert_card(src, pol["label"], out.with_suffix(".card.png"))
         n = max(1, round(dur * 25))   # still photo: slow push-in, letterboxed onto navy
+        pillar = False
         if pol["class"] == "insert":
             base = "scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=0x0A1A33"
-        else:   # full/crop: fill the frame (no letterbox), then a Ken Burns move that varies shot to shot
-            base = "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080"
+        else:   # full/crop: borders trimmed, framed (portraits whole on a blurred fill), then a Ken Burns move
+            fy = float(TAGS.get(f"{Path(src).parent.name}/{Path(src).name}", {}).get("focus_y") or 0.5)
+            src, pillar = prep_still(src, out.with_suffix(".still.png"), fy, fill=pol["class"] == "crop")
+            base = "scale=1920:1080"
         mv = [("1.04+0.08*on/{n}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),
               ("1.12", "(iw-iw/zoom)*on/{n}", "ih/2-(ih/zoom/2)"),
               ("1.12-0.08*on/{n}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),
-              ("1.12", "(iw-iw/zoom)*(1-on/{n})", "(ih-ih/zoom)*0.4")][k % 4]
+              ("1.12", "(iw-iw/zoom)*(1-on/{n})", "(ih-ih/zoom)*0.4")][(k % 2) * 2 if pillar else k % 4]
         z, x, y = (s.format(n=n) for s in mv)
         vf = f"{base},scale=3840:2160,zoompan=z='{z}':x='{x}':y='{y}':d={n}:s=1920x1080:fps=25,format=yuv420p"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(src), "-t", f"{dur:.3f}", "-vf", vf, "-an", *ENC, str(tmp)], check=True)
+        if str(src).endswith(".still.png"):
+            Path(src).unlink()
         if pol["class"] != "insert" and pol.get("label"):
             lab = Image.new("RGBA", (1920, 1080), (0, 0, 0, 0)); ld = ImageDraw.Draw(lab)
             ld.rectangle((48, 1000, 60 + 15 * len(pol["label"]), 1048), fill=(10, 26, 51, 170))
@@ -216,6 +370,9 @@ def render(job):
         speed = min(1.0, length / dur) if length < dur else 1.0
         z = 1.0 + 0.05 * (k % 3)
         vf = f"setpts={1 / speed:.4f}*PTS,scale={int(1920 * z)}:{int(1080 * z)},crop=1920:1080,fps=25,format=yuv420p"
+        if row["asset"] == "A01":   # the address tape also holds network commentary: stay inside the address, after the Connally
+            off = min(max(0.0, length - dur - 0.05), A01_REF + A01_OFFSET + 12 + 8.5 * k)   # line, and keep the 4:3 picture's shape
+            vf = "scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,fps=25,format=yuv420p"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{off:.2f}", "-i", str(src), "-t", f"{dur:.3f}", "-vf", vf, "-an", *ENC, str(tmp)], check=True)
     else:
         G.render_shot(tmp, row["asset"], row["chapter"], row["visual"], row["excerpt"], dur, k)
@@ -254,41 +411,76 @@ def music_bed(total, path, rows=None):
     for a in TIM["archival"]:                       # music out under the archival soundbite
         i0, i1 = int(a["start"] * sr), int(a["end"] * sr); out[i0:i1] *= 0.0
     out = out / np.abs(out).max() * 0.25
-    out = out + sound_design(total, sr, rows)
+    fx, trans = sound_design(total, sr, rows)
+    out = out + trans / 0.55   # chapter whooshes ride the music bed, so they duck under the voice and never mask a word
     sf.write(path, np.stack([out, out], 1).astype(np.float32), sr)
+    sf.write(str(path).replace("music_bed", "sfx_stem"), np.stack([fx, fx], 1).astype(np.float32), sr)   # NOT ducked
 
 
 def sound_design(total, sr, rows=None):
-    """Procedural (royalty-free) documentary atmosphere: room tone, a low tension drone under the secret Camp David
-    weekend (CH4 opening), soft shutter clicks on archival still cuts, whoosh + riser into each chapter."""
+    """Procedural (royalty-free) documentary atmosphere on its own stem: room tone; a tension drone (low fifth, a beating
+    minor second in the mid range, filtered air) under the secret Camp David weekend that cuts dead at the hard cut to
+    black before the address; a mechanical shutter tick on each archival photo cut; a swish in the silence before
+    each chapter and a low thump on the cut.
+    Levels are peak dBFS before the final loudness pass."""
+    from scipy.signal import butter, sosfilt
+    db = lambda x: 10 ** (x / 20)
+    norm = lambda x: x / (np.abs(x).max() + 1e-12)
+    bp = lambda x, lo, hi: sosfilt(butter(2, [lo, hi], "bandpass", fs=sr, output="sos"), x)
     rng = np.random.default_rng(1971)
     n = int(total * sr); out = np.zeros(n)
-    w = rng.standard_normal(n); b = np.cumsum(w); b -= np.convolve(b, np.ones(4800) / 4800, "same")   # brown-ish
-    out += 0.0025 * b / (np.abs(b).max() + 1e-9)                                                       # room tone ~ -52 dBFS
-    t = np.arange(n) / sr
-    ch4 = TIM["chapters"].get("CH4", 0); ch5 = TIM["chapters"].get("CH5", ch4 + 120)
-    a, z = int(max(0, ch4 - 2) * sr), int(min(ch5, ch4 + 150) * sr)
-    seg = t[a:z] - t[a]; env = np.minimum(1, np.minimum(seg / 6, (seg[-1] - seg) / 6))
-    drone = (np.sin(2 * math.pi * 36.7 * seg) + 0.6 * np.sin(2 * math.pi * 55.1 * seg + 0.4 * np.sin(2 * math.pi * 0.11 * seg))
-             + 0.25 * np.sin(2 * math.pi * 110.0 * seg) * (0.5 + 0.5 * np.sin(2 * math.pi * 0.05 * seg)))
-    out[a:z] += 0.05 * drone * env
+    w = rng.standard_normal(n); room = sosfilt(butter(2, 400, "lowpass", fs=sr, output="sos"), w)
+    out += db(-52) * norm(room)                                                    # room tone
+    beats = TIM["beats"]
+    d1 = next((r["start"] for r in (rows or []) if r["asset"] == "QBLK"), None)   # the hard cut to black before the address
+    near = [b["start"] for b in beats if "Camp David" in b["text"] and (d1 is None or b["start"] < d1)]
+    d0 = (near[-1] if near else TIM["chapters"].get("CH4", 0)) - 1.0   # the weekend itself (Aug 13), not the cold open's mention
+    d1 = d1 if d1 is not None else d0 + 60
+    a, z = int(max(0, d0) * sr), int(min(total, d1) * sr)
+    if z - a > sr:
+        seg = np.arange(z - a) / sr
+        env = np.minimum(1, seg / 5.0) * np.minimum(1, (seg[-1] - seg) / 0.25)      # 5 s swell in, 0.25 s cut out
+        swell = 0.75 + 0.25 * np.sin(2 * math.pi * 0.06 * seg)
+        low = np.sin(2 * math.pi * 55.0 * seg) + 0.6 * np.sin(2 * math.pi * 82.4 * seg) + 0.4 * np.sin(2 * math.pi * 55.4 * seg)
+        mid = 0.35 * (np.sin(2 * math.pi * 220.0 * seg) + np.sin(2 * math.pi * 233.1 * seg)) * (0.6 + 0.4 * np.sin(2 * math.pi * 0.2 * seg))
+        air = 0.5 * norm(bp(rng.standard_normal(z - a), 300, 900)) * (0.5 + 0.5 * np.sin(2 * math.pi * 0.045 * seg) ** 2)
+        out[a:z] += db(-27) * norm(low + mid + air) * env * swell
     def place(sig, at, gain):
         i = int(at * sr); j = min(n, i + len(sig))
-        if 0 <= i < n: out[i:j] += gain * sig[:j - i]
-    k = int(0.09 * sr); click = rng.standard_normal(k) * np.exp(-np.arange(k) / (0.006 * sr))
-    click[int(0.035 * sr):] += rng.standard_normal(k - int(0.035 * sr)) * 0.6 * np.exp(-np.arange(k - int(0.035 * sr)) / (0.01 * sr))
-    click = np.diff(click, prepend=0)                     # high-passed shutter/projector tick
+        if 0 <= i < n:
+            out[i:j] += gain * sig[:j - i]
+    k = int(0.08 * sr); tt = np.arange(k) / sr
+    tick = bp(rng.standard_normal(k), 1500, 7000) * np.exp(-tt / 0.0025)
+    shut = tick.copy(); o = int(0.045 * sr); shut[o:] += 0.6 * tick[:k - o]           # open ... close
+    shut = norm(shut)
     for r in (rows or []):
-        if r["type"] == "ARC" and r["start"] > 0.5:
-            place(click, r["start"], 0.035)
-    m = int(1.6 * sr); s = np.arange(m) / sr
-    noise = rng.standard_normal(m); sweep = np.convolve(noise, np.ones(24) / 24, "same")
-    whoosh = sweep * np.sin(np.pi * s / s[-1]) ** 2
-    riser = np.sin(2 * math.pi * (180 * s + 140 * s ** 2)) * (s / s[-1]) ** 2 * 0.3
+        if r["type"] == "ARC" and r["start"] > 0.5 and (r.get("source") or "").lower().endswith((".jpg", ".png", ".jpeg", ".tif")):
+            place(shut, r["start"], db(-28))
+    # Chapter transitions. The swish lives only in the silence between the chapter's last word and the next line
+    # (about 0.55 s): a longer sweep laid over the last word masked it ("Nixon Shock" was heard as "Nixon Shop").
+    # A low sub thump (below 120 Hz, under every consonant band) marks the cut and may ring under the next line.
+    vo, vsr = sf.read(str(OUT / "vo" / "narration.wav"), dtype="float32")
+    vo = vo.mean(1) if vo.ndim > 1 else vo
+    hop = int(0.01 * vsr); fr = len(vo) // hop
+    lev = 20 * np.log10(np.sqrt((vo[:fr * hop].reshape(fr, hop) ** 2).mean(1)) + 1e-9)
+    quiet = lev < lev.max() - 45
+    trans = np.zeros(n)
     for ch, st in TIM["chapters"].items():
-        if st > 2:
-            place(whoosh + riser, st - 1.2, 0.06)
-    return out
+        if st <= 2:
+            continue
+        k0 = k1 = min(fr - 1, int(st * 100))
+        while k0 > 0 and quiet[k0]: k0 -= 1
+        while k1 < fr - 1 and quiet[k1]: k1 += 1
+        g0, g1 = (k0 + 1) / 100 + 0.03, k1 / 100 - 0.03                            # the silent gap, 30 ms clear of speech
+        m = int(max(0.2, g1 - g0) * sr); tt = np.arange(m) / sr
+        noise = rng.standard_normal(m); lo_ = bp(noise, 250, 900); hi_ = bp(noise, 1200, 4000)
+        sweep = (1 - tt / tt[-1]) * lo_ + (tt / tt[-1]) * hi_
+        swish = norm(sweep) * np.sin(np.pi * tt / tt[-1]) ** 2
+        i = int(g0 * sr); j = min(n, i + m); trans[i:j] += db(-21) * swish[:j - i]
+        q = int(0.9 * sr); tq = np.arange(q) / sr
+        thump = np.sin(2 * math.pi * (62 * tq - 9 * tq ** 2)) * np.exp(-tq / 0.22) * np.minimum(1, tq / 0.004)
+        i = int(st * sr); j = min(n, i + q); trans[i:j] += db(-20) * thump[:j - i]
+    return out, trans
 
 
 def slot_for(row):
@@ -314,6 +506,41 @@ def sync_track():
     path = OUT / "sync_nixon.wav"; import soundfile as sf; sf.write(str(path), full, sr); return path
 
 
+MIXFC = ("aformat=sample_rates=48000:channel_layouts=stereo,asplit=2[vo][sc];[1:a]volume=0.55[bed];"
+         "[bed][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[ducked];[2:a]aformat=sample_rates=48000:channel_layouts=stereo[fx];"
+         "[vo][ducked][fx]amix=inputs=3:duration=first:normalize=0[a]")
+
+
+def mix_audio(inputs, out_wav, t0=None, d=None, sync=None):
+    """narration (+ the President's own voice when present) over the ducked music bed and the un-ducked effects stem."""
+    cut = ["-ss", f"{t0:.3f}", "-t", f"{d:.3f}"] if t0 is not None else []
+    args = [x for f in inputs for x in (*cut, "-i", str(f))] + ([*cut, "-i", str(sync)] if sync else [])
+    pre = "[0:a][3:a]amix=inputs=2:duration=first:normalize=0," if sync else "[0:a]"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *args, "-filter_complex", pre + MIXFC, "-map", "[a]", "-c:a", "pcm_f32le", "-ar", "48000", str(out_wav)], check=True)
+
+
+def loudnorm_mux(mix_wav, video, out_mp4, br="192k"):
+    """Two-pass EBU R128 to -14 LUFS integrated, a true-peak-safe limiter at 4x rate, then measured after AAC encoding;
+    if the result is more than 0.1 LU off, the second pass is repeated with the target corrected by the error."""
+    meas = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(mix_wav), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json",
+                           "-f", "null", "-"], capture_output=True, text=True).stderr
+    m = json.loads(meas[meas.rindex("{"):meas.rindex("}") + 1]); target = -14.0
+    for _ in range(3):
+        ln = (f"loudnorm=I={target:.2f}:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}"
+              f":measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-i", str(mix_wav), "-filter_complex",
+                        f"[1:a]aresample=192000,{ln},alimiter=limit=0.80:level=false,aresample=48000[a]", "-map", "0:v", "-map", "[a]",
+                        "-c:v", "copy", "-c:a", "aac", "-b:a", br, "-ar", "48000", "-movflags", "+faststart", "-shortest", str(out_mp4)], check=True)
+        r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(out_mp4), "-map", "0:a", "-af", "ebur128=peak=true", "-f", "null", "-"],
+                           capture_output=True, text=True).stderr
+        i_, tp = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r)[-1]), float(re.findall(r"Peak:\s+(-?[\d.]+) dBFS", r)[-1])
+        if abs(i_ + 14.0) <= 0.1:
+            break
+        target += -14.0 - i_
+    print(f"{Path(out_mp4).name}: {i_} LUFS integrated, true peak {tp} dBTP", flush=True)
+    return i_, tp
+
+
 def master(rows):
     lst = OUT / "concat.txt"
     lst.write_text("".join(f"file '{SHOTS / (r['shot'] + '.mp4')}'\n" for r in rows))
@@ -322,13 +549,9 @@ def master(rows):
     bed = OUT / "music_bed.wav"; music_bed(TIM["duration"], bed, rows)
     mp4 = MASTER / f"{NAME}.mp4"
     sync = sync_track()
-    pre = "[1:a][3:a]amix=inputs=2:duration=first:normalize=0," if sync else "[1:a]"
-    fc = (pre + "aformat=sample_rates=48000:channel_layouts=stereo,volume=1.0,asplit=2[vo][sc];"
-          "[2:a]volume=0.55[bed];[bed][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[ducked];"
-          "[vo][ducked]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.79:level=false:attack=2:release=50,aresample=48000[a]")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-i", str(OUT / "vo" / "narration.wav"), "-i", str(bed),
-                    *(["-i", str(sync)] if sync else []), "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
-                    "-movflags", "+faststart", "-shortest", str(mp4)], check=True)
+    mix = OUT / "mix.wav"
+    mix_audio([OUT / "vo" / "narration.wav", bed, OUT / "sfx_stem.wav"], mix, sync=sync)
+    loudnorm_mux(mix, video, mp4)
     (MASTER / f"{NAME}.srt").write_text((OUT / "vo" / "captions.srt").read_text())
     return mp4
 
@@ -354,13 +577,9 @@ def main():
         vid = OUT / "test_video.mp4"; off = t0 - sel[0]["start"]
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-ss", f"{off:.3f}", "-t", f"{d:.3f}", "-vf", GRADE, *ENC, str(vid)], check=True)
         bed = OUT / "music_bed.wav"; music_bed(TIM["duration"], bed, rows)
-        mp4 = MASTER / f"test_upgrade_{int(d)}s.mp4"
-        fc = ("[1:a]aformat=sample_rates=48000:channel_layouts=stereo,asplit=2[vo][sc];[2:a]volume=0.55[bed];"
-              "[bed][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[ducked];"
-              "[vo][ducked]amix=inputs=2:duration=first:normalize=0,aresample=192000,loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.80:level=false,aresample=48000[a]")
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(vid), "-ss", f"{t0:.3f}", "-t", f"{d:.3f}", "-i", str(OUT / "vo" / "narration.wav"),
-                        "-ss", f"{t0:.3f}", "-t", f"{d:.3f}", "-i", str(bed), "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "copy",
-                        "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", str(mp4)], check=True)
+        mp4 = MASTER / f"test_upgrade_v2_{int(d)}s.mp4"; mix = OUT / "test_mix.wav"
+        mix_audio([OUT / "vo" / "narration.wav", bed, OUT / "sfx_stem.wav"], mix, t0, d, sync=sync_track())   # the President's voice too, once footage/A01 exists
+        loudnorm_mux(mix, vid, mp4, "256k")
         print("test:", mp4); return
     for i, r in enumerate(rows):
         first = r["chapter"] not in seen; seen.add(r["chapter"])

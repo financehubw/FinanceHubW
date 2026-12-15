@@ -604,32 +604,37 @@ ADDRESS = [
 
 
 def address_card(excerpt, idx=0):
-    """A01 fallback (approved): transcript quote over a cleared Camp David still (NARA)."""
+    """A01 fallback (approved): the President's exact words beside a real photo of that night (NARA WHPO-7021)."""
     ex = (excerpt or "").lower()
     keys = [("gold window", "gold"), ("gold run", "gold"), ("freeze", "freeze"), ("surcharge", "surcharge"), ("import", "surcharge")]
     key = next((v for k, v in keys if k in ex), ADDRESS[idx % len(ADDRESS)][0])
     if idx >= 3:   # later slots in the same passage: move through the address instead of repeating one line
         key = ["dollar", "surcharge", "freeze"][(idx - 3) % 3]
     lines = dict(ADDRESS)[key]
-    bgf = HERE / "footage" / "A02" / "02_campdavid_34929664.jpg"   # only non-holiday Camp David still; blurred, dated label
-    bg = None
-    if bgf.exists():
-        from PIL import ImageFilter
-        bg = Image.open(bgf).convert("RGB").filter(ImageFilter.GaussianBlur(18))
-        s = max(W / bg.width, H / bg.height); bg = bg.resize((round(bg.width * s), round(bg.height * s)))
-        bg = bg.crop(((bg.width - W) // 2, (bg.height - H) // 2, (bg.width - W) // 2 + W, (bg.height - H) // 2 + H))
-        bg = Image.blend(bg, Image.new("RGB", (W, H), NAVY), 0.72)
+    # v2: the real address night beside the words: Nixon at the Oval Office desk, Aug 15, 1971 (NARA WHPO-7021, unrestricted)
+    frames = sorted((HERE / "footage" / "A21").glob("whpo_7021_f*.jpg"))
+    photo = Image.open(frames[idx % len(frames)]).convert("RGB") if frames else None
+    if photo is not None:
+        s = 900 / photo.height; photo = photo.resize((round(photo.width * s), 900), Image.LANCZOS)
     def draw(t, dur):
-        im = bg.copy() if bg is not None else ground(); d = ImageDraw.Draw(im)
-        z = 1 + 0.04 * t / max(dur, 0.1)
-        if bg is not None and z > 1:
-            cw, ch = round(W / z), round(H / z); im = im.crop(((W - cw) // 2, (H - ch) // 2, (W - cw) // 2 + cw, (H - ch) // 2 + ch)).resize((W, H)); d = ImageDraw.Draw(im)
-        d.text((150, 180), "“", font=F("oswald", 220), fill=GOLD)
-        y = 360
+        im = ground(); d = ImageDraw.Draw(im)
+        if photo is not None:
+            z = 1 + 0.05 * t / max(dur, 0.1)   # slow push-in on the photo only; the words stay still and legible
+            cw, ch = round(photo.width / z), round(photo.height / z)
+            ph = photo.crop(((photo.width - cw) // 2, (photo.height - ch) // 2, (photo.width - cw) // 2 + cw, (photo.height - ch) // 2 + ch)).resize(photo.size)
+            d.rectangle((112, 82, 128 + ph.width, 98 + ph.height), fill=(235, 230, 220)); im.paste(ph, (120, 90))
+        x0 = 140 + (photo.width if photo is not None else 0) + 90
+        d.text((x0 - 20, 140), "\u201c", font=F("oswald", 200), fill=GOLD)
+        size = 46
+        while size > 30 and max(d.textlength(ln, font=F("courierb", size)) for ln in lines) > W - x0 - 70:
+            size -= 2
+        y = 330
         for ln in lines:
-            d.text((240, y), ln, font=F("courierb", 64), fill=WHITE); y += 88
-        d.text((240, y + 40), "President Richard Nixon · Address to the Nation · August 15, 1971", font=F("inter", 32), fill=GOLD)
-        d.text((60, 1020), "Background: Camp David grounds, Dec 1971 (National Archives 34929664)", font=F("inter", 24), fill=SLATE)
+            d.text((x0, y), ln, font=F("courierb", size), fill=WHITE); y += round(size * 1.43)
+        d.text((x0, y + 36), "President Richard Nixon", font=F("inter", 32), fill=GOLD)
+        d.text((x0, y + 80), "Address to the Nation · August 15, 1971", font=F("inter", 30), fill=GOLD)
+        if photo is not None:
+            d.text((120, 1010), "Photo: Nixon prepares the televised address, Oval Office, Aug 15, 1971 · National Archives (WHPO-7021)", font=F("inter", 22), fill=SLATE)
         return im
     return draw
 

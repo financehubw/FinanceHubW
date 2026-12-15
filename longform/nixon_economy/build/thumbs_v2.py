@@ -44,11 +44,9 @@ def thumb_b():
         gd.line((x, 0, x, H), fill=int(max(0, min(235, (x - 560) * 0.6))))
     im = Image.composite(Image.new("RGB", (W, H), (8, 10, 18)), im, g)
     d = ImageDraw.Draw(im)
-    T.stroke_text(d, (1220, 170), "HE BROKE", T.oswald(118), T.WHITE, "ra", 6)
-    T.stroke_text(d, (1220, 300), "THE", T.oswald(118), T.WHITE, "ra", 6)
-    T.stroke_text(d, (1220, 430), "DOLLAR", T.oswald(150), T.GOLD, "ra", 7)
-    d.rectangle((900, 600, 1220, 608), fill=T.GOLD)
-    d.text((1220, 630), "AUGUST 15, 1971", font=T.oswald(40), fill=(230, 222, 205), anchor="ra")
+    # 3 words that don't repeat the title; no date on screen (the photo is from 1972)
+    T.stroke_text(d, (1225, 150), "NO MORE", T.oswald(150), T.WHITE, "ra", 7)
+    T.stroke_text(d, (1225, 330), "GOLD", T.oswald(250), T.GOLD, "ra", 9)
     return im
 
 
@@ -75,7 +73,8 @@ def thumb_c():
     im = Image.new("RGB", (W, H), (6, 8, 14))
     left = vignette(grade(nixon_crop(620, H, 0.50, 0.38, 0.55)), 0.55)
     im.paste(left, (0, 0))
-    bar = T.bar_image().convert("RGB")
+    sharp = HERE / "out" / "3d" / "bar_macro_sharp.png"   # deep-focus render of our own 3D bar (no depth-of-field blur)
+    bar = (Image.open(sharp) if sharp.exists() else T.bar_image()).convert("RGB")
     bar = ImageOps.fit(bar, (680, H), Image.LANCZOS)
     bar = ImageEnhance.Contrast(bar).enhance(1.25); bar = ImageEnhance.Color(bar).enhance(1.3)
     bar = crack(bar, 120, 330, 560, 715)
@@ -84,17 +83,20 @@ def thumb_c():
     for i in range(14):   # torn seam between the halves
         y = i * 52; d.polygon([(600, y), (616, y + 26), (600, y + 52)], fill=(6, 8, 14))
     d.line((604, 0, 604, H), fill=T.GOLD, width=4)
-    T.stroke_text(d, (940, 70), "WHY DID", T.oswald(96), T.WHITE, "ma", 6)
-    T.stroke_text(d, (940, 175), "GOLD STOP?", T.oswald(120), T.GOLD, "ma", 7)
-    T.stroke_text(d, (300, 560), "1971", T.oswald(110), T.WHITE, "ma", 6)
+    T.stroke_text(d, (945, 50), "WHY GOLD", T.oswald(122), T.WHITE, "ma", 7)
+    T.stroke_text(d, (945, 185), "STOPPED", T.oswald(150), T.GOLD, "ma", 8)
+    T.stroke_text(d, (1225, 610), "1971", T.oswald(80), T.WHITE, "ra", 5)   # the event's year, on the bar side, not on the 1972 photo
     return im
 
 
 if __name__ == "__main__":
-    b = thumb_b(); b.save(T.OUT / "thumb_B_broke_the_dollar.png")
-    c = thumb_c(); c.save(T.OUT / "thumb_C_why_gold_stop.png")
+    b = thumb_b(); b.save(T.OUT / "thumb_B_no_more_gold.png")
+    c = thumb_c(); c.save(T.OUT / "thumb_C_why_gold_stopped.png")
     a = Image.open(T.OUT / "thumb_A_35_gone.png").convert("RGB")
-    sheet = Image.new("RGB", (W * 3 // 2 + 40, H // 2 + 60), (30, 30, 30)); sd = ImageDraw.Draw(sheet)
+    # top: desktop size; bottom: phone search-result size (246x138), to check the words still read
+    sheet = Image.new("RGB", (W * 3 // 2 + 40, H // 2 + 60 + 138 + 70), (30, 30, 30)); sd = ImageDraw.Draw(sheet)
     for i, (n, x) in enumerate((("A", a), ("B", b), ("C", c))):
-        sheet.paste(x.resize((W // 2, H // 2)), (10 + i * (W // 2 + 10), 50)); sd.text((10 + i * (W // 2 + 10), 12), f"Thumbnail {n}", font=T.oswald(30), fill=(240, 240, 240))
+        x0 = 10 + i * (W // 2 + 10)
+        sheet.paste(x.resize((W // 2, H // 2), Image.LANCZOS), (x0, 50)); sd.text((x0, 12), f"Thumbnail {n}", font=T.oswald(30), fill=(240, 240, 240))
+        sheet.paste(x.resize((246, 138), Image.LANCZOS), (x0, H // 2 + 100)); sd.text((x0 + 256, H // 2 + 100), "phone size", font=T.oswald(22), fill=(170, 170, 170))
     sheet.save(T.OUT / "thumbs_ABC_side_by_side.png"); print("ok")
