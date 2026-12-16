@@ -1,26 +1,3 @@
 /home/runner/work/FinanceHubW/FinanceHubW/magazine/daily_free.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   d = dt.datetime.utcnow().date()          # today's edition (published the same evening, Mon-Fri)
-112/171 sources returned news, 1329 recent items
-  big #26 draft 1: Groq GPT-OSS: PASS - All numerical and factual statements are directly supported by the cited source. | Groq GPT-OSS 20B: PASS - All numerical and factual statements are directly supported by the cited sources. | Groq Qwen: PASS - All factual claims regarding the inventory draw (1.43 million barrels), the expected build (500,000 barrels), and the Brent crude price ($83.85) are directly supported by the source text.
-  big: story #26 ok in 17s
-  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  pol: rejected: these numbers are not in the source: 0
-  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  pol: story #18 failed in 212s
-  pol: rejected: this repeats the big story (fell, per, prices); it must be a different story
-  pol #1 draft 2: Groq GPT-OSS: PASS - All claims about the 0.8% decline to $3,708.20 and the link to Fed rate hike prospects are directly supported by the Economic Times source. | Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source. | Groq Qwen: PASS - The slide's claims regarding the 0.8% decline in US gold futures to $3,708.20 and the reason (prospects of further Fed rate hikes) are directly supported by the Economic Times source.
-  pol: story #1 ok in 212s
-  biz: rejected: biz_stats needs exactly two figures; biz_stats name must be 1-16 characters
-  biz #28 draft 2: Groq GPT-OSS: PASS - All statements about the over‑issuance, the nature of Stretch preferred stock, and the $13 : $1 spending ratio are directly supported by the cited articles. | Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources. | Groq Qwen: FAIL - The slide claims STRC cost $13 per $1 in Bitcoin, but the source states Strategy spent $13 on STRC for every $1 in Bitcoin, implying the cost ratio is inverted or misinterpreted in the slide's phrasin
-  biz #28 draft 3: Groq GPT-OSS: PASS - All factual statements are directly supported by the cited Decrypt and Brave New Coin articles. | Groq GPT-OSS 20B: PASS - All factual claims are supported by the provided sources. | Groq Qwen: FAIL - (plain-text verdict)
-  biz: story #28 ok in 12s
-  up #20 draft 1: Groq GPT-OSS: PASS - All claims about Goldman Sachs moving its final Fed rate hike forecast to January based on Williams' remarks are supported by the cited sources. | Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources. | Groq Qwen: PASS - The slide accurately reflects the sources regarding Goldman Sachs moving its forecast for the final Fed rate hike to January following remarks by Williams.
-  up: story #20 ok in 46s
-  r1 #29 draft 1: Groq GPT-OSS: FAIL - The sources do not explicitly confirm that Gulf oil flows are near pre‑crisis levels as stated by the US.
-  r1 #29 draft 2: Groq GPT-OSS: PASS - The slide’s claim that Gulf output rebounds to near‑2025 levels and points to a surplus is directly reflected in the cited sources. | Groq GPT-OSS 20B: PASS - The slide’s claim that Gulf output is rebounding to near 2025 levels and indicating a surplus is directly supported by the cited Mettis Global reports and the Social News XYZ reference. | Groq Qwen: PASS - The slide's claims about Gulf output rebounding to near 2025 levels and pointing to a surplus are directly supported by the source headlines.
-  r1: story #29 ok in 7s
-  r2 #27 draft 1: Groq GPT-OSS: PASS - All statements about Japan's November trade deficit widening due to higher energy and oil imports are confirmed by the cited sources. | Groq GPT-OSS 20B: PASS - All factual claims are supported by the cited sources. | Groq Qwen: PASS - The slide's claims about Japan's trade deficit swelling in November due to rising energy and oil imports are directly supported by the provided sources.
-  r2: story #27 ok in 2s
-  r3 #16 draft 1: Groq GPT-OSS: PASS - The source explicitly states an estimate of up to £33 billion per year added to UK GDP by 2035. | Groq GPT-OSS 20B: PASS - The slide’s claim matches the FCA source exactly. | Groq Qwen: PASS - The slide accurately reflects the source's claim that one estimate suggests tokenisation could add up to £33 billion a year to UK GDP by 2035.
-  r3: story #16 ok in 2s
-Draft ready for review: magazine/daily/2026-12-16/edition.json (not published)
+The Daily for 2026-12-16 already exists; nothing to do
