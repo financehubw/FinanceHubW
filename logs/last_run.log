@@ -1,55 +1,56 @@
-=== run 2026-12-16T15:57:04Z
+=== run 2026-12-16T16:18:17Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
 daily cap: 12, room left in the last 24h: 1
-96/171 sources returned news, 1129 recent items
-258 new trusted stories, posting up to 1 this run
+99/171 sources returned news, 1126 recent items
+255 new trusted stories, posting up to 1 this run
 ---
-🇺🇸 NASDAQ REBOUNDS 1% AS TECH STOCKS RISE
+🇺🇸 US STOCKS MIXED AS TECH SHARES REBOUND
 
-📌 US tech stocks rose, lifting the Nasdaq 1% after flat November retail sales.
+📌 US stocks opened mixed, with the Nasdaq gaining 1% as chip shares rose.
 📊 Nasdaq: +1%
-💡 Flat retail sales show consumer spending did not grow or shrink.
+💡 Retail sales data shows how much money consumers are spending in stores.
 #Nasdaq
 
 📍 US · 📰 Mint · ✅ 4 sources
 https://www.livemint.com/market/stock-market-news/us-stock-markets-today-nasdaq-futures-rise-as-nvidia-anthropic-chip-stocks-rally-ahead-of-retail-sales-pmi-data-11797422744813.html
   written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (Nasdaq +1%, tech stocks rise, flat November retail sales) are directly supported by the cited sources.
+  Groq GPT-OSS: PASS - All claims about mixed opening, Nasdaq +1%, chip shares rising, and retail sales meaning are directly supported by the cited sources.
   Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
-  Groq Qwen: PASS - All factual claims regarding the Nasdaq's 1% rise, the flat November retail sales data, and the attribution to US markets and Mint are directly supported by the provided sources.
+  Groq Qwen: FAIL - The post claims US stocks opened mixed, but the source from Economic Times explicitly states Wall Street opened higher with the Nasdaq, S&P 500, and Dow Jones all rising.
+  -> blocked by fact-check
+---
+🇺🇸 NASDAQ JUMPS 1% AS TECH STOCKS REBOUND
+
+📌 The Nasdaq jumped 1% and the S&P 500 rose 0.5%, while the Dow dropped 66 points.
+📊 Nasdaq: +1%
+
+📍 US · 📰 The Globe and Mail · ✅ 5 sources
+https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSkJ6SWx4bjM2VHAzdmk3M0FzanprN19HYzN6UmJScGFITmN4QlQxaF9TcXlLeTZnbWNqUmtqbl83enRBWkY4bHpUZi1FcEtSODdDZjRWcFNLaHRJM1ZjVkpCSU1IX0dRbFJVcUVGTmdYVDBVcW5JQ0t1RHhsSm92enBrb0tzWkJrSGJ0UHZCYkRGMUF2eUEyeHJ2VmJaUzBJaTZFN01LeElBU1NYUlpXMzc0Y21pTTBFSm01NWE2OGowRXpxS0V1dnJNYy1PclJPcVo1RkNZNDJFTC1XcWRNQ05ia1pyM3EtY0E?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All numerical and directional claims are directly supported by the listed sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All specific figures (Nasdaq +1%, S&P 500 +0.5%, Dow -66 points) and the source attribution are directly supported by the provided sources, particularly 'Around Prague' and 'Coinpaper'.
   Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
   OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
   -> HOLD by risk gate: fact-check only just passed (2 checkers)
 ---
-🇺🇸 S&P 500 AND NASDAQ RISE WHILE DOW FALLS 175 POINTS
+🇮🇳 SEBI EXPANDS RULES FOR ELECTRONIC GOLD RECEIPTS
 
-📌 The S&P 500 and Nasdaq rose due to chip stocks, while the Dow fell 175 points.
-📊 Dow Jones: -175 points
+📌 SEBI expanded rules for electronic gold receipts and vaults starting Jan 7, 2027.
+📊 Effective date: Jan 7, 2027
 
-📍 US · 📰 Yahoo Finance UK · ✅ 2 sources
-https://news.google.com/rss/articles/CBMie0FVX3lxTE8zQjVIZ0VGaEpBNHBkSndaZkNSRHZyUFdVcUFNcXVKWVNCNE9wbmVrT0lKQ3JfdUdpXzFRRUtCbXdRN05LZmhDUGhzUldvRkhpTlRYcGpCTTRoX2MzTHY4dVY1Wld3ZVVpRWtwekRZelIzbzEtRFIyd21kNA?oc=5
+📍 India · 📰 SEBI · 🏛️ Official
+https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html
   written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly backed by the Yahoo Finance UK and CNBC TV18 sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: FAIL - The post cites only one source (Yahoo Finance UK) but claims '2 sources', and the Yahoo Finance UK headline refers to futures rising, not the specific closing moves described in the post which are sup
-  -> blocked by fact-check
----
-🇮🇳 SEBI BARS ENTITIES FROM IPO GREY MARKET DATA
-
-📌 India's regulator barred financial firms from promoting unofficial IPO market data.
-
-📍 India · 📰 Business Standard · ✅ 8 sources
-https://news.google.com/rss/articles/CBMi1gFBVV95cUxPR1RkZVlXZU1NTkZZUkNzVmEza1FKRTZoZTZDeXNqanV5Njdvd0MxZzdSaUV2cmpLb1ZSRFI4dGdRNGs4TVZfOTBIZFREQkZGZUZWbmNpck9MZERSNXhjWHdpdzJ5b1JrZVB3aF9jaDcwaVRjU0xjd052UmMwU3hHUTNKN3RVMTd1SGFpY1RNZ2VUcEJmN3hEazJCeWRnYnB3aHN6MmdvQlFfM0Q1RWMyWHRuSjgyZDZpcXlVaTZ2VTJOeWdvMmp3VlhKNWZfM3hoS3V0YlVn0gHbAUFVX3lxTFBnWW45RU02TFlBRW1sZTFqVWdGaExtcDlNZTFYTjc2Q3dHVmR6bHBvVUNxRTkzZmJrU2d5b3VqS3JUamJ5V2FZd2wwZzVWVU5wT2JqbUxQZ19kRjdlRHQwcTVIUGNrTEo0Vm5RX0lyNjlkQ2pDYjd2Q1c0Skd3YmhrTkRCVXRLeTBfaWVZTHVBVlo0dldrQ3hxOUotOG0yVFdiVUNfc2FteFR0ZU45U2hDcEhVZEs1eld5MGVidHh6c0k1YWQ5YU9fa3c1OG1jSUNrT1YtejdyQ29HSQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about SEBI barring entities from promoting unofficial IPO grey market data are directly supported by the Business Standard source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Business Standard source.
-  Groq Qwen: PASS - The post accurately reflects the source reports that SEBI barred market entities from associating with or promoting IPO grey market data, and the location and source attribution are correct.
+  Groq GPT-OSS: PASS - All factual claims about SEBI expanding rules and the Jan 7 2027 effective date are directly supported by the cited SEBI circular.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the SEBI circular and related sources.
+  Groq Qwen: PASS - All factual claims regarding the entity (SEBI), the action (expanding rules for electronic gold receipts/vaults), and the effective date (Jan 7, 2027) are directly supported by the provided sources.
 published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-50352542d8b5
+  -> posted https://x.com/FinanceHubW/status/web-e99e709d4d58
 done: 1 post(s) this run
 === run 2026-12-16T13:54:32Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
@@ -1497,4 +1498,3 @@ https://news.google.com/rss/articles/CBMihAJBVV95cUxNTHBhY2hOTXV1WG9jbDBkX0UtVlh
   -> blocked by fact-check
 ---
 🌏 ASIAN STOCKS RISE AHEAD OF CENTRAL BANK DECISIONS
-
