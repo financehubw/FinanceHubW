@@ -1,57 +1,5 @@
 [
  {
-  "id": "2baee718bb",
-  "text": "🇺🇸 US DOLLAR HITS HIGH AS BITCOIN DROPS OVER 7%\n\n📌 The US dollar index hit a high while Bitcoin fell more than 7%.\n📊 $BTC: Down over 7%\n💡 A stronger dollar often puts downward pressure on crypto prices.\n#Bitcoin\n\n📍 US · 📰 www.tmgm.com · ✅ 4 sources\nhttps://news.google.com/rss/articles/CBMigwJBVV95cUxOclY5eDQyQTRIOVBvVE1BcHU3WHJUN0tWenhzamhKLTRvV1N0YWc1VWtWVUhrOUZPWVlYcGpIdWZoRE9heEhZbEMySTNtdkFRYkY4TUR4QlN3Q2Y4MHNycnZnbHRiWTJoV3duSGpTRk56ZHRzZ3RKcmdTOUpVYzdQVEd2RlNyNUUwZ1JKVnZBYktyTkluYmxIWU0wdGxXVmJqc1NKTzNWYmpTYk5QX0ZjeFRuMFU1NVAtaURzeDNuWWw2M196Vk1VUlNXS3EtLUpFSDJIRnlCY0RXWnYtckhIdno5Q21WWFZVQzc0YXYyTTRtdndMeC1pZnRicVR6QXl4Rlo4?oc=5",
-  "why": [
-   "crypto: BITCOIN",
-   "single stock: $BTC"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-15T07:59:53Z",
-  "approved": false
- },
- {
-  "id": "5ae8f4f27e",
-  "text": "🇬🇧 UK WAGE GROWTH FAILS TO BEAT INFLATION\n\n📌 UK regular pay growth slowed to 3.4% in the three months to October.\n📊 UK Pay Growth: 3.4%\n💡 When pay grows at the same rate as prices, buying power stays flat.\n\n📍 UK · 📰 BBC News · ✅ 4 sources\nhttps://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-  "why": [
-   "fact-check only just passed (2 checkers)"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-15T08:06:09Z",
-  "approved": false
- },
- {
-  "id": "47dd393baf",
-  "text": "🌐 VITALIK PROPOSES 160-BIT SECURITY FOR ETHEREUM\n\n📌 Vitalik Buterin proposed a 160-bit security target to keep Ethereum safe from AI.\n💡 Stronger security helps protect digital networks from future tech risks.\n\n📍 Global · 📰 The Block · ✅ 5 sources\nhttps://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
-  "why": [
-   "crypto: ETHEREUM"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-15T08:08:17Z",
-  "approved": false
- },
- {
-  "id": "a629d1b330",
-  "text": "🌐 BITCOIN DROPS BELOW $44,000 IN CRYPTO SELL-OFF\n\n📌 Bitcoin fell below $44,000 as investors pulled $527 million from US funds.\n📊 $BTC: Below $44,000\n\n📍 Global · 📰 The Straits Times World News · ✅ 5 sources\nhttps://www.straitstimes.com/business/bitcoin-falls-below-us44000-as-rate-and-growth-fears-deepen-crypto-sell-off",
-  "why": [
-   "crypto: BITCOIN",
-   "single stock: $BTC"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-15T09:40:41Z",
-  "approved": false
- },
- {
-  "id": "6b2b38acca",
-  "text": "🇮🇳 INDIAN STOCKS FLAT AS NIFTY STAYS BELOW 26,000\n\n📌 India's Nifty stayed below 26,000 as oil and gas stocks pulled down early gains.\n📊 Nifty: Below 26,000\n#Nifty\n\n📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 3 sources\nhttps://www.thehindubusinessline.com/markets/nifty-capped-below-26000-as-autos-insurers-rise-oil-gas-drags/article71817190.ece",
-  "why": [
-   "fact-check only just passed (2 checkers)"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-15T09:45:32Z",
-  "approved": false
- },
- {
   "id": "787bb296ed",
   "text": "🇺🇸 US STOCKS OPEN HIGHER ON ORACLE RESULTS\n\n📌 US stocks rose at the opening bell after Oracle shared a strong revenue forecast.\n📊 Nasdaq: +0.6%\n💡 Stronger tech earnings can lift major stock market indexes.\n\n📍 US · 📰 Economic Times · ✅ 6 sources\nhttps://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-as-oracle-results-rekindle-ai-trade/articleshow/136762815.cms",
   "why": [
@@ -69,6 +17,16 @@
   ],
   "quote_tweet_id": null,
   "held_at": "2026-12-16T08:01:45Z",
+  "approved": false
+ },
+ {
+  "id": "c05d0f0ee4",
+  "text": "🇪🇺 EUROPEAN STOCKS FALL AHEAD OF ECB RATE DECISION\n\n📌 European stocks fell as defence shares dragged markets down ahead of rate decisions.\n\n📍 Europe · 📰 Reuters · ✅ 9 sources\nhttps://news.google.com/rss/articles/CBMiwAFBVV95cUxQOEpMa0lhU3VINUZOVkFGb0gyRTYtN21wN1VURVJkOHVZVi1kV2FhZzdKRTZDdG9CRkg0NzFZVHJRc0c4UUI3LUg2clJ1OVVzYmw3Vmc1T3NHMVNFanl5RHZTSGxteEJGamJoRTRKZ2l0al9CZmtJTFZ1blpDNG5ZakdBdm13RFlkemRUUXRlZUUySnNqb2ZzUEJpRGJ1ellWMDM5LVp6SlZ5TC1vVHREbDJyWkZsTHJyR2ZVWm03RmQ?oc=5",
+  "why": [
+   "fact-check only just passed (2 checkers)"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-16T10:01:48Z",
   "approved": false
  }
 ]
