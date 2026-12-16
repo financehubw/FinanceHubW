@@ -1,0 +1,127 @@
+{
+ "writer": "Gemini",
+ "regions": [
+  {
+   "name": "MIDDLE EAST",
+   "text": "Gulf output rebounds to near 2025 levels, pointing to a surplus."
+  },
+  {
+   "name": "ASIA",
+   "text": "Japan's trade deficit swelled in November as energy and oil imports rose."
+  },
+  {
+   "name": "EUROPE",
+   "text": "UK tokenisation: one estimate suggests it could add up to £33 billion a year to UK GDP by 2035."
+  }
+ ],
+ "story_ids": [
+  26,
+  1,
+  28,
+  20,
+  29,
+  27,
+  16
+ ],
+ "review": [
+  {
+   "slot": "big",
+   "story": 26,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "pol",
+   "story": 1,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "biz",
+   "story": 28,
+   "free_checkers": "Groq Qwen: FAIL - (plain-text verdict)"
+  },
+  {
+   "slot": "up",
+   "story": 20,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r1",
+   "story": 29,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r2",
+   "story": 27,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r3",
+   "story": 16,
+   "free_checkers": "passed"
+  }
+ ],
+ "cover_title": "US oil surprise",
+ "cover_dek": "Oil prices recovered after a surprise drop in U.S. crude inventory.",
+ "big_headline": "Crude oil prices recovered after U.S. inventory fell by 1.43 million barrels.",
+ "big_body": "A weekly report showed U.S. crude inventory, or stored oil, fell by 1.43 million barrels instead of an expected build of 500,000 barrels.",
+ "big_stat": "$83.85",
+ "big_stat_l1": "Brent crude oil traded at",
+ "big_stat_l2": "this price per barrel",
+ "pol_headline": "US gold futures decline",
+ "pol_body": "US futures declined as gold eased on prospects of further Federal Reserve rate hikes. US futures declined 0.8% to $3,708.20.",
+ "pol_stat": "0.8%",
+ "pol_stat_l1": "decline in US gold",
+ "pol_stat_l2": "futures to $3,708.20",
+ "biz_headline": "Strategy admits an overissue",
+ "biz_body": "It sold too much Stretch preferred stock, which is a type of company share, to fuel its Bitcoin purchases during early-2026.",
+ "biz_stats": [
+  {
+   "value": "$13",
+   "name": "Stretch stock",
+   "note": "spent per $1"
+  },
+  {
+   "value": "$1",
+   "name": "Bitcoin bought",
+   "note": "per $13 in STRC"
+  }
+ ],
+ "up_headline": "Goldman Sachs shifts rate hike forecast",
+ "up_body": "The firm moved its prediction for the final Federal Reserve interest rate increase to January following remarks from official Williams.",
+ "cover_photo": "pumpjack",
+ "big_photo": "tanker",
+ "pol_photo": "ecb",
+ "biz_photo": "bitcoin",
+ "up_photo": "fed",
+ "sources_used": [
+  "Aktualita.co",
+  "Brave New Coin",
+  "Crude Oil Prices Today",
+  "Crypto Briefing",
+  "Decrypt",
+  "Durham Herald Sun",
+  "Economic Times",
+  "FCA"
+ ],
+ "market": {
+  "title": "Shares, gold, bitcoin",
+  "rows": [
+   {
+    "chg": "−1.2%",
+    "color": "#B4280E",
+    "text": "<strong>US shares</strong> (the S&amp;P 500) last closed at 6,985."
+   },
+   {
+    "chg": "−0.9%",
+    "color": "#B4280E",
+    "text": "<strong>Gold</strong> fell to about $3,704 an ounce."
+   },
+   {
+    "chg": "−2.2%",
+    "color": "#B4280E",
+    "text": "<strong>Bitcoin</strong> trades at about $44,700."
+   }
+  ]
+ },
+ "status": "draft"
+}
