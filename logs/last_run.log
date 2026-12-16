@@ -1,4 +1,4 @@
-=== run 2026-12-16T03:55:51Z
+=== run 2026-12-16T04:08:31Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
@@ -10,23 +10,82 @@ daily cap: 12, room left in the last 24h: 2
 Watch FinanceHubW Shorts on YouTube 👇
 https://www.youtube.com/@FinanceHubW
 published to: website, Instagram Story
-100/171 sources returned news, 929 recent items
-224 new trusted stories, posting up to 1 this run
+101/171 sources returned news, 934 recent items
+222 new trusted stories, posting up to 1 this run
 ---
-🇺🇸 US DOLLAR STAYS STRONG ON FED RATE HIKE BETS
+🇺🇸 US DOLLAR HOLDS HIGH AS TRADERS EXPECT HIGHER RATES
 
-📌 The dollar held firm as markets expect the Fed to raise interest rates again.
-💡 Higher interest rates usually make loans and mortgages more expensive.
+📌 The US dollar stayed strong as traders expect another interest rate hike.
+💡 Higher interest rates usually make borrowing money more expensive.
 #Fed
 
-📍 US · 📰 Economic Times · ✅ 8 sources
+📍 US · 📰 Economic Times · ✅ 9 sources
 https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-ground-as-traders-brace-for-more-rate-rises/articleshow/136775599.cms
   written by Gemini
+  Groq GPT-OSS: FAIL - The post claims "✅ 9 sources" but the provided source list contains fewer than nine distinct sources.
+  -> blocked by fact-check
+---
+🌏 ASIAN STOCKS DROP ON US RATE HIKE FEARS
+
+📌 Asian stocks fell as high inflation raised rate hike fears. Nasdaq is down 17% from peak.
+📊 Nasdaq 100: -17% from peak
+
+📍 Asia · 📰 Economic Times · ✅ 17 sources
+https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-decline-on-fed-ai-trade-concerns/articleshow/136774454.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about Asian stock decline and Nasdaq's 17% drop are directly supported by the cited Economic Times article.
+  Groq GPT-OSS 20B: FAIL - The claim of 17 sources is not supported by the provided list.
+  -> blocked by fact-check
+---
+🇮🇳 HIGH FOOD PRICES MAY FORCE RBI TO RAISE RATES AGAIN
+
+📌 High food prices may keep inflation above 6% and force another RBI rate hike.
+📊 CPI Inflation: Above 6%
+
+📍 India · 📰 ANI News · ✅ 3 sources
+https://news.google.com/rss/articles/CBMiygFBVV95cUxNdjExVlV1eXpRemFQZFF0VEFjVm9VNS1Wb2JuUzA4NDlDWU82QjZtSUo3dDVtQjRFbXhsVENwQXNZTVh1LU9zWS1Iem1JOHN3c2pzVjdmcmFiZmpFYVFnY3htSVVMM3dPcVQ3bTdBTTZCSWxEMW1qdWpwaEJFaDRzRkNTZ3V1bGdFTUhRSWtkMGk4d1J3Q0ZqaWRpSzV0UHA1bTEwdHlHOFZZeDZzak9Ib1hFOWFiOFNKYzVBRlAwRjFjbnRvUVZYZEx3?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post predicts a rate hike and states CPI is above 6%, which are not confirmed facts in the sources
+  -> blocked by fact-check
+---
+🇺🇸 GOLD PRICES HOLD STEADY AS US INFLATION STAYS HIGH
+
+📌 Gold prices stayed stable as lower oil prices balanced high US inflation.
+💡 High inflation often leads central banks to raise interest rates.
+#Gold
+
+📍 US · 📰 Mint · ✅ 4 sources
+https://www.livemint.com/market/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation-11797380518240.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about gold steadiness, lower oil prices, and sticky US inflation are directly supported by the Mint article, and the general statement about inflation and rates is accurate.
+  Groq GPT-OSS 20B: FAIL - The post claims there are 4 sources, but five are listed.
+  -> blocked by fact-check
+---
+🌐 GOLD PRICES FALL AS US FED MAY RAISE RATES
+
+📌 Spot gold fell 0.5% to $3,686.46 per ounce on expectations of more US rate hikes.
+📊 Spot Gold: $3,686.46 (-0.5%)
+
+📍 Global · 📰 Economic Times · ✅ 2 sources
+https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-on-fed-rate-hike-bets/articleshow/136775366.cms
+  written by Gemini
   Groq GPT-OSS: PASS - All factual statements are directly supported by the Economic Times article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source and the general explanation is correct.
-  Groq Qwen: PASS - All factual claims regarding the dollar's strength, market expectations for Fed rate hikes, and the source attribution are directly supported by the provided sources.
+  Groq GPT-OSS 20B: FAIL - Title contains a prediction that is not directly supported by the source.
+  -> blocked by fact-check
+---
+🇮🇳 ASIAN MARKETS FALL AS GIFT NIFTY DROPS 180 POINTS
+
+📌 GIFT Nifty fell 180 points, pointing to a weak start for Indian markets.
+📊 GIFT Nifty: -180 pts
+
+📍 India · 📰 Moneycontrol.com
+https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZGpodmZaY245WTI0Tk8tYzNWN2pzZUhSQ1JpYndEeHZMSWsxbkhpakdmaHhCbndFZmpNM1Ftd0s1dmFKOE5hcjBFeXI0alZwM3kxQ0Q0RzduVFNGTU4yNS1hSENNaEQzcXpWMTN3ZDFKUzVTQ0JaUjhLREFlNlFfdVctNFNsOUdCMjVINGJlcXpjMnBqTnVVdC1CbjhFT2daM3VoaTVWRllnWmMyNHhfS1VQUUV0UGtoYll1RllyVVZmb1ZJYks5UGxLYVJwOXFEQ1RIVWNxRFBOY3J3TUx1TDJ4cXBVRXpYSGRaSHgybi1qNlVsSzFuUGRKV2E4X2_SAYQCQVVfeXFMTl8xZVlLSE9ydnVwWE93b2FSdWx3dE8yMDdpMlRXS3hoeFVMT1FZaC05eWlmdVN4QkhkcjJXVWVGS3F2YVczMzFmSXhsMEZQb19ZNUxCRU01SmtTaDdxOU90amRYOHlRV3ZDZFFkSkpVaXY5eThrb0lYVERXaHBlWHUyeFhXOHlma1I4NDhzaHlvbEFDZDhQek5TSHd0QjZaQU8tMUdhUlFzYnJiT0RVaG14TFZFejdTOFJ4MzZwWExYc3hRV3JIcUEyRlJfOGVzeWROX1I4elpPTnIwWnNVQW43cmR6VDU1d0FnOGF4bDZsNnRSanRfb3ZidXVBVVFEeFFseTE?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (GIFT Nifty down 180 pts, weak start for Indian markets, Asian markets falling) are directly supported by the Moneycontrol source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Moneycontrol.com source.
+  Groq Qwen: PASS - All factual claims regarding the GIFT Nifty drop of 180 points, the signal for a weak start, and the context of Asian markets falling are directly supported by the source headline.
 published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-26fa93e8f34b
+  -> posted https://x.com/FinanceHubW/status/web-c7d3a886d971
 done: 2 post(s) this run
 === run 2026-12-16T01:54:25Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
@@ -1439,62 +1498,3 @@ https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTUcxQmlpcVN3dGNKbmVuNXgzdzd
   Groq GPT-OSS: PASS - All factual statements are directly supported by the Economic Times article.
   Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Economic Times article.
   Groq Qwen: PASS - The post accurately reflects the source headline regarding the Fed signaling more rate hikes in 2027, and the general explanation of higher rates is correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-8e291f7b6450
-done: 3 post(s) this run
-=== run 2026-12-13T03:58:12Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 2d474cbc5e
-daily cap: 12, room left in the last 24h: 4
---- special
-📊 Tweets give you the headline. YouTube gives you the why.
-
-Subscribe to FinanceHubW for daily market explainers 👇
-https://www.youtube.com/@FinanceHubW
-published to: website, Instagram Story
-70/171 sources returned news, 522 recent items
-122 new trusted stories, posting up to 1 this run
----
-🇪🇺 ECB SET TO DELIVER THIRD RATE HIKE OF THE YEAR
-
-📌 The European Central Bank is set to raise interest rates for a third time this year.
-💡 Higher rates usually make loans and mortgages more expensive.
-#ECB
-
-📍 Europe · 📰 France 24 · ✅ 4 sources
-https://news.google.com/rss/articles/CBMiogFBVV95cUxQc3ZPTmNIaUFfN05YUkNVR0tkVWVSZ2t3WkxqcDdyOFlnOWFlMXRvcDBFMDVWOTJYZzR4VW1XNnlFRkNTTVhBUUFTLUlvWnR5R3ptdFU1WmRPWXJFM1Zjb28zOHE0b21lMTlSYld1OWk3RE84dXE4Z0VtcU1lNVNVcEhmY0xjbnYtSXh4X0c4TnhfSTdSTHJHVWNrblA1RGJoVmc?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims are directly supported by the cited France 24 source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - The post accurately reflects the source headlines regarding the ECB's third rate hike of the year, and the general explanation of higher rates is correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-b746a757441a
-done: 2 post(s) this run
-=== run 2026-12-13T02:14:47Z
-
-🟢 up · 🔴 down · vs previous close
-#Markets #StockMarket
-published to: website, Instagram Story
-77/171 sources returned news, 534 recent items
-115 new trusted stories, posting up to 1 this run
----
-🇮🇳 BREAKING: INDIA AND CANADA REACH FREE TRADE DEAL
-
-📌 India and Canada agreed on a trade deal to cut import taxes between both nations.
-💡 Lower import taxes (tariffs) usually help make goods cheaper for shoppers.
-
-📍 India · 📰 Mint · ✅ 13 sources
-https://www.livemint.com/economy/india-canada-free-trade-agreement-bilateral-trade-india-exports-11797003524330.html
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post overstates the number of sources and claims both nations will cut tariffs, which is not fully supported by the cited articles.
-  -> blocked by fact-check
----
-🇺🇸 FED'S WALLER SAYS MORE RATE HIKES MAY BE NEEDED
-
-📌 Fed official Waller says interest rates may need to rise further to fight inflation.
-
-📍 US · 📰 Crypto Briefing · ✅ 2 sources
-https://news.google.com/rss/articles/CBMigAFBVV95cUxOU2hCN214bF9XVFhlLVpXY2haR0h2bENhM09TTXJZZHN5elY3a1F0dUpWQTllVnpVRkVxVnJVSzJvN1RjT05RdTZjeEVXT3h1cnM2ZkFqS2RzZW1HZTlTbG5MYVV0elpkaHN4ZmdQbUJCcFprcGJmbUVGSDRzMzYxVw?oc=5
-  written by Gemini
