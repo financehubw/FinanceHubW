@@ -16,12 +16,14 @@ Any government on Earth could hand America thirty-five dollars... and get an oun
 
 **0:24** Within three years, prices were rising eleven percent a year. [src 11]
 Gold would be worth five times as much. [src 41]
+Today, a dollar buys about what twelve cents bought that night. [src FRED CPIAUCNS, 1971 avg vs 2026 avg]
 
 [SILENCE]
 
 **0:33** So did Richard Nixon save the American economy... or break it?
 
-**0:38** [TITLE CARD] For three days before that broadcast, Nixon and a handful of advisers had been hidden at Camp David. [src 2]
+**0:38** [TITLE CARD] It was a quiet Sunday evening in the middle of summer. Most Americans had no idea anything was wrong.
+For three days before that broadcast, Nixon and a handful of advisers had been hidden at Camp David. [src 2]
 No phones out. Nothing leaked.
 What they decided would touch every paycheck in America, every price tag, and every central bank on Earth.
 
@@ -368,6 +370,11 @@ Monetary policy was kept loose when it should have tightened.
 And when the controls came off, the inflation they had hidden arrived all at once, followed by a decade of pain.
 
 **23:46** Most economic historians today land somewhere between: closing the gold window was probably inevitable; the controls and the pressure on the Fed were the mistakes. [src 53]
+
+**23:55** So what does that night mean for you?
+Every price you pay is set in money backed by nothing but trust.
+Since then, the dollar has lost about seven-eighths of its buying power. [src FRED CPIAUCNS]
+And yet it is still the world's main reserve currency, at about fifty-eight percent of global reserves. [src IMF COFER 2024]
 
 **23:57** Perhaps the deepest lesson is this:
 Money feels like a fact of nature. It is not.

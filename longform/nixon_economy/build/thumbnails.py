@@ -19,7 +19,9 @@ OUT = HERE / "out" / "thumbs"; OUT.mkdir(parents=True, exist_ok=True)
 STILL = HERE / "out" / "3d" / "bar_macro_still.png"
 FONT = ROOT / "longform" / "fonts" / "Oswald[wght].ttf"
 W, H = 1280, 720
-GOLD, NAVY, WHITE = (242, 178, 51), (10, 26, 51), (248, 244, 236)
+# 1970s film palette (matches graphics.py)
+GOLD, NAVY, WHITE = (228, 138, 44), (17, 34, 36), (241, 231, 210)
+NAVY2, RED, INK = (28, 70, 72), (196, 70, 42), (8, 17, 18)
 
 
 def oswald(size):
@@ -32,7 +34,7 @@ def oswald(size):
 
 
 def stroke_text(d, xy, text, font, fill, anchor="la", stroke=5):
-    d.text(xy, text, font=font, fill=fill, anchor=anchor, stroke_width=stroke, stroke_fill=(5, 10, 20))
+    d.text(xy, text, font=font, fill=fill, anchor=anchor, stroke_width=stroke, stroke_fill=INK)
 
 
 def bar_image():
@@ -86,7 +88,8 @@ def thumb_a():
         name = "thumb_A_35_gone_LAYOUT.png"
     d = ImageDraw.Draw(im)
     stroke_text(d, (640, 40), "$35", oswald(220), GOLD)
-    d.line((630, 210, 1010, 170), fill=(250, 91, 60), width=22)
+    d.line((630, 210, 1010, 170), fill=INK, width=34)   # dark keyline so the rust strike separates from the amber
+    d.line((630, 210, 1010, 170), fill=RED, width=22)
     stroke_text(d, (650, 290), "GONE", oswald(150), WHITE)
     im.save(OUT / name)
 

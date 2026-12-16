@@ -42,7 +42,7 @@ def thumb_b():
     g = Image.new("L", (W, H)); gd = ImageDraw.Draw(g)
     for x in range(W):
         gd.line((x, 0, x, H), fill=int(max(0, min(235, (x - 560) * 0.6))))
-    im = Image.composite(Image.new("RGB", (W, H), (8, 10, 18)), im, g)
+    im = Image.composite(Image.new("RGB", (W, H), T.INK), im, g)
     d = ImageDraw.Draw(im)
     # 3 words that don't repeat the title; no date on screen (the photo is from 1972)
     T.stroke_text(d, (1225, 150), "NO MORE", T.oswald(150), T.WHITE, "ra", 7)
@@ -70,7 +70,7 @@ def crack(im, x0, y0, x1, y1, seed=7):
 
 
 def thumb_c():
-    im = Image.new("RGB", (W, H), (6, 8, 14))
+    im = Image.new("RGB", (W, H), T.NAVY)
     left = vignette(grade(nixon_crop(620, H, 0.50, 0.38, 0.55)), 0.55)
     im.paste(left, (0, 0))
     sharp = HERE / "out" / "3d" / "bar_macro_sharp.png"   # deep-focus render of our own 3D bar (no depth-of-field blur)
@@ -81,8 +81,10 @@ def thumb_c():
     im.paste(bar, (600, 0))
     d = ImageDraw.Draw(im)
     for i in range(14):   # torn seam between the halves
-        y = i * 52; d.polygon([(600, y), (616, y + 26), (600, y + 52)], fill=(6, 8, 14))
+        y = i * 52; d.polygon([(600, y), (616, y + 26), (600, y + 52)], fill=T.NAVY)
     d.line((604, 0, 604, H), fill=T.GOLD, width=4)
+    # teal-black title band so the amber STOPPED doesn't sit on the gold bar
+    band = Image.new("RGB", (W - 620, 330), T.NAVY); im.paste(Image.blend(im.crop((620, 30, W, 360)), band, 0.82), (620, 30)); d = ImageDraw.Draw(im)
     T.stroke_text(d, (945, 50), "WHY GOLD", T.oswald(122), T.WHITE, "ma", 7)
     T.stroke_text(d, (945, 185), "STOPPED", T.oswald(150), T.GOLD, "ma", 8)
     T.stroke_text(d, (1225, 610), "1971", T.oswald(80), T.WHITE, "ra", 5)   # the event's year, on the bar side, not on the 1972 photo
