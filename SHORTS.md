@@ -1,10 +1,10 @@
 # Shorts catalog
 
-Every Short FinanceHubW has published, newest first: 179 so far, 71,653 YouTube views in total.
+Every Short FinanceHubW has published, newest first: 179 so far, 71,654 YouTube views in total.
 Views and watch-through (the average share of the Short that people watch) come from the YouTube Data and Analytics
 APIs and refresh daily. Each video file is kept in the [`shorts` release](../../releases/tag/shorts).
 
-_Updated 16 Dec 2026, 10:22 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
+_Updated 16 Dec 2026, 13:53 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
 
 | Cover | Short | Posted | Views | Watched | Links |
 |---|---|---|--:|--:|---|
@@ -22,7 +22,7 @@ _Updated 16 Dec 2026, 10:22 UTC by [`social/archive_shorts.py`](social/archive_s
 | <a href="https://youtube.com/shorts/5IZRThZdKA4"><img src="site/media/shorts/thumbs/news_20261208.jpg" height="112" alt=""></a> | **Future ECB chief backs measured rate tightening (today's money news)**<br><sub>Money news · Today's Money News</sub> | 8 Dec | 29 | 42% | [YouTube](https://youtube.com/shorts/5IZRThZdKA4) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/news_20261208.mp4) |
 | <a href="https://youtube.com/shorts/IH2UqAejxW4"><img src="site/media/shorts/thumbs/clip_energy_crisis_1975_1.jpg" height="112" alt=""></a> | **1975 Documentary: Oil prices jumped fourfold after 1973 embargo**<br><sub>Real footage · Money History, in Real Footage</sub> | 7 Dec | 119 | 69% | [YouTube](https://youtube.com/shorts/IH2UqAejxW4) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_energy_crisis_1975_1.mp4) |
 | <a href="https://youtube.com/shorts/dKd7VbH-wqU"><img src="site/media/shorts/thumbs/hf_pmc_1000.jpg" height="112" alt=""></a> | **₹1,000. That's all you could withdraw.**<br><sub>Money lesson · Money Truth, India</sub> | 7 Dec | 17 | 22% | [YouTube](https://youtube.com/shorts/dKd7VbH-wqU) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/hf_pmc_1000.mp4) |
-| <a href="https://youtube.com/shorts/lQTE6l_UtfU"><img src="site/media/shorts/thumbs/clip_using_bank_1947_2.jpg" height="112" alt=""></a> | **1947 Film: How entrepreneurs secured business loans in 1947**<br><sub>Real footage · Money History, in Real Footage</sub> | 7 Dec | 2,221 | 74% | [YouTube](https://youtube.com/shorts/lQTE6l_UtfU) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_using_bank_1947_2.mp4) |
+| <a href="https://youtube.com/shorts/lQTE6l_UtfU"><img src="site/media/shorts/thumbs/clip_using_bank_1947_2.jpg" height="112" alt=""></a> | **1947 Film: How entrepreneurs secured business loans in 1947**<br><sub>Real footage · Money History, in Real Footage</sub> | 7 Dec | 2,222 | 74% | [YouTube](https://youtube.com/shorts/lQTE6l_UtfU) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_using_bank_1947_2.mp4) |
 | <a href="https://youtube.com/shorts/nu9jtnA5ZMg"><img src="site/media/shorts/thumbs/monthly_mcd_1990.jpg" height="112" alt=""></a> | **$100 a month into McDonald's since 1990 is now worth this**<br><sub>Data race · What If You Invested?</sub> | 6 Dec | 25 | 66% | [YouTube](https://youtube.com/shorts/nu9jtnA5ZMg) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/monthly_mcd_1990.mp4) |
 | <a href="https://youtube.com/shorts/c_okPkPN7Nk"><img src="site/media/shorts/thumbs/clip_using_bank_1947_1.jpg" height="112" alt=""></a> | **1947 Film: Where banks invest customer money to turn a profit**<br><sub>Real footage · Money History, in Real Footage</sub> | 6 Dec | 1,060 | 95% | [YouTube](https://youtube.com/shorts/c_okPkPN7Nk) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_using_bank_1947_1.mp4) |
 | <a href="https://youtube.com/shorts/gHukrmdPyi8"><img src="site/media/shorts/thumbs/clip_what_is_money_1947_2.jpg" height="112" alt=""></a> | **1947 educational film: What gives paper currency its value?**<br><sub>Real footage · Money History, in Real Footage</sub> | 6 Dec | 924 | 51% | [YouTube](https://youtube.com/shorts/gHukrmdPyi8) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_what_is_money_1947_2.mp4) |
