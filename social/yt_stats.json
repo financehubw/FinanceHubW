@@ -7,14 +7,14 @@
  },
  "analytics": "ok",
  "traffic_sources": {
-  "SHORTS": 66681,
-  "YT_SEARCH": 2231,
-  "YT_OTHER_PAGE": 1309,
+  "SHORTS": 66736,
+  "YT_SEARCH": 2250,
+  "YT_OTHER_PAGE": 1311,
   "YT_CHANNEL": 257,
   "SUBSCRIBER": 30,
   "EXT_URL": 28,
   "HASHTAGS": 7,
-  "NO_LINK_OTHER": 5,
+  "NO_LINK_OTHER": 6,
   "SOUND_PAGE": 4,
   "RELATED_VIDEO": 3,
   "NOTIFICATION": 3,
@@ -873,7 +873,7 @@
    "views": 557,
    "likes": 3,
    "comments": 1,
-   "avg_view_pct": 97.4,
+   "avg_view_pct": 97.5,
    "avg_view_sec": 10,
    "subs_gained": 0,
    "shares": 0
@@ -2049,7 +2049,7 @@
    "views": 474,
    "likes": 10,
    "comments": 1,
-   "avg_view_pct": 76.5,
+   "avg_view_pct": 75.7,
    "avg_view_sec": 22,
    "subs_gained": 0,
    "shares": 0
@@ -2427,7 +2427,7 @@
    "views": 408,
    "likes": 3,
    "comments": 1,
-   "avg_view_pct": 60.2,
+   "avg_view_pct": 59.9,
    "avg_view_sec": 9,
    "subs_gained": 0,
    "shares": 0
@@ -2511,8 +2511,8 @@
    "views": 53,
    "likes": 0,
    "comments": 0,
-   "avg_view_pct": 49.6,
-   "avg_view_sec": 11,
+   "avg_view_pct": 55.2,
+   "avg_view_sec": 12,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2524,7 +2524,11 @@
    "duration": "PT29S",
    "views": 59,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "avg_view_pct": 51.7,
+   "avg_view_sec": 15,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "uXxxVx4iegM",
@@ -2532,7 +2536,7 @@
    "posted": "2026-12-15T18:01:28Z",
    "title": "Fed Chair Vice: Main Street needs stable money over cheap money #Shorts",
    "duration": "PT34S",
-   "views": 988,
+   "views": 985,
    "likes": 11,
    "comments": 1
   },
@@ -2542,8 +2546,8 @@
    "posted": "2026-12-16T16:18:00Z",
    "title": "Fed Chair Vice: Standard for policy action defined in Jackson Hole #Shorts",
    "duration": "PT27S",
-   "views": 145,
-   "likes": 0,
+   "views": 627,
+   "likes": 2,
    "comments": 1
   }
  ]
