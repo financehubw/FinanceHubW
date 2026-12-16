@@ -1,15 +1,6 @@
 {
  "items": [
   {
-   "type": "briefing",
-   "date": "2026-12-15",
-   "label": "Tue 15 Dec 2026",
-   "title": "Daily briefing · 10 stories",
-   "base": "media/digests/2026-12-15-daily-1797400360/",
-   "first": 0,
-   "slides": 12
-  },
-  {
    "type": "daily",
    "date": "2026-12-15",
    "label": "Tue 15 Dec 2026",
@@ -72,15 +63,6 @@
    "base": "media/digests/2026-12-09-daily-1796870979/",
    "first": 0,
    "slides": 13
-  },
-  {
-   "type": "briefing",
-   "date": "2026-12-08",
-   "label": "Tue 8 Dec 2026",
-   "title": "Daily briefing · 8 stories",
-   "base": "media/digests/2026-12-08-daily-1796787760/",
-   "first": 0,
-   "slides": 10
   },
   {
    "type": "daily",
@@ -194,15 +176,6 @@
    "slides": 6
   },
   {
-   "type": "briefing",
-   "date": "2026-11-26",
-   "label": "Thu 26 Nov 2026",
-   "title": "Daily briefing · 6 stories",
-   "base": "media/digests/2026-11-26-daily-1795749172/",
-   "first": 0,
-   "slides": 8
-  },
-  {
    "type": "daily",
    "date": "2026-11-26",
    "label": "Thu 26 Nov 2026",
@@ -211,15 +184,6 @@
    "base": "media/daily/2026-11-26/",
    "first": 1,
    "slides": 7
-  },
-  {
-   "type": "briefing",
-   "date": "2026-11-24",
-   "label": "Tue 24 Nov 2026",
-   "title": "Daily briefing · 6 stories",
-   "base": "media/digests/2026-11-24-daily-1795574948/",
-   "first": 0,
-   "slides": 8
   },
   {
    "type": "daily",
@@ -304,15 +268,6 @@
    "slides": 6
   },
   {
-   "type": "briefing",
-   "date": "2026-11-13",
-   "label": "Fri 13 Nov 2026",
-   "title": "Daily briefing · 4 stories",
-   "base": "media/digests/2026-11-13-daily-1794639845/",
-   "first": 0,
-   "slides": 6
-  },
-  {
    "type": "daily",
    "date": "2026-11-13",
    "label": "Fri 13 Nov 2026",
@@ -368,15 +323,6 @@
    "slides": 8
   },
   {
-   "type": "briefing",
-   "date": "2026-11-06",
-   "label": "Fri 6 Nov 2026",
-   "title": "Daily briefing · 6 stories",
-   "base": "media/digests/2026-11-06-daily-1794033252/",
-   "first": 0,
-   "slides": 8
-  },
-  {
    "type": "daily",
    "date": "2026-11-06",
    "label": "Fri 6 Nov 2026",
@@ -385,15 +331,6 @@
    "base": "media/daily/2026-11-06/",
    "first": 1,
    "slides": 7
-  },
-  {
-   "type": "briefing",
-   "date": "2026-11-05",
-   "label": "Thu 5 Nov 2026",
-   "title": "Daily briefing · 4 stories",
-   "base": "media/digests/2026-11-05-daily-1793933805/",
-   "first": 0,
-   "slides": 6
   },
   {
    "type": "daily",
@@ -424,15 +361,6 @@
    "slides": 8
   },
   {
-   "type": "briefing",
-   "date": "2026-11-02",
-   "label": "Mon 2 Nov 2026",
-   "title": "Daily briefing · 4 stories",
-   "base": "media/digests/2026-11-02-daily-1793673942/",
-   "first": 0,
-   "slides": 6
-  },
-  {
    "type": "daily",
    "date": "2026-11-02",
    "label": "Mon 2 Nov 2026",
@@ -459,15 +387,6 @@
    "base": "media/digests/2026-10-30-daily-1793427141/",
    "first": 0,
    "slides": 8
-  },
-  {
-   "type": "briefing",
-   "date": "2026-10-29",
-   "label": "Thu 29 Oct 2026",
-   "title": "Daily briefing · 7 stories",
-   "base": "media/digests/2026-10-29-daily-1793341785/",
-   "first": 0,
-   "slides": 9
   },
   {
    "type": "daily",
@@ -544,15 +463,6 @@
    "slides": 13
   },
   {
-   "type": "briefing",
-   "date": "2026-10-19",
-   "label": "Mon 19 Oct 2026",
-   "title": "Daily briefing · 8 stories",
-   "base": "media/digests/2026-10-19-daily-1792465417/",
-   "first": 0,
-   "slides": 10
-  },
-  {
    "type": "daily",
    "date": "2026-10-19",
    "label": "Mon 19 Oct 2026",
@@ -597,16 +507,6 @@
    "base": "media/digests/2026-10-11-evening-1791734283/",
    "first": 0,
    "slides": 10
-  },
-  {
-   "type": "daily",
-   "date": "2026-10-09",
-   "label": "Fri 9 Oct 2026",
-   "title": "The Iran promise",
-   "summary": "One sentence from Washington moved oil and shares around the world.",
-   "base": "media/daily/2026-10-09/",
-   "first": 1,
-   "slides": 7
   },
   {
    "type": "weekly",
