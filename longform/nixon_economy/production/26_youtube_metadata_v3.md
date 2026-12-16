@@ -28,14 +28,14 @@ Subscribe for money history, explained: https://www.youtube.com/@FinanceHubW?sub
 
 CHAPTERS
 0:00 Sunday Night, August 15, 1971
-1:03 The Promise of $35 Gold
-3:21 The Crisis Nixon Inherited
-5:52 The Nixon Shock
-9:36 Life Under the Freeze
-12:32 Markets on a Rollercoaster
-15:12 The World Lets Go
-18:01 The Long Shadow
-20:10 Rescue or Mistake? The Verdict
+1:12 The Promise of $35 Gold
+3:30 The Crisis Nixon Inherited
+6:01 The Nixon Shock
+9:45 Life Under the Freeze
+12:41 Markets on a Rollercoaster
+15:21 The World Lets Go
+18:10 The Long Shadow
+20:20 Rescue or Mistake? The Verdict
 
 SOURCES (primary and key references used in the script)
 • Richard Nixon, Address to the Nation, "The Challenge of Peace," Aug 15, 1971; remarks on the Smithsonian Agreement, Dec 18, 1971 (The American Presidency Project, UCSB; Nixon Library)
@@ -76,7 +76,7 @@ nixon shock, nixon gold standard, end of the gold standard, 1971 gold standard, 
 "Rescue or mistake? Closing the gold window may have been hard to avoid. The price freeze and the pressure on the Fed were choices. Where do you land? Sources and archive credits are in the description. (Narration is an AI voice.)"
 
 ## End screen and playlists
-- End screen (last 15 s, re-time on the new render): left = Volcker video if published, else "Best for viewer"; right = subscribe. Keep VO fallback from `12`.
+- End screen 21:49–22:04 (last 15 s of the v3 render): left = Volcker video if published, else "Best for viewer"; right = subscribe. Keep VO fallback from `12`.
 - Playlists to create/add to: **Money History Documentaries** (long-form series), **The Nixon Shock (1971)** (long video + the 3 Nixon Shorts), **Inflation & the Fed** (Volcker/Burns/Fed Watch content).
 - Set the long video as "Related video" on all three Nixon Shorts.
 - Description link block (after playlists exist): "More documentaries: <playlist URL>" and "Next: how Paul Volcker crushed inflation: <URL>".
