@@ -1,3 +1,9 @@
+=== run 2026-12-16T23:14:09Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-16T23:02:07Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://news.google.com/rss/articles/CBMinAFBVV95cUxPbFFCbVZOd1dwWS1scUtzNVJYSkh
 https://news.google.com/rss/articles/CBMiggJBVV95cUxPUnMyaDN1SWFNYUsxa1l3OW5OWDBKQ0hnODlSemp6bFZfZnRxcFBKMVJTeEQ3THFweWR3N09CV3VnMDFONXVabktMYTNheHAwTEVpZ1hDNWJ5T3czV2F0ek96dTV5VFVRZS1lRW1QN2h6VTJHRF9yekpYTVo2WlkzenhvT3VFY3ZmcHVYWHoxU2R6VlNJWF9PdWZOaE9kQUZlcm8wenE5WkVHNV83MW5YcWE0Mk5tbGJFU2hFSm5mWFo2WkRULUZUT2p3Y1FtZ3ktSU1mN05aNFprY1VwMTh6YWxveUYzNGJMYk96M1FhbXlZQ1NxcHZWOUdKMVZOS2lKS0HSAYcCQVVfeXFMTUtwZUw3N1pfcmlhcmRINkNPSHhEMWIxM3JpaGdjTjh5NzFBZm1kTXZBd3QzZjdCTXRvS3k4dkM4bmJpMGFKYUQtS0FjamV1NXBud2wyaGREeDI0QXhSM19ZeWZaZDhrZVR1d2tkY0hUdnNtYWpvaWgzWVdITDRaWkJTcV9uTlBnbXRNNFhva1ZIUkxMUzdVbFE3Yi1NUFVRS1NQdTNhdTdLV0ltUVhvaTlNVjQ1TmZ1TEdkYW1sdDVZSFFtX2pDMXZaOHpwdS1USmpNSVhVWW44enJ4VDNUcndTc2Y5a3hFbjltNTdYRjgtbkRtaDhDVlpkQU5kTUswYkNtMkRQQWs?oc=5
   written by Gemini
   Groq GPT-OSS: PASS - All factual statements about GIFT Nifty rising and indicating a positive start for Sensex and Nifty are directly supported by the cited Moneycontrol and News18 articles.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the GIFT Nifty rise and its signal for a positive start for Sensex and Nifty are directly supported by both provided sources, and the location and source attribution are c
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
