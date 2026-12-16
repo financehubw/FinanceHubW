@@ -1,3 +1,56 @@
+=== run 2026-12-16T15:57:04Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+96/171 sources returned news, 1129 recent items
+258 new trusted stories, posting up to 1 this run
+---
+🇺🇸 NASDAQ REBOUNDS 1% AS TECH STOCKS RISE
+
+📌 US tech stocks rose, lifting the Nasdaq 1% after flat November retail sales.
+📊 Nasdaq: +1%
+💡 Flat retail sales show consumer spending did not grow or shrink.
+#Nasdaq
+
+📍 US · 📰 Mint · ✅ 4 sources
+https://www.livemint.com/market/stock-market-news/us-stock-markets-today-nasdaq-futures-rise-as-nvidia-anthropic-chip-stocks-rally-ahead-of-retail-sales-pmi-data-11797422744813.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (Nasdaq +1%, tech stocks rise, flat November retail sales) are directly supported by the cited sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
+  Groq Qwen: PASS - All factual claims regarding the Nasdaq's 1% rise, the flat November retail sales data, and the attribution to US markets and Mint are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇺🇸 S&P 500 AND NASDAQ RISE WHILE DOW FALLS 175 POINTS
+
+📌 The S&P 500 and Nasdaq rose due to chip stocks, while the Dow fell 175 points.
+📊 Dow Jones: -175 points
+
+📍 US · 📰 Yahoo Finance UK · ✅ 2 sources
+https://news.google.com/rss/articles/CBMie0FVX3lxTE8zQjVIZ0VGaEpBNHBkSndaZkNSRHZyUFdVcUFNcXVKWVNCNE9wbmVrT0lKQ3JfdUdpXzFRRUtCbXdRN05LZmhDUGhzUldvRkhpTlRYcGpCTTRoX2MzTHY4dVY1Wld3ZVVpRWtwekRZelIzbzEtRFIyd21kNA?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly backed by the Yahoo Finance UK and CNBC TV18 sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: FAIL - The post cites only one source (Yahoo Finance UK) but claims '2 sources', and the Yahoo Finance UK headline refers to futures rising, not the specific closing moves described in the post which are sup
+  -> blocked by fact-check
+---
+🇮🇳 SEBI BARS ENTITIES FROM IPO GREY MARKET DATA
+
+📌 India's regulator barred financial firms from promoting unofficial IPO market data.
+
+📍 India · 📰 Business Standard · ✅ 8 sources
+https://news.google.com/rss/articles/CBMi1gFBVV95cUxPR1RkZVlXZU1NTkZZUkNzVmEza1FKRTZoZTZDeXNqanV5Njdvd0MxZzdSaUV2cmpLb1ZSRFI4dGdRNGs4TVZfOTBIZFREQkZGZUZWbmNpck9MZERSNXhjWHdpdzJ5b1JrZVB3aF9jaDcwaVRjU0xjd052UmMwU3hHUTNKN3RVMTd1SGFpY1RNZ2VUcEJmN3hEazJCeWRnYnB3aHN6MmdvQlFfM0Q1RWMyWHRuSjgyZDZpcXlVaTZ2VTJOeWdvMmp3VlhKNWZfM3hoS3V0YlVn0gHbAUFVX3lxTFBnWW45RU02TFlBRW1sZTFqVWdGaExtcDlNZTFYTjc2Q3dHVmR6bHBvVUNxRTkzZmJrU2d5b3VqS3JUamJ5V2FZd2wwZzVWVU5wT2JqbUxQZ19kRjdlRHQwcTVIUGNrTEo0Vm5RX0lyNjlkQ2pDYjd2Q1c0Skd3YmhrTkRCVXRLeTBfaWVZTHVBVlo0dldrQ3hxOUotOG0yVFdiVUNfc2FteFR0ZU45U2hDcEhVZEs1eld5MGVidHh6c0k1YWQ5YU9fa3c1OG1jSUNrT1YtejdyQ29HSQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about SEBI barring entities from promoting unofficial IPO grey market data are directly supported by the Business Standard source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Business Standard source.
+  Groq Qwen: PASS - The post accurately reflects the source reports that SEBI barred market entities from associating with or promoting IPO grey market data, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-50352542d8b5
+done: 1 post(s) this run
 === run 2026-12-16T13:54:32Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1445,56 +1498,3 @@ https://news.google.com/rss/articles/CBMihAJBVV95cUxNTHBhY2hOTXV1WG9jbDBkX0UtVlh
 ---
 🌏 ASIAN STOCKS RISE AHEAD OF CENTRAL BANK DECISIONS
 
-📌 Asian stocks rose as markets expect 3 central banks to hike rates by 0.25%.
-📊 Kospi: +1.9%
-
-📍 Asia · 📰 Economic Times · ✅ 4 sources
-https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-bounce-eyes-on-central-banks-and-nvidia/articleshow/136712822.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about Asian stocks rising, three central banks expected to hike 0.25%, and Kospi +1.9% are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - (plain-text verdict)
-  Groq Qwen: PASS - All factual claims regarding the rise in Asian stocks, the expectation of 0.25% rate hikes by three central banks, and the specific 1.9% gain in the Kospi are directly supported by the provided source
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-304d370bd64c
-done: 2 post(s) this run
-=== run 2026-12-14T01:11:13Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-13T23:11:50Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-13T22:09:33Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-13T21:13:57Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-13T19:13:37Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-13T17:14:35Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-13T15:17:18Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
