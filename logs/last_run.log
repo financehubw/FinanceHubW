@@ -1,3 +1,40 @@
+=== run 2026-12-16T13:54:32Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+101/171 sources returned news, 1166 recent items
+274 new trusted stories, posting up to 2 this run
+---
+🇮🇳 INDIAN BOND YIELDS RISE AS OIL PRICES GAIN
+
+📌 Indian government bond yields rose 2 basis points as crude oil prices climbed.
+📊 2036 Bond Yield: +2 bps
+
+📍 India · 📰 Economic Times · ✅ 2 sources
+https://economictimes.indiatimes.com/markets/bonds/indian-bonds-fall-hit-by-higher-oil-prices-us-yields/articleshow/136791620.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about a 2‑bps rise in the 2036 Indian bond yield and oil price increase are directly confirmed by the Economic Times article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Economic Times article.
+  Groq Qwen: PASS - All factual claims regarding the 2 basis point rise in the 2036 bond yield, the cause (oil prices), and the source attribution are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-ba490abfd9fd
+---
+🇺🇸 US STOCK FUTURES RISE AHEAD OF ECONOMIC DATA
+
+📌 US stock futures gained before new economic reports come out.
+💡 Futures (contracts on future prices) show how stocks might open.
+#Stocks
+
+📍 US · 📰 Reuters · ✅ 7 sources
+https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about US futures rising ahead of economic data and the definition of futures are directly supported by the cited Reuters article and other sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Reuters source and contain no unsupported or predictive statements.
+  Groq Qwen: PASS - The claim that US stock futures rose ahead of economic data is directly supported by multiple sources, and the general explanation of futures is accurate.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-f8572d4efc9e
+done: 2 post(s) this run
 === run 2026-12-16T11:51:30Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1461,40 +1498,3 @@ daily cap reached, nothing to do this run
   now, keep, n = dt.datetime.utcnow(), [], 0
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
 daily cap: 12, room left in the last 24h: 1
-80/171 sources returned news, 644 recent items
-re-check of earlier post: 5 fail / 0 pass
-172 new trusted stories, posting up to 1 this run
----
-🇬🇧 BANK OF ENGLAND EXPECTED TO RAISE RATES TO 4.25%
-
-📌 Traders expect the UK central bank to lift its base rate by 0.25% to 4.25%.
-📊 Expected base rate: 4.25%
-
-📍 UK · 📰 The Guardian · ✅ 3 sources
-https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row
-  written by Gemini
-  Groq GPT-OSS: PASS - All numbers, percentages, and attributions match the Guardian article.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the Guardian source.
-  Groq Qwen: PASS - All factual claims regarding the Bank of England, the expected rate hike to 4.25%, and the source attribution are directly supported by the provided Guardian article.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-79cc962bd76a
-done: 1 post(s) this run
-=== run 2026-12-13T13:16:21Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 52ced391a0
-daily cap: 12, room left in the last 24h: 1
---- special
-🧾 OUR WEEK, IN THE OPEN
-
-🔎 Stories scanned: 29,245
-✅ Confirmed by 2+ sources or official: 5,924
-🛑 Blocked by our fact-check: 92
-📢 Posted: 69
-⚠️ Corrections issued: 0
-
-We'd rather be right than first. Every correction is public.
-published to: website, Instagram Story
-66/171 sources returned news, 514 recent items
-151 new trusted stories, posting up to 0 this run
