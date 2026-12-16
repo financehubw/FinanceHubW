@@ -1,3 +1,118 @@
+=== run 2026-12-16T08:02:14Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 3
+--- special
+📚 FINANCE WORD OF THE DAY
+
+🔤 Sensex & Nifty
+💬 Scores that track India's biggest companies on the stock market.
+🧠 Sensex up means those big companies' shares rose on average.
+
+#LearnFinance #FinanceHubW
+published to: website, Instagram Story
+90/171 sources returned news, 1065 recent items
+251 new trusted stories, posting up to 2 this run
+---
+🇬🇧 UK INFLATION HOLDS AT 3.6%
+
+📌 UK inflation (the rate prices rise) stayed at 3.6% in November.
+📊 Inflation: 3.6%
+💡 Higher inflation means everyday goods and services cost more.
+#UK
+
+📍 UK · 📰 The Guardian · ✅ 17 sources
+https://www.theguardian.com/business/live/2026/dec/16/uk-inflation-interest-rate-economy-energy-prices-business-live-news-latest-updates
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited Guardian source and the general explanation is correct.
+  Groq GPT-OSS 20B: FAIL - Unsupported claim about 17 sources
+  -> blocked by fact-check
+---
+🌐 GOLD PRICES FALL ON RATE-HIKE BETS
+
+📌 Spot gold dropped 0.5% as investors expect higher interest rates.
+📊 Spot Gold: $3,686.46 (-0.5%)
+📊 US Gold Futures: $3,708.20 (-0.8%)
+#Gold
+
+📍 Global · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 7 sources
+https://www.thehindubusinessline.com/markets/gold/gold-slips-on-fed-rate-hike-bets/article71820763.ece
+  written by Gemini
+  Groq GPT-OSS: PASS - All numbers, percentages, and context are directly supported by the cited source.
+  Groq GPT-OSS 20B: FAIL - The source name and location do not match the cited article, and the claim of 7 sources is unsupported.
+  -> blocked by fact-check
+---
+🇮🇳 GOLD PRICES STRUGGLE
+
+📌 Gold prices remain under pressure due to rate-hike risks and a strong dollar.
+#Gold
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/money/personal-finance/gold-prices-struggle-to-recover-as-fed-rate-hike-risks-loom-will-they-touch-1-30-lakh-again-heres-what-experts-say-11797401224316.html
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims “✅ 2 sources” but only one distinct source (Livemint) is provided, which is unsupported.
+  -> blocked by fact-check
+---
+🇯🇵 JAPAN CRUDE OIL IMPORT PRICES UP 82%
+
+📌 Japan paid a record high for imported crude oil, jumping 82% compared to last year.
+📊 ¥125,120 per kilolitre
+
+📍 Japan · 📰 Oilprice.com · ✅ 2 sources
+https://oilprice.com/Latest-Energy-News/World-News/Japans-Crude-Oil-Import-Prices-Soar-82-to-Record-High.html
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim of “✅ 2 sources” is not supported by the provided references, which list only one source.
+  -> blocked by fact-check
+---
+🇮🇳 SENSEX CRASHES OVER 800 POINTS
+
+📌 Indian stock markets fell sharply as IT and government bank shares dropped.
+📊 Sensex: -848 points
+
+📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 5 sources
+https://www.thehindubusinessline.com/markets/sensex-crashes-over-800-points-nifty-sheds-215-points-as-psu-banks-it-stocks-drag/article71821459.ece
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (‑848‑point drop, IT and PSU bank weakness, location, source) are directly confirmed by the cited article.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the Sensex drop of 848 points, the involvement of IT and PSU bank stocks, and the source attribution are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: ~recursive/flint-latest:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🌐 GOLD DROPS 14% IN 2026
+
+📌 Gold fell about 14 percent in 2026 after a strong 2025 run.
+📊 Gold: -14% (2026)
+💡 Stronger dollar and higher yields often put pressure on gold prices.
+#Gold
+
+📍 Global · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/market/commodities/gold-price-forecast-can-it-recover-after-worst-year-since-2013-kitco-expert-says-patience-is-your-best-trade-right-now-11797400211857.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the Livemint source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source.
+  Groq Qwen: PASS - All factual claims regarding the 14% drop, the year 2026, the source attribution, and the general economic explanation are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-cb4021c7e28e
+---
+🇮🇩 INDONESIA RAISES INTEREST RATES
+
+📌 Indonesia's central bank hiked interest rates again to support its local currency.
+💡 Higher rates usually make loans costlier.
+#Indonesia
+
+📍 Indonesia · 📰 Yahoo Finance · ✅ 6 sources
+https://news.google.com/rss/articles/CBMioAFBVV95cUxQT2lzVkhxZzdMdVI5Wm5FSGpJSFR4RDh4MjZPWVZJdFJsLWU0SUZraXBHS0FGRzRUSUF1ZDBuU3haLW5oWGU5UEZIMXdzNzd6NkZWWE9ESHA2RW1RZjJHejdzenJWOTNBNHRicE1lWlhreUViVlBqUnpralVWU3RaRXRCQUtDdUM2ck1xbHVGWDd6aXRnVDJ3Z0hjZmxQZGMt?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about Indonesia's rate hike to support the rupiah are directly supported by the listed sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the central bank's action, the reason (supporting the currency), and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-7bc218208b31
+done: 3 post(s) this run
 === run 2026-12-16T05:55:58Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1383,118 +1498,3 @@ published to: website, Instagram Story
 
 📌 Nifty 50 gave top returns on ₹10,000 monthly plans, while crypto saw big losses.
 📊 Monthly investment: ₹10,000
-
-📍 India · 📰 Mint
-https://www.livemint.com/money/personal-finance/sip-in-2026-equity-gold-silver-and-crypto-compared-which-asset-delivered-the-highest-returns-over-one-year-11797145295100.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about Nifty 50 topping SIP returns, crypto losses, ₹10,000 monthly SIP, and source details are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint article.
-  Groq Qwen: PASS - All factual claims regarding the asset performance (Nifty 50 top, crypto losses), investment amount (₹10,000), location, and source are directly supported by the provided text.
-  -> HOLD by risk gate: crypto: CRYPTO
----
-🇮🇳 REDDIT TRADER CLAIMS ₹88,000 PROFIT TIMING GOLD
-
-📌 A trader made ₹88,000 profit by buying gold and selling before US inflation data.
-📊 Claimed profit: ₹88,000
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/money/personal-finance/gold-trading-strategy-reddit-user-claims-88-000-profit-by-timing-fed-led-fall-and-us-inflation-data-in-2026-11797151636068.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (profit amount, trader action, source, and location) are directly supported by the Livemint article.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the Mint source.
-  Groq Qwen: PASS - All factual claims regarding the profit amount, the trader's actions, and the source attribution are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-4362b8b147a3
-done: 2 post(s) this run
-=== run 2026-12-13T07:55:55Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-13T06:37:03Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-77/171 sources returned news, 588 recent items
-137 new trusted stories, posting up to 1 this run
----
-🇮🇳 INDIA 10-YEAR BOND YIELD MAY FALL TO 7.1%: SBI
-
-📌 SBI expects India's 10-year government bond yield to ease to 7.1% from 7.23%.
-📊 India 10-year yield: 7.23%
-
-📍 India · 📰 Economic Times
-https://economictimes.indiatimes.com/markets/bonds/indias-10-year-g-sec-yield-may-ease-to-7-1-by-december-end-6-75-7-by-march-2027-sbi/articleshow/136695013.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All numbers, predictions, and source attribution are directly supported by the Economic Times article.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
-  Groq Qwen: PASS - All factual claims regarding the entity (SBI), the specific yield figures (7.1% target, 7.23% current), and the source attribution are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-5e3f5fd5878d
-done: 1 post(s) this run
-=== run 2026-12-13T05:58:08Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: b41d75fe25
-daily cap: 12, room left in the last 24h: 4
---- poll
-🗳️ SUNDAY POLL
-
-Where are you putting most of your savings this month?
-
-Vote below 👇
-72/171 sources returned news, 565 recent items
-146 new trusted stories, posting up to 3 this run
-skip (off-topic or nothing new): India-Canada Trade Deal: No Tariff Concessions On Dairy, Meat, Poultry And Other Farm Products
----
-🇮🇳 GOLD DROPS 29 PERCENT FROM PEAK
-
-📌 Gold prices fell from a peak of 1.8 lakh rupees to 1.27 lakh rupees.
-📊 Peak: ₹1.8 lakh
-📊 Current: ₹1.27 lakh
-#Gold
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/market/commodities/gold-crashes-29-from-2026-peak-of-rs-1-8-lakh-to-rs-1-27-lakh-is-worst-behind-or-will-2027-bring-a-golden-comeback-11797088751453.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All numerical and factual claims are directly supported by the Livemint article.
-  Groq GPT-OSS 20B: PASS - All numerical and factual statements are directly supported by the cited Mint article.
-  Groq Qwen: PASS - All factual claims regarding the percentage drop, peak price, current price, location, and source are directly supported by the provided source text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-57bdb6f870a9
----
-🇮🇳 INDIA STOCKS FACE NEW TESTS IN 2027
-
-📌 India's $814 billion stock market comeback faces major tests beyond AI in 2027.
-📊 Market rebound: $814 billion
-#India
-
-📍 India · 📰 Economic Times · ✅ 6 sources
-https://news.google.com/rss/articles/CBMizAFBVV95cUxNM0o4cE1ZZHdOeWMweVpxSktaTmlqaTFlb2FPSmExOWx0N3pRWmplcjUtYXVEcUdrbVdKbHBfN2sxU0RkOVQwNnhLUVRpX1E0VDZUdWVuN2RidHc5X0ZCLUplVThMWVB0SnRMcmNDSkMyVm9INVZ0TXROd19fUlZ2QVBWLXhwNF9UdmprdXFQS2FrUTZXcnlIbEZKN1lHN3JQeTRhd19mYm9ZSWVkSUo5MS1QbGFaZjNPZXRaaGx1TGwwazZzRE10NUJzSmjSAdIBQVVfeXFMTldITzZwcDNHcUF4TjllZjBIS2x5T3lUWHlkUDJ0ME9FWGtla2wwalRwdl9jbFlDcjNqVkdlNlRRSnJjV3NyT2JkWVNYQTNrbWRqR2ZWdS1NTHFGcHRqS0l3dm1VdjZEcUtxNHJld0VRX1M1R215OTJiOVBwVjVpczR0MlVUQVpxWUdublhlaGppdkNwQ0ZvY0ZuZHRCN0ZUZ0hZUFJhb0tocURfTXJDS3dtdkt1LUd1MzhIU2dXVWl2dG9xdlhiWHpuY0NvNS0yOGJ3?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims (market size $814 billion, comeback, tests in 2027, India location) are directly supported by the cited Economic Times article and related sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the listed sources.
-  Groq Qwen: PASS - All factual claims regarding the $814 billion market value, the 2027 timeframe, and the 'tests beyond AI' narrative are directly supported by the provided sources, and the location and source attribut
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-3075fbc07454
----
-🇨🇦 CANADA AND INDIA AGREE TO CUT TARIFFS
-
-📌 Canada and India finished talks to cut or remove taxes on 95% of trade.
-📊 Tariffs cut: >95% of trade
-
-📍 Canada · 📰 Daily Times Of Bangladesh · ✅ 5 sources
-https://news.google.com/rss/articles/CBMiggFBVV95cUxQclEwalROd1ZnNFNNbWNJYTFfNXRUaVEtLWRGYXIyOXVfUGpJSmlOai13bnJaZ1o1dVJjNDU5anhiTWNMVVhYempzWk85SGdydEVLNzBOeFF0YV92TzJMdDdCcFFtMjRPdy1VdEpjUnZiNldSTFdJZTB2aVBDMlViNGJn?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The location 📍 Canada does not match the source Daily Times Of Bangladesh, which is based in Bangladesh
-  -> blocked by fact-check
----
-🇺🇸 FED SIGNALS MORE RATE HIKES IN 2027
-
-📌 The US central bank points to more interest rate (the cost of borrowing money) hikes in 2027.
-💡 Higher rates usually make loans costlier.
-#Fed
-
