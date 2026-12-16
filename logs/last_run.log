@@ -1,3 +1,10 @@
+=== run 2026-12-16T17:04:31Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 787bb296ed
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-16T16:18:17Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1491,10 +1498,3 @@ https://www.livemint.com/market/india-rate-swaps-signal-traders-see-end-to-rbi-s
 📌 Five key factors including oil prices may drive Indian stock markets on Dec 14.
 #Nifty
 
-📍 India · 📰 NDTV Profit · ✅ 2 sources
-https://news.google.com/rss/articles/CBMihAJBVV95cUxNTHBhY2hOTXV1WG9jbDBkX0UtVlhqN2JCUHczQlIxaG8wUnh2N0ZZQXJhUlVxNE1sVmoxOVotaGZJbGJvNmxGVWZSNkxyMGpIOHNFdWxuUUlURWZic0loNVFJa3Q3eWRkZWFpNlE0aXRFVC1CUTN3VmFMajgxZlU4RmdlZE1KZjhGZG9WXzNhTG1qUjhtNlZ5YmFsLW5WV2hzeGFxVmdzQlBUcTMwbnllLUctSk1LbjJBbDVZNXRId1pacVZSeXZ4d0ZuZC1XWVh1SkVVYTZJMkZ3NWllZElpbFhpRGJXcGVaeDI5cHNlQlBhenBfNnBHZUpzQ2pCcUpBUW1jSdIBjAJBVV95cUxOemVyaEYyclJaRjViaTQ5UUNVRFJQRU84XzJWSjY4bDBvakRYNkNDYVc5VkEwVWJsRVg0TDUtQjFXeGN3Q3hfWE9OQ3J2Uk42SGlWdUd2YTZNdEV1dWVjYVJBeWI4UjdZODJKSS1SRmx4WDhpSWJiU2FxRnVnZ2h0a0s1UzBGZEFUY1BYa1ZYV2NxaldCMzdqNHZ0RDJOc2cxSWRodU1aSWpjMVdwNlVkMEJtczVPQWxDX245OHRJZ0sxaXJOSldJRm5mWl83MlAyQk9HUS0zZS1DcVJNQzIzT1hUc3Z6WXpwdDZ5Mk9Zanp6N2owWmtXOHRiWXN1aHdDTjNmYndYMGc1c3RD?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post predicts that five factors may drive Indian stocks on Dec 14, which is a forward‑looking statement.
-  -> blocked by fact-check
----
-🌏 ASIAN STOCKS RISE AHEAD OF CENTRAL BANK DECISIONS
