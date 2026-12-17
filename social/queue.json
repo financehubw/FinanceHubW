@@ -6392,6 +6392,75 @@
    "sources": [
     "Shopify price history, Yahoo Finance (split-adjusted), at render time"
    ]
+  },
+  {
+   "file": "monthly_meli_2008.mp4",
+   "title": "$100 a month into MercadoLibre since 2008 is now worth this",
+   "caption": "$100 every month into MercadoLibre since 2008.\nToday that would be worth about $296,042 (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in MercadoLibre since 2008 = *$296,042*",
+   "thumb_photo": "online shopping",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-17",
+   "sources": [
+    "MercadoLibre price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_cat_2009.mp4",
+   "title": "$1,000 in Caterpillar in 2009 is now worth this",
+   "caption": "In 2009, Caterpillar was making machines in a recession.\n$1,000 in it then would be worth about $24,566 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Caterpillar in 2009? 👇",
+   "thumb": "$1,000 in Caterpillar 2009 = *$24,566*",
+   "thumb_photo": "bulldozer",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-17",
+   "sources": [
+    "Caterpillar price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_orcl_2015.mp4",
+   "title": "$1,000 in Oracle in 2015 is now worth this",
+   "caption": "In 2015, Oracle was a database company.\n$1,000 in it then would be worth about $2,536 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Oracle in 2015? 👇",
+   "thumb": "$1,000 in Oracle 2015 = *$2,536*",
+   "thumb_photo": "server room",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-17",
+   "sources": [
+    "Oracle price history, Yahoo Finance (split-adjusted), at render time"
+   ]
   }
  ]
 }

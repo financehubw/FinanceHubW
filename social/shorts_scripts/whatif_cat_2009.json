@@ -1,0 +1,51 @@
+{
+ "id": "whatif_cat_2009",
+ "title": "$1,000 in Caterpillar in 2009 is now worth this",
+ "thumb": "$1,000 in Caterpillar 2009 = *{growth:CAT:2009-03-02}*",
+ "thumb_photo": "bulldozer",
+ "thumb_tag": "WHAT IF",
+ "caption": "In 2009, Caterpillar was making machines in a recession.\n$1,000 in it then would be worth about {growth:CAT:2009-03-02} today (price growth only, no dividends).",
+ "comment": "What would you have done with Caterpillar in 2009? 👇",
+ "tags": [
+  "#investing",
+  "#stocks",
+  "#money",
+  "#whatif",
+  "#finance",
+  "#compounding"
+ ],
+ "sources": [
+  "Caterpillar price history, Yahoo Finance (split-adjusted), at render time"
+ ],
+ "scenes": [
+  {
+   "say": "In 2009, Caterpillar was making machines in a recession.",
+   "photo": "bulldozer",
+   "clip": {
+    "kicker": "Texas",
+    "year": "2009",
+    "text": "Caterpillar: making machines in a recession"
+   }
+  },
+  {
+   "say": "Say you put in one thousand dollars.",
+   "photo": "dollar bills",
+   "big": "$1,000",
+   "sub": "2009"
+  },
+  {
+   "say": "Watch what it turns into. Today, it would be worth about {growth:CAT:2009-03-02}.",
+   "growth": {
+    "tick": "CAT",
+    "name": "Caterpillar",
+    "start": "2009-03-02"
+   }
+  },
+  {
+   "say": "Time in the market does the heavy lifting.",
+   "photo": "hourglass",
+   "big": "Time",
+   "sub": "the real ingredient"
+  }
+ ]
+}
