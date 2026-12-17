@@ -1,28 +1,28 @@
 {
  "channel": {
   "viewCount": "72635",
-  "subscriberCount": "38",
+  "subscriberCount": "39",
   "hiddenSubscriberCount": false,
   "videoCount": "189"
  },
  "analytics": "ok",
  "traffic_sources": {
-  "SHORTS": 66736,
-  "YT_SEARCH": 2250,
-  "YT_OTHER_PAGE": 1311,
-  "YT_CHANNEL": 257,
+  "SHORTS": 67714,
+  "YT_SEARCH": 2273,
+  "YT_OTHER_PAGE": 1319,
+  "YT_CHANNEL": 278,
   "SUBSCRIBER": 30,
   "EXT_URL": 28,
+  "NO_LINK_OTHER": 7,
   "HASHTAGS": 7,
-  "NO_LINK_OTHER": 6,
   "SOUND_PAGE": 4,
   "RELATED_VIDEO": 3,
   "NOTIFICATION": 3,
   "PLAYLIST": 2
  },
  "countries": {
-  "US": 49437,
-  "CA": 3157,
+  "US": 50343,
+  "CA": 3177,
   "GB": 2423,
   "AU": 1316,
   "DE": 948,
@@ -2063,8 +2063,8 @@
    "views": 82,
    "likes": 0,
    "comments": 1,
-   "avg_view_pct": 62.7,
-   "avg_view_sec": 13,
+   "avg_view_pct": 72.8,
+   "avg_view_sec": 15,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2357,8 +2357,8 @@
    "views": 17,
    "likes": 1,
    "comments": 1,
-   "avg_view_pct": 22.2,
-   "avg_view_sec": 7,
+   "avg_view_pct": 380.4,
+   "avg_view_sec": 121,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2371,8 +2371,8 @@
    "views": 119,
    "likes": 3,
    "comments": 1,
-   "avg_view_pct": 69.4,
-   "avg_view_sec": 13,
+   "avg_view_pct": 70.7,
+   "avg_view_sec": 14,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2413,7 +2413,7 @@
    "views": 138,
    "likes": 1,
    "comments": 1,
-   "avg_view_pct": 42.0,
+   "avg_view_pct": 42.3,
    "avg_view_sec": 13,
    "subs_gained": 1,
    "shares": 0
@@ -2427,8 +2427,8 @@
    "views": 408,
    "likes": 3,
    "comments": 1,
-   "avg_view_pct": 59.9,
-   "avg_view_sec": 9,
+   "avg_view_pct": 151.1,
+   "avg_view_sec": 24,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2511,8 +2511,8 @@
    "views": 53,
    "likes": 0,
    "comments": 0,
-   "avg_view_pct": 55.2,
-   "avg_view_sec": 12,
+   "avg_view_pct": 50.5,
+   "avg_view_sec": 11,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2525,8 +2525,8 @@
    "views": 59,
    "likes": 0,
    "comments": 0,
-   "avg_view_pct": 51.7,
-   "avg_view_sec": 15,
+   "avg_view_pct": 50.5,
+   "avg_view_sec": 14,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2538,7 +2538,11 @@
    "duration": "PT34S",
    "views": 1048,
    "likes": 11,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 56.8,
+   "avg_view_sec": 19,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "m-AXReaCrVs",
@@ -2556,8 +2560,8 @@
    "posted": "2026-12-17T16:17:49Z",
    "title": "Fed Vice Chair Barr: SVB was a textbook case of mismanagement #Shorts",
    "duration": "PT32S",
-   "views": 244,
-   "likes": 1,
+   "views": 949,
+   "likes": 5,
    "comments": 1
   }
  ]
