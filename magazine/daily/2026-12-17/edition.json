@@ -1,0 +1,132 @@
+{
+ "writer": "Gemini",
+ "regions": [
+  {
+   "name": "EUROPE",
+   "text": "The European Commission fined TikTok 1.9 billion euros over addictive design features."
+  },
+  {
+   "name": "THE AMERICAS",
+   "text": "The U.S. House approved a bill to ban Chinese cars until at least 2042."
+  },
+  {
+   "name": "MIDDLE EAST",
+   "text": "Brent crude was trading at $88.05 per barrel, with West Texas Intermediate at $79.94 per barrel."
+  }
+ ],
+ "story_ids": [
+  1,
+  30,
+  34,
+  27,
+  19,
+  20,
+  15
+ ],
+ "review": [
+  {
+   "slot": "big",
+   "story": 1,
+   "free_checkers": "Groq GPT-OSS 20B: FAIL - The slide claims consumer prices are rising, but none of the sources explicitly state that consumer prices are rising."
+  },
+  {
+   "slot": "pol",
+   "story": 30,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "biz",
+   "story": 34,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "up",
+   "story": 27,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r1",
+   "story": 19,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r2",
+   "story": 20,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r3",
+   "story": 3,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r3",
+   "story": 15,
+   "free_checkers": "passed"
+  }
+ ],
+ "cover_title": "The central bank",
+ "cover_dek": "A higher cost for borrowing money aims to slow rising prices.",
+ "big_headline": "The European Central Bank raised its deposit rate to 2.75% on Thursday.",
+ "big_body": "This is the third increase this year, made as an energy shock keeps inflation high and consumer prices rising.",
+ "big_stat": "2.75%",
+ "big_stat_l1": "The deposit rate set by",
+ "big_stat_l2": "the central bank",
+ "pol_headline": "Plans for digital finance",
+ "pol_body": "UK regulators set out a shared path for tokenisation, a digital way to record ownership of assets, to help drive UK economic growth.",
+ "pol_stat": "£33bn",
+ "pol_stat_l1": "what tokenisation could",
+ "pol_stat_l2": "add to UK GDP a year by 2035",
+ "biz_headline": "Accenture reports strong results",
+ "biz_body": "It posted $19.44 billion in quarterly revenue, driven by higher demand for consulting and managed services.",
+ "biz_stats": [
+  {
+   "value": "+5%",
+   "name": "Consulting",
+   "note": "rose to $9.82B"
+  },
+  {
+   "value": "+4%",
+   "name": "Managed services",
+   "note": "rose to $9.62B"
+  }
+ ],
+ "up_headline": "U.S. tariff deadline might be delayed",
+ "up_body": "Taxes on imported goods could be put off past Jan. 1 if trade talks see progress, according to the U.S. Ambassador.",
+ "cover_photo": "pumpjack",
+ "big_photo": "ecb",
+ "pol_photo": "boe",
+ "biz_photo": "servers",
+ "up_photo": "whitehouse",
+ "sources_used": [
+  "Al Jazeera",
+  "Bitcoin Magazine",
+  "Bloomberg",
+  "Business",
+  "CityNews Toronto",
+  "CoinCodex",
+  "Economic Times",
+  "FCA"
+ ],
+ "market": {
+  "title": "Shares, gold, bitcoin",
+  "rows": [
+   {
+    "chg": "+3.0%",
+    "color": "#0B6B3A",
+    "text": "<strong>US shares</strong> (the S&amp;P 500) closed at 7,181."
+   },
+   {
+    "chg": "+2.5%",
+    "color": "#0B6B3A",
+    "text": "<strong>Gold</strong> rose to about $3,730 an ounce."
+   },
+   {
+    "chg": "+5.1%",
+    "color": "#0B6B3A",
+    "text": "<strong>Bitcoin</strong> trades at about $46,235."
+   }
+  ]
+ },
+ "status": "draft"
+}
