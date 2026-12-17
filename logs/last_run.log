@@ -1,3 +1,63 @@
+=== run 2026-12-17T13:42:20Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+90/171 sources returned news, 1075 recent items
+250 new trusted stories, posting up to 1 this run
+---
+🇪🇺 ECB RAISES INTEREST RATES TO 2.75%
+
+📌 The European Central Bank raised interest rates to 2.75% as energy costs stay high.
+📊 ECB deposit rate: 2.75%
+
+📍 Europe · 📰 Business · ✅ 13 sources
+https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim of "13 sources" is not supported by the listed six sources
+  -> blocked by fact-check
+---
+🌐 GOLD RISES AS US DOLLAR WEAKENS
+
+📌 Gold prices moved higher as the US dollar lost strength.
+💡 A weaker dollar often makes gold cheaper for buyers using other currencies.
+#Gold
+
+📍 Global · 📰 Somoy News · ✅ 3 sources
+https://news.google.com/rss/articles/CBMia0FVX3lxTE93SWVfS3MwZF9mWUx0Ym1GeHlPVUNPYXIwc0ZHaWN0c0hXbkF3cXZ4OTFRbW1Mamt6NmwwMEwyRjRxcUJGQ1gzcDVXYTNrdUpJcHBnQnVNbG45dHp2Nkh0ZXVaV1c2LWtfV01N?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about gold rising as the dollar weakens are directly supported by the cited sources.
+  Groq GPT-OSS 20B: FAIL - Source name does not match all cited sources
+  -> blocked by fact-check
+---
+🇺🇸 FED OFFICIAL SAYS MORE RATE HIKES NEEDED
+
+📌 Fed official Hammack says a few more interest rate hikes are needed.
+💡 Higher interest rates usually make loans and mortgages more costly.
+#Fed
+
+📍 US · 📰 Yahoo Finance UK · ✅ 7 sources
+https://news.google.com/rss/articles/CBMif0FVX3lxTE5iZGVMY3pWZk56WFBLY3EzT045TmhUYUd5eDMtRGRYMTE0bnFDSXdxeG5OZkZmbHppbjh2d3NjMWtqT1pRamFkVlNuNjJ4MzVxX2duVE11T01lWUFzcXpDbTdHSXBZSndDM0FXVjFqcHo4d2J0SEFKbVZRdVJSTW8?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims are directly supported by the cited Yahoo Finance UK article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source and the general explanation is accurate.
+  Groq Qwen: FAIL - The source headlines explicitly state the rate hikes are needed in 2027, but the draft post omits this critical timeframe, implying the hikes are needed immediately or in the current cycle, which is a
+  -> blocked by fact-check
+---
+🇮🇳 CARLSBERG INDIA IPO SUBSCRIBED 80% ON DAY 1
+
+📌 Carlsberg India's ₹3,673-crore share sale was 80% booked on its first day of bidding.
+📊 Day 1 subscription: 0.80x
+
+📍 India · 📰 Fortune India · ✅ 6 sources
+https://news.google.com/rss/articles/CBMizAFBVV95cUxNX1h1cUZLbEdOVXkwazVPMkZSSy1aeE4zSkJwempoNHZZNkthTmFMcDczV1FhVGRadWcwQmRhNVFEaFF1MnRSU1VPRUV1OHh6eGNlcTVsUk5BQ0FSUTZPTFBRaHltb1F0WFR6eXhEM3JpT1lJbzltcTZpT3RZcXpnMkNXV2pYU3A4elRjMmtCYTVVSVVIREpueUN5SVE0eDRUVW9mcW42Z2JtY1lpVm54cUt3LTdQMEYtb2NqNTBKelJSTXZUMUxqcDZoQXjSAdoBQVVfeXFMTzc4ZGZ0bmlBazNUSGpBeVdDTGxxYjFLcXFMTnhvMFJPU09oS1U3OGtlNWhJNkh2Vy1WYjlUNGMzeFlVQkl6ekw1enM4TWxjZE50cjV5LWFFYlNET1NXbUJMc2kybTdCak00M2dUaURvVkxKN2hKNGduNVJOUTRUek10bUpwYUhfNFVtY2RzT0dabzFBcnVYZUhZMFh3UDR2d0VlcWUwZkJwSnZtb1J1V24zenRDWVN6Tlh0N2l6X0VLR3dncE01TTJ6ZU9NOHRtVlFUcnhQSExSNWc?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about subscription level, amount, and sources are directly supported by the cited articles.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the listed sources.
+  Groq Qwen: PASS - All factual claims regarding the 80% subscription, 0.80x multiple, and ₹3,673-crore issue size are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-3d0b98157e04
+done: 1 post(s) this run
 === run 2026-12-17T13:12:43Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1438,63 +1498,3 @@ https://news.google.com/rss/articles/CBMimwJBVV95cUxQOTRMVnZ5Ym00NEl1MjNxbGtldks
 🇺🇸 US STOCK FUTURES RISE
 
 📌 US stock futures ticked up as tech stocks recovered ahead of economic data.
-💡 Market movements reflect investor expectations for upcoming economic data.
-#WallStreet
-
-📍 US · 📰 Yahoo Finance · ✅ 5 sources
-https://news.google.com/rss/articles/CBMinAFBVV95cUxPVl81T0VGSmpCWmNvNV9ld2xPOWVLTDR2bGV5T1h5X0FnNXBIZFhNYmQ4cTQ1SDRsUzJrb0wxTklhbVJ0UE83YXJtQTRieUpGakxCaFhpRm1tcVVTOGx6Wm9FTXJOUzBhNHF3NkVoRUF2QnFaak1kb01PTGNmN25ibXR0VHdvUVBqNUFiVXFhbTlVbFI1emdPRndLa2I?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims "✅ 5 sources" but the listed sources total six entries, so the source count is unsupported
-  -> blocked by fact-check
----
-🇮🇳 SEBI PLANS RULES FOR PRE-IPO TRADING
-
-📌 India's market watchdog is drafting rules for a regulated platform to trade shares before they list.
-
-📍 India · 📰 Economic Times · ✅ 5 sources
-https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-weighs-rules-for-pre-ipo-trading-platform-to-ensure-they-dont-become-substitute-for-listing/articleshow/136729115.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements are directly supported by the cited Economic Times article and related sources
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding SEBI's drafting of rules for a pre-IPO trading platform are supported by the sources, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-72b267df686c
-done: 1 post(s) this run
-=== run 2026-12-14T13:44:20Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-103/171 sources returned news, 1256 recent items
-277 new trusted stories, posting up to 1 this run
----
-🇨🇦 CANADA INFLATION FALLS TO 2.4%
-
-📌 The yearly inflation rate (the speed prices rise at) dropped to 2.4% in November.
-📊 Inflation: 2.4%
-
-📍 Canada · 📰 The Globe and Mail · ✅ 6 sources
-https://www.theglobeandmail.com/business/economy/article-statistics-canada-inflation-report-november/
-  written by Gemini
-  Groq GPT-OSS: PASS - The post's claim that Canada's annual inflation fell to 2.4% in November is directly supported by the Globe and Mail source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the inflation rate (2.4%), the month (November), the country (Canada), and the source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-c84cb1338530
-done: 1 post(s) this run
-=== run 2026-12-14T11:52:16Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 71eb2c372b
-daily cap: 12, room left in the last 24h: 1
-107/171 sources returned news, 1225 recent items
-298 new trusted stories, posting up to 1 this run
----
-🌐 US FUTURES AND ASIAN STOCKS RISE AHEAD OF RATE DECISIONS
-
-📌 Stock futures in the US and Asian shares climbed ahead of central bank meetings.
-
-📍 Global · 📰 Yahoo Finance · ✅ 5 sources
