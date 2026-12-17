@@ -1,3 +1,77 @@
+=== run 2026-12-17T17:00:20Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: a3268f401e
+held post expired: 73fd1a8770
+daily cap: 12, room left in the last 24h: 2
+102/171 sources returned news, 1132 recent items
+254 new trusted stories, posting up to 2 this run
+---
+🇺🇸 US STOCKS RISE AS TECH SHARES RALLY
+
+📌 US markets surged for a second day as technology and AI stocks bounced back.
+📊 Dow: +465 pts
+💡 Higher stock prices usually boost the value of pension and investment funds.
+
+📍 US · 📰 Mint · ✅ 8 sources
+https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-rises-3-nvidia-soars-10-as-ai-stocks-extend-wall-street-rally-for-2nd-day-accenture-q1-out-11797520843030.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All numeric, directional, and source claims are directly supported by the cited articles
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the market direction, specific index gains (Dow +465), and the second-day rally are supported by the provided sources, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-144d6671b6d2
+---
+🌐 ETHEREUM TEAM WARNS OF NEW CRYPTO SECURITY ATTACK
+
+📌 Ethereum researchers found a major flaw in the code used to protect crypto wallets.
+💡 Weak security code can make stored digital assets easier to hack.
+
+📍 Global · 📰 The Block · ✅ 5 sources
+https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims a "major flaw in the code used to protect crypto wallets," which is not directly stated in the cited source that mentions an attack on elliptic‑curve cryptography, not a wallet code fl
+  -> blocked by fact-check
+---
+🌐 OIL PRICES JUMP 3% AFTER MIDDLE EAST TANKER ATTACKS
+
+📌 Oil prices rose 3% to $89 a barrel after attacks on ships raised supply fears.
+📊 Brent crude: $89 (+3%)
+
+📍 Global · 📰 Economic Times · ✅ 10 sources
+https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-accenture-micron-nvidia-broadcom-intel-amd-chip-earnings-wall-street-futures-treasury-yield-fed-rate-hike-jobless-claims-housing-data-brent-oil-price-news-17th-december-2026/liveblog/136823094.cms
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim of "✅ 10 sources" is unsupported; only six sources are listed.
+  -> blocked by fact-check
+---
+🇺🇸 🔄 UPDATE: S&P 500 ADDS $1.5 TRILLION IN 45 MINUTES AS STOCKS SURGE
+
+📌 US markets jumped further, with the S&P 500 adding $1.5 trillion in just 45 minutes.
+📊 Dow: +699 points
+
+📍 US · 📰 Economic Times · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiwAJBVV95cUxQckRrbkhSa0x2aXRocGtCRTdEeTY4cEdVbzJJNU1sZ2M2Z21pU1B1TF8ySl9SaDFmOGhaTmp1Zlk1X011aDZTM2U0OVRrREhjOUtycjhuOGo1VVF4U3NjeFhiVkFqM01GVE83by1vLVRHQ3owN2lHX25wM3VpXzNjS3o1ZllsUFdZQmd3OVRyb2hvV0hnNXZRLWJmenkzcExkZ0xEUzJmRjlJWDV1bXN1d3ZZZl93V0pXQnRqWTZYenFXYW5KX29CTk9Xd3VOTGVrVHpRdlByMnBwU1d2Y3N0czVFQWZjUFYtTHlTaC16Q0x6cXA4a3NXeXBHejZob09LdGZ0ZXNVM09XMlRuS2treWc3LUxRcGpGQTJvN1NJQjN2VHo4Z2FwbFBXYndHM0lLODY2TW5YTnhlNXY0eEc2T9IBxgJBVV95cUxNXzZpdGhqeFA5azZ0eGM1SVNKM1N5Qk5NeFE0c2ZOSnZOc1B2MzdCc3V1bllLaW5qRHpmSmpwUHN0elh5Z25EZUM1TFpqaEltZm45MV9XS2Z5el9Fb1JnWTVIRHBtRFdXek9lTFVRb1RBa1R4WTR4aC1JX0Zxcmk3al8ybGFweGxWRkJwT1BDdWIzWUpmcG10TXJLbFJjYUd6ZGZRMEZvRXhlVjNOWjRTWjVYYnRFRzJDQ08tUG14T1lhR2JpbmUzamduM3hvaFEya0VZV1JGcW41N3g3MkdBZVRWckFwcnp3TEh3U3ZYd2dnZEJwSmVtMjByS0lpeEhYMGplNmh3ZlpBUDV4ekRBNU1Md3NGcC00UExOa013elFIVXFzengxQUJpSGJteXZVdUE5RkRVUGRvLUN6QlhjVjJsYW5pdw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (S&P 500 $1.5 trillion gain in 45 min, Dow +699 points) are directly confirmed by the Economic Times article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the S&P 500 gain, Dow points, and source attribution are directly supported by the provided sources.
+---
+🇪🇺 ECB CONSIDERS MORE INTEREST RATE HIKES
+
+📌 ECB officials left the door open for more rate hikes as inflation stays high.
+💡 Higher interest rates usually make loans and mortgages more expensive.
+#ECB
+
+📍 Europe · 📰 Investing.com UK · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMzFkWTFIMWt3MFhOZXk0VkZGRUVBMEg1a19senp6d2dNbUlmZ1NGUFRnUU42N1pqOTI0ekZSV3BfZ0V4OV90UTlTTDNfSmpja09IQ0ZJTWxxQWNGM2RHM0ZmRkJ5cVZzQk9nTXpjODFVQkxOLTJjd2RKd1lLUlZrcG9Fd1ktVlRxbllBNnNSbzQ2SHVUNFJ5X0FOampBeHJSRG9RVjNCS3JYNFBNVVpRalJSVndOQXdHNktNMDdQSzlzNk0?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the cited sources
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - The post accurately reflects the source headlines regarding ECB officials considering further rate hikes due to sticky inflation, and the general explanation of interest rate impacts is correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-88aa2b669d39
+done: 2 post(s) this run
 === run 2026-12-17T15:02:11Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1424,77 +1498,3 @@ New videos on FinanceHubW 👇
 https://www.youtube.com/@FinanceHubW
 published to: website, Instagram Story
 101/171 sources returned news, 978 recent items
-239 new trusted stories, posting up to 1 this run
----
-🌐 BITCOIN SINKS TO $45,500
-
-📌 Bitcoin dropped to $45,500 as interest rate worries reduced demand for crypto.
-📊 $BTC: $45,500
-
-📍 Global · 📰 Investing.com Canada · ✅ 3 sources
-https://news.google.com/rss/articles/CBMivgFBVV95cUxOTFNvSzRxcGJiaU9pMkcyekkyQVRMRGFYazk1amc0RktyTFVHbGdod2JUUVdvWnFIdGFzU2FXQnZRVTlFdHdZa3R6MkM4bDlDU2t4dUllSGpGbjlWZ1dRVGtnb0FfcjE4Wi02WTMyVG9ZZGM0NGV2aS1uSlBFOUNaRWtCUGhvUG5USG5NZjJWcVlOWm5zWXJWaUFwcktQQ2x6dHpSaGc2RV9uMEljQVAzMkRsUnhuTzN4WnVCOUZn?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All price, cause, and source details are directly confirmed by the Investing.com article.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - The price, direction, and cause (rate jitters) are supported by the sources, and the location/source attribution matches.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC; fact-check only just passed (2 checkers)
----
-🇺🇸 US DOLLAR HITS ONE-YEAR HIGH
-
-📌 The US dollar index reached 105.93, its highest point in a year.
-📊 Dollar Index: 105.93
-💡 A strong dollar can make foreign goods cheaper and travel costlier.
-#Dollar
-
-📍 US · 📰 Economic Times · ✅ 14 sources
-https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-at-one-year-high-pressure-ahead-from-central-bank-rate-moves/articleshow/136744381.cms
-  written by Gemini
-  Groq GPT-OSS: FAIL - The source says the dollar was "close to a one-year peak," not that it reached its highest point in a year
-  -> blocked by fact-check
-skip (off-topic or nothing new): Gold muted as rate-hike bets weigh; US inflation report in focus
----
-🇮🇳 INDIA AND US SIGN $500 BILLION TRADE DEAL
-
-📌 India and the US signed an interim trade deal targeting $500 billion.
-📊 Trade target: $500 billion
-💡 More trade can help boost exports and create jobs.
-#India
-
-📍 India · 📰 Mint · ✅ 8 sources
-https://www.livemint.com/economy/indiaus-trade-deal-which-sectors-will-benefit-from-the-historic-500-billion-interim-pact-explained-11797299578303.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (interim trade deal, $500 billion target, location, source) are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
-  Groq Qwen: PASS - All factual claims regarding the $500 billion target, the signing of the interim deal, and the source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-e50d1bc7dafb
-done: 2 post(s) this run
-=== run 2026-12-15T01:39:00Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-14T23:39:32Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-14T21:40:15Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-14T19:41:13Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-14T17:41:55Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
