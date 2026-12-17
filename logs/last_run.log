@@ -1,3 +1,9 @@
+=== run 2026-12-17T23:59:15Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-17T23:48:41Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ re-check of earlier post: 1 fail / 3 pass
 
 📍 Global · 📰 Around Prague · ✅ 2 sources
 https://news.google.com/rss/articles/CBMirwFBVV95cUxNalN3VXNhOUlfclRLSzdQMXJOU3hxeEx6VVd4MWQ5VGZTVU9tcVFRSWVFd3FXSzY5Y1JfbV8zdWN6VGIwQzkxaE5DWjVRZC1TakxheTREekpCVkxjRnpBc1AxZm1xRVI4Nm1XcWpPNTVFbEhFV25MQ2NTMzhqT0plcTRYVFFWSTVBWmZGOHRnT3VUc2phWWtVaEpnN1lfNDUwU00weFI1SkRUOE5ON0Zn?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All numbers, percentages, source name, and context are directly supported by the cited article.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
-  Groq Qwen: FAIL - The post attributes the market move to 'central bank rate fears' generally, whereas the sources specifically cite 'Fed Rate Fears' (US Federal Reserve), making the attribution imprecise and potentiall
-  -> blocked by fact-check
----
