@@ -1,25 +1,9 @@
 {
  "totals": {
-  "ig_views": 17718,
+  "ig_views": 17619,
   "fb_views": 0
  },
  "shorts": [
-  {
-   "file": "never_enough_money.mp4",
-   "title": "3 reasons you never have enough money",
-   "posted": "2026-11-12T14:03:37Z",
-   "ig": {
-    "views": 107,
-    "reach": 99,
-    "likes": 1,
-    "comments": 1,
-    "shares": 0,
-    "saved": 0
-   },
-   "fb": {
-    "views": 0
-   }
-  },
   {
    "file": "clip_reagan82_depression.mp4",
    "title": "Reagan on the night his father lost his job (Great Depression)",
@@ -1915,6 +1899,22 @@
    "ig": {
     "views": 132,
     "reach": 110,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "fb": {
+    "views": 0
+   }
+  },
+  {
+   "file": "clip_auto_senate_banking_committee_hearing_on_silicon_valley_bank_coll_2.mp4",
+   "title": "Fed Vice Chair Barr: SVB was a textbook case of mismanagement",
+   "posted": "2026-12-17T16:17:49Z",
+   "ig": {
+    "views": 8,
+    "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
