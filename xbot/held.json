@@ -1,15 +1,5 @@
 [
  {
-  "id": "a82b9cdc04",
-  "text": "🇮🇳 SENSEX CRASHES OVER 800 POINTS\n\n📌 Indian stock markets fell sharply as IT and government bank shares dropped.\n📊 Sensex: -848 points\n\n📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 5 sources\nhttps://www.thehindubusinessline.com/markets/sensex-crashes-over-800-points-nifty-sheds-215-points-as-psu-banks-it-stocks-drag/article71821459.ece",
-  "why": [
-   "fact-check only just passed (2 checkers)"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-16T08:01:45Z",
-  "approved": false
- },
- {
   "id": "c05d0f0ee4",
   "text": "🇪🇺 EUROPEAN STOCKS FALL AHEAD OF ECB RATE DECISION\n\n📌 European stocks fell as defence shares dragged markets down ahead of rate decisions.\n\n📍 Europe · 📰 Reuters · ✅ 9 sources\nhttps://news.google.com/rss/articles/CBMiwAFBVV95cUxQOEpMa0lhU3VINUZOVkFGb0gyRTYtN21wN1VURVJkOHVZVi1kV2FhZzdKRTZDdG9CRkg0NzFZVHJRc0c4UUI3LUg2clJ1OVVzYmw3Vmc1T3NHMVNFanl5RHZTSGxteEJGamJoRTRKZ2l0al9CZmtJTFZ1blpDNG5ZakdBdm13RFlkemRUUXRlZUUySnNqb2ZzUEJpRGJ1ellWMDM5LVp6SlZ5TC1vVHREbDJyWkZsTHJyR2ZVWm03RmQ?oc=5",
   "why": [
@@ -68,6 +58,17 @@
   ],
   "quote_tweet_id": "web-ba490abfd9fd",
   "held_at": "2026-12-17T05:46:59Z",
+  "approved": false
+ },
+ {
+  "id": "9301de3982",
+  "text": "🌐 BITCOIN HITS $45,000\n\n📌 Bitcoin's price rose to $45,000 as tech stocks went up.\n📊 $BTC: $45,000\n#Crypto\n\n📍 Global · 📰 Cointelegraph.com News · ✅ 2 sources\nhttps://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "why": [
+   "crypto: BITCOIN",
+   "single stock: $BTC"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-17T09:44:42Z",
   "approved": false
  }
 ]

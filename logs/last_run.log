@@ -1,3 +1,80 @@
+=== run 2026-12-17T09:46:06Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: a82b9cdc04
+daily cap: 12, room left in the last 24h: 3
+105/171 sources returned news, 1238 recent items
+260 new trusted stories, posting up to 2 this run
+---
+🌐 BITCOIN HITS $45,000
+
+📌 Bitcoin's price rose to $45,000 as tech stocks went up.
+📊 $BTC: $45,000
+#Crypto
+
+📍 Global · 📰 Cointelegraph.com News · ✅ 2 sources
+https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about Bitcoin reaching $45,000 and tech stocks rising are directly supported by the cited Cointelegraph and TradingView sources.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the price, correlation with tech stocks, location, and sources are directly supported by the provided text.
+  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
+---
+🇮🇳 INDIA BONDS SLIP AS OIL PRICES JUMP
+
+📌 Indian government bonds fell as rising oil prices raised inflation worries.
+📊 Brent crude: $88/barrel
+
+📍 India · 📰 Economic Times · ✅ 2 sources
+https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (bond decline, oil price $88, inflation worries) are directly supported by the Economic Times article.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the bond movement, oil price, and inflation context are directly supported by the Economic Times source, and the metadata matches.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-10af2df199ec
+---
+🌐 GLOBAL STOCKS RISE AHEAD OF CENTRAL BANK MEETINGS
+
+📌 Stock markets in Asia and London are moving higher today.
+💡 Investors are watching for interest rate (the cost of borrowing money) decisions.
+
+📍 Global · 📰 Free Malaysia Today · ✅ 4 sources
+https://news.google.com/rss/articles/CBMiwgFBVV95cUxOamhjd0R6QnVxX2tzNlVZTDJsamlvSXFQcGN3ejZzS2JNYUw3S1kzV2NobU4ySHJsX1dDNmlMNFlPZHFuQ1UxU1hMakNjYTBxdUVHeUd0dEg1YWp0NEZGUV9NQjROUnJPY2NCYnNUQXoybG1jeVhoYVpZQm1sV2MyQ2w5VzEwTk12Tzd4eUE0R1paY2tFR3RmalhhbzdfVW9aMDR0OXhLQ0RVRGl6Zmd2SFNJV1hkV3R1d1NpM1RuNzlHZw?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims global stocks are rising and tags the location as Global, but the sources only report rises in Asian and London markets, not worldwide.
+  -> blocked by fact-check
+---
+🇪🇺 CENTRAL BANKS PREPARE FOR INTEREST RATE DECISIONS
+
+📌 The ECB and BoE are meeting to decide on interest rates (the cost of borrowing money).
+
+📍 Europe · 📰 www.tmgm.com · ✅ 5 sources
+https://news.google.com/rss/articles/CBMi1AFBVV95cUxOenFJeHA4aG5adVBzamQxcWJUeTRoWU1KT0xXUkRHWks1ckxDWWw3UERyNnUwdUZkSnZYZXA2Y3prOFIxZ0wyOTRPZkJrTF85Q0VBTWFMNTZrajIwNnVnSVFIQUhZY1VHRERnell4VXpYeG5TWVZoTGdrbE1ScDRRa0otU1FtQ3JRazNFVWNXOENlcnlLdFgxQmVOUklDN2tYQ1F4QjhXTXZFVWpKRVNDVGhRREhxS3ZRTF9tNWN0aXNKa21UN1UtWVZ6bmFBYWMwQ2NpZQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about ECB and BoE preparing to decide interest rates are directly supported by the cited source.
+  Groq GPT-OSS 20B: FAIL - The post claims the ECB and BoE are meeting to decide on interest rates, but the cited source only reports that investors are gearing up for the decisions, not that the banks are meeting; additionally
+  -> blocked by fact-check
+---
+🇮🇳 SENSEX AND NIFTY RECOVER FROM EARLY LOSSES
+
+📌 Indian stock indices rose after early declines, led by bank and pharma shares.
+📊 Sensex: +227 points
+
+📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 5 sources
+https://www.thehindubusinessline.com/markets/sensex-nifty-recover-most-early-losses-as-bank-stocks-rise/article71826268.ece
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (indices rise, point values, sector leaders) are directly supported by the cited article.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the indices, point recovery, leading sectors, location, and source attribution are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: PASS - All claims regarding the recovery, the point increase for Sensex, and the leading sectors are supported by the sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-bad9a8310df6
+done: 2 post(s) this run
 === run 2026-12-17T07:41:02Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1421,80 +1498,3 @@ https://news.google.com/rss/articles/CBMipgFBVV95cUxQb1MtbENiRXNGWTdhYzZobDFjNkV
 published to: website, Instagram Story
   -> posted https://x.com/FinanceHubW/status/web-7fff12f48200
 done: 2 post(s) this run
-=== run 2026-12-14T07:20:25Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 4
-93/171 sources returned news, 986 recent items
-202 new trusted stories, posting up to 2 this run
----
-🇵🇰 PAKISTAN EXPECTED TO HOLD KEY INTEREST RATE AT 12%
-
-📌 Markets expect Pakistan's central bank to keep its benchmark rate at 12% today.
-📊 Expected rate: 12%
-
-📍 Pakistan · 📰 Pkrevenue.com · ✅ 4 sources
-https://news.google.com/rss/articles/CBMid0FVX3lxTE1EM09ONDBzRzlyaFFNS2RvRU5CSjFmM2dpZUhYQVVremh3d2xvbG5CcVhQOXhLelhVeVZ3RGEybVduLURpcEREcWhXVXpVYzdaejV6ZHZEalVIZVdKOVRaSDZMVERRUGh4TWNGNFRhQ0tnVV9wTDhN?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims "✅ 4 sources" but the listed sources total more than four, so the factual claim about source count is unsupported.
-  -> blocked by fact-check
----
-🇮🇳 INDIAN STOCKS SLIP AHEAD OF INFLATION DATA
-
-📌 Sensex fell 200 points and Nifty slipped below 25,900 as investors wait for data.
-📊 Sensex: down 200 pts
-
-📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 3 sources
-https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-14-december-2026/article71810419.ece
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about Sensex down 200 points and Nifty below 25,900 ahead of inflation data are directly supported by the cited source.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - The factual claims regarding the Sensex falling 200 points, Nifty slipping below 25,900, and the context of awaiting inflation data are directly supported by the first source, and the location and sou
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🌐 GOLD PRICES FALL ON US FED INTEREST RATE HIKE CONCERNS
-
-📌 Gold prices dropped as investors worry the US Federal Reserve might raise interest rates.
-
-📍 Global · 📰 Reuters
-https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about gold falling and Fed rate‑hike concerns are directly supported by the Reuters article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Reuters source.
-  Groq Qwen: PASS - The post accurately reflects the source headline regarding gold prices slipping due to Fed rate-hike fears, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-464614ca70b6
----
-🌏 ASIA STOCKS RALLY AHEAD OF RATE DECISIONS
-
-📌 Asian shares rose as markets wait for central bank rate choices and Nvidia results.
-💡 Central bank rate decisions often affect borrowing costs.
-#Asia
-
-📍 Asia · 📰 The Jakarta Post · ✅ 5 sources
-https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZkZkYTFhOE5aai1nanlaUWdYaFlyb2VEOWMwcllPZXBSQTZNamRvcHE1RHJzbmFraGhENms2WllGd0toU19YNkZqUEFZbF9saVhzV3RZYTA4MXVFbl95eG45Y3ZUdWtSWFRSVGYwSXZKdXh2ZjcyUzI2cFJ3YkVKNmRoTTMzWnkzRXJKUDdJZUxXMTVFcVRVU293QVV5REktRTU3cUZkd2E0ZENvaU9rekx6dkg5aVpzZkx5MVM4elBERU9xaVl2U0tMMVhtRVFtbHRUU2xKQ3ZIVlU?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims are directly supported by the cited Jakarta Post article and the general explanation is accurate.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source.
-  Groq Qwen: PASS - All factual claims regarding the rally, the context of rate decisions and Nvidia results, and the source attribution are directly supported by the provided headlines.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-4e321cce9f7f
-done: 2 post(s) this run
-=== run 2026-12-14T05:28:07Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-85/171 sources returned news, 905 recent items
-206 new trusted stories, posting up to 2 this run
----
-🌐 GOLD FALLS AFTER 150% RALLY AS US DOLLAR STRENGTHENS
-
-📌 Gold prices dropped sharply after gaining 150% from 2023 to 2025 as the dollar grew stronger.
