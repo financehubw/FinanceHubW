@@ -1,3 +1,154 @@
+=== run 2026-12-17T13:12:43Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 3
+104/171 sources returned news, 1189 recent items
+261 new trusted stories, posting up to 3 this run
+---
+🇺🇸 TOP SAVINGS ACCOUNTS OFFER UP TO 4.6% APY
+
+📌 Leading high-yield savings accounts are offering interest rates of up to 4.6% APY.
+📊 Top savings rate: 4.6% APY
+
+📍 US · 📰 Yahoo Finance · ✅ 5 sources
+https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcFZjNXJSMWFjRldYUVNqdXRrTENNY3lXN2RKaGtXdE9FYjFNVnhEbW40bzh0dTBGY1REczJnUWtpc2FZNU13V1g4bl80Q0poaEd4aHU0VUVCaHYyRmlmSVNDRFBVNWdDcEE2MFk4TGl3bVlRWE5HVHdSSjg0eG9ESlNsVDVLWkdBb2xubVdVeXJTMWZqalRPanZCbEJENkNuckgybWxrSXNsVW9Tc0lqY0RSckVlejJkZnQ3cmFoZ19GeTZZSFBoemlWMkVEZmJHWkd0UDJYRVRPdEllcnNkcjZyMWxkRERjakRiZEtiZkswRWhV?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims "✅ 5 sources" but the listed sources total more than five (and include duplicates), so the source count is unsupported.
+  -> blocked by fact-check
+---
+🇪🇺 EU TARGETS CRYPTO IN 22ND RUSSIA SANCTIONS PACKAGE
+
+📌 The EU passed its 22nd sanctions package, targeting Russia-linked crypto platforms.
+📊 Sanctions package: 22nd
+
+📍 Europe · 📰 Cointelegraph.com News · ✅ 8 sources
+https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims there are 8 sources, but only 6 source entries are provided.
+  -> blocked by fact-check
+---
+🇬🇧 BANK OF ENGLAND HOLDS KEY INTEREST RATE AT 4%
+
+📌 The UK central bank kept its benchmark interest rate unchanged at 4%.
+📊 UK interest rate: 4%
+
+📍 UK · 📰 Economic Times · ✅ 7 sources
+https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-england-keeps-main-interest-rate-at-4-after-a-sharp-retreat-in-energy-prices/articleshow/136821212.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about the BoE rate, its level, and context are directly supported by the Economic Times source.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the Bank of England holding the rate at 4% are directly supported by the provided sources, and the location and source attribution match.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇬🇧 BANK OF ENGLAND HOLDS INTEREST RATES AT 4%
+
+📌 The Bank of England kept its key interest rate unchanged at 4%.
+📊 UK interest rate: 4%
+
+📍 UK · 📰 The Globe and Mail · ✅ 28 sources
+https://www.theglobeandmail.com/business/article-bank-of-england-holds-interest-rates-4/
+  written by Gemini
+  Groq GPT-OSS: FAIL - The 📍 location (UK) does not match the source (The Globe and Mail, a Canadian outlet).
+  -> blocked by fact-check
+---
+🇬🇧 UK FTSE 100 RISES 0.4% AHEAD OF BOE RATE DECISION
+
+📌 The UK FTSE 100 index gained 0.4% ahead of the Bank of England rate decision.
+📊 FTSE 100: +0.4%
+
+📍 UK · 📰 Global Banking & Finance Review · ✅ 3 sources
+https://news.google.com/rss/articles/CBMilAFBVV95cUxNY1plYU9nOVJJcExjcDE2Q2pTOXByRFhSRTZXWVktSHg5MU1IOXpkbGhDQk13SFRyUnJteG9hMVVQQ3d1d2FpSFdnTVFsZmNnMngyWXV3b294cFc3WUpDOU5Vb09TREJCTFFNSVE3THRxdDd2T1BDallRU3BLbUJuNFBURFU1UUxiMU04MDBnNk5jdmht?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about the FTSE 100 rising 0.4% ahead of the BoE decision are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - The post accurately reflects the Nasdaq source regarding the FTSE 100 rising 0.4% ahead of the BoE decision, and the source attribution matches the provided list.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-11c2ec151ded
+---
+🇮🇳 SENSEX ENDS FLAT, NIFTY SLIPS
+
+📌 Indian stock markets closed mixed as tech shares dropped.
+📊 Sensex: +49 pts
+📊 Nifty: below 25,700
+#Nifty
+
+📍 India · 📰 HDFC Sky · ✅ 4 sources
+https://news.google.com/rss/articles/CBMipAFBVV95cUxPdDd3LURNWndTbDZLdS1oYXRoX1h6T3VudldHNjlidnQxVi1MQmU5aXFTemRlQl9xcURaWkVYdC1feFAzZS1IaFp2SVNUOW9VQzlxU3IwRHpqdHJaWFZNX0pIT2F2R0FWUVo5VHBJbUZSVWQtMWlwbE1qa2dPTXk3ZDQtajBYXzd5bExsYk4wbTVhOEl5WllhZVhHWEMwRTVZdFVMYQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post says the Sensex ended flat, but the sources report it rose 49 points
+  -> blocked by fact-check
+---
+🇮🇳 AXIS BANK SEES RUPEE AT 100
+
+📌 Axis Bank predicts the Indian rupee will fall to 100 per dollar by December 2027.
+📊 Rupee: 100 per dollar
+💡 Weaker currency can make imported goods like oil costlier.
+
+📍 India · 📰 Rediff MoneyWiz · ✅ 3 sources
+https://news.google.com/rss/articles/CBMipwFBVV95cUxNZlZ6RHdQRkVXVnY3QWE4SlBVM0wtT2FNNjVjc1JYM1YwM0NjbnZDVFpJcHhab1lEUHlzN1c4RVp5ZjJkQUtrSGxUTHlmMnlEYkxvRDh5RDdiQi1MWnBvM3VrUW5BcUh3bXFtZ2ZJM3phZnlQMnlmMGRmb0NhcjVwQWY3VUwxRGtmYmhpLUZJQnlLNWlQR3hDRlNRRndBZ2g1UWhXSDhBRdIBrAFBVV95cUxNMm9JZHUzN2VNZkV0TUlQWm5jZjJ0a1ZodS1tTnNnZ3I5M3lpdWMwTFhfcGt3YTBBazFLUHowcFBVVWQ5aG5yek4zRjFkRlhoaXNVQThjbE9FS3cyVGp4eDJmQ0pkYTFvamNjSjNrV1FKYUdFdHVfYng3Rjl2czFZOWpqNzFmbXotSXkzVTc4Q05GTER3UHQzQklPd25WNEk2SjI2ZTJ6WnFpU2tp?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly backed by the cited Rediff MoneyWiz articles.
+  Groq GPT-OSS 20B: FAIL - The claim that there are 3 sources is incorrect; the post lists six sources.
+  -> blocked by fact-check
+---
+🇺🇸 GOLD PRICES HOLD STEADY
+
+📌 Gold prices stayed stable as the US Dollar weakened.
+#Gold
+
+📍 US · 📰 FXStreet · ✅ 4 sources
+https://news.google.com/rss/articles/CBMirgFBVV95cUxOcW00N200Yk8xWUN1aGl2dnljRVpoSkl0YkFZWlFzS1lRa3M5Mng4RmIzVnhKUDNTY0V3UVNaRWZzajlVZHd4UjZnaHBpTW9vN0EwbEdySFcyLXlJY0x3RG9hcUFWVm8xVkJBUUVuZl9MY1FlTEk1SkVGeHpKU1NnN0RnUTR3bGRfX2xDUlB0aDZXYXNGTmFlRUVVR1JWZHE3VVNzaXphX19GYXFoRVE?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - Gold staying steady and a weakening US Dollar are directly confirmed by the FXStreet article.
+  Groq GPT-OSS 20B: FAIL - The post incorrectly states it has 4 sources while listing 6.
+  -> blocked by fact-check
+---
+🇬🇧 UK HOLDS INTEREST RATES AT 4%
+
+📌 Bank of England keeps rates steady in a tight 5-4 vote, warning of a possible hike soon.
+📊 Interest rate: 4%
+💡 Higher rates usually make borrowing money more expensive.
+#UK
+
+📍 UK · 📰 BBC News · ✅ 9 sources
+https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (4% rate, 5‑4 vote, possible February hike) are directly supported by the BBC source and the general explanation is correct.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
+  Groq Qwen: PASS - All factual claims regarding the interest rate (4%), the vote count (5-4), the entity (Bank of England), and the warning of a possible future hike are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-30810e70f92f
+---
+🇮🇳 SENSEX AND NIFTY END FLAT
+
+📌 Indian stock indexes ended flat as pharma gains offset IT losses.
+📊 Banking liquidity deficit: ₹2.85 Lakh Cr
+#Nifty
+
+📍 India · 📰 Dailyhunt · ✅ 4 sources
+https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTXVmREF5VFNBMjY5WGo0WTdjM2lrejF4V2dFZ1NVTVNNVC1WRVFUOTIyZmZZeUVLTlFoRE1nNy00cS1QQ255MnlPS2FoOVZya2xKUjd2UVFsVW1rbzl2Z05jdENxbk5lMEtjOWJPS19HT0tmOXZORTg2enBES0oybEFtZkVqa25vendxTVpCaERrSmZkSXRrZmQwOVp0bUJTVFFVQjFHLXVWa1N0eWZLLV9zSEdBT0RqZWlNV0R5OWpKQW80VU10NU1jelZ0dnZaQ0s4NmhHOF9YUGtmR0E?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about flat indexes, pharma offsetting IT losses, and a ₹2.85 Lakh Cr banking liquidity deficit are directly supported by the cited sources
+  Groq GPT-OSS 20B: FAIL - The post claims there are 4 sources, but the source list actually contains 6.
+  -> blocked by fact-check
+skip (off-topic or nothing new): Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026
+---
+🇺🇸 US TREASURY YIELDS RISE
+
+📌 US government bond returns increased as stock markets rebounded and oil prices climbed.
+📊 10-year rate: 4.95%
+
+📍 US · 📰 International: Top News And Analysis · ✅ 2 sources
+https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims bond returns increased, which is not supported by the sources that only mention yields rising.
+  -> blocked by fact-check
+done: 2 post(s) this run
 === run 2026-12-17T11:39:27Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1347,154 +1498,3 @@ daily cap: 12, room left in the last 24h: 1
 📌 Stock futures in the US and Asian shares climbed ahead of central bank meetings.
 
 📍 Global · 📰 Yahoo Finance · ✅ 5 sources
-https://news.google.com/rss/articles/CBMimwFBVV95cUxPUGtGcDZLcEhYMXY3MU9rdWJPLXZpNjBrY0Z3VU1IcG54Y0w0R3Z5cUhhMkhLNVVjcmJWVklmdWpaU21YTFM1OG53Q0t2Y0Z0LXRaVXF4aDFHVnZhcFFMYkNQamtGaEZ1eDA2NU44N092M0pmYlhvNnpEZHpVaDJ4bUhpV0JGV2NaZmVTZk9HbEIxY2hCbDVFT3MwNA?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post lists Yahoo Finance as the sole source and claims 5 sources, but the cited references include Goa Chronicle and duplicate entries, causing a mismatch.
-  -> blocked by fact-check
----
-🇮🇳 RUPEE HITS TWO-WEEK HIGH
-
-📌 The Indian rupee rose 0.26% to close at 92.18 against the US dollar.
-📊 Rupee: 92.18 per dollar (+0.26%)
-#Rupee
-
-📍 India · 📰 Economic Times · ✅ 3 sources
-https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar/articleshow/136724407.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All numbers, percentages, and statements are directly supported by the cited Economic Times article.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the rupee's closing rate, percentage change, and the two-week high are directly supported by the provided sources.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🇵🇰 PAKISTAN KEEPS INTEREST RATE AT 12%
-
-📌 The central bank left the main interest rate steady at 12% in its final meeting of 2026.
-📊 Interest rate: 12%
-
-📍 Pakistan · 📰 Dawn · ✅ 7 sources
-https://news.google.com/rss/articles/CBMilwFBVV95cUxPaUJlejhzMjVYajdNTWZYQlNIYTFSaXF3cmVPWTdRZ1R0SDZNcFRiU19YT2hrRlpBXzJIRllmN2JIanhPR0F6RDJQTDdvbUltNjZBVWNRaFk1MkxhLTBmekVpYTNsbm0xeUg0bTl6SEJ0dGkxRFZNM255dm9ST1d1TUMxRE1qa3NObXdVZnhxUVB6aUw4NVIw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about Pakistan's central bank keeping the policy rate at 12% in its final 2026 meeting are directly supported by the Dawn article and the other listed sources.
-  Groq GPT-OSS 20B: FAIL - The claim that the meeting was the final meeting of 2026 is not directly supported by the listed sources.
-  -> blocked by fact-check
----
-🇮🇳 NBFCs RAISE FD RATES
-
-📌 Non-bank lenders raised fixed deposit (FD) interest rates after a central bank rate hike.
-📊 Repo rate: 6.00% (+0.50%)
-💡 Higher rates usually mean better returns on your savings.
-#RBI
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/money/nbfcs-hike-fd-rates-after-rbi-repo-rate-increase-bajaj-finance-shriram-finance-offer-up-to-8-95-check-latest-offers-11797243825293.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about NBFCs raising FD rates, the repo rate level and increase, and the general explanation are directly supported by the Livemint source.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the sources.
-  Groq Qwen: PASS - All factual claims regarding the repo rate increase to 6.00%, the 50 basis point hike, and the subsequent NBFC FD rate hikes are directly supported by the source text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-0545751671b9
-done: 1 post(s) this run
-=== run 2026-12-14T10:15:02Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: c2c9b56371
-daily cap: 12, room left in the last 24h: 1
-102/171 sources returned news, 1221 recent items
-re-check of earlier post: 5 fail / 0 pass
-277 new trusted stories, posting up to 1 this run
-skip (off-topic or nothing new): Week ahead: BoE, ECB and BoJ to set rates against hawkish Fed backdrop
----
-🇮🇳 INDIA BONDS FLAT AHEAD OF INFLATION DATA
-
-📌 Indian bond yields were steady as markets awaited November inflation data.
-📊 Expected Nov inflation: 6.30%
-
-📍 India · 📰 Economic Times
-https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-as-market-awaits-cpi-data/articleshow/136720944.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about bond yields, expected inflation, location, and source are directly supported.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the source.
-  Groq Qwen: PASS - All factual claims regarding bond yields, expected inflation figures, and source attribution are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-acf334e80bf2
-done: 1 post(s) this run
-=== run 2026-12-14T09:45:13Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-14T07:54:04Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
---- special
-📚 FINANCE WORD OF THE DAY
-
-🔤 GDP
-💬 The total value of everything a country produces in a year.
-🧠 GDP growing means the economy is getting bigger.
-
-#LearnFinance #FinanceHubW
-published to: website, Instagram Story
-79/171 sources returned news, 932 recent items
-re-check of earlier post: 0 fail / 3 pass
-203 new trusted stories, posting up to 1 this run
----
-🇺🇸 US BITCOIN ETFS GET $571M INFLOWS, ENDING 6-WEEK DROP
-
-📌 US spot Bitcoin funds drew $571M, ending a six-week streak of investor withdrawals.
-📊 $BTC ETF weekly inflows: $571 million
-
-📍 US · 📰 Cointelegraph.com News · ✅ 3 sources
-https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
-  written by Gemini
-  Groq GPT-OSS: PASS - All numeric and factual claims about $571 M inflows and ending a six‑week outflow streak are directly supported by the cited Cointelegraph article and its re‑publishers.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: FAIL - The post claims the inflows ended a '6-week drop' (implying price decline), but the sources state they ended a 'six-week outflow streak' (investor withdrawals) and the third source mentions a 'weekly 
-  -> blocked by fact-check
----
-🇮🇳 INDIA WHOLESALE INFLATION SLOWS TO 11.92% IN NOVEMBER
-
-📌 Wholesale price inflation cooled to 11.92% in November from 12.29% in October.
-📊 Nov wholesale inflation: 11.92%
-
-📍 India · 📰 Fortune India · ✅ 7 sources
-https://news.google.com/rss/articles/CBMirgFBVV95cUxNbVVsVnhRVEM5SGpYT3dfeVVyejA5ZGlRYVBfdVFER0FFQWlMVmxkT2J0WjVIWExWdk5VZ2stakl2eVZ6cU1BaURnRlJmeGpZTUY4VGQ2WDB2eG1oMlJYZU4tZkllaDRLMmgwMWg3NGNWaGtDQVJRWnBNQzFsd0UtTGh5dzBqNjBHemNwWE9iX1piWGpKemh3N0lpSkd6RXFmNkRsTDd4NWgybFJrUUHSAbsBQVVfeXFMTTBoVF8tRWtrREVpbmNBX29nbWFIZThKYjFDRDFETUIwUFl0MnNmQkp4NWlnQ2tkNjh6blJwX0loRmMwUmFOLTNhcnRUR2dfM0p5bk02a0w4cE9rMW5jTk1vQ1Z5dnNLLXVYM3o2TlgyX0pWYUg3ZW9WRS1adGJJdkYzeEVLd0VneDZYTzFzWngwdlNDX0E5dktscFlCZDlOR3hyMk9PcVBzV1EyVXR0bFZHOUUzYi1NUVgwSQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All figures and statements are directly supported by the cited Fortune India article and corroborating sources.
-  Groq GPT-OSS 20B: FAIL - The post claims there are 7 sources, but only six are listed, so that claim is unsupported.
-  -> blocked by fact-check
----
-🇸🇦 OIL PRICES RISE AFTER ATTACKS ON SAUDI ENERGY SITES
-
-📌 Brent oil rose to $85.71 after reports of attacks on Saudi energy sites.
-📊 Brent crude: $85.71/barrel
-
-📍 Saudi Arabia · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 6 sources
-https://www.thehindubusinessline.com/markets/commodities/crude-oil-prices-rise-as-reports-of-attacks-on-saudi-energy-targets-emerge/article71812764.ece
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about Brent price $85.71 and attacks on Saudi energy sites are directly supported by the cited sources.
-  Groq GPT-OSS 20B: FAIL - Source name and location do not match the cited article (The Hindu Business Line, India), so the post’s attribution is incorrect.
-  -> blocked by fact-check
----
-🇮🇳 CARLSBERG INDIA SETS ₹3,673 CR IPO PRICE AT ₹404-425
-
-📌 Carlsberg India will open a ₹3,673 crore IPO (first share sale) on Dec 17.
-📊 IPO size: ₹3,673 crore
-
-📍 India · 📰 Fortune India · ✅ 6 sources
-https://news.google.com/rss/articles/CBMizgFBVV95cUxPeVJRdjBWanoyZFRlS243eTV5aVRKbXR3eEEzTURodXJ5WDhEQ1ZwRkN1ZWpMV0FyWkVGZDVLVFVWSEw4YVhkd3dxVWg3ZEpyNWF4bjdYTGlOS2ZReVBVejNUTDMzX19jS0hMdUtRU0pyUml5QzFvdEo5SmtoMVBGdTYxTC1laXhQZ3J6XzNSMkViUXh4Y3dCOUo1N0o1WFFTTVJXSUlOb2JVOWt4V19jbXdtMENSZGhUeGZmMDRuMTVrQW5WUi0tcjV4SmkxQdIB2wFBVV95cUxPd1d3Q0pQNkhjZUZBTVJuREVGdEpnQktZc2IwbDhDeVBVTTRzMThFWHlmdk9vX2xHbVRCUEU4OHVMM2FtWXdzcFBXajM2a1NWbl9XSElLd0dhMXptOGVqUEJGQmZ2dm4xQWVqWVFLTmo2Q0NBdDJLcDctVUJxeGRXLTE0ZVRDbDFNNUR5ckNsSnUzMGtpd2k0aHY1OXExc2szZ1QxYXAtVmVjLUE4TlJwWVNqUmI1RWNvLTlGWWxtNWVZWENFbERVUWlLVGg5ZkhTanAyWlNSd2NWbGM?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim that it is the "first share sale" is not directly supported by the cited sources
-  -> blocked by fact-check
----
-🇺🇸 US DOLLAR HOLDS NEAR 21-MONTH HIGH
-
-📌 The US dollar stayed near a 21-month high as global currencies weakened.
-📊 US Dollar: 21-month high
-
