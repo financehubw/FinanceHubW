@@ -1,14 +1,14 @@
 # Shorts catalog
 
-Every Short FinanceHubW has published, newest first: 181 so far, 73,569 YouTube views in total.
+Every Short FinanceHubW has published, newest first: 181 so far, 73,570 YouTube views in total.
 Views and watch-through (the average share of the Short that people watch) come from the YouTube Data and Analytics
 APIs and refresh daily. Each video file is kept in the [`shorts` release](../../releases/tag/shorts).
 
-_Updated 17 Dec 2026, 20:52 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
+_Updated 17 Dec 2026, 22:02 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
 
 | Cover | Short | Posted | Views | Watched | Links |
 |---|---|---|--:|--:|---|
-| <a href="https://youtube.com/shorts/D978fsfVrns"><img src="site/media/shorts/thumbs/clip_auto_senate_banking_committee_hearing_on_silicon_valley_bank_coll_2.jpg" height="112" alt=""></a> | **Fed Vice Chair Barr: SVB was a textbook case of mismanagement**<br><sub>Real footage · Money in Congress</sub> | 17 Dec | 949 |  | [YouTube](https://youtube.com/shorts/D978fsfVrns) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_auto_senate_banking_committee_hearing_on_silicon_valley_bank_coll_2.mp4) |
+| <a href="https://youtube.com/shorts/D978fsfVrns"><img src="site/media/shorts/thumbs/clip_auto_senate_banking_committee_hearing_on_silicon_valley_bank_coll_2.jpg" height="112" alt=""></a> | **Fed Vice Chair Barr: SVB was a textbook case of mismanagement**<br><sub>Real footage · Money in Congress</sub> | 17 Dec | 950 |  | [YouTube](https://youtube.com/shorts/D978fsfVrns) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_auto_senate_banking_committee_hearing_on_silicon_valley_bank_coll_2.mp4) |
 | <a href="https://youtube.com/shorts/m-AXReaCrVs"><img src="site/media/shorts/thumbs/clip_fomc_20261209_1.jpg" height="112" alt=""></a> | **Fed Chair Vice: Standard for policy action defined in Jackson Hole**<br><sub>Real footage · Fed Watch</sub> | 16 Dec | 889 |  | [YouTube](https://youtube.com/shorts/m-AXReaCrVs) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_fomc_20261209_1.mp4) |
 | <a href="https://youtube.com/shorts/uXxxVx4iegM"><img src="site/media/shorts/thumbs/clip_fomc_20261209_2.jpg" height="112" alt=""></a> | **Fed Chair Vice: Main Street needs stable money over cheap money**<br><sub>Real footage · Fed Watch</sub> | 15 Dec | 1,048 | 57% | [YouTube](https://youtube.com/shorts/uXxxVx4iegM) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_fomc_20261209_2.mp4) |
 | <a href="https://youtube.com/shorts/gnFW9YhqWso"><img src="site/media/shorts/thumbs/cboi_teaser.jpg" height="112" alt=""></a> | **The government bank that lost ₹6,430 crore in one year**<br><sub>Money lesson · Documentary</sub> | 14 Dec | 59 | 50% | [YouTube](https://youtube.com/shorts/gnFW9YhqWso) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/cboi_teaser.mp4) |
