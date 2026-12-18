@@ -7,11 +7,11 @@
  },
  "analytics": "ok",
  "traffic_sources": {
-  "SHORTS": 67714,
-  "YT_SEARCH": 2273,
-  "YT_OTHER_PAGE": 1319,
+  "SHORTS": 68645,
+  "YT_SEARCH": 2289,
+  "YT_OTHER_PAGE": 1337,
   "YT_CHANNEL": 278,
-  "SUBSCRIBER": 30,
+  "SUBSCRIBER": 31,
   "EXT_URL": 28,
   "NO_LINK_OTHER": 7,
   "HASHTAGS": 7,
@@ -21,8 +21,8 @@
   "PLAYLIST": 2
  },
  "countries": {
-  "US": 50343,
-  "CA": 3177,
+  "US": 51125,
+  "CA": 3228,
   "GB": 2423,
   "AU": 1316,
   "DE": 948,
@@ -565,7 +565,7 @@
    "views": 2078,
    "likes": 15,
    "comments": 3,
-   "avg_view_pct": 90.2,
+   "avg_view_pct": 92.0,
    "avg_view_sec": 17,
    "subs_gained": 0,
    "shares": 1
@@ -2525,8 +2525,8 @@
    "views": 59,
    "likes": 0,
    "comments": 0,
-   "avg_view_pct": 50.5,
-   "avg_view_sec": 14,
+   "avg_view_pct": 48.2,
+   "avg_view_sec": 13,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2539,8 +2539,8 @@
    "views": 1048,
    "likes": 11,
    "comments": 1,
-   "avg_view_pct": 56.8,
-   "avg_view_sec": 19,
+   "avg_view_pct": 55.4,
+   "avg_view_sec": 18,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2552,7 +2552,11 @@
    "duration": "PT27S",
    "views": 1001,
    "likes": 2,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 48.9,
+   "avg_view_sec": 13,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "D978fsfVrns",
@@ -2560,7 +2564,7 @@
    "posted": "2026-12-17T16:17:49Z",
    "title": "Fed Vice Chair Barr: SVB was a textbook case of mismanagement #Shorts",
    "duration": "PT32S",
-   "views": 974,
+   "views": 976,
    "likes": 5,
    "comments": 1
   },
@@ -2570,9 +2574,9 @@
    "posted": "2026-12-18T16:17:49Z",
    "title": "GAO head Gene Dodaro: U.S. is on unsustainable fiscal path #Shorts",
    "duration": "PT35S",
-   "views": 89,
-   "likes": 3,
-   "comments": 2
+   "views": 1125,
+   "likes": 11,
+   "comments": 9
   }
  ]
 }
