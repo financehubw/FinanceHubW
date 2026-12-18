@@ -1,3 +1,39 @@
+=== run 2026-12-18T13:16:19Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 4b0341ac65
+daily cap: 12, room left in the last 24h: 2
+88/171 sources returned news, 1023 recent items
+274 new trusted stories, posting up to 1 this run
+---
+🇪🇺 ECB KEEPS FURTHER RATE HIKE ON THE TABLE
+
+📌 European Central Bank officials say another interest rate hike remains an option.
+💡 Higher interest rates usually make loans and mortgages more expensive.
+#ECB
+
+📍 Europe · 📰 AM · ✅ 2 sources
+https://news.google.com/rss/articles/CBMihwFBVV95cUxOWVNudV9zN1FtbW15aW15Y0xmSUhGVFVYZHZmSV9sOUFyYWxYY1Rud1FHQk11cmJDRmtkY2F1eWhwVlh2ZEdwRkdRYUhtNGNKMk9YaW1LRzR1TzI3aGJtMGZsc0szQmtzV2VDa280VGxndmVYRWNtVjg0T0lpSzd4ZHZ3SXlHeU0?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The source name (📰 AM) does not exactly match the listed sources (KELO-AM and investingLive).
+  -> blocked by fact-check
+---
+🇮🇳 GOLD AND SILVER PRICES TUMBLE IN INDIA
+
+📌 Gold fell ₹1,944 and silver dropped ₹3,125, marking a second straight weekly drop.
+📊 MCX Gold: -₹1,944
+💡 Lower prices make buying physical gold and silver cheaper.
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/market/stock-market-news/gold-silver-prices-today-mcx-gold-falls-rs-1-944-silver-rs-3-125-is-strong-dollar-fed-rate-hike-fears-weighing-11797596723147.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All numeric, weekly trend, and location claims are directly supported; the general explanation is accurate.
+  Groq GPT-OSS 20B: PASS - All market facts are directly supported by the Mint article.
+  Groq Qwen: PASS - All factual claims regarding price drops, weekly trends, and sources are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-eda4ed457d14
+done: 1 post(s) this run
 === run 2026-12-18T12:33:17Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1462,39 +1498,3 @@ done: 2 post(s) this run
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-15T09:47:09Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-106/171 sources returned news, 1270 recent items
-271 new trusted stories, posting up to 1 this run
----
-🇬🇧 UK UNEMPLOYMENT RISES TO 4.7% AS WAGE GROWTH SLOWS
-
-📌 UK unemployment rose to 4.7% as annual pay growth slowed to 3.3%.
-📊 Unemployment rate: 4.7%
-
-📍 UK · 📰 The Guardian · ✅ 5 sources
-https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates
-  written by Gemini
-  Groq GPT-OSS: PASS - All figures (4.7% unemployment, 3.3% wage growth) are confirmed by the cited Guardian article and corroborating sources.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: FAIL - The claim that unemployment rose to 4.7% is not supported by the provided source text, which only mentions that unemployment has risen without specifying the figure.
-  -> blocked by fact-check
----
-🇰🇷 SOUTH KOREA CENTRAL BANK SIGNALS MORE INTEREST RATE HIKES
-
-📌 South Korea's central bank plans to keep raising interest rates due to high inflation.
-
-📍 South Korea · 📰 Yahoo Finance · ✅ 7 sources
-https://news.google.com/rss/articles/CBMiogFBVV95cUxOVGJBZWhjcEpRb0w1bFdVUENqY2hGUlhEam1IX1hSM25mZ0plX0tyWTJBTERWTWZLX2Q4cWdtQnJkQTM0VVYxUlJOWlpUQXl5QVF4V054dkQ4MkVCckxwUUQ4endFc29SU3ZzSm41NndydzJGYXJ3aFZyNjU0NXNlQ0xockNtRzdDWDR0OHJERC1SVkx2NGxuNDd5UDI0MTNOc3c?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - Sources only note lingering inflation risks and a split on the pace of hikes, not a clear plan to keep raising rates
-  -> blocked by fact-check
----
-🌐 BITCOIN DROPS BELOW $44,000 IN CRYPTO SELL-OFF
