@@ -1,3 +1,33 @@
+=== run 2026-12-18T14:38:11Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+--- special
+🇮🇳🌍 Nifty, Sensex, Wall Street, crypto and RBI/Fed policy, explained simply.
+
+New videos on FinanceHubW 👇
+https://www.youtube.com/@FinanceHubW
+published to: website, Instagram Story
+100/171 sources returned news, 1081 recent items
+re-check of earlier post: 3 fail / 0 pass
+249 new trusted stories, posting up to 1 this run
+skip (off-topic or nothing new): Gold heads for second straight weekly fall on hawkish Fed signals, dollar strength
+---
+🇮🇳 RBI RULES OUT RATE CUTS AS INFLATION STAYS HIGH
+
+📌 India's central bank ruled out rate cuts as inflation stays above its 4% target.
+📊 Inflation target: 4%
+
+📍 India · 📰 Economic Times · ✅ 4 sources
+https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcjRJU3IxRGd2eWl6ekpUcnlGdDdyWDJEZnNuUXpVRExkUEFhSWc1U2Rid1N2VVlNM2JUY2RYVF9lQlUzTGJJUThMLTBmUkFJUDRGRlhHSzJ0LXQ4bXJBc2dDWmhWa1F5QmdQZHJ1aU9sZ045NmNsbVUyTVI4Z240bkZTSEtfR2xHRGg1TERpWTdOWnFxaTBtMVRLYVlUX290RHVsNHEzQnNyNk9fT1hKNEJlQ3ZUM0M0TEpSeHFXRTJrRmxVMXEzbDBYSnhSTDB5QlFJWHlWd0szTUVNUzlFb3ljZ1BsQlhhblU5QUxiSmZ2eERGaXUxYjQ2ZTNnMm_SAYQCQVVfeXFMTjBWVkZOY3BTSEtpSGxrekQycnNhd0xFOWpXSFZsLUlZQVFZRmZVaU51WWNveV9FNmJhM1V1N3ZSSUgtMVktcjA4MVRKc0U1ajVBdW1HZkptZmNxZTFRMDE1R05uZEFuRGRic3NIWnk2ejZLQUwwdFU0aFBaN2JlNHlXQnI1eEVRUV9ROF9Bb25HdWJEV3l5LVdsQjhGSEJKQmVpWUZGeEd1djFpUUJPVHN3Y0pST0Zaelo5V2hfaVByY3E3cnk4NWw3eXA2Ymd6Yl9uR0loaTRBVGM0YTVlWEZqak1SMFQ3UVcxb2loTG1GQjVPMjZuclJtMGJ3NFZROVJoci0?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited Economic Times and related sources
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the RBI ruling out rate cuts, the 4% inflation target, and the attribution to the Economic Times are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-56124cd36263
+done: 2 post(s) this run
 === run 2026-12-18T13:16:19Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1468,33 +1498,3 @@ https://www.livemint.com/market/stock-market-news/us-stock-markets-today-dow-jon
 📊 Sensex: -143 pts
 
 📍 India · 📰 scanx.trade · ✅ 5 sources
-https://news.google.com/rss/articles/CBMigAJBVV95cUxNT0ZMS0t0QUhkTDBfbjFpeFdYeC0tM2pXVTBtQWRfM3YwWG5DT2dpZVNCMGs4LTRqNnRncl9TemlCUTZROTNkZWRtY09CVXBZV2RrcGktaWhhM3dzM2tiY3FtNV9uT2lYWU1Xd3paSEdjY09Xd2Q5RHQ5T1B1anJvMzdFZzhiTG9vajFVYXdaVGhTVk1JeGZxa1pIUnJEbHhjcHRlN0RPWTRmM2xVVDU0REVTS0lpTkVzdnZ4azZiMjdnNlVsNzViMHdHS29VSFVVbm1vbDFJLUcyWXBJeDBpQmJjLTVWMXllX2JQcUZtM25RRG11Q0pSRnhMcXNocXNL?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - Sensex drop of 143 points and Nifty below 25,900 are confirmed by the cited sources
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the Sensex drop of 143 points and Nifty falling below 25,900 are directly supported by the provided sources, and the location and source attribution are correct.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: PASS - All figures, names, and sources are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-dbdfa02ca740
----
-🇮🇳 RUPEE RISES 0.2% AGAINST DOLLAR
-
-📌 The Indian rupee gained value to reach 91.99 per US dollar.
-📊 USD/INR: 91.99 (+0.2%)
-💡 Stronger currency usually makes imported goods cheaper.
-#Rupee
-
-📍 India · 📰 Economic Times · ✅ 6 sources
-https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ticks-up-as-inflows-us-trade-deal-solidify-appreciation-tilt/articleshow/136755626.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All numerical, directional, and source claims are directly supported by the cited Economic Times article and accompanying sources.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the rupee's value (91.99), percentage change (+0.2%), direction (rise), location, and source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-4fc895828a2a
-done: 2 post(s) this run
-=== run 2026-12-15T10:00:35Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
