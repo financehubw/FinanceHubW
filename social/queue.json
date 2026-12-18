@@ -6461,6 +6461,58 @@
    "sources": [
     "Oracle price history, Yahoo Finance (split-adjusted), at render time"
    ]
+  },
+  {
+   "file": "clip_auto_state_and_federal_regulators_testify_on_bank_failures_1.mp4",
+   "title": "FDIC head addresses bank uninsured deposit risks (2023)",
+   "caption": "FDIC Chairman Marty Gruenberg discussed regulating liquidity risks tied to uninsured deposit concentrations. He stated regulators can set concentration limits to maintain stability.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#FDIC",
+    "#Banking",
+    "#FinanceHubW",
+    "#Finance",
+    "#Economy"
+   ],
+   "comment": "Should regulators cap uninsured deposits at regional banks?",
+   "thumb": "FDIC on *uninsured deposits*",
+   "thumb_photo": "",
+   "thumb_tag": "BANKS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-18",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true,
+   "polish": false
+  },
+  {
+   "file": "clip_auto_state_and_federal_regulators_testify_on_bank_failures_2.mp4",
+   "title": "First Republic Bank failure cost FDIC fund $13 billion (2023)",
+   "caption": "FDIC Chair Marty Gruenberg reported on the sale of First Republic Bank to JPMorgan Chase. The bank failure cost the Deposit Insurance Fund approximately $13 billion.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#FirstRepublic",
+    "#FDIC",
+    "#FinanceHubW",
+    "#Banking",
+    "#JPMorgan"
+   ],
+   "comment": "Is selling failed banks to Wall Street giants the right solution?",
+   "thumb": "First Republic *13B failure cost*",
+   "thumb_photo": "",
+   "thumb_tag": "BANKS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-18",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true,
+   "polish": false
   }
  ]
 }
