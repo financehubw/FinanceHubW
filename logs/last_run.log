@@ -1,3 +1,96 @@
+=== run 2026-12-18T18:40:43Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+76/171 sources returned news, 717 recent items
+184 new trusted stories, posting up to 2 this run
+---
+🇨🇦 CANADIAN STOCKS TRADE HIGHER ON YEAR-END RALLY HOPES
+
+📌 Canadian shares rose as investors hope for stock gains before the year ends.
+
+📍 Canada · 📰 MarketWatch.com · ✅ 3 sources
+https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims (Canadian stocks rose, investors hope for year‑end gains, location Canada) are directly supported by the listed sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - The post accurately reflects the headline and content of the provided sources regarding Canadian stocks trading higher on year-end rally hopes, with correct location and source attribution.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: PASS - All claims regarding the direction of Canadian stocks and the reason for the movement are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-872ffd49d437
+---
+🇺🇸 S&P 500 EXTENDS REBOUND TO 7,196
+
+📌 The S&P 500 rose to 7,196 as the US stock market rebound continued.
+📊 S&P 500 ($SPX): 7,196
+💡 Rising stock markets can boost the value of retirement funds and investments.
+
+📍 US · 📰 TradingNEWS · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiygFBVV95cUxQbTF6dlk4clJnMWZ1NlpudFNaazhEdXlPb2Nzbk5KRWwyanFLaGlqa3RJZHd2cWNISzc1ZUpYaVhkenVLN25lWHF0dmp0YWhkSnJxWFNuTjViR1E2bzlHdEdkSTBRNk8zeUI3aUNYWFN2YlBaME9PdU1pa0o2cloyVFRoTFNzZ0gyTG1QNi1XX3BsYU52b201UTFHQ2pFQTlzZDZvZUZCWUNLVXBGNnNYSzUwSkRtRTd4S2FzS0J6S1RKVkdmaWtobXZn?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All numbers, rebound claim, and source attribution are directly supported by the cited articles
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source.
+  Groq Qwen: PASS - The S&P 500 level of 7,196 and the description of the market extending its rebound are directly supported by the provided sources, and the general explanation in the 💡 line is accurate.
+  -> HOLD by risk gate: single stock: $SPX
+---
+🇮🇳 EU AND INDIA REGULATORS SIGN COOPERATION DEAL
+
+📌 EU and Indian market regulators signed a deal to share financial information.
+#India
+
+📍 India · 📰 ESMA · 🏛️ Official
+https://www.esma.europa.eu/press-news/esma-news/esma-signs-memorandum-understanding-international-financial-services-centres
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about the EU-India regulator cooperation are directly supported by the ESMA source
+  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
+  Groq Qwen: FAIL - The post claims the deal is to 'share financial information' generally, whereas the source specifies it is for the 'recognition of central counterparties (CCPs)', and the post omits the specific count
+  -> blocked by fact-check
+---
+🇮🇳 BREAKING: KOTAK GETS RBI NOD FOR 9.99% INDUSIND STAKE
+
+📌 India's central bank approved Kotak Bank buying up to 9.99% in IndusInd Bank.
+📊 Max stake: 9.99%
+📊 Time limit: 1 year
+#RBI
+
+📍 India · 📰 Mint · ✅ 3 sources
+https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (stake size, RBI approval, one‑year deadline, location, and source count) are directly supported by the cited articles.
+  Groq GPT-OSS 20B: FAIL - Name mismatch: Kotak Bank vs Kotak Mahindra Bank
+  -> blocked by fact-check
+---
+🇺🇸 FED'S HAMMACK SEES MORE RATE HIKES IN 2027
+
+📌 Cleveland Fed's Hammack expects a few more rate hikes in 2027.
+💡 Higher interest rates usually make borrowing money more costly.
+#Fed
+
+📍 US · 📰 24/7 Wall St. · ✅ 2 sources
+https://news.google.com/rss/articles/CBMimwFBVV95cUxNajdxYk1LeG1pVFZyUUR1bUs4ajd6WXRGQjNyODk5cC14d2xhNWU2bUVIeUZURVEzV3VMeFpmYWlBSl9aYjFIdHNHSFJzZmZKeDMydml2LS1HRlFvSTMweS1aTkVCS0FBVkdaNF9iMFZmRkl4dkFFUU44a3VtSllYSkhLTVFBTHhVNXY4NTNwNDI1UHltdzNCVUVpYw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the 24/7 Wall St. source.
+  Groq GPT-OSS 20B: FAIL - The post claims there are 2 sources, but three sources are listed.
+  -> blocked by fact-check
+---
+🇨🇦 CANADIAN OIL AND GAS MERGERS SURGE
+
+📌 Canadian oil and gas M&A (company mergers) surged, driven by high crude prices.
+#Oil
+
+📍 Canada · 📰 TradingView · ✅ 3 sources
+https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbWhSYU1LdzlEY3dEQm9mVzZZa1R0QnlhQmZGSXBQQWVfOGR3bWk1dEpVSVA2Vmloc2JqU1dtVEREcWE2YUd1dFFwZDd3SXZJc1drajRpZEhvNVh2ek1ycmNhM2haY2JQWDh5SzVYcVVMNTRUbC11Si1MdS1vSDA3SC1Bb19hRkpPbFVBNFZaWlppZlZOTXltWkUtd0puSkFMbWNDUFk0TmFsLXVMTHlJSUY2YWwtTmdlQ2pfV3RpaS00WV8wSEhfZzR4SWxZTmFTODdYQkNUTzFWSHFZWXZjU0RHcE5GanM?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about a surge in Canadian oil and gas M&A driven by high crude prices are directly supported by the cited sources
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the surge in Canadian oil and gas M&A driven by high crude prices are directly supported by the provided sources, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-59f98d804da7
+done: 2 post(s) this run
 === run 2026-12-18T16:50:10Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1405,96 +1498,3 @@ https://news.google.com/rss/articles/CBMiygFBVV95cUxNdjExVlV1eXpRemFQZFF0VEFjVm9
 
 📌 Gold prices stayed stable as lower oil prices balanced high US inflation.
 💡 High inflation often leads central banks to raise interest rates.
-#Gold
-
-📍 US · 📰 Mint · ✅ 4 sources
-https://www.livemint.com/market/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation-11797380518240.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about gold steadiness, lower oil prices, and sticky US inflation are directly supported by the Mint article, and the general statement about inflation and rates is accurate.
-  Groq GPT-OSS 20B: FAIL - The post claims there are 4 sources, but five are listed.
-  -> blocked by fact-check
----
-🌐 GOLD PRICES FALL AS US FED MAY RAISE RATES
-
-📌 Spot gold fell 0.5% to $3,686.46 per ounce on expectations of more US rate hikes.
-📊 Spot Gold: $3,686.46 (-0.5%)
-
-📍 Global · 📰 Economic Times · ✅ 2 sources
-https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-on-fed-rate-hike-bets/articleshow/136775366.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the Economic Times article.
-  Groq GPT-OSS 20B: FAIL - Title contains a prediction that is not directly supported by the source.
-  -> blocked by fact-check
----
-🇮🇳 ASIAN MARKETS FALL AS GIFT NIFTY DROPS 180 POINTS
-
-📌 GIFT Nifty fell 180 points, pointing to a weak start for Indian markets.
-📊 GIFT Nifty: -180 pts
-
-📍 India · 📰 Moneycontrol.com
-https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZGpodmZaY245WTI0Tk8tYzNWN2pzZUhSQ1JpYndEeHZMSWsxbkhpakdmaHhCbndFZmpNM1Ftd0s1dmFKOE5hcjBFeXI0alZwM3kxQ0Q0RzduVFNGTU4yNS1hSENNaEQzcXpWMTN3ZDFKUzVTQ0JaUjhLREFlNlFfdVctNFNsOUdCMjVINGJlcXpjMnBqTnVVdC1CbjhFT2daM3VoaTVWRllnWmMyNHhfS1VQUUV0UGtoYll1RllyVVZmb1ZJYks5UGxLYVJwOXFEQ1RIVWNxRFBOY3J3TUx1TDJ4cXBVRXpYSGRaSHgybi1qNlVsSzFuUGRKV2E4X2_SAYQCQVVfeXFMTl8xZVlLSE9ydnVwWE93b2FSdWx3dE8yMDdpMlRXS3hoeFVMT1FZaC05eWlmdVN4QkhkcjJXVWVGS3F2YVczMzFmSXhsMEZQb19ZNUxCRU01SmtTaDdxOU90amRYOHlRV3ZDZFFkSkpVaXY5eThrb0lYVERXaHBlWHUyeFhXOHlma1I4NDhzaHlvbEFDZDhQek5TSHd0QjZaQU8tMUdhUlFzYnJiT0RVaG14TFZFejdTOFJ4MzZwWExYc3hRV3JIcUEyRlJfOGVzeWROX1I4elpPTnIwWnNVQW43cmR6VDU1d0FnOGF4bDZsNnRSanRfb3ZidXVBVVFEeFFseTE?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (GIFT Nifty down 180 pts, weak start for Indian markets, Asian markets falling) are directly supported by the Moneycontrol source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Moneycontrol.com source.
-  Groq Qwen: PASS - All factual claims regarding the GIFT Nifty drop of 180 points, the signal for a weak start, and the context of Asian markets falling are directly supported by the source headline.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-c7d3a886d971
-done: 2 post(s) this run
-=== run 2026-12-16T01:54:25Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-15T23:55:16Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-15T21:55:48Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-15T19:56:34Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-15T17:57:40Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-15T16:10:21Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-99/171 sources returned news, 1129 recent items
-re-check of earlier post: 0 fail / 4 pass
-257 new trusted stories, posting up to 1 this run
----
-🇺🇸 US STOCKS OPEN HIGHER ON ORACLE RESULTS
-
-📌 US stocks rose at the opening bell after Oracle shared a strong revenue forecast.
-📊 Nasdaq: +0.6%
-💡 Stronger tech earnings can lift major stock market indexes.
-
-📍 US · 📰 Economic Times · ✅ 6 sources
-https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-as-oracle-results-rekindle-ai-trade/articleshow/136762815.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims (stock rise, revenue forecast, Nasdaq +0.6%) are directly supported by the cited sources
-  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
-  Groq Qwen: SKIP - unavailable (HTTP 404: {"error":{"message":"The model `qwen/qwen3-32b` does not exist or you do not have access to it.","type":"invalid_request_error","code":"mode)
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🇺🇸 US STOCKS RISE ON TECH REBOUND
