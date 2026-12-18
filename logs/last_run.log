@@ -1,3 +1,9 @@
+=== run 2026-12-18T12:33:17Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-18T11:13:21Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://news.google.com/rss/articles/CBMiogFBVV95cUxOVGJBZWhjcEpRb0w1bFdVUENqY2h
   -> blocked by fact-check
 ---
 🌐 BITCOIN DROPS BELOW $44,000 IN CRYPTO SELL-OFF
-
-📌 Bitcoin fell below $44,000 as investors pulled $527 million from US funds.
-📊 $BTC: Below $44,000
-
-📍 Global · 📰 The Straits Times World News · ✅ 5 sources
-https://www.straitstimes.com/business/bitcoin-falls-below-us44000-as-rate-and-growth-fears-deepen-crypto-sell-off
