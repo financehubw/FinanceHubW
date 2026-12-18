@@ -1,3 +1,9 @@
+=== run 2026-12-18T09:07:22Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-18T07:07:47Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://www.thehindubusinessline.com/markets/nifty-capped-below-26000-as-autos-i
 📍 Japan · 📰 The Japan News · ✅ 3 sources
 https://news.google.com/rss/articles/CBMickFVX3lxTE9BeGFzbHl3LVFQNU8zNU9HX3dHRElJRld2eDg2aUZvSFlObDJYOEMxMF9iOTZBVzZiOXFNWGVvX3B5bG44T0Q3XzhTYnltQVhEYmFiU2RjbDVzZ21hNU5TRFpOR2kyYXNXZ0U4cmhoSXdIZw?oc=5
   written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: FAIL - The post claims the dollar 'rose above' 162 yen, whereas the sources explicitly state it 'briefly topped' 162 yen, implying it did not sustain that level, making the post's phrasing an exaggeration of
-  -> blocked by fact-check
----
-🇮🇳 INDIA INFLATION RISES TO 6.17% IN NOVEMBER
