@@ -1,31 +1,31 @@
 /home/runner/work/FinanceHubW/FinanceHubW/magazine/daily_free.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   d = dt.datetime.utcnow().date()          # today's edition (published the same evening, Mon-Fri)
-110/171 sources returned news, 1385 recent items
-  big: rejected: cover_dek must be 1-80 characters (it is 82)
-  big #1 draft 2: Groq GPT-OSS: FAIL - The slide misidentifies the institution as "The Europe bank" instead of the European Central Bank, which is not supported by the sources.
-  big #1 draft 3: Groq GPT-OSS: PASS - All factual statements about the ECB's 2.75% deposit rate, third increase this year, and energy‑shock‑driven inflation are confirmed by the cited sources. | Groq GPT-OSS 20B: FAIL - The slide claims consumer prices are rising, but none of the sources explicitly state that consumer prices are rising.
-  big: story #1 ok in 10s
+108/171 sources returned news, 1246 recent items
+  big #21 draft 1: Groq GPT-OSS: PASS - All factual statements are directly supported by the provided source articles. | Groq GPT-OSS 20B: PASS - All claims are supported by the sources. | Groq Qwen: PASS - All factual claims regarding the price rise above $80, the cause (Iran striking eight tankers), the shift in attention to shipping risks, and the context of inventory forecasts are supported by the pr
+  big: story #21 ok in 72s
   pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  pol: rejected: these numbers are not in the source: 500
   pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  pol #30 draft 3: Groq GPT-OSS: PASS - All claims about the shared regulator path, tokenisation definition, and the £33 bn annual GDP boost by 2035 are directly supported by the FCA/Bank of England source. | Groq GPT-OSS 20B: PASS - All factual claims are supported by the source. | Groq Qwen: PASS - All factual claims regarding the regulators, the purpose of tokenisation, and the specific economic projection are directly supported by the source text.
-  pol: story #30 ok in 15s
-  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
-  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
-  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
-  biz: story #39 failed in 16s
-  biz #34 draft 1: Groq GPT-OSS: PASS - All revenue figures and growth percentages are directly confirmed by the cited Economic Times source. | Groq GPT-OSS 20B: PASS - All numbers and statements are directly supported by the cited sources. | Groq Qwen: PASS - All financial figures, growth percentages, and directional claims in the slide are directly supported by the provided sources.
-  biz: story #34 ok in 3s
-  up #27 draft 1: Groq GPT-OSS: PASS - All statements about a possible delay of the Jan 1 tariff deadline, contingent on trade‑talk progress and attributed to the U.S. Ambassador, are confirmed by the cited sources. | Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources. | Groq Qwen: PASS - The slide accurately reflects the sources' reports that the U.S. Ambassador (Hoekstra) stated the Jan. 1 tariff deadline could be delayed if trade talks show progress.
-  up: story #27 ok in 2s
-  r1 #19 draft 1: Groq GPT-OSS: FAIL - One source reports a €1.9 bn ($2.1 bn) fine, but other sources list different amounts ($2 bn or $3 bn), so the amount is not consistently supported.
-  r1 #19 draft 2: Groq GPT-OSS: PASS - All stated facts (European Commission, €1.9 billion fine, addictive design) are confirmed by the cited sources. | Groq GPT-OSS 20B: PASS - All claims are supported by the sources. | Groq Qwen: PASS - The slide's claim that the European Commission fined TikTok 1.9 billion euros over addictive design features is directly supported by the Al Jazeera and Moneyweb sources.
-  r1: story #19 ok in 6s
-  r2 #20 draft 1: Groq GPT-OSS: FAIL - Sources confirm the House passed a ban on Chinese cars until 2042, but the Senate source only mentions restricting connected vehicles and technology, not a ban on automakers.
-  r2 #20 draft 2: Groq GPT-OSS: PASS - All factual claims about the U.S. House approving a bill to ban Chinese cars until at least 2042 are supported by the cited sources. | Groq GPT-OSS 20B: PASS - All factual claims in the slide are supported by the cited sources. | Groq Qwen: PASS - The claim that the U.S. House approved a bill to ban Chinese cars until at least 2042 is directly supported by the Globe and Mail and Yahoo Finance sources.
-  r2: story #20 ok in 10s
-  r3: rejected: this repeats the big story (bank, keeps, rate); it must be a different story
-  r3 #3 draft 2: Groq GPT-OSS: PASS - All sources confirm the MPC vote was 5‑4 | Groq GPT-OSS 20B: PASS - The Guardian source confirms the MPC voted by a narrow majority of five to four. | Groq Qwen: PASS - The claim that the Bank of England's monetary policy committee voted by a narrow majority of 5 to 4 is explicitly supported by The Guardian source.
-  r3: story #3 ok in 5s
-  r3 #15 draft 1: Groq GPT-OSS: PASS - The slide's price figures are directly stated in the Oilprice.com source. | Groq GPT-OSS 20B: PASS - All claims are supported by sources. | Groq Qwen: PASS - The specific prices for Brent crude and West Texas Intermediate are explicitly stated in the Oilprice.com source.
-  r3: story #15 ok in 5s
-Draft ready for review: magazine/daily/2026-12-17/edition.json (not published)
+  pol: story #11 failed in 80s
+  pol #37 draft 1: Groq GPT-OSS: PASS - All numeric and yield claims are directly supported by the RBI auction results | Groq GPT-OSS 20B: FAIL - Accepted amount claim (19,000 crore) does not exactly match source figure (18,991.977 crore).
+  pol #37 draft 2: Groq GPT-OSS: PASS - All numbers and yield match the RBI auction results sources | Groq GPT-OSS 20B: PASS - All numerical and factual claims match the RBI source data. | Groq Qwen: PASS - All numerical claims regarding the bid amount, accepted amount, and implicit yield for the 6.53% GS 2031 stock are directly supported by the RBI source data.
+  pol: story #37 ok in 15s
+  biz: rejected: these numbers are not in the source: 8.0
+  biz #7 draft 2: Groq GPT-OSS: FAIL - The slide's claim of an 8% Micron drop conflicts with a source reporting a 5% drop, and the assertion that indexes rose is not directly supported.
+  biz #7 draft 3: Groq GPT-OSS: FAIL - Benzinga source reports an 8% drop for Micron, contradicting the slide's claim of a 5% drop
+  biz: story #7 ok in 18s
+  up #34 draft 1: Groq GPT-OSS: PASS - All factual claims about Anthropic's Nasdaq-100 inclusion and the $18.7 billion buying estimate are directly supported by the cited articles. | Groq GPT-OSS 20B: PASS - All numerical and factual claims are supported by the cited articles. | Groq Qwen: PASS - The slide accurately reflects the headline claims from both sources regarding the potential $18.7 billion in buying and the upcoming wave of new shares.
+  up: story #34 ok in 9s
+  r1 #9 draft 1: Groq GPT-OSS: PASS - All claims about Japan's third interest rate hike this year are supported by the cited sources. | Groq GPT-OSS 20B: PASS - All factual claims are supported by the cited sources. | Groq Qwen: PASS - The claim that Japan lifted its interest rate for the third time in a year is directly supported by both sources.
+  r1: story #9 ok in 14s
+  r2 #13 draft 1: Groq GPT-OSS: PASS - The source explicitly states the estimate of up to £33 billion per year to UK GDP by 2035. | Groq GPT-OSS 20B: PASS - The slide’s claim that tokenisation could add up to £33 billion a year to UK GDP by 2035 is directly supported by the FCA source. | Groq Qwen: PASS - The slide's claim that tokenisation could add up to £33 billion a year to UK GDP by 2035 is directly supported by the source text, which cites an estimate to that effect.
+  r2: story #13 ok in 2s
+  r3: rejected: region text must be 1-100 characters
+  r3: rejected: region text must be 1-100 characters
+  r3: rejected: region text must be 1-100 characters
+  r3: story #3 failed in 212s
+  r3 #25 draft 1: Groq GPT-OSS: PASS - All factual statements about the ECB tracking negotiated Eurozone wage increases at 2.7% are supported by the cited sources. | Groq GPT-OSS 20B: PASS - The slide’s claim that the ECB tracks negotiated wage increases at 2.7% is directly supported by the cited sources. | Groq Qwen: PASS - The slide's claim that negotiated wage increases are tracked at 2.7% is directly supported by both sources, which confirm the 2.7% figure for the Eurozone.
+  r3: story #25 ok in 2s
+  r3 #26 draft 1: Groq GPT-OSS: PASS - All claims (FTSE 100 up 1.05% and retail sales beating expectations) are confirmed by the cited sources. | Groq GPT-OSS 20B: PASS - All numerical and factual statements are corroborated by the cited sources. | Groq Qwen: PASS - The slide's claims that the FTSE 100 rose 1.05% and that retail sales exceeded expectations are directly supported by the JournalArta and All News sources.
+  r3: story #26 ok in 2s
+no story passed the checks for the r3 slide; nothing published
