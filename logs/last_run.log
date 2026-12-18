@@ -1,3 +1,70 @@
+=== run 2026-12-18T05:55:20Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 27734c3358
+daily cap: 12, room left in the last 24h: 1
+98/171 sources returned news, 1082 recent items
+re-check of earlier post: 0 fail / 4 pass
+221 new trusted stories, posting up to 1 this run
+---
+🇮🇳 INDIA STOCKS FALL
+
+📌 The share market dropped because bank and car shares fell.
+📊 Sensex: -384 pts
+📊 Nifty: 25,598
+💡 Lower stock prices mean investments are worth less right now.
+#Nifty
+
+📍 India · 📰 Economic Times · ✅ 6 sources
+https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZU84Z19VbWRuRVpkc0c5TGVKRDhIM3g1RmdTN29SRUhQMzQyMzVDWjBGX3l0cW1GTE1Ib2xNV1NSaTZPdWkxUXlPLVE0WUVYRHdPMGY1T1kyclQ3cV9NYUJuU2xJZWNJcDloUjlSMkVfUjV6OWJRdFV6d2dESGlyVTAydk1fbnpKOWhfblFVUkluSkpHMnI3U05Wa0RZUlQtUDdEMlZIQjNzOFNUUkNCUF81MlEyV2FuMHVjakxISmZ1dHRtSUp1NlViYUtRUFRwOEpvNWpDbGloV2RoNW1GenJHWERKZzZuWUhOMVdkRdIB9AFBVV95cUxQR2NPaDRzM2tpZlhSYlI2dFFnOXFPMXhfQVZrazk2TFlNRFNwblhnQjFoZ2Jid2lfTVE4TEItSlN0aWVwaUJpTGppYmlycHBLVVI5enRxQ1ltTVF2dU1ESWFTdV9zYlJ4NkdvZU9WbmFvNzl0dGM2MGVLTlB0M0pCeDVIX2FESTF6bnZTanNtRE13cGhZZDNPbUJIMmIyQk8wblNTdG9vNHlmSTE3U1pDZURaV2pJODQ1MXBTUWVUTnBtOGY1Q3lQNHJMbHFqUzJ6ZTZ4U19MSFV1NHMzcnZfQU1KUHdJZXE5S1VaRE82RHBPMzd5?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The exact Nifty level of 25,598 is not directly confirmed by the cited sources
+  -> blocked by fact-check
+---
+🇬🇧 BANK OF ENGLAND KEEPS RATES ON HOLD
+
+📌 The UK central bank decided not to change its benchmark interest rate.
+📊 FTSE 100
+💡 Higher rates usually make loans costlier.
+#BoE
+
+📍 UK · 📰 Reuters · ✅ 3 sources
+https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmZVdGhyQU9rUE94RkZRdjRaUGQ4MjRwSFlfcmVOMU82S24wVHdOTGRIbXc2YzY5T2gyRGhxd0JhejBaakJYUWE4elRaM2NoNzltUjhadXBIdnNrVDQ0NVFHenpBbkk0alZCMXRvUm9iUlpXcXlfOEtzRWIway1jLXAxbktsaUdQNlN1eF9vNW55T045X0tob1RlbTlDcXhNSGprVjUteEFpTTFCM0g4TllHM1dydw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (BoE holding rates, FTSE 100 mention, and general rate effect) are directly supported by the Reuters source.
+  Groq GPT-OSS 20B: FAIL - The claim that there are 3 sources does not match the list of sources provided.
+  -> blocked by fact-check
+skip (off-topic or nothing new): Bank of England holds rates, says February hike ‘possible’
+---
+🇮🇳 ATOMBERG SHARES SURGE ON DEBUT
+
+📌 Atomberg Technologies shares listed at a 31% premium after a $756-million IPO.
+📊 IPO size: $756M
+💡 New stock market listings show how much investors value a company.
+#IPO
+
+📍 India · 📰 Fortune India · ✅ 6 sources
+https://news.google.com/rss/articles/CBMipAFBVV95cUxPeDg0YVZyaVpHeHZnSnhZMkEyTF9ROFN0UHZkb2hiUVF4ZjBqaEFmUVd0aHBDWXplX1dCeGt0ZHg0elhzTllDWi1qRHpfSTkxYzNVYS1LY0t6OTlnTUg0Q2xjUjJnOGdLcTltY1ByLU9wZnoza0w1NG10aGtjM1ZXYkM1cGM2WmtGZWlacWVLOFVwck9ISUJUdjNqMXd6dmJVUTBFStIBsgFBVV95cUxNWlJCcmRSRGZPbGRLN1VxMVF4UmI0b3YxUVNqbnNabnJUdlN1a0o1XzVidGxvZFo2dWFnUEVlYmlFRV8zeWFWSmtrZmpPaWRkNjNsSFB4ZmFCNHlTRjlNOGI3TEtNeG9Id3NxbVVfMGZMOVJ1Q3hmVW1wV1MzZVJVaGVyUGlBODFMeTJZWjhzZHFCZU1GblAtcFVORXNvaktiZEhhRmJENk1KWGJ6aG1DTFdn?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - Premium claim of 31% is contradicted by a source reporting a 30% premium
+  -> blocked by fact-check
+skip (off-topic or nothing new): Micron beats earnings estimates, but shares slide 7%: Why stock is falling — 3 reasons investors are turning cautious
+---
+🌏 ASIAN STOCKS RISE AFTER AI RALLY
+
+📌 Asian stock markets went up following strong gains in US technology shares.
+#Markets
+
+📍 Asia · 📰 The Globe and Mail · ✅ 8 sources
+https://news.google.com/rss/articles/CBMi-wFBVV95cUxOaVdLUkI5cGY5VXRqSjNWSmxWTmpSSV9KalhKYTBDUlg0dGtramRfbUdZSjA5NXQ3cHlxbl9NRUR2YTI0blRuOE9UNFJucmU1RUpwazlDczhPd1c1aE1YREV2OHhCckIxWTh5eUU4VzlySEZCUnd3UHdJOFJEZTl2b2FXTEFLTzVaUFhlR3VGYXVKbm5DTnh2RUxwSFJxZjVXNXY0U3dfamM3aWNTLURfUmxjU0xyajBYRkdOZkN1X01abk5DSmVfNy1wZ3Y0RHJ2NU56cFlTSFpWSThWblRPYjIxVGQwSDdoMzBldFA0cnRsM1lOTHBiQVhxdw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about Asian markets rising after US AI rally are supported by the Globe and Mail article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Globe and Mail article.
+  Groq Qwen: PASS - The post accurately reflects the source headline stating that Asian benchmarks rose following an AI stock rally that sent Wall Street higher, with matching location and source attribution.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-a2b4cefaf03b
+done: 1 post(s) this run
 === run 2026-12-18T05:20:57Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1431,70 +1498,3 @@ https://news.google.com/rss/articles/CBMickFVX3lxTE9BeGFzbHl3LVFQNU8zNU9HX3dHREl
 💡 Higher inflation usually makes everyday food and shopping more expensive.
 
 📍 India · 📰 Mint
-https://www.livemint.com/money/personal-finance/list-which-everyday-expenses-are-hitting-your-pocket-harder-as-cpi-rises-to-6-17-food-inflation-hits-9-in-nov-2026-11797324660432.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the Mint source.
-  Groq Qwen: PASS - All factual claims regarding the inflation rate (6.17%), food inflation (9%), and the source attribution are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-f1890d3cd515
-done: 1 post(s) this run
-=== run 2026-12-15T08:11:46Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-99/171 sources returned news, 1189 recent items
-re-check of earlier post: 1 fail / 3 pass
-267 new trusted stories, posting up to 1 this run
----
-🇨🇳 CHINA YUAN DROPS TO TWO-MONTH LOW AGAINST DOLLAR
-
-📌 China's yuan fell to a two-month low against the US dollar following weak economic data.
-📊 Yuan: 2-month low
-
-📍 China · 📰 Economic Times · ✅ 5 sources
-https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMnNJQnhic1p1U21IUzZnSDNFRHNxdFVsNkdEd2ZfNVhzUGlSMG9RUV9OMXM4azU3OVhkNWNfSXdyRzZJUXB6V0tzQm9ISUF3QVpsLVhWaHg5ZWMtOFZoTVNGVWNDYzlqNk5KbFByclh5cnZFNWhkQkh1ZEIyRGlxdmxtZW44QzJMVmFpc3F2ajRLN3NvdkkxUEp0Z3hYNDZ3TlMzSGEyaWhxQy1IZkpuTUdwZlFWVUhhVFdVZ3d6MlVVcFgyVUttWENuVEh0SEVyUVVRcdIB2gFBVV95cUxQS0RIWHJ2U2FuaVZVQWc2LUFhZU1UbEVUX2psS0xxNGp2X1dMc2UtSHQxNDIySHRjWDBscGlNdlpJaVFMcTY4OTNPMDVFWXBhdWtqTEU3amx4YWFKaVJrOFU4UVJDNVBuNlJxSW5zR0RrcGwzaFlUV1IxNk5mY1d0Y25IaGNTa3lRUVB0UDU3VFhTM2k5bXRMaXE3S01sbmY5QUhsbjYzM3gtUEVrUDkwZHU5aGJsV0dpeE9UcnZ0dXlGNHVHN3d5Y3Z4VTBrek9DWHZ0N0RYVzY5QQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about the yuan reaching a two‑month low on weak Chinese data are directly supported by the Economic Times source.
-  Groq GPT-OSS 20B: FAIL - The claim of exactly 5 sources is unsupported; the provided sources list contains 6 items.
-  -> blocked by fact-check
----
-🇺🇸 US DOLLAR HITS HIGH AS BITCOIN DROPS OVER 7%
-
-📌 The US dollar index hit a high while Bitcoin fell more than 7%.
-📊 $BTC: Down over 7%
-💡 A stronger dollar often puts downward pressure on crypto prices.
-#Bitcoin
-
-📍 US · 📰 www.tmgm.com · ✅ 4 sources
-https://news.google.com/rss/articles/CBMigwJBVV95cUxOclY5eDQyQTRIOVBvVE1BcHU3WHJUN0tWenhzamhKLTRvV1N0YWc1VWtWVUhrOUZPWVlYcGpIdWZoRE9heEhZbEMySTNtdkFRYkY4TUR4QlN3Q2Y4MHNycnZnbHRiWTJoV3duSGpTRk56ZHRzZ3RKcmdTOUpVYzdQVEd2RlNyNUUwZ1JKVnZBYktyTkluYmxIWU0wdGxXVmJqc1NKTzNWYmpTYk5QX0ZjeFRuMFU1NVAtaURzeDNuWWw2M196Vk1VUlNXS3EtLUpFSDJIRnlCY0RXWnYtckhIdno5Q21WWFZVQzc0YXYyTTRtdndMeC1pZnRicVR6QXl4Rlo4?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about the dollar index high and Bitcoin falling >7% are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the US Dollar Index hitting a high and Bitcoin falling over 7% are directly supported by the provided sources, and the location and source attribution are correct.
-  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
----
-🇬🇧 UK WAGE GROWTH FAILS TO BEAT INFLATION
-
-📌 UK regular pay growth slowed to 3.4% in the three months to October.
-📊 UK Pay Growth: 3.4%
-💡 When pay grows at the same rate as prices, buying power stays flat.
-
-📍 UK · 📰 BBC News · ✅ 4 sources
-https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims are directly supported by the BBC source and the general explanation is correct.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the 3.4% pay growth rate, the time period, and the relationship to inflation are directly supported by the sources, and the metadata matches.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🇮🇳 NEW TRADE DEAL AGREED AFTER TARIFF TROUBLES
-
-📌 A trade deal was reached after tariff issues hit Indian stock markets.
-💡 Trade deals can lower tariffs and make business easier.
-#Sensex
