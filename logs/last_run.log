@@ -1,3 +1,27 @@
+=== run 2026-12-19T15:57:04Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 3
+74/171 sources returned news, 629 recent items
+160 new trusted stories, posting up to 1 this run
+---
+🇺🇸 RETIREE'S $500K IN CDS TRIGGERS TAX ON SOCIAL SECURITY
+
+📌 A retiree put $500,000 into 5% CDs, making his Social Security income taxable.
+📊 CD deposits: $500,000
+
+📍 US · 📰 Yahoo Finance · ✅ 2 sources
+https://news.google.com/rss/articles/CBMipgFBVV95cUxNYlFZbWpLU24xZW1JNjJzd2xOWUtaTU92TEtiWFhHT0JINDN6ZGdrbGNBSm1TZHo3OWNTdlN1dUJCWnhnSTBLdzhSMGc0VWJjajZnZUFzeVg4UF9jc2tZSlRiRFh1UF9JZ21HR21YYmszcEdEV1E5c2VBV20waE9GU0FIcnBuUHV5ZGNCNWFfaFY4bzE4U3FzYlVqQzZjTXdJOUhzZjh3?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (amount, rate, tax impact, location, sources) are directly supported by the cited articles.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the $500,000 in 5% CDs and the impact on Social Security taxes are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: PASS - All factual claims regarding the amount, interest rate, and tax implications are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-ad2323e3721d
+done: 1 post(s) this run
 === run 2026-12-19T14:00:23Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1474,27 +1498,3 @@ https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSkJ6SWx4bjM2VHAzdmk3M0Fzanp
   Groq GPT-OSS: PASS - All numerical and directional claims are directly supported by the listed sources.
   Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
   Groq Qwen: PASS - All specific figures (Nasdaq +1%, S&P 500 +0.5%, Dow -66 points) and the source attribution are directly supported by the provided sources, particularly 'Around Prague' and 'Coinpaper'.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🇮🇳 SEBI EXPANDS RULES FOR ELECTRONIC GOLD RECEIPTS
-
-📌 SEBI expanded rules for electronic gold receipts and vaults starting Jan 7, 2027.
-📊 Effective date: Jan 7, 2027
-
-📍 India · 📰 SEBI · 🏛️ Official
-https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about SEBI expanding rules and the Jan 7 2027 effective date are directly supported by the cited SEBI circular.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the SEBI circular and related sources.
-  Groq Qwen: PASS - All factual claims regarding the entity (SEBI), the action (expanding rules for electronic gold receipts/vaults), and the effective date (Jan 7, 2027) are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-e99e709d4d58
-done: 1 post(s) this run
-=== run 2026-12-16T13:54:32Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-101/171 sources returned news, 1166 recent items
