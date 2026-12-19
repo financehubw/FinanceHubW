@@ -1,3 +1,11 @@
+=== run 2026-12-19T21:12:51Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+63/171 sources returned news, 450 recent items
+99 new trusted stories, posting up to 0 this run
+done: 0 post(s) this run
 === run 2026-12-19T20:56:20Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1490,11 +1498,3 @@ https://news.google.com/rss/articles/CBMiogFBVV95cUxPQzZJVmgzZ3JVOUE1c01XX1pIcng
   written by Gemini
   Groq GPT-OSS: FAIL - The post claims "✅ 2 sources" but lists three sources, which is unsupported.
   -> blocked by fact-check
----
-🌐 US DOLLAR HOLDS NEAR 21-MONTH HIGH
-
-📌 The US dollar stayed near a 21-month high on bets of more US interest rate hikes.
-📊 Yen: Past 162 per dollar
-
-📍 Global · 📰 Economic Times · ✅ 5 sources
-https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-near-21-month-high-as-focus-turns-to-ecb-boe-meetings/articleshow/136807055.cms
