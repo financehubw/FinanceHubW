@@ -1,3 +1,40 @@
+=== run 2026-12-19T19:00:19Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+76/171 sources returned news, 543 recent items
+121 new trusted stories, posting up to 1 this run
+---
+🌐 BASE AND ARBITRUM PLAN QUANTUM-PROOF WALLETS BY 2027
+
+📌 Base and Arbitrum aim to launch quantum-proof crypto wallet upgrades by 2027.
+📊 Target year: 2027
+
+📍 Global · 📰 Decrypt · ✅ 2 sources
+https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (quantum-proof wallet upgrades by 2027, source Decrypt, global scope) are directly supported by the cited sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: FAIL - The source name 'Bitcoin Foundation' is not present in the provided sources, which only list 'Decrypt'.
+  -> blocked by fact-check
+---
+🌐 GLOBAL E-WASTE SURGES AS RECYCLING LAGS
+
+📌 The world threw away 62M tons of electronics in 2022, up 82% from 2010.
+📊 E-waste in 2022: 62M metric tons (+82%)
+📊 Projected by 2030: 82M metric tons
+#Economy
+
+📍 Global · 📰 Oilprice.com · ✅ 2 sources
+https://oilprice.com/Energy/Energy-General/Sunlight-Recycling-Trick-Could-Dent-Chinas-Metals-Grip.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All numerical and factual statements are directly supported by the Oilprice.com source.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
+  Groq Qwen: PASS - All factual claims regarding e-waste volume (62M tons), growth rate (82% since 2010), and 2030 projection (82M tons) are directly supported by the source text, and the location and source attribution 
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-115ffa922dc0
+done: 1 post(s) this run
 === run 2026-12-19T18:45:53Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1461,40 +1498,3 @@ https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-near-
 
 📌 Gold prices held steady after hitting a two-week low as the US dollar surged.
 📊 Gold: Steady
-💡 A stronger dollar makes gold more expensive for buyers using other currencies.
-
-📍 US · 📰 Economic Times · ✅ 4 sources
-https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-assess-fed-rate-outlook/articleshow/136806777.cms
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim of "✅ 4 sources" is not supported by the listed sources, which number more than four.
-  -> blocked by fact-check
----
-🌏 ASIAN STOCKS RISE ON AI DEMAND
-
-📌 Asian shares went up as new AI deals revived tech optimism.
-📊 Kospi: +2.1%
-📊 $BTC: ~$44,000
-💡 Stronger stock markets can boost retirement and investment funds.
-#Crypto
-
-📍 Asia · 📰 Economic Times · ✅ 6 sources
-https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-ai-optimism-builds-oil-gains/articleshow/136805883.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the cited Economic Times article.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
-  Groq Qwen: PASS - All factual claims regarding the Kospi rise, Bitcoin price, and market drivers are directly supported by the Economic Times source, and the location and source attribution are correct.
-  -> HOLD by risk gate: crypto: BTC; single stock: $BTC
----
-🌏 ASIA STOCKS RISE ON CHIPMAKER GAINS
-
-📌 Asian stock markets went up because chip companies made more money.
-#StockMarket
-
-📍 Asia · 📰 Newsquawk · ✅ 5 sources
-https://news.google.com/rss/articles/CBMipwJBVV95cUxQQmRzMzZ0WnlJakFIV1VleFFrQVNEU2NDOE04VU4xYzZ1WEVBUmhTYXpmTl9oaVFtYjVVWU95SV90dmJQbzhnWnp0SUhRb08yZ2E4TmFuYmJrVjd5RTdwbC1CbGRBTXU1Wm5Fb3RtVmhLSEpFazU2MEpSa1BOM2lCbDVUNjJwcTFPMl95cXhKRkhieE1lRUNvTjJZWHpZUEYzaGJ3MzY3VTJjRUdNdXpSXzN4eUVZZHhSdmNJSTJzcnpONUZQWWNVWkRUMjFFOVJObFg1dnhaWDlvS0xIZnhaUnpjWkJmeGJ6X3BCRFJLNFBlVGFfTm5yLUQxTkNrSTNWZzJja0RYb1VtczlROFpMa3ZQUGZ4U25mcDZVUXBaaWRGVW9HOThN?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (Asian stocks rose, driven by chipmaker gains, location, source) are directly supported by the cited articles.
-  Groq GPT-OSS 20B: FAIL - The claim that chip companies made more money is not directly supported by the sources, which only mention chipmaker gains in stock prices.
-  -> blocked by fact-check
-skip (off-topic or nothing new): GIFT Nifty falls 100 pts, signals weak start for Sensex, Nifty; crude oil extends gains, Asian markets...
----
