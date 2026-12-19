@@ -1,3 +1,51 @@
+=== run 2026-12-19T18:45:53Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: b16c4500b3
+daily cap: 12, room left in the last 24h: 4
+25/171 sources returned news, 159 recent items
+77 new trusted stories, posting up to 2 this run
+---
+🇯🇵 BOJ CHIEF FOCUSES ON WAGE TALKS AND TAX CUT FOR 2027
+
+📌 Bank of Japan head Ueda put wage talks and consumption tax cuts in focus for 2027.
+💡 Wage growth and taxes directly affect how much money people take home and spend.
+
+📍 Japan · 📰 Nikkei Asia
+https://asia.nikkei.com/economy/bank-of-japan/boj-chief-ueda-puts-wage-talks-consumption-tax-cut-in-focus-for-2027
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about Ueda's focus on wage talks and a 2027 consumption tax cut are directly supported by the Nikkei Asia source.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited Nikkei Asia article.
+  Groq Qwen: PASS - All factual claims regarding the BOJ chief, the specific topics (wage talks, tax cuts), the year (2027), and the source attribution are directly supported by the provided source title.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-afd97629856c
+---
+🇪🇺 ESMA UPDATES RULES FOR EU FINANCIAL MARKETS
+
+📌 The EU markets watchdog issued new guidance on trade reporting and market transparency.
+
+📍 Europe · 📰 ESMA · 🏛️ Official
+https://www.esma.europa.eu/press-news/esma-news/new-qas-available-28
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post says ESMA updated rules, but the source only reports new Q&A guidance, not rule changes.
+  -> blocked by fact-check
+---
+🇪🇺 EU APPROVES CENTRAL BOND TRADING DATA FEED
+
+📌 fairCT will combine all EU bond trading records into a single live data feed.
+💡 Seeing all trades in one place makes it easier to track bond market activity.
+#Bonds
+
+📍 Europe · 📰 ESMA · 🏛️ Official
+https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the ESMA press release.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the ESMA source.
+  Groq Qwen: PASS - All factual claims regarding the entity (fairCT), the action (authorisation as CTP for bonds), the scope (EU), and the source (ESMA) are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-7d1d3e8a4942
+done: 2 post(s) this run
 === run 2026-12-19T17:04:28Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1450,51 +1498,3 @@ https://news.google.com/rss/articles/CBMipwJBVV95cUxQQmRzMzZ0WnlJakFIV1VleFFrQVN
   -> blocked by fact-check
 skip (off-topic or nothing new): GIFT Nifty falls 100 pts, signals weak start for Sensex, Nifty; crude oil extends gains, Asian markets...
 ---
-🇺🇸 WALL STREET REBOUNDS ON CHIP STOCKS
-
-📌 US stock markets had their biggest daily rise in weeks, led by AI chip companies.
-💡 Higher stock values usually mean more wealth in retirement funds.
-#WallStreet
-
-📍 US · 📰 The Financial Express · ✅ 5 sources
-https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNW8wTXRsY2ptXzUyUlZLM25FcVQ1OWVzS0ZMNktWSVdLekYtNDhzVlV6MXE2WDlhRjJ0VzZIZTVjQzdyZkJkV3JtZTA2bUxWLXFCcVU4YUx1d0ZTbXVVVVY2aHcwVGpzbmVack9meXYtVFdjMFNSU2ZlbFQ0UE02M1NYQ0xoaXdaVVdaZktmWGVTejQ3UE1lbFFJUDlZWnVWRUEtWTlUTlowZEhaa1oxN3p4RnFEekNVeHctMG5ZWVAtLTNiQkp0bC14WWJPVnF0Qi1CTTJ30gHcAUFVX3lxTE41UDRlZkxLTFdiYkZFTV9kdEg2YWNUYjJ2aUhyOHFlaWtUNlBRc0QxSnFFQ1lBVlJESjlQUjJCQWhuRU0yMFFaSEZKNktuVU5uSHRPZF9sVVNDR0FwTmJBWm9Db1lfVms2MlVXT3NuUlZkMWpzdEEzaVFOTW4yTkZ3V3hUWjNfc25vdFVzRk9tcXJYTG5Qa3Z5a3Vkc2J1Q2liYTJGYTNYc0NERmRxSVg4XzNBUDZ6cUd0STkzbHN2enVyRTVDbTlobm5maWQzN2E2N1U0dEFMcFNQcjk?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about the market rally and chip stocks are supported by the cited Financial Express article, and the general explanation is accurate.
-  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
-  Groq Qwen: PASS - All factual claims regarding the market rebound, the role of AI chip stocks, and the magnitude of the rally are directly supported by the provided sources, and the location and source attribution are 
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🌐 GOLD RISES AS DOLLAR NEARS TWO YEAR HIGH
-
-📌 Gold prices edge up while the dollar nears a two-year high.
-💡 A stronger dollar makes gold costlier in other currencies.
-#Gold
-
-📍 Global · 📰 Investing.com Canada · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRkdSck9uUTljRDN1VkRqMVkzekhJLWlXR2tXOFdkdFY0NC1mZVNMTERHSDNvTDQzeHllbzZXWGtTX2JIU2Qwc0d6aEY2aU5wODZEOXdsWmZnVU9iU3hVdkF4d0t6OVpyZ2lUSXhRMGtnTVFjVEVTMERpanNVNjJNYUt0N2xLVXhhLWR2VXdaRmtwdmI5cVhPV2syNkZsVkxHTVFITERGRkZuSkF6TzRmVnFGSVdSVy1YTTRCaThPdWw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about gold edging up and the dollar nearing a two‑year high are directly supported by the cited Investing.com Canada and NewsBytes articles, and the explanatory note is generall
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding gold rising, the dollar nearing a two-year high, and the source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-49ac8b0b97c2
-done: 2 post(s) this run
-=== run 2026-12-17T01:58:22Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-16T23:59:30Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-16T23:14:09Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
