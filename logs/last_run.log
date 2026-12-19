@@ -1,3 +1,9 @@
+=== run 2026-12-19T10:57:35Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-19T08:58:21Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://news.google.com/rss/articles/CBMi1AJBVV95cUxQSjAyc1J0UDZXSFNGeUZ4ZFhaaWZ
   written by Gemini
   Groq GPT-OSS: PASS - All claims about the Nasdaq correction and S&P 500/Dow proximity are directly supported by the cited Globe and Mail article, and the general explanation is accurate.
   Groq GPT-OSS 20B: PASS - All claims are supported by the cited Globe and Mail article and the general statement is a widely accepted explanation.
-  Groq Qwen: PASS - The factual claims regarding the Nasdaq entering correction territory and the S&P 500/Dow being near it are directly supported by the source headlines, and the general explanation is accurate.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-4cdd75880321
-done: 2 post(s) this run
-=== run 2026-12-16T08:02:14Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
