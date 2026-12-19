@@ -2,6 +2,15 @@
  "items": [
   {
    "type": "briefing",
+   "date": "2026-12-18",
+   "label": "Fri 18 Dec 2026",
+   "title": "Daily briefing · 8 stories",
+   "base": "media/digests/2026-12-18-daily-1797656403/",
+   "first": 0,
+   "slides": 10
+  },
+  {
+   "type": "briefing",
    "date": "2026-12-17",
    "label": "Thu 17 Dec 2026",
    "title": "Daily briefing · 11 stories",
