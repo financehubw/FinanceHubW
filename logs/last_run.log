@@ -1,3 +1,70 @@
+=== run 2026-12-19T07:17:01Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+82/171 sources returned news, 780 recent items
+re-check of earlier post: 1 fail / 3 pass
+164 new trusted stories, posting up to 1 this run
+---
+🇮🇳 BATTERY SMART FILES FOR ₹1,650 CRORE IPO
+
+📌 EV firm Battery Smart filed papers to raise ₹1,650 crore through a public share sale.
+📊 Total IPO size: ₹1,650 crore
+
+📍 India · 📰 Economic Times · ✅ 7 sources
+https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTlVZOFBoUjJFR2lDVW5XS3hGbDJzUnhVNG90VjJEN3pEaUIwWlhITlh3N1VwTzdxRlhvUVk1TUdVS2l5dkppY3ZJS2s2V2ZHdldRVzNxWTc1dWFMSFEwZ2hiZFZwb2NDdE1pMnFxaFA4M3B5VFdDaGpfQjNmVFBtcDJqdDVYTEgxTUlWcE9rYzcxTXZPS3ktUlBRRWJJaFFXM1JlekhiajhjQ2QzQ2JQc1kwZzJIb2RhckgzWEpPRkNhSDAwVXdVclBrNkVXOFIyMlNSM0EwTWlxMEZmOXFZWFg5YUZ1X3FrODJvS3lNU3pFdjNSVkHSAfsBQVVfeXFMT1JmQWVaMDFMU2JiVHRoR2pFSDJYam51M0xXYkhWMnNtd2QtVkpqMTdIRkpRLWV2b1BDa0F3RGxiRGlQaG1GUzJYc3VYRTBVTDVLVUh4algzZllvakFMV1ZUVzFma3BnUGQxeVpGWmhtUFRRTnpxQkl4cVJ1YTdkVUFNcnY1bVZUVElOV09KQXN1UW1uaFBtNWcxWmZIdVl4cTFnRmY4VXNiVF9vODBzVjhoOHdPV3p0UXNIRHJVbjZZS1BfUG1vYkRUMU5qVjZtcTdRUGNibnR2U3VTeGw3UFhWVm9hcEpoWkd2SC1VYW1BTlE1MzFvcER0QVU?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims "✅ 7 sources" but the provided list contains only 6 sources
+  -> blocked by fact-check
+---
+🇺🇸 SEC EXAMINES YIELD CONTROLS ON AAVE AND MORPHO
+
+📌 SEC staff is reviewing yield (returns) controls on Aave and Morpho lending pools.
+💡 Regulatory checks can lead to changes in how platforms manage user payouts.
+
+📍 US · 📰 CryptoSlate · ✅ 2 sources
+https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the CryptoSlate and KuCoin articles.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - The post accurately reflects the source headlines and content regarding SEC staff reviewing yield controls on Aave and Morpho, with correct attribution and location.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: ~recursive/flint-latest:free returned an empty reply)
+  -> HOLD by risk gate: crypto: crypto; fact-check only just passed (2 checkers)
+---
+🌐 NFT SALES DROP 23% TO $24 MILLION
+
+📌 Weekly sales of NFTs (digital collectibles) fell 23.57% to $24.03 million.
+📊 NFT Sales: $24.03M (-23.57%)
+💡 Lower sales usually show less buying activity in the market.
+
+📍 Global · 📰 Crypto News · ✅ 3 sources
+https://news.google.com/rss/articles/CBMidEFVX3lxTE9YLTRTQ19fS3RTOVRjLXB4V1pYNzZFUG42TU85UTdOX0ptZ3VfeWMyZmhON2NUVDJwX3JGenBmZFVNQV9hOWo5eTRTUkZsWERKY256Tk1qclc3X25KczZGdXc3ODBLZml3cnA5X1NKUzlqdE84?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All figures, percentages, weekly scope, and general explanation are directly supported by the cited sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the percentage drop, sales volume, and source attribution are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: ~recursive/flint-latest:free returned an empty reply)
+  -> HOLD by risk gate: crypto: Crypto; fact-check only just passed (2 checkers)
+---
+🇮🇳 INDIA 8TH PAY PANEL MAY LIFT WAGE BILL BY UP TO 1% OF GDP
+
+📌 New pay rules could lift India's government wage and pension bill by up to 1% of GDP.
+📊 Wage and pension bill rise: 10% to 20%
+
+📍 India · 📰 Economic Times · ✅ 3 sources
+https://economictimes.indiatimes.com/news/economy/policy/eighth-pay-commission-may-raise-government-salary-pension-bill-by-up-to-1-of-gdp-morgan-stanley/articleshow/136868833.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about a 1% GDP increase and 10‑20% rise are directly supported by the Economic Times source
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the 1% GDP impact, 10-20% bill rise, and source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-f74b635e92ca
+done: 1 post(s) this run
 === run 2026-12-19T05:41:48Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1431,70 +1498,3 @@ done: 2 post(s) this run
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
 daily cap: 12, room left in the last 24h: 3
 --- special
-📚 FINANCE WORD OF THE DAY
-
-🔤 Sensex & Nifty
-💬 Scores that track India's biggest companies on the stock market.
-🧠 Sensex up means those big companies' shares rose on average.
-
-#LearnFinance #FinanceHubW
-published to: website, Instagram Story
-90/171 sources returned news, 1065 recent items
-251 new trusted stories, posting up to 2 this run
----
-🇬🇧 UK INFLATION HOLDS AT 3.6%
-
-📌 UK inflation (the rate prices rise) stayed at 3.6% in November.
-📊 Inflation: 3.6%
-💡 Higher inflation means everyday goods and services cost more.
-#UK
-
-📍 UK · 📰 The Guardian · ✅ 17 sources
-https://www.theguardian.com/business/live/2026/dec/16/uk-inflation-interest-rate-economy-energy-prices-business-live-news-latest-updates
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited Guardian source and the general explanation is correct.
-  Groq GPT-OSS 20B: FAIL - Unsupported claim about 17 sources
-  -> blocked by fact-check
----
-🌐 GOLD PRICES FALL ON RATE-HIKE BETS
-
-📌 Spot gold dropped 0.5% as investors expect higher interest rates.
-📊 Spot Gold: $3,686.46 (-0.5%)
-📊 US Gold Futures: $3,708.20 (-0.8%)
-#Gold
-
-📍 Global · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 7 sources
-https://www.thehindubusinessline.com/markets/gold/gold-slips-on-fed-rate-hike-bets/article71820763.ece
-  written by Gemini
-  Groq GPT-OSS: PASS - All numbers, percentages, and context are directly supported by the cited source.
-  Groq GPT-OSS 20B: FAIL - The source name and location do not match the cited article, and the claim of 7 sources is unsupported.
-  -> blocked by fact-check
----
-🇮🇳 GOLD PRICES STRUGGLE
-
-📌 Gold prices remain under pressure due to rate-hike risks and a strong dollar.
-#Gold
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/money/personal-finance/gold-prices-struggle-to-recover-as-fed-rate-hike-risks-loom-will-they-touch-1-30-lakh-again-heres-what-experts-say-11797401224316.html
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims “✅ 2 sources” but only one distinct source (Livemint) is provided, which is unsupported.
-  -> blocked by fact-check
----
-🇯🇵 JAPAN CRUDE OIL IMPORT PRICES UP 82%
-
-📌 Japan paid a record high for imported crude oil, jumping 82% compared to last year.
-📊 ¥125,120 per kilolitre
-
-📍 Japan · 📰 Oilprice.com · ✅ 2 sources
-https://oilprice.com/Latest-Energy-News/World-News/Japans-Crude-Oil-Import-Prices-Soar-82-to-Record-High.html
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim of “✅ 2 sources” is not supported by the provided references, which list only one source.
-  -> blocked by fact-check
----
-🇮🇳 SENSEX CRASHES OVER 800 POINTS
-
-📌 Indian stock markets fell sharply as IT and government bank shares dropped.
-📊 Sensex: -848 points
-
-📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 5 sources
