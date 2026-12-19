@@ -1,3 +1,25 @@
+=== run 2026-12-19T11:57:28Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+78/171 sources returned news, 728 recent items
+150 new trusted stories, posting up to 1 this run
+---
+🇮🇳 RBI REPO RATE MAY PEAK BELOW 6.5%
+
+📌 ICICI Bank says cooling energy costs could limit further rate hikes by India's RBI.
+📊 Repo rate peak: Below 6.5%
+
+📍 India · 📰 Economic Times · ✅ 6 sources
+https://news.google.com/rss/articles/CBMihgJBVV95cUxNTFZCdTJpX05fTW9ZWmpiTFBnOTlpQWRuczZDLUgzcUk5Y0xDSXM2NnhBb0hVRE9LMmFFRUhMTmpma01oQVZkai1nRVIxMXN1QmZUQVpVZXJfVDkyU0xYNzdPVzRrdTVqUDdQOXZ5aHBwSzZFVlc0M1R4Y3VKVEl0QVRrRW1Sd2ZBRTZXb3ZDTERReEdjQUJBY3dhMDV2dTNKRHdGcVF2Rmxma2hQVXpaaHhvc2JMZ0R0a1ZFSThsOURQc3FBYXdCNUM1am1BNVRXYmp6VXNYcDI0RnJOODl6N08yQm9oNFdnbHluZUhYbHFJNVB1SGNleC0zWTJ2UmczZzdWY1F30gGLAkFVX3lxTFBzYkdWQVVpc2cyd2hLRTdxbmRtMDFwenZtQ2liTkpOQ2RtYkxQRG4yZEV0V3k4amtwTzlaVTJqLU1kX3l6dUNvR0FYeVJUdlM4eG5pZ0lLYnJYZDF2T2RENXV4dUdxMW5LNFJiWkFydXMzSEpOSjh5cXZDZ3hkcndtcGwxV0tJbDYtRW5RR25QVzROY3NqVzUwNzFUM0R0eHV2UWtVRnpGX2ZCeWlGYlFoNTFHeUxvcjhCWG53UEFiblJjRVhvYTBUV0JPSlJTZVY1ZFRKR0pQcUI4WWs5d2h4TW5WdHFRNzdwN19fY3AxbWtfX3BQbDFYbTAtSWMtOGxxRC1XdEVVQmxwcw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about ICICI Bank's view and the sub‑6.5% repo rate peak are directly confirmed by the Economic Times and other listed sources.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources.
+  Groq Qwen: PASS - The post accurately reflects the sources' claim that ICIC Bank suggests cooling energy costs could limit further RBI rate hikes, with the repo rate potentially peaking below 6.5%.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-20eecd9c090c
+done: 1 post(s) this run
 === run 2026-12-19T10:57:35Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1476,25 +1498,3 @@ published to: website, Instagram Story
 🇪🇺 EUROPEAN STOCKS FALL AHEAD OF ECB RATE DECISION
 
 📌 European stocks fell as defence shares dragged markets down ahead of rate decisions.
-
-📍 Europe · 📰 Reuters · ✅ 9 sources
-https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOEpMa0lhU3VINUZOVkFGb0gyRTYtN21wN1VURVJkOHVZVi1kV2FhZzdKRTZDdG9CRkg0NzFZVHJRc0c4UUI3LUg2clJ1OVVzYmw3Vmc1T3NHMVNFanl5RHZTSGxteEJGamJoRTRKZ2l0al9CZmtJTFZ1blpDNG5ZakdBdm13RFlkemRUUXRlZUUySnNqb2ZzUEJpRGJ1ellWMDM5LVp6SlZ5TC1vVHREbDJyWkZsTHJyR2ZVWm03RmQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about European stocks falling, defence shares dragging markets, and the upcoming ECB decision are confirmed by the Reuters source.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the fall in European stocks, the drag from defence shares, and the anticipation of the ECB rate decision are directly supported by the provided sources.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🇺🇸 NASDAQ ENTERS CORRECTION TERRITORY
-
-📌 The US Nasdaq index is in a correction, while the S&P 500 and Dow are near it.
-💡 Falling stock markets can reduce the value of savings and investment plans.
-#Nasdaq
-
-📍 US · 📰 The Globe and Mail · ✅ 2 sources
-https://news.google.com/rss/articles/CBMi1AJBVV95cUxQSjAyc1J0UDZXSFNGeUZ4ZFhaaWZudUJKaHU3RE50TjRVaURaQWxKa0NpVHltQmxWWEc4aHpFMlI4LUJNMlhZb1lSakZGZ0cxM2t6RnVDdEROT1FvY1dsc19IRnFKcGhlcUYyQWlGcWdLQTJ2VzRPTUU3M3c0VjlFVTcxUTVoY0VGVnlsSEZsU1BEOXRPajZsTnlQZnUzTnZJRWM5elVDQ3d1RFhxTU56MmI1a2o4bXkwRHkyaGlmWHIya2s1VVJadWp2QXFtdk8ybEtXc3lST0tuX0g1Z3htRzdDUG5YUlF6c2t5eXJNWENBMVJ5YU4ybUNBWTVJZGJqdUw3RG9Ga190QjNVbW9HVmNRN2U1ZHg3YmdQU1lHMXo3S3dBTWpyUEVGSGlJRTNYNUtTMlpFRjRzY0VXQUZnc3JuOWtONVdMazZSR19mUTI5UmFL?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about the Nasdaq correction and S&P 500/Dow proximity are directly supported by the cited Globe and Mail article, and the general explanation is accurate.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the cited Globe and Mail article and the general statement is a widely accepted explanation.
