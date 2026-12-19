@@ -1,3 +1,55 @@
+=== run 2026-12-19T05:41:48Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: ee2f5c3869
+held post expired: 407ae1ddb4
+daily cap: 12, room left in the last 24h: 2
+79/171 sources returned news, 731 recent items
+156 new trusted stories, posting up to 2 this run
+---
+🌐 STOCKS JUMP AND YEN RISES AFTER JAPAN RATE HIKE
+
+📌 US stocks rose for the week and Japan raised interest rates (the cost of borrowing money).
+📊 Nasdaq: +7.7% in 3 days
+💡 Higher rates usually make loans costlier.
+
+📍 Global · 📰 Economic Times
+https://economictimes.indiatimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms
+  written by Gemini
+  Groq GPT-OSS: FAIL - The place tag 'Global' does not match the source (Economic Times)
+  -> blocked by fact-check
+---
+🌐 GOLD PRICES FALL FOR SECOND STRAIGHT WEEK
+
+📌 Spot gold dropped 1 percent as the dollar rose and interest rates are expected to stay high.
+📊 Spot gold: -1.0%
+
+📍 Global · 📰 Economic Times
+https://economictimes.indiatimes.com/markets/commodities/news/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary/articleshow/136868443.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the Economic Times article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source
+  Groq Qwen: PASS - All factual claims regarding the 1% drop, the second weekly fall, the rising dollar, and high interest rate expectations are directly supported by the source text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-4480f7eb996d
+---
+🇯🇵 JAPAN RAISES INTEREST RATE TO 1.5%
+
+📌 Japan's central bank raised its policy rate (the rate banks borrow at) to 1.5%.
+📊 BOJ rate: 1.5%
+💡 Higher rates usually make loans costlier.
+#Japan
+
+📍 Japan · 📰 Economic Times
+https://economictimes.indiatimes.com/markets/forex/forex-news/yen-lower-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/articleshow/136868516.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (rate increase to 1.5%, BOJ rate, source attribution) are confirmed by the Economic Times article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source.
+  Groq Qwen: PASS - All factual claims regarding the BOJ rate hike to 1.5%, the location, and the source attribution are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-e2d68b879a82
+done: 2 post(s) this run
 === run 2026-12-19T05:00:03Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1446,55 +1498,3 @@ https://oilprice.com/Latest-Energy-News/World-News/Japans-Crude-Oil-Import-Price
 📊 Sensex: -848 points
 
 📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 5 sources
-https://www.thehindubusinessline.com/markets/sensex-crashes-over-800-points-nifty-sheds-215-points-as-psu-banks-it-stocks-drag/article71821459.ece
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (‑848‑point drop, IT and PSU bank weakness, location, source) are directly confirmed by the cited article.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the Sensex drop of 848 points, the involvement of IT and PSU bank stocks, and the source attribution are directly supported by the provided sources.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: ~recursive/flint-latest:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🌐 GOLD DROPS 14% IN 2026
-
-📌 Gold fell about 14 percent in 2026 after a strong 2025 run.
-📊 Gold: -14% (2026)
-💡 Stronger dollar and higher yields often put pressure on gold prices.
-#Gold
-
-📍 Global · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/market/commodities/gold-price-forecast-can-it-recover-after-worst-year-since-2013-kitco-expert-says-patience-is-your-best-trade-right-now-11797400211857.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the Livemint source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source.
-  Groq Qwen: PASS - All factual claims regarding the 14% drop, the year 2026, the source attribution, and the general economic explanation are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-cb4021c7e28e
----
-🇮🇩 INDONESIA RAISES INTEREST RATES
-
-📌 Indonesia's central bank hiked interest rates again to support its local currency.
-💡 Higher rates usually make loans costlier.
-#Indonesia
-
-📍 Indonesia · 📰 Yahoo Finance · ✅ 6 sources
-https://news.google.com/rss/articles/CBMioAFBVV95cUxQT2lzVkhxZzdMdVI5Wm5FSGpJSFR4RDh4MjZPWVZJdFJsLWU0SUZraXBHS0FGRzRUSUF1ZDBuU3haLW5oWGU5UEZIMXdzNzd6NkZWWE9ESHA2RW1RZjJHejdzenJWOTNBNHRicE1lWlhreUViVlBqUnpralVWU3RaRXRCQUtDdUM2ck1xbHVGWDd6aXRnVDJ3Z0hjZmxQZGMt?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about Indonesia's rate hike to support the rupiah are directly supported by the listed sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the central bank's action, the reason (supporting the currency), and the source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-7bc218208b31
-done: 3 post(s) this run
-=== run 2026-12-16T05:55:58Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-16T04:08:31Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 2c6430a587
-daily cap: 12, room left in the last 24h: 2
