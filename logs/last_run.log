@@ -1,3 +1,64 @@
+=== run 2026-12-19T14:00:23Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+73/171 sources returned news, 711 recent items
+142 new trusted stories, posting up to 1 this run
+---
+🌐 BITCOIN JUMPS PAST $47,000 IN 6% SURGE
+
+📌 Bitcoin rose over 6% to cross $47,000 as the wider crypto market rallied.
+📊 $BTC: Above $47,000 (+6%)
+
+📍 Global · 📰 CoinDesk · ✅ 4 sources
+https://news.google.com/rss/articles/CBMixwFBVV95cUxPdFFKNTBxUFlqWGdKdjI5cC1Ld3l1UmRYSzZZbkxsWU9wZ0VXVFVCVzNsUzdYYmdrVk9zY1N6RFJDNUNFME4zVDBxZ2Q4MUgwaVIzMjBtS2tFX0pkcl8wZ1VwMFNOR2w2SUxyNC1vdWF2UWdsaWpHeGJRSWlfQ3pOaWczU1hvM0l0czZTOWJMY0hsU2ZJSHEwNFFoclEzbTQ3MGtSMFphdFpvSHhVeXZ4aHk1U3pmUWVfNkdQMlY0QUZTamlxZjRv?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All price, percentage, and rally claims are directly confirmed by the listed CoinDesk and other sources.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the listed sources.
+  Groq Qwen: PASS - All factual claims regarding the price, percentage increase, and source attribution are directly supported by the provided sources.
+  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
+---
+🌐 STOCKS POST BIGGEST 3-DAY RALLY SINCE APRIL 2025
+
+📌 Stocks saw their biggest 3-day rally since April 2025 despite central bank rate hikes.
+
+📍 Global · 📰 Investor's Business Daily · ✅ 2 sources
+https://news.google.com/rss/articles/CBMitgFBVV95cUxPaF9nRldGbHFMa0lpZldjUXRIeWhwNGViQnpUMG90UlU0cFJTWGFTOXBURXB5QXM2RS12WWhxVktKQTgtR1dXdDNvWnRyOTB1VFJxZXh5eklIWGJqaUkybTdxU251UTBfUmpCNU9GOFpubVdwNk9SUFhtRWlMc2RBcllrMzJhc3JjYU9yVVZGZEtYLTN2Qjl4eTFJeGVJUHpNTVowb0ppLUxkUldCM0VRMXV0ZzNsdw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about the biggest 3‑day rally since April 2025 and the context of ECB and BOJ rate hikes are directly supported by the cited sources.
+  Groq GPT-OSS 20B: FAIL - The post claims two sources but only lists one, which is unsupported.
+  -> blocked by fact-check
+---
+🇮🇳 BATTERY SMART FILES FOR 1,650 CRORE IPO
+
+📌 Battery Smart asked regulators to launch a stock market debut worth 1,650 crore rupees.
+📊 IPO: ₹1,650 Crore
+#IPO
+
+📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 3 sources
+https://www.thehindubusinessline.com/markets/battery-smart-files-drhp-with-sebi-for-1650-crore-ipo/article71835158.ece
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about the ₹1,650 crore IPO, company name, and source are directly supported.
+  Groq GPT-OSS 20B: FAIL - Source name does not match the actual source (BusinessLine)
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN MARKETS CLOSED FOR CHRISTMAS
+
+📌 Nifty, Sensex and MCX will stay closed on December 25, 2026 for Christmas.
+#Nifty
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/market/stock-market-news/stock-market-holiday-next-week-nifty-sensex-to-remain-closed-on-christmas-day-dec-25-check-mcx-holiday-schedule-11797686760609.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about the closure of Nifty, Sensex and MCX on Dec 25 2026 are directly supported by the Mint article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint source.
+  Groq Qwen: PASS - All factual claims regarding the closure of Nifty, Sensex, and MCX on December 25, 2026, are directly supported by the provided sources, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-b375df1edc0f
+done: 1 post(s) this run
 === run 2026-12-19T12:41:57Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1437,64 +1498,3 @@ done: 1 post(s) this run
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
 daily cap: 12, room left in the last 24h: 2
 101/171 sources returned news, 1166 recent items
-274 new trusted stories, posting up to 2 this run
----
-🇮🇳 INDIAN BOND YIELDS RISE AS OIL PRICES GAIN
-
-📌 Indian government bond yields rose 2 basis points as crude oil prices climbed.
-📊 2036 Bond Yield: +2 bps
-
-📍 India · 📰 Economic Times · ✅ 2 sources
-https://economictimes.indiatimes.com/markets/bonds/indian-bonds-fall-hit-by-higher-oil-prices-us-yields/articleshow/136791620.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about a 2‑bps rise in the 2036 Indian bond yield and oil price increase are directly confirmed by the Economic Times article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Economic Times article.
-  Groq Qwen: PASS - All factual claims regarding the 2 basis point rise in the 2036 bond yield, the cause (oil prices), and the source attribution are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-ba490abfd9fd
----
-🇺🇸 US STOCK FUTURES RISE AHEAD OF ECONOMIC DATA
-
-📌 US stock futures gained before new economic reports come out.
-💡 Futures (contracts on future prices) show how stocks might open.
-#Stocks
-
-📍 US · 📰 Reuters · ✅ 7 sources
-https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about US futures rising ahead of economic data and the definition of futures are directly supported by the cited Reuters article and other sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Reuters source and contain no unsupported or predictive statements.
-  Groq Qwen: PASS - The claim that US stock futures rose ahead of economic data is directly supported by multiple sources, and the general explanation of futures is accurate.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-f8572d4efc9e
-done: 2 post(s) this run
-=== run 2026-12-16T11:51:30Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-16T10:02:22Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 2baee718bb
-held post expired: 5ae8f4f27e
-held post expired: 47dd393baf
-held post expired: a629d1b330
-held post expired: 6b2b38acca
-daily cap: 12, room left in the last 24h: 2
-100/171 sources returned news, 1200 recent items
-260 new trusted stories, posting up to 2 this run
----
-🇮🇳 INDIAN STOCKS FALL AS SENSEX DROPS OVER 800 POINTS
-
-📌 India's Sensex fell over 800 points today, while Nifty dropped below 25,700.
-📊 Nifty 50: Below 25,700
-
-📍 India · 📰 NDTV Profit · ✅ 5 sources
-https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tNm5pUjkzYi15SHdrYW5vd3J1OGF1ZmVUdmtDd3J5am1FVk42UGY2R1B6WjcwcGpHMzBrVnh2b3BTSmRvMlViLThB?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All numerical and factual statements about the Sensex drop and Nifty level are directly supported by the cited sources.
