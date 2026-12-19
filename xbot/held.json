@@ -1,15 +1,5 @@
 [
  {
-  "id": "ea9fa1df16",
-  "text": "🇮🇳 RBI GOVERNOR PUSHES FOR SHARPER RATE HIKES\n\n📌 RBI minutes show Governor Malhotra argued for bigger interest rate hikes.\n💡 Higher interest rates usually make loans costlier.\n#RBI\n\n📍 India · 📰 Mint · ✅ 2 sources\nhttps://www.livemint.com/economy/rbi-minutes-show-governor-malhotra-made-strongest-case-for-sharper-rate-hike-monetary-policy-committee-mpc-11797598155451.html",
-  "why": [
-   "fact-check only just passed (2 checkers)"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-18T16:40:48Z",
-  "approved": false
- },
- {
   "id": "b16c4500b3",
   "text": "🇺🇸 S&P 500 EXTENDS REBOUND TO 7,196\n\n📌 The S&P 500 rose to 7,196 as the US stock market rebound continued.\n📊 S&P 500 ($SPX): 7,196\n💡 Rising stock markets can boost the value of retirement funds and investments.\n\n📍 US · 📰 TradingNEWS · ✅ 2 sources\nhttps://news.google.com/rss/articles/CBMiygFBVV95cUxQbTF6dlk4clJnMWZ1NlpudFNaazhEdXlPb2Nzbk5KRWwyanFLaGlqa3RJZHd2cWNISzc1ZUpYaVhkenVLN25lWHF0dmp0YWhkSnJxWFNuTjViR1E2bzlHdEdkSTBRNk8zeUI3aUNYWFN2YlBaME9PdU1pa0o2cloyVFRoTFNzZ0gyTG1QNi1XX3BsYU52b201UTFHQ2pFQTlzZDZvZUZCWUNLVXBGNnNYSzUwSkRtRTd4S2FzS0J6S1RKVkdmaWtobXZn?oc=5",
   "why": [
@@ -50,6 +40,17 @@
   ],
   "quote_tweet_id": null,
   "held_at": "2026-12-19T13:55:49Z",
+  "approved": false
+ },
+ {
+  "id": "567618d7b4",
+  "text": "🌐 BINANCE OVERTAKES CME IN BITCOIN OPEN INTEREST\n\n📌 Binance overtook CME in Bitcoin open interest after a $23B leverage flush.\n📊 $BTC leverage wiped: $23B\n\n📍 Global · 📰 Cryptonews.net · ✅ 3 sources\nhttps://news.google.com/rss/articles/CBMiWEFVX3lxTE1zT0gya2d1d3U4QlJfMVlCVkI0QldNTm9ieVJFNmQtMGxiZ1BSbkJRQWw3b0U1R1hBUE1jT0RidDMtYWg5dkFIYlMwcG1sdDBkdGcxVEcxbDA?oc=5",
+  "why": [
+   "crypto: BITCOIN",
+   "single stock: $BTC"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-19T17:02:02Z",
   "approved": false
  }
 ]

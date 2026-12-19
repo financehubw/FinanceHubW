@@ -1,3 +1,65 @@
+=== run 2026-12-19T17:04:28Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: ea9fa1df16
+daily cap: 12, room left in the last 24h: 4
+80/171 sources returned news, 615 recent items
+142 new trusted stories, posting up to 2 this run
+---
+🇪🇺 EU PROPOSES STRONGER RULES FOR MARKET DEFAULTS
+
+📌 ESMA launched a review to improve how markets handle participant failures safely.
+💡 Clearer rules help protect financial markets from turmoil if a firm collapses.
+
+📍 Europe · 📰 ESMA · 🏛️ Official
+https://www.esma.europa.eu/press-news/esma-news/esma-consults-strengthening-csd-default-management
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims are directly supported by the ESMA source and no unsupported details are present.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the source.
+  Groq Qwen: PASS - All factual claims regarding ESMA's consultation on CSD default management are supported by the source, and the general explanation is accurate.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-05bc76665a39
+---
+🌐 BINANCE OVERTAKES CME IN BITCOIN OPEN INTEREST
+
+📌 Binance overtook CME in Bitcoin open interest after a $23B leverage flush.
+📊 $BTC leverage wiped: $23B
+
+📍 Global · 📰 Cryptonews.net · ✅ 3 sources
+https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zT0gya2d1d3U4QlJfMVlCVkI0QldNTm9ieVJFNmQtMGxiZ1BSbkJRQWw3b0U1R1hBUE1jT0RidDMtYWg5dkFIYlMwcG1sdDBkdGcxVEcxbDA?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about Binance overtaking CME and the $23 B leverage flush are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited source.
+  Groq Qwen: PASS - All factual claims regarding the entities, the $23B leverage flush, and the source attribution are directly supported by the provided sources.
+  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
+---
+🇪🇺 EU TELLS INVESTORS TO CHECK CRYPTO FIRMS
+
+📌 The EU told investors to check if their crypto firms are legally authorised to operate.
+
+📍 Europe · 📰 ESMA · 🏛️ Official
+https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post attributes the warning to the EU, but the source shows it was issued by ESMA, the EU regulator.
+  -> blocked by fact-check
+---
+🇮🇳 SEBI ISSUES COMMON AD RULES FOR MARKET ENTITIES
+
+📌 India's market watchdog issued a common advertising code for regulated entities.
+💡 Uniform rules help stop misleading financial ads and protect everyday investors.
+
+📍 India · 📰 SEBI · 🏛️ Official
+https://www.sebi.gov.in/legal/circulars/dec-2026/common-advertisement-code-for-specified-sebi-regulated-entities_106360.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly confirmed by the SEBI circular and the explanation is a generally accepted description.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the SEBI circular and the post accurately reflects the source.
+  Groq Qwen: PASS - The post accurately reflects the title and subject of the source document regarding SEBI's common advertisement code, and the explanatory note is a valid general interpretation.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-d31d43bed212
+done: 2 post(s) this run
 === run 2026-12-19T15:57:04Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1436,65 +1498,3 @@ daily cap reached, nothing to do this run
   now, keep, n = dt.datetime.utcnow(), [], 0
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
 daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-16T23:02:07Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-16T21:03:06Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-16T19:03:42Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-16T17:04:31Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 787bb296ed
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-16T16:18:17Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-99/171 sources returned news, 1126 recent items
-255 new trusted stories, posting up to 1 this run
----
-🇺🇸 US STOCKS MIXED AS TECH SHARES REBOUND
-
-📌 US stocks opened mixed, with the Nasdaq gaining 1% as chip shares rose.
-📊 Nasdaq: +1%
-💡 Retail sales data shows how much money consumers are spending in stores.
-#Nasdaq
-
-📍 US · 📰 Mint · ✅ 4 sources
-https://www.livemint.com/market/stock-market-news/us-stock-markets-today-nasdaq-futures-rise-as-nvidia-anthropic-chip-stocks-rally-ahead-of-retail-sales-pmi-data-11797422744813.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about mixed opening, Nasdaq +1%, chip shares rising, and retail sales meaning are directly supported by the cited sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
-  Groq Qwen: FAIL - The post claims US stocks opened mixed, but the source from Economic Times explicitly states Wall Street opened higher with the Nasdaq, S&P 500, and Dow Jones all rising.
-  -> blocked by fact-check
----
-🇺🇸 NASDAQ JUMPS 1% AS TECH STOCKS REBOUND
-
-📌 The Nasdaq jumped 1% and the S&P 500 rose 0.5%, while the Dow dropped 66 points.
-📊 Nasdaq: +1%
-
-📍 US · 📰 The Globe and Mail · ✅ 5 sources
-https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSkJ6SWx4bjM2VHAzdmk3M0FzanprN19HYzN6UmJScGFITmN4QlQxaF9TcXlLeTZnbWNqUmtqbl83enRBWkY4bHpUZi1FcEtSODdDZjRWcFNLaHRJM1ZjVkpCSU1IX0dRbFJVcUVGTmdYVDBVcW5JQ0t1RHhsSm92enBrb0tzWkJrSGJ0UHZCYkRGMUF2eUEyeHJ2VmJaUzBJaTZFN01LeElBU1NYUlpXMzc0Y21pTTBFSm01NWE2OGowRXpxS0V1dnJNYy1PclJPcVo1RkNZNDJFTC1XcWRNQ05ia1pyM3EtY0E?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All numerical and directional claims are directly supported by the listed sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All specific figures (Nasdaq +1%, S&P 500 +0.5%, Dow -66 points) and the source attribution are directly supported by the provided sources, particularly 'Around Prague' and 'Coinpaper'.
