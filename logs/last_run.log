@@ -1,3 +1,40 @@
+=== run 2026-12-20T12:05:12Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+74/171 sources returned news, 619 recent items
+137 new trusted stories, posting up to 1 this run
+skip (off-topic or nothing new): Corpay, Inc. (CPAY) stock price, news, quote and history
+---
+🇮🇳 FOREIGN INVESTORS BUY RS 10,393 CRORE IN INDIA
+
+📌 Foreign investors bought Rs 10,393 crore of Indian shares last week.
+📊 FPI Buying: ₹10,393 crore
+
+📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 8 sources
+https://www.thehindubusinessline.com/markets/oil-fii-trading-activity-us-gdp-inflation-data-key-market-drivers-next-week-analysts/article71837801.ece
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited source.
+  Groq GPT-OSS 20B: FAIL - The post claims there are 8 sources, but only five are listed, which is unsupported.
+  -> blocked by fact-check
+---
+🇮🇳 GOLD RETURNS TURN NEGATIVE IN 2026
+
+📌 Gold gave negative returns in 2026 after a strong two-year rally.
+📊 Base investment: ₹1 lakh
+💡 Past price gains do not guarantee future positive returns.
+#Gold
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/money/personal-finance/fd-vs-debt-mutual-funds-vs-gold-vs-savings-account-where-would-rs-1-lakh-have-earned-the-highest-returns-in-2026-11797763461417.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about gold's negative returns in 2026 and the prior rally are directly supported by the Livemint article.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
+  Groq Qwen: PASS - All factual claims regarding gold's negative returns in 2026 following a two-year rally, the base investment amount, and the source attribution are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-5b5da514e679
+done: 1 post(s) this run
 === run 2026-12-20T10:47:13Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1461,40 +1498,3 @@ https://news.google.com/rss/articles/CBMirgFBVV95cUxOcW00N200Yk8xWUN1aGl2dnljRVp
 💡 Higher rates usually make borrowing money more expensive.
 #UK
 
-📍 UK · 📰 BBC News · ✅ 9 sources
-https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims (4% rate, 5‑4 vote, possible February hike) are directly supported by the BBC source and the general explanation is correct.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
-  Groq Qwen: PASS - All factual claims regarding the interest rate (4%), the vote count (5-4), the entity (Bank of England), and the warning of a possible future hike are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-30810e70f92f
----
-🇮🇳 SENSEX AND NIFTY END FLAT
-
-📌 Indian stock indexes ended flat as pharma gains offset IT losses.
-📊 Banking liquidity deficit: ₹2.85 Lakh Cr
-#Nifty
-
-📍 India · 📰 Dailyhunt · ✅ 4 sources
-https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTXVmREF5VFNBMjY5WGo0WTdjM2lrejF4V2dFZ1NVTVNNVC1WRVFUOTIyZmZZeUVLTlFoRE1nNy00cS1QQ255MnlPS2FoOVZya2xKUjd2UVFsVW1rbzl2Z05jdENxbk5lMEtjOWJPS19HT0tmOXZORTg2enBES0oybEFtZkVqa25vendxTVpCaERrSmZkSXRrZmQwOVp0bUJTVFFVQjFHLXVWa1N0eWZLLV9zSEdBT0RqZWlNV0R5OWpKQW80VU10NU1jelZ0dnZaQ0s4NmhHOF9YUGtmR0E?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about flat indexes, pharma offsetting IT losses, and a ₹2.85 Lakh Cr banking liquidity deficit are directly supported by the cited sources
-  Groq GPT-OSS 20B: FAIL - The post claims there are 4 sources, but the source list actually contains 6.
-  -> blocked by fact-check
-skip (off-topic or nothing new): Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026
----
-🇺🇸 US TREASURY YIELDS RISE
-
-📌 US government bond returns increased as stock markets rebounded and oil prices climbed.
-📊 10-year rate: 4.95%
-
-📍 US · 📰 International: Top News And Analysis · ✅ 2 sources
-https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims bond returns increased, which is not supported by the sources that only mention yields rising.
-  -> blocked by fact-check
-done: 2 post(s) this run
-=== run 2026-12-17T11:39:27Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
