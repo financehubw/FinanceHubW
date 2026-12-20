@@ -1,14 +1,14 @@
 # Shorts catalog
 
-Every Short FinanceHubW has published, newest first: 184 so far, 75,522 YouTube views in total.
+Every Short FinanceHubW has published, newest first: 184 so far, 75,655 YouTube views in total.
 Views and watch-through (the average share of the Short that people watch) come from the YouTube Data and Analytics
 APIs and refresh daily. Each video file is kept in the [`shorts` release](../../releases/tag/shorts).
 
-_Updated 20 Dec 2026, 16:01 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
+_Updated 20 Dec 2026, 17:17 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
 
 | Cover | Short | Posted | Views | Watched | Links |
 |---|---|---|--:|--:|---|
-| <a href="https://youtube.com/shorts/884gV_L0uiI"><img src="site/media/shorts/thumbs/clip_auto_federal_reserve_chair_testifies_on_monetary_policy_report_ju_1.jpg" height="112" alt=""></a> | **Fed Chair Powell: When will the Federal Reserve cut interest rates?**<br><sub>Real footage · Fed Watch</sub> | 20 Dec | 305 |  | [YouTube](https://youtube.com/shorts/884gV_L0uiI) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_auto_federal_reserve_chair_testifies_on_monetary_policy_report_ju_1.mp4) |
+| <a href="https://youtube.com/shorts/884gV_L0uiI"><img src="site/media/shorts/thumbs/clip_auto_federal_reserve_chair_testifies_on_monetary_policy_report_ju_1.jpg" height="112" alt=""></a> | **Fed Chair Powell: When will the Federal Reserve cut interest rates?**<br><sub>Real footage · Fed Watch</sub> | 20 Dec | 438 |  | [YouTube](https://youtube.com/shorts/884gV_L0uiI) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_auto_federal_reserve_chair_testifies_on_monetary_policy_report_ju_1.mp4) |
 | <a href="https://youtube.com/shorts/5lL-sPBOF9M"><img src="site/media/shorts/thumbs/clip_auto_oversight_of_federal_financial_management_part_2_2.jpg" height="112" alt=""></a> | **GAO head Gene Dodaro: Social Security facing negative cash flow**<br><sub>Real footage · Money in Congress</sub> | 19 Dec | 225 |  | [YouTube](https://youtube.com/shorts/5lL-sPBOF9M) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_auto_oversight_of_federal_financial_management_part_2_2.mp4) |
 | <a href="https://youtube.com/shorts/KU-L7iUBbbk"><img src="site/media/shorts/thumbs/clip_auto_oversight_of_federal_financial_management_part_2_1.jpg" height="112" alt=""></a> | **GAO head Gene Dodaro: U.S. is on unsustainable fiscal path**<br><sub>Real footage · Money in Congress</sub> | 18 Dec | 1,140 |  | [YouTube](https://youtube.com/shorts/KU-L7iUBbbk) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_auto_oversight_of_federal_financial_management_part_2_1.mp4) |
 | <a href="https://youtube.com/shorts/D978fsfVrns"><img src="site/media/shorts/thumbs/clip_auto_senate_banking_committee_hearing_on_silicon_valley_bank_coll_2.jpg" height="112" alt=""></a> | **Fed Vice Chair Barr: SVB was a textbook case of mismanagement**<br><sub>Real footage · Money in Congress</sub> | 17 Dec | 1,082 | 47% | [YouTube](https://youtube.com/shorts/D978fsfVrns) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_auto_senate_banking_committee_hearing_on_silicon_valley_bank_coll_2.mp4) |
