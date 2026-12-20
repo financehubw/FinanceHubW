@@ -3,13 +3,13 @@
   "viewCount": "75231",
   "subscriberCount": "40",
   "hiddenSubscriberCount": false,
-  "videoCount": "192"
+  "videoCount": "193"
  },
  "analytics": "ok",
  "traffic_sources": {
-  "SHORTS": 69703,
-  "YT_SEARCH": 2300,
-  "YT_OTHER_PAGE": 1359,
+  "SHORTS": 70833,
+  "YT_SEARCH": 2312,
+  "YT_OTHER_PAGE": 1375,
   "YT_CHANNEL": 278,
   "SUBSCRIBER": 31,
   "EXT_URL": 29,
@@ -21,8 +21,8 @@
   "PLAYLIST": 2
  },
  "countries": {
-  "US": 51985,
-  "CA": 3285,
+  "US": 53096,
+  "CA": 3301,
   "GB": 2444,
   "AU": 1316,
   "DE": 948,
@@ -2273,7 +2273,7 @@
    "views": 1053,
    "likes": 11,
    "comments": 9,
-   "avg_view_pct": 59.4,
+   "avg_view_pct": 59.3,
    "avg_view_sec": 25,
    "subs_gained": 0,
    "shares": 1
@@ -2564,7 +2564,7 @@
    "posted": "2026-12-17T16:17:49Z",
    "title": "Fed Vice Chair Barr: SVB was a textbook case of mismanagement #Shorts",
    "duration": "PT32S",
-   "views": 1082,
+   "views": 1081,
    "likes": 5,
    "comments": 1,
    "avg_view_pct": 47.3,
@@ -2580,7 +2580,11 @@
    "duration": "PT35S",
    "views": 1140,
    "likes": 11,
-   "comments": 9
+   "comments": 9,
+   "avg_view_pct": 63.0,
+   "avg_view_sec": 22,
+   "subs_gained": 0,
+   "shares": 3
   },
   {
    "id": "5lL-sPBOF9M",
@@ -2588,7 +2592,7 @@
    "posted": "2026-12-19T15:05:21Z",
    "title": "GAO head Gene Dodaro: Social Security facing negative cash flow #Shorts",
    "duration": "PT37S",
-   "views": 225,
+   "views": 229,
    "likes": 1,
    "comments": 2
   },
@@ -2598,7 +2602,7 @@
    "posted": "2026-12-20T15:02:21Z",
    "title": "Fed Chair Powell: When will the Federal Reserve cut interest rates? #Shorts",
    "duration": "PT21S",
-   "views": 438,
+   "views": 873,
    "likes": 6,
    "comments": 1
   }
