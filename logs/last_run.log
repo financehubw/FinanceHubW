@@ -1,3 +1,11 @@
+=== run 2026-12-20T23:48:05Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+80/171 sources returned news, 632 recent items
+108 new trusted stories, posting up to 0 this run
+done: 0 post(s) this run
 === run 2026-12-20T23:29:52Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1490,11 +1498,3 @@ https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researche
 📍 Global · 📰 Economic Times · ✅ 10 sources
 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-accenture-micron-nvidia-broadcom-intel-amd-chip-earnings-wall-street-futures-treasury-yield-fed-rate-hike-jobless-claims-housing-data-brent-oil-price-news-17th-december-2026/liveblog/136823094.cms
   written by Gemini
-  Groq GPT-OSS: FAIL - The claim of "✅ 10 sources" is unsupported; only six sources are listed.
-  -> blocked by fact-check
----
-🇺🇸 🔄 UPDATE: S&P 500 ADDS $1.5 TRILLION IN 45 MINUTES AS STOCKS SURGE
-
-📌 US markets jumped further, with the S&P 500 adding $1.5 trillion in just 45 minutes.
-📊 Dow: +699 points
-
