@@ -1,3 +1,83 @@
+=== run 2026-12-20T06:59:09Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+77/171 sources returned news, 626 recent items
+127 new trusted stories, posting up to 2 this run
+---
+🌐 BITCOIN HOLDS ABOVE $46,000
+
+📌 Bitcoin stayed above $46,000 despite money leaving crypto funds.
+📊 $BTC: Above $46,000
+#Crypto
+
+📍 Global · 📰 Yahoo Finance · ✅ 4 sources
+https://news.google.com/rss/articles/CBMilwFBVV95cUxPTk5qYWV3RlZXNzNUYTl1aDRrLTVxXy1SMXk5SFFScGJKWXVnOHZhSnQtOVBaUGxRTHVfMlQzdl8zeF9MWl90UEprWEVUeXdOeGxMZ09KQ1E4dkQ1OVRtdXpJOEcxTF9BR1RrdkxTVzgyMzYzX2daTHFUbkxmZmZVOXZpcFJyOUZEUnIyQ0UyZkFBSUxhQUtB?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim about money leaving crypto funds is not directly supported; the source mentions ETF outflows, not crypto fund withdrawals.
+  -> blocked by fact-check
+---
+🌐 TRADER CLOSES $56M BITCOIN AND ETHER BETS
+
+📌 A large trader closed $56.42M in $BTC and $ETH bets (longs), making $336,900.
+📊 Positions closed: $56.42M
+
+📍 Global · 📰 www.tokenpost.com · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ER0M1OFZnWURSVUI2ZXpucTV0T1dIWU5BMENxaDhIUEZlYXB3YnpJODlrR3lfWTNRZnYyODdId1N0Q3FwYnhJNGNvN2w4U2RacnlmeGR1RFNfdw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All amounts, profit, trade type, and source details are directly confirmed by the cited articles.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the amount, assets, direction, profit, and source attribution are directly supported by the provided sources.
+  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
+skip (off-topic or nothing new): Parliament’s winter session, Sensex rejig, IPO rush: What’s in focus next week
+skip (off-topic or nothing new): Japan's parliament wraps up, BOJ governor speech, Thai rate decision
+skip (off-topic or nothing new): Crypto outlook 2027: Four structural shifts that could redefine the digital asset ecosystem
+---
+🇮🇷 IRAN RAIL IMPORTS SURGE 332 PERCENT
+
+📌 Iran increased its imports of rail equipment by 332% amid rising regional tensions.
+💡 Disruptions to trade routes can increase costs for moving goods and energy supplies.
+
+📍 Iran · 📰 All News · ✅ 3 sources
+https://www.investing.com/news/economy-news/irans-rail-imports-surge-332-as-new-threats-emerge-to-gulf-energy-trade-5096862
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited source
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - The factual claims regarding the 332% surge in rail imports and the context of regional tensions are directly supported by the source titles, and the location and source attribution are correct.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: ~recursive/flint-latest:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🌍 STRAIT OF HORMUZ ENERGY FLOWS RECOVERED TO 80 PERCENT
+
+📌 Energy shipments through the Strait of Hormuz have returned to 80% of normal levels.
+
+📍 Middle East · 📰 The Times of India · ✅ 3 sources
+https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZmNtZ0VDS0F5dU5IZG1nSTczZV9iOEUwRXZGQTJrbjNPUlRXTXZwOTY5a3MwQ08tTEdiRVA3VVBlcXZtb01LQ1JOVFkzNUhJQ29QQ1F4M3BRZnZyVkJ3UUFtWTVkanRwWjFOdXBMcXVSSEF0NDF2UWdwZ2dwbzExSVdEeDZKbF9wT1czbkdnbjBCTHc1UzBUXzA2bWswZ19PNmhzeGswS01xb0llSnl4NGxJaFpZYTNFMkhSMVVtSno3aFZWdU9oSVlaV3hOeEd2dG00b05n0gHbAUFVX3lxTE9JcUJjLUw4X3ZtYUpzYWc3UU81NDJZQWJlRTJyNk00WUs1cG1fdGxpTllkbXJkNWNadXV6RHdVZHNIR3JQVUp4TmdWTElXazJySVVNaXhoUmJhZFNLMGtoTHZONU5CVS1UZmwyUEdYTnMzZmVLY2dlYUExMy1FTkFuSDdfRTRnYVFwSEJfbV8tWFpvSl9sZng4X1BkeWVWVVJJWlhSZF85ZXF4eGN0cUFDc241SEpzM0RaSlZ6OGxQc0JVRWtUdndyZERIUjYtcHU0TC1FTEZJVXFKYw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (80% recovery, only Iranian oil blocked, location) are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the listed sources.
+  Groq Qwen: PASS - All factual claims regarding the 80% recovery of energy flows and the attribution to Marco Rubio are directly supported by the provided sources, and the location and source name match.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-fbaa0ebc2858
+---
+🇮🇳 MSEDCL PLANS 10,000 CRORE IPO BY MARCH 2027
+
+📌 The state power company plans an IPO (selling shares to the public) worth 10,000 crore.
+📊 IPO size: 10,000 crore
+
+📍 India · 📰 Business Standard · ✅ 3 sources
+https://news.google.com/rss/articles/CBMiygFBVV95cUxQbzdOeGJpSWdmN1M0V3padlh6bnUwWmtFX3ZIQ0ZBOXRtNkVnQW1UcllMUGF5YUNkRHVkRnZkNWYxb0ozZmNPcWxKS1JXYkJsU1ZjeUFlQkhOWmJsekJRek1ubkJXTG54RURoTzBfdTU4Sk5kSFc3eDllMEl6LXRwZFJxQV9wdDJ5ZzI5MGVGdzhFaTlJS1pzZUxWOGVMVTRhcUV0X2U1OG5SN1FNaW96MEJHZ1JGN01uQ0RiT2V5dUNCdkc5M1B2SGRB0gHPAUFVX3lxTE1DYlVhZXpHMklEek4tUFZyQVVNWFVHaU5Za0RHWlVmRk9NcnZuZXplaVZPQUM0Z3dHazc4VXMtLVdsYmxINUUwMU9mWl9Vd2ljempETzZmbEMtT3hJQTBrSVMwWVlVUUljbVNwcmFjdzh1dzBzQlR0TFpWVTJCa0dyS0lUQ0lHZEczNm55ekVJZUlycUN0SEgzZVFua29hbmFiTjEyV3lMQ1RqRkRNNXZsbjFUMVhjbk0zSXZCV0Rjc2ZqN3R2RGFNUEYwOEpwTQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (IPO size, timeline, company type, source, location) are directly confirmed by the Business Standard articles.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited Business Standard and related sources.
+  Groq Qwen: PASS - All factual claims regarding the IPO size, timeline, and purpose are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-c2bfc1bafb8b
+done: 2 post(s) this run
 === run 2026-12-20T05:33:06Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1418,83 +1498,3 @@ https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?u
   -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
 ---
 🇮🇳 INDIA BONDS SLIP AS OIL PRICES JUMP
-
-📌 Indian government bonds fell as rising oil prices raised inflation worries.
-📊 Brent crude: $88/barrel
-
-📍 India · 📰 Economic Times · ✅ 2 sources
-https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (bond decline, oil price $88, inflation worries) are directly supported by the Economic Times article.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the bond movement, oil price, and inflation context are directly supported by the Economic Times source, and the metadata matches.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-10af2df199ec
----
-🌐 GLOBAL STOCKS RISE AHEAD OF CENTRAL BANK MEETINGS
-
-📌 Stock markets in Asia and London are moving higher today.
-💡 Investors are watching for interest rate (the cost of borrowing money) decisions.
-
-📍 Global · 📰 Free Malaysia Today · ✅ 4 sources
-https://news.google.com/rss/articles/CBMiwgFBVV95cUxOamhjd0R6QnVxX2tzNlVZTDJsamlvSXFQcGN3ejZzS2JNYUw3S1kzV2NobU4ySHJsX1dDNmlMNFlPZHFuQ1UxU1hMakNjYTBxdUVHeUd0dEg1YWp0NEZGUV9NQjROUnJPY2NCYnNUQXoybG1jeVhoYVpZQm1sV2MyQ2w5VzEwTk12Tzd4eUE0R1paY2tFR3RmalhhbzdfVW9aMDR0OXhLQ0RVRGl6Zmd2SFNJV1hkV3R1d1NpM1RuNzlHZw?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims global stocks are rising and tags the location as Global, but the sources only report rises in Asian and London markets, not worldwide.
-  -> blocked by fact-check
----
-🇪🇺 CENTRAL BANKS PREPARE FOR INTEREST RATE DECISIONS
-
-📌 The ECB and BoE are meeting to decide on interest rates (the cost of borrowing money).
-
-📍 Europe · 📰 www.tmgm.com · ✅ 5 sources
-https://news.google.com/rss/articles/CBMi1AFBVV95cUxOenFJeHA4aG5adVBzamQxcWJUeTRoWU1KT0xXUkRHWks1ckxDWWw3UERyNnUwdUZkSnZYZXA2Y3prOFIxZ0wyOTRPZkJrTF85Q0VBTWFMNTZrajIwNnVnSVFIQUhZY1VHRERnell4VXpYeG5TWVZoTGdrbE1ScDRRa0otU1FtQ3JRazNFVWNXOENlcnlLdFgxQmVOUklDN2tYQ1F4QjhXTXZFVWpKRVNDVGhRREhxS3ZRTF9tNWN0aXNKa21UN1UtWVZ6bmFBYWMwQ2NpZQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about ECB and BoE preparing to decide interest rates are directly supported by the cited source.
-  Groq GPT-OSS 20B: FAIL - The post claims the ECB and BoE are meeting to decide on interest rates, but the cited source only reports that investors are gearing up for the decisions, not that the banks are meeting; additionally
-  -> blocked by fact-check
----
-🇮🇳 SENSEX AND NIFTY RECOVER FROM EARLY LOSSES
-
-📌 Indian stock indices rose after early declines, led by bank and pharma shares.
-📊 Sensex: +227 points
-
-📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 5 sources
-https://www.thehindubusinessline.com/markets/sensex-nifty-recover-most-early-losses-as-bank-stocks-rise/article71826268.ece
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims (indices rise, point values, sector leaders) are directly supported by the cited article.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the indices, point recovery, leading sectors, location, and source attribution are directly supported by the provided sources.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: PASS - All claims regarding the recovery, the point increase for Sensex, and the leading sectors are supported by the sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-bad9a8310df6
-done: 2 post(s) this run
-=== run 2026-12-17T07:41:02Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-17T06:27:36Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-17T05:48:36Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-90/171 sources returned news, 1011 recent items
-235 new trusted stories, posting up to 1 this run
----
-🇺🇸 US CHIP AND TECH STOCKS SURGE IN WALL STREET RALLY
-
-📌 Major chip stocks rallied, with AMD up 9.3% and Micron jumping 7.9% on an Apple deal.
-📊 $AMD: +9.3%
-
-📍 US · 📰 Mint · ✅ 12 sources
-https://www.livemint.com/market/stock-market-news/us-markets-today-micron-shares-rise-on-apple-deal-nvidia-micron-other-ai-stocks-rise-following-wall-street-rebound-11797473040776.html

@@ -42,5 +42,26 @@
   "quote_tweet_id": null,
   "held_at": "2026-12-19T17:02:02Z",
   "approved": false
+ },
+ {
+  "id": "dfe27b3ff7",
+  "text": "🌐 TRADER CLOSES $56M BITCOIN AND ETHER BETS\n\n📌 A large trader closed $56.42M in $BTC and $ETH bets (longs), making $336,900.\n📊 Positions closed: $56.42M\n\n📍 Global · 📰 www.tokenpost.com · ✅ 2 sources\nhttps://news.google.com/rss/articles/CBMiWkFVX3lxTE5ER0M1OFZnWURSVUI2ZXpucTV0T1dIWU5BMENxaDhIUEZlYXB3YnpJODlrR3lfWTNRZnYyODdId1N0Q3FwYnhJNGNvN2w4U2RacnlmeGR1RFNfdw?oc=5",
+  "why": [
+   "crypto: BITCOIN",
+   "single stock: $BTC"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-20T06:50:47Z",
+  "approved": false
+ },
+ {
+  "id": "3bb499163d",
+  "text": "🇮🇷 IRAN RAIL IMPORTS SURGE 332 PERCENT\n\n📌 Iran increased its imports of rail equipment by 332% amid rising regional tensions.\n💡 Disruptions to trade routes can increase costs for moving goods and energy supplies.\n\n📍 Iran · 📰 All News · ✅ 3 sources\nhttps://www.investing.com/news/economy-news/irans-rail-imports-surge-332-as-new-threats-emerge-to-gulf-energy-trade-5096862",
+  "why": [
+   "fact-check only just passed (2 checkers)"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-20T06:59:04Z",
+  "approved": false
  }
 ]
