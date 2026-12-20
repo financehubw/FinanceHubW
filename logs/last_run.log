@@ -1,3 +1,63 @@
+=== run 2026-12-20T19:20:01Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 3
+76/171 sources returned news, 583 recent items
+139 new trusted stories, posting up to 2 this run
+---
+🇫🇷 FRANCE CAN BLOCK BITCOIN TRADES UNDER NEW TAX RULES
+
+📌 Platforms must block crypto withdrawals if users fail to provide tax details.
+📊 Deadline: Jan. 1
+
+📍 France · 📰 CryptoSlate · ✅ 2 sources
+https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about France blocking crypto withdrawals/trades, the Jan 1 deadline, and source attribution are directly supported by the cited CryptoSlate and PrimeXBT articles.
+  Groq GPT-OSS 20B: FAIL - The post claims there are 2 sources, but lists three, making that factual claim unsupported.
+  -> blocked by fact-check
+---
+🇺🇸 US SENATE APPROVES AI CHIP EXPORT CONTROLS
+
+📌 The Senate passed bills to tighten rules on selling AI chips abroad, sending them to the House.
+
+📍 US · 📰 CNBC · ✅ 7 sources
+https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about the Senate approving AI chip export control bills and sending them to the House are directly supported by the CNBC source.
+  Groq GPT-OSS 20B: FAIL - Number of sources claim unsupported
+  -> blocked by fact-check
+---
+🇺🇸 US MARKETS EYE KEY INFLATION AND JOBS DATA THIS WEEK
+
+📌 Key US reports on inflation, housing, and the job market are due out this week.
+💡 Inflation data shows how fast everyday prices are rising across the country.
+
+📍 US · 📰 CNBC · ✅ 2 sources
+https://news.google.com/rss/articles/CBMivgFBVV95cUxPNUFuUm42MW1Vb18tMjd2ZGJNSXkzbWM3YUFCSWw0Nk5GTjgwM3dwQ1FSSVhaTkFIMWVfSmNjSkJTX0pzd1U2RjIxWU5PWDhaaDc0TU1fdDR4d2ZsSEJuWkNrWjR4TTh1WU5TM29rbkhYUTdRMDhPb0tyYnh5anh2aVVlVk5zdVNVZk9DRElYOUhxQkdQXzNNYTlYMmNQczRpR3ZEYWpSRFRTYTFzcXFMMGRzdDhYUTBUbm50N1Nn?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about upcoming US inflation, housing, and jobs reports are directly supported by the CNBC source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited CNBC article and the US Top News and Analysis source.
+  Groq Qwen: PASS - The post accurately reflects the source's mention of upcoming inflation, housing, and labor market reports, and the general explanation of inflation is correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-f492b1c3ea04
+---
+🇺🇸 INVESTORS WATCH US INFLATION AND TECH UPDATES THIS WEEK
+
+📌 Markets focus on upcoming US inflation data and key tech news this week.
+💡 Inflation data shows how fast prices for everyday goods and services are rising.
+#Inflation
+
+📍 US · 📰 Barron's
+https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTG54NEl2ZGxVVkRvOGpfeGZ0R1h5RlNfbVFTWUY3ZjhfN28yd00yUXY1RzdyaTAtOVNpaEpYUjhTYUtJSm9Tb19VeDAzRE5jV0VuSlpwMUxjc0FCb3BBTG9rZ3JILXZyZTBCSlQwT0F1QjZXQ1dzQWIxZVhLUE5hYU0zVVQ5NkJ1?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the Barron's article and no unsupported specifics are included.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the Barron's article.
+  Groq Qwen: PASS - The post accurately reflects the source title regarding US inflation data and tech updates (Anthropic/Nasdaq 100) for the week, with correct location and source attribution.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-090ae6e20445
+done: 2 post(s) this run
 === run 2026-12-20T18:46:45Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1438,63 +1498,3 @@ published to: website, Instagram Story
 done: 2 post(s) this run
 === run 2026-12-17T15:02:11Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
---- special
-📊 Tweets give you the headline. YouTube gives you the why.
-
-Subscribe to FinanceHubW for daily market explainers 👇
-https://www.youtube.com/@FinanceHubW
-published to: website, Instagram Story
-105/171 sources returned news, 1186 recent items
-275 new trusted stories, posting up to 1 this run
----
-🇺🇸 US STOCKS SURGE AS CHIP MAKERS RALLY
-
-📌 US stocks jumped up to 2% at the open as shares of chip makers rose.
-📊 $NVDA: +8%
-💡 Broader stock market gains often boost retirement and investment accounts.
-#Stocks
-
-📍 US · 📰 Economic Times · ✅ 7 sources
-https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbjhpaE45am9YMmhOWnMzY1FRVmhISTRFWFBIMWduR0pWZDI5UFNSYy1EbUk1aGhQY2VUU3N2VWJHV0tFMlk0bDRXMGtpVmV0LXpfR25zc3ZrYUJxMTlReFVoNWJqR09nRVR5UzJnTE5QREdtVUxHalNyTEVYTHQ4SlZlaC1rUmh6bDJlVTRnV0MyaV9nZUk1SUVwV1d3M0RwYVFxcHNPbFlEaEw3Z1hZUFcyaDBUcnJCMFllWTZ5QmRIN0VxRmNaS2RhSmk0Z1ZyRkRYNDNicHBYb3E4T1pQaUxUX2cwc1RDRHdDa1VjLTZySEhL0gHuAUFVX3lxTFBlUVBiR0JxTXhad2FlVmtsMFYxTWc2Z3M2Z3Bva0pRdUEtcVpCMk9OdGExSFdtR29oVHNfTGp3YnF0Q01FTWFyZTRFWWMtcE9NSkRaWVZfclV1WXBjblVuTVRId2VKbldQbk1MeWNfQS02b0t3SDZBSUR5SmpJQ0Q3TEJyTlZ5bnRTX1pXNExtMHZ4MG5IcGtrbWpBck9GU0h3RzBqLXA0NzBaamY4RnA5Z015Y3drMGFDTmxBb21JeGg3OUZkNUxHNHBTS0pxRXVvV0dYMEY4dUlPRHhWRTZhc3A3ZXQzQ0RTdzFlTWc?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - Economic Times source reports a ~1% rise, not "up to 2%", and does not confirm Nvidia's +8% gain
-  -> blocked by fact-check
----
-🇪🇺 EUROPEAN CENTRAL BANK RAISES INTEREST RATES TO 2.75%
-
-📌 The European Central Bank raised interest rates by 0.25% to 2.75% to fight inflation.
-📊 ECB rate: 2.75% (+0.25%)
-
-📍 Europe · 📰 Yahoo Finance · ✅ 16 sources
-https://news.google.com/rss/articles/CBMilwFBVV95cUxNS2xQUS1OMmxvUy1MSHhLSndCcnh3Q3RoQnl0dUpYdGFBem9SRkhGUFR4TXJ6QjA4cnUzekFMV2JpZm5tUHlmcXhNUHN4VEtaTGUtdXlnRW1Wd1YyVmFHNVNVbTdTNUVrNVlfelJiWHF2YTZJT1JDQldjeFA3NHdZNHdzZUpkY1pIUW1IbmdRVTZVVTR3WEVB?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim of "✅ 16 sources" is not supported by the listed sources, which only number six.
-  -> blocked by fact-check
----
-🇪🇺 ECB PREPARES TO RAISE INTEREST RATES
-
-📌 ECB prepares to raise rates after Bank of England holds rates, pushing the pound down.
-💡 Higher interest rates usually make loans and mortgages more expensive.
-#ECB
-
-📍 Europe · 📰 Reuters · ✅ 11 sources
-https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the Reuters source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Reuters source and the explanation is a widely accepted general fact.
-  Groq Qwen: PASS - The post accurately reflects the source headline regarding the ECB preparing to raise rates following the Bank of England's rate hold and the subsequent drop in the pound, with the general explanation
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-f96677bfa53e
-done: 2 post(s) this run
-=== run 2026-12-17T13:42:20Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-90/171 sources returned news, 1075 recent items
-250 new trusted stories, posting up to 1 this run
----
-🇪🇺 ECB RAISES INTEREST RATES TO 2.75%
