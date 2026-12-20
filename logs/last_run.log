@@ -1,3 +1,93 @@
+=== run 2026-12-20T16:15:06Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+79/171 sources returned news, 609 recent items
+136 new trusted stories, posting up to 2 this run
+skip (off-topic or nothing new): BOJ’s Top Threat In 2027 Isn’t Oil Or The Fed—It’s Tokyo.
+---
+🇮🇳 INDIA TRADE DEALS COULD BOOST EXPORTS BY $162 BILLION
+
+📌 New trade pacts could boost India's exports by $162 billion, CII says.
+📊 Export boost: $162 billion
+
+📍 India · 📰 Mint · ✅ 6 sources
+https://www.livemint.com/economy/india-may-get-162-bn-annual-export-boost-from-us-eu-uk-and-canada-deals-cii-11797760904461.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (the $162 billion export boost, CII attribution, India location, and Mint source) are directly supported by the cited article.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the Mint source.
+  Groq Qwen: PASS - The claim that CII estimates a $162 billion export boost is directly supported by the Mint source, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-592583f24f22
+---
+🌐 OIL PRICES EXPECTED TO REMAIN VOLATILE
+
+📌 Oil prices may swing as Brent crude is expected in the $88-$95 range.
+📊 Brent Crude: $88-$95
+
+📍 Global · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 2 sources
+https://www.thehindubusinessline.com/markets/commodities/west-asia-tensions-us-inventory-data-to-keep-crude-oil-volatile-next-week-analysts/article71837909.ece
+  written by Gemini
+  Groq GPT-OSS: PASS - The post's Brent price range and volatility claim are directly supported by the cited article.
+  Groq GPT-OSS 20B: FAIL - Source name does not match the cited article
+  -> blocked by fact-check
+---
+🇮🇳 SEBI MAY HALVE SME IPO ENTRY SIZE, EASE FPI RULES
+
+📌 India's market watchdog may cut the minimum investment for small business IPOs by half.
+
+📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 2 sources
+https://www.thehindubusinessline.com/markets/sebi-board-may-scrap-additional-fpi-disclosures-halve-sme-ipo-entry-size/article71838348.ece
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about SEBI potentially halving SME IPO entry size and easing FPI disclosures are directly supported by the cited article.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - The post accurately reflects the source headlines regarding SEBI potentially halving SME IPO entry size and easing FPI rules, with correct location and source attribution.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: ~recursive/flint-latest:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇺🇸 US SENATE APPROVES NEW REGULATORS FOR SEC, CFTC
+
+📌 The US Senate approved four nominees to the SEC and CFTC, along with a CFPB chief.
+📊 Nominees approved: 4
+
+📍 US · 📰 TradingView · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiswFBVV95cUxOTlNfSXVXS2ZXX0o2TnV6cngzTWZGVllNTFp6Q0lFMXRXbjd6MGNQbURSTHdrNEs1dUlOdVk0Z0ZpR1BwTFhueS0wV1hRQ2FzWXR1emhPNnBSd2FzZEZfTUNHNWo1cGF1OVRadTNYT2t3UkxjdDdMQmdDeGRCMTZicVBaOGI3dGp3UmlKSElUSFdORjJscUF0d2xXOHE2cW5aXzZxdWltWC1pSnFOdnpLQU41Yw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about the Senate approving four SEC/CFTC nominees and a CFPB chief are supported by the cited sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: FAIL - The source title explicitly states the Senate approved a CFPB Chief AND SEC/CFTC members, implying a total of at least 5 nominees, whereas the post claims only 4 nominees were approved.
+  -> blocked by fact-check
+---
+🇺🇸 US SENATE CONFIRMS 4 SEC AND CFTC COMMISSIONERS
+
+📌 The US Senate confirmed four new commissioners to lead the SEC and CFTC regulators.
+📊 Confirmed: 4 commissioners (2 Dem, 2 Rep)
+
+📍 US · 📰 The Block · ✅ 2 sources
+https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim that the commissioners will "lead" the SEC and CFTC is not supported; commissioners are members, not heads, and the source does not state they will lead the agencies
+  -> blocked by fact-check
+---
+🇶🇦 QATAR ECONOMY TO GROW 18.8% IN 2027: IMF
+
+📌 The IMF projects Qatar's economy will grow by 18.8% in 2027.
+📊 Qatar 2027 GDP growth: 18.8%
+💡 Faster economic growth usually brings more jobs and business activity.
+
+📍 Qatar · 📰 IndexBox · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRERHMUwzTkIyZXlJZmVlREJBVEZsblloQjVWaWNoU0QtQk9oZHExYW9iVkxVeUxLYm1XQTZoZG8tdEFjZWF1N1lTdlFiZ2VpNlYtdG11ZnZtOEhabGtwVVRQdG1QZXpKTVZ4dUpBN0VFMkRIUld1aVJXQVZmak1jYVJvUnRPeE1fdFJJ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about the IMF's 18.8% 2027 growth projection for Qatar are directly supported by the cited IndexBox source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources and the general explanation is accurate.
+  Groq Qwen: PASS - All factual claims regarding the 18.8% growth projection for 2027 and the attribution to the IMF are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-85ff7b45a313
+done: 2 post(s) this run
 === run 2026-12-20T14:00:10Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1408,93 +1498,3 @@ daily cap: 12, room left in the last 24h: 3
 
 📌 Leading high-yield savings accounts are offering interest rates of up to 4.6% APY.
 📊 Top savings rate: 4.6% APY
-
-📍 US · 📰 Yahoo Finance · ✅ 5 sources
-https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcFZjNXJSMWFjRldYUVNqdXRrTENNY3lXN2RKaGtXdE9FYjFNVnhEbW40bzh0dTBGY1REczJnUWtpc2FZNU13V1g4bl80Q0poaEd4aHU0VUVCaHYyRmlmSVNDRFBVNWdDcEE2MFk4TGl3bVlRWE5HVHdSSjg0eG9ESlNsVDVLWkdBb2xubVdVeXJTMWZqalRPanZCbEJENkNuckgybWxrSXNsVW9Tc0lqY0RSckVlejJkZnQ3cmFoZ19GeTZZSFBoemlWMkVEZmJHWkd0UDJYRVRPdEllcnNkcjZyMWxkRERjakRiZEtiZkswRWhV?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims "✅ 5 sources" but the listed sources total more than five (and include duplicates), so the source count is unsupported.
-  -> blocked by fact-check
----
-🇪🇺 EU TARGETS CRYPTO IN 22ND RUSSIA SANCTIONS PACKAGE
-
-📌 The EU passed its 22nd sanctions package, targeting Russia-linked crypto platforms.
-📊 Sanctions package: 22nd
-
-📍 Europe · 📰 Cointelegraph.com News · ✅ 8 sources
-https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims there are 8 sources, but only 6 source entries are provided.
-  -> blocked by fact-check
----
-🇬🇧 BANK OF ENGLAND HOLDS KEY INTEREST RATE AT 4%
-
-📌 The UK central bank kept its benchmark interest rate unchanged at 4%.
-📊 UK interest rate: 4%
-
-📍 UK · 📰 Economic Times · ✅ 7 sources
-https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-england-keeps-main-interest-rate-at-4-after-a-sharp-retreat-in-energy-prices/articleshow/136821212.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about the BoE rate, its level, and context are directly supported by the Economic Times source.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the Bank of England holding the rate at 4% are directly supported by the provided sources, and the location and source attribution match.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🇬🇧 BANK OF ENGLAND HOLDS INTEREST RATES AT 4%
-
-📌 The Bank of England kept its key interest rate unchanged at 4%.
-📊 UK interest rate: 4%
-
-📍 UK · 📰 The Globe and Mail · ✅ 28 sources
-https://www.theglobeandmail.com/business/article-bank-of-england-holds-interest-rates-4/
-  written by Gemini
-  Groq GPT-OSS: FAIL - The 📍 location (UK) does not match the source (The Globe and Mail, a Canadian outlet).
-  -> blocked by fact-check
----
-🇬🇧 UK FTSE 100 RISES 0.4% AHEAD OF BOE RATE DECISION
-
-📌 The UK FTSE 100 index gained 0.4% ahead of the Bank of England rate decision.
-📊 FTSE 100: +0.4%
-
-📍 UK · 📰 Global Banking & Finance Review · ✅ 3 sources
-https://news.google.com/rss/articles/CBMilAFBVV95cUxNY1plYU9nOVJJcExjcDE2Q2pTOXByRFhSRTZXWVktSHg5MU1IOXpkbGhDQk13SFRyUnJteG9hMVVQQ3d1d2FpSFdnTVFsZmNnMngyWXV3b294cFc3WUpDOU5Vb09TREJCTFFNSVE3THRxdDd2T1BDallRU3BLbUJuNFBURFU1UUxiMU04MDBnNk5jdmht?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about the FTSE 100 rising 0.4% ahead of the BoE decision are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - The post accurately reflects the Nasdaq source regarding the FTSE 100 rising 0.4% ahead of the BoE decision, and the source attribution matches the provided list.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-11c2ec151ded
----
-🇮🇳 SENSEX ENDS FLAT, NIFTY SLIPS
-
-📌 Indian stock markets closed mixed as tech shares dropped.
-📊 Sensex: +49 pts
-📊 Nifty: below 25,700
-#Nifty
-
-📍 India · 📰 HDFC Sky · ✅ 4 sources
-https://news.google.com/rss/articles/CBMipAFBVV95cUxPdDd3LURNWndTbDZLdS1oYXRoX1h6T3VudldHNjlidnQxVi1MQmU5aXFTemRlQl9xcURaWkVYdC1feFAzZS1IaFp2SVNUOW9VQzlxU3IwRHpqdHJaWFZNX0pIT2F2R0FWUVo5VHBJbUZSVWQtMWlwbE1qa2dPTXk3ZDQtajBYXzd5bExsYk4wbTVhOEl5WllhZVhHWEMwRTVZdFVMYQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post says the Sensex ended flat, but the sources report it rose 49 points
-  -> blocked by fact-check
----
-🇮🇳 AXIS BANK SEES RUPEE AT 100
-
-📌 Axis Bank predicts the Indian rupee will fall to 100 per dollar by December 2027.
-📊 Rupee: 100 per dollar
-💡 Weaker currency can make imported goods like oil costlier.
-
-📍 India · 📰 Rediff MoneyWiz · ✅ 3 sources
-https://news.google.com/rss/articles/CBMipwFBVV95cUxNZlZ6RHdQRkVXVnY3QWE4SlBVM0wtT2FNNjVjc1JYM1YwM0NjbnZDVFpJcHhab1lEUHlzN1c4RVp5ZjJkQUtrSGxUTHlmMnlEYkxvRDh5RDdiQi1MWnBvM3VrUW5BcUh3bXFtZ2ZJM3phZnlQMnlmMGRmb0NhcjVwQWY3VUwxRGtmYmhpLUZJQnlLNWlQR3hDRlNRRndBZ2g1UWhXSDhBRdIBrAFBVV95cUxNMm9JZHUzN2VNZkV0TUlQWm5jZjJ0a1ZodS1tTnNnZ3I5M3lpdWMwTFhfcGt3YTBBazFLUHowcFBVVWQ5aG5yek4zRjFkRlhoaXNVQThjbE9FS3cyVGp4eDJmQ0pkYTFvamNjSjNrV1FKYUdFdHVfYng3Rjl2czFZOWpqNzFmbXotSXkzVTc4Q05GTER3UHQzQklPd25WNEk2SjI2ZTJ6WnFpU2tp?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly backed by the cited Rediff MoneyWiz articles.
-  Groq GPT-OSS 20B: FAIL - The claim that there are 3 sources is incorrect; the post lists six sources.
-  -> blocked by fact-check
----
-🇺🇸 GOLD PRICES HOLD STEADY
-
-📌 Gold prices stayed stable as the US Dollar weakened.
-#Gold
-
-📍 US · 📰 FXStreet · ✅ 4 sources
