@@ -1,3 +1,29 @@
+=== run 2026-12-20T08:52:21Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: fb27d915cc
+held post expired: fbe65fefc0
+daily cap: 12, room left in the last 24h: 1
+82/171 sources returned news, 632 recent items
+re-check of earlier post: 3 fail / 1 pass
+131 new trusted stories, posting up to 1 this run
+---
+🇮🇳 GOLD PRICES HOLD STEADY AFTER ₹1,900 WEEKLY DROP
+
+📌 Gold rates held steady on Sunday after falling by ₹1,900 during the week.
+📊 Weekly drop: ₹1,900
+💡 Gold jewelry and coins cost less after a price drop.
+
+📍 India · 📰 Flickonclick · ✅ 7 sources
+https://news.google.com/rss/articles/CBMib0FVX3lxTE9DeTFqYzM2aGZnNVRmQ3BCQ3gtUnpYd3lNMFFqaGtZb0dXRGlad1FNd1kzVFVVUXhLV2IxV1BHSUFhMU9lQWVjVTVlWXlobXAyT3J2Z2RpTDVFZjVodkE2X2g4MWt6UHR3SDJhX3pVVQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about the ₹1,900 weekly drop and steady rates are directly supported by the Flickonclick source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Flickonclick source and the general explanation is accurate.
+  Groq Qwen: PASS - The factual claims regarding the steady gold prices and the specific weekly drop amount are directly supported by the primary source title.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-e9943957c58d
+done: 1 post(s) this run
 === run 2026-12-20T06:59:09Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1472,29 +1498,3 @@ daily cap: 12, room left in the last 24h: 3
 107/171 sources returned news, 1227 recent items
 283 new trusted stories, posting up to 0 this run
 done: 0 post(s) this run
-=== run 2026-12-17T09:46:06Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: a82b9cdc04
-daily cap: 12, room left in the last 24h: 3
-105/171 sources returned news, 1238 recent items
-260 new trusted stories, posting up to 2 this run
----
-🌐 BITCOIN HITS $45,000
-
-📌 Bitcoin's price rose to $45,000 as tech stocks went up.
-📊 $BTC: $45,000
-#Crypto
-
-📍 Global · 📰 Cointelegraph.com News · ✅ 2 sources
-https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about Bitcoin reaching $45,000 and tech stocks rising are directly supported by the cited Cointelegraph and TradingView sources.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the price, correlation with tech stocks, location, and sources are directly supported by the provided text.
-  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
----
-🇮🇳 INDIA BONDS SLIP AS OIL PRICES JUMP
