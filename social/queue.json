@@ -6513,6 +6513,58 @@
    "series": "Fed Watch",
    "ig_trial": true,
    "polish": false
+  },
+  {
+   "file": "clip_auto_senator_vance_questions_efficacy_of_housing_first_policy_at_1.mp4",
+   "title": "JD Vance on homeless spending up 200% as counts rose 20% (2023)",
+   "caption": "Senator JD Vance questioned the effectiveness of federal Housing First policies during a Senate Banking hearing. He cited federal spending increases alongside rising national homelessness figures.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#JDVance",
+    "#Housing",
+    "#Homelessness",
+    "#Economy",
+    "#Senate"
+   ],
+   "comment": "Does federal homelessness spending need stricter conditions attached?",
+   "thumb": "Vance on *housing spending*",
+   "thumb_photo": "",
+   "thumb_tag": "IN CONGRESS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-20",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Money in Congress",
+   "ig_trial": true,
+   "polish": true
+  },
+  {
+   "file": "clip_auto_senator_vance_questions_efficacy_of_housing_first_policy_at_2.mp4",
+   "title": "Diane Yentel on what causes homelessness in America (2023)",
+   "caption": "National Low Income Housing Coalition president Diane Yentel testified on federal housing policy. She argued that stable shelter is required before individuals can address substance abuse or mental health challenges.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#DianeYentel",
+    "#HousingFirst",
+    "#Homelessness",
+    "#AffordableHousing",
+    "#Senate"
+   ],
+   "comment": "Should affordable housing be provided before requiring addiction treatment?",
+   "thumb": "The *root cause* explained",
+   "thumb_photo": "",
+   "thumb_tag": "IN CONGRESS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-20",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Money in Congress",
+   "ig_trial": true,
+   "polish": true
   }
  ]
 }
