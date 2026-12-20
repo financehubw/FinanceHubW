@@ -1,3 +1,60 @@
+=== run 2026-12-20T17:22:28Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 567618d7b4
+daily cap: 12, room left in the last 24h: 2
+80/171 sources returned news, 620 recent items
+130 new trusted stories, posting up to 2 this run
+---
+🇮🇳 DALAL STREET EYES US GDP, INFLATION AND OIL PRICES
+
+📌 Investors are tracking US growth, inflation data, and oil prices this week.
+#DalalStreet
+
+📍 India · 📰 Moneycontrol.com
+https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNFhKZTVkTlBUbDNJY3pNU2szUTlaU0xDRTJVQlB4QWpwSDVRb2FBUVI0V2pJb2syc2xWVGpDeU54b3hEOWMyNlcxUmRWZHlVc192bDZ5eExmdmJ4UVBJRkR1d0xTNDVOX0FqdTdnWXZzVmtpeGpXcUllT1FDNE1iMjF3NzQ5czd5MUtyU2VlVXV3ZEFXYXdranJHMWo5Q3g0THlUaDl1YUs5RTJ1a0ctRksxRE16cFF1UExjRWhVNEZqU3htZjJDdWRYV1VvMTVqZ1l3R2tMc1pILUdvV0xuemtCVUpEZ9IB5gFBVV95cUxQNFhKZTVkTlBUbDNJY3pNU2szUTlaU0xDRTJVQlB4QWpwSDVRb2FBUVI0V2pJb2syc2xWVGpDeU54b3hEOWMyNlcxUmRWZHlVc192bDZ5eExmdmJ4UVBJRkR1d0xTNDVOX0FqdTdnWXZzVmtpeGpXcUllT1FDNE1iMjF3NzQ5czd5MUtyU2VlVXV3ZEFXYXdranJHMWo5Q3g0THlUaDl1YUs5RTJ1a0ctRksxRE16cFF1UExjRWhVNEZqU3htZjJDdWRYV1VvMTVqZ1l3R2tMc1pILUdvV0xuemtCVUpEZw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about investors tracking US growth, inflation data, and oil prices this week are supported by the Moneycontrol article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Moneycontrol article.
+  Groq Qwen: PASS - The post accurately reflects the source title regarding Dalal Street tracking US GDP, inflation (PCE), and oil prices, with matching location and source attribution.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-4fec08f1325b
+---
+🇮🇳 INDIA FACES TENSION OVER INFLATION AND CURRENCY GOALS
+
+📌 India's monetary policy faces a conflict between inflation and currency goals.
+💡 Balancing price rises and currency strength can influence interest rates.
+#RBI
+
+📍 India · 📰 Business Standard
+https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbEZfVGw4aFhGSkhSS1VabzRmTmFwY0tCUk5qYU9MV1JzZHpzZ0F2TWllQ2g0YWZ5bEdSb3FJR0l5V0c2NXhzY2JRZXJ1N05HemVlcnE3UnF2UUtwelB1d1BrSnMyX1p2WUVJS1djRUJJNk9XZFF3R0FHSUQ5dWhsWjl6c3hsaDlBU3FESVZxVDhTS1YzRHk5b3Y0eXM5YVZBakhtTEhYNnc4X1hVSF9oTWJlb3FsVVNPaU1CM3lPWS1ZSzdkTFYzdXAyQ2NfU044UjM4ZDZ0blIyZG5tY2c?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the Business Standard article and no unsupported specifics are included.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - The post accurately reflects the source headline regarding the conflict between inflation and currency goals in India's monetary policy, and the general explanation is correct.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: ~recursive/flint-latest:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇮🇳 RBI TO INJECT ₹1 LAKH CRORE INTO BANKS
+
+📌 RBI will add ₹1 lakh crore into Indian banks to ease a cash shortage.
+📊 Cash injected: ₹1 lakh crore
+💡 More cash helps banks handle their daily funding needs.
+#RBI
+
+📍 India · 📰 Mint · ✅ 3 sources
+https://www.livemint.com/money/rbi-vrr-auction-rbi-to-inject-1-lakh-crore-into-banking-system-on-december-21-to-ease-cash-shortage-11797778196676.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about the ₹1 lakh crore injection and its purpose are directly confirmed by the Mint article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint source and the explanation is a general, widely accepted effect.
+  Groq Qwen: PASS - All factual claims regarding the amount, entity, purpose, and source are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-aa1e8b63d6b9
+done: 2 post(s) this run
 === run 2026-12-20T16:15:06Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1441,60 +1498,3 @@ daily cap: 12, room left in the last 24h: 1
 https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high
   written by Gemini
   Groq GPT-OSS: FAIL - The claim of "13 sources" is not supported by the listed six sources
-  -> blocked by fact-check
----
-🌐 GOLD RISES AS US DOLLAR WEAKENS
-
-📌 Gold prices moved higher as the US dollar lost strength.
-💡 A weaker dollar often makes gold cheaper for buyers using other currencies.
-#Gold
-
-📍 Global · 📰 Somoy News · ✅ 3 sources
-https://news.google.com/rss/articles/CBMia0FVX3lxTE93SWVfS3MwZF9mWUx0Ym1GeHlPVUNPYXIwc0ZHaWN0c0hXbkF3cXZ4OTFRbW1Mamt6NmwwMEwyRjRxcUJGQ1gzcDVXYTNrdUpJcHBnQnVNbG45dHp2Nkh0ZXVaV1c2LWtfV01N?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about gold rising as the dollar weakens are directly supported by the cited sources.
-  Groq GPT-OSS 20B: FAIL - Source name does not match all cited sources
-  -> blocked by fact-check
----
-🇺🇸 FED OFFICIAL SAYS MORE RATE HIKES NEEDED
-
-📌 Fed official Hammack says a few more interest rate hikes are needed.
-💡 Higher interest rates usually make loans and mortgages more costly.
-#Fed
-
-📍 US · 📰 Yahoo Finance UK · ✅ 7 sources
-https://news.google.com/rss/articles/CBMif0FVX3lxTE5iZGVMY3pWZk56WFBLY3EzT045TmhUYUd5eDMtRGRYMTE0bnFDSXdxeG5OZkZmbHppbjh2d3NjMWtqT1pRamFkVlNuNjJ4MzVxX2duVE11T01lWUFzcXpDbTdHSXBZSndDM0FXVjFqcHo4d2J0SEFKbVZRdVJSTW8?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the cited Yahoo Finance UK article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source and the general explanation is accurate.
-  Groq Qwen: FAIL - The source headlines explicitly state the rate hikes are needed in 2027, but the draft post omits this critical timeframe, implying the hikes are needed immediately or in the current cycle, which is a
-  -> blocked by fact-check
----
-🇮🇳 CARLSBERG INDIA IPO SUBSCRIBED 80% ON DAY 1
-
-📌 Carlsberg India's ₹3,673-crore share sale was 80% booked on its first day of bidding.
-📊 Day 1 subscription: 0.80x
-
-📍 India · 📰 Fortune India · ✅ 6 sources
-https://news.google.com/rss/articles/CBMizAFBVV95cUxNX1h1cUZLbEdOVXkwazVPMkZSSy1aeE4zSkJwempoNHZZNkthTmFMcDczV1FhVGRadWcwQmRhNVFEaFF1MnRSU1VPRUV1OHh6eGNlcTVsUk5BQ0FSUTZPTFBRaHltb1F0WFR6eXhEM3JpT1lJbzltcTZpT3RZcXpnMkNXV2pYU3A4elRjMmtCYTVVSVVIREpueUN5SVE0eDRUVW9mcW42Z2JtY1lpVm54cUt3LTdQMEYtb2NqNTBKelJSTXZUMUxqcDZoQXjSAdoBQVVfeXFMTzc4ZGZ0bmlBazNUSGpBeVdDTGxxYjFLcXFMTnhvMFJPU09oS1U3OGtlNWhJNkh2Vy1WYjlUNGMzeFlVQkl6ekw1enM4TWxjZE50cjV5LWFFYlNET1NXbUJMc2kybTdCak00M2dUaURvVkxKN2hKNGduNVJOUTRUek10bUpwYUhfNFVtY2RzT0dabzFBcnVYZUhZMFh3UDR2d0VlcWUwZkJwSnZtb1J1V24zenRDWVN6Tlh0N2l6X0VLR3dncE01TTJ6ZU9NOHRtVlFUcnhQSExSNWc?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about subscription level, amount, and sources are directly supported by the cited articles.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the listed sources.
-  Groq Qwen: PASS - All factual claims regarding the 80% subscription, 0.80x multiple, and ₹3,673-crore issue size are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-3d0b98157e04
-done: 1 post(s) this run
-=== run 2026-12-17T13:12:43Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 3
-104/171 sources returned news, 1189 recent items
-261 new trusted stories, posting up to 3 this run
----
-🇺🇸 TOP SAVINGS ACCOUNTS OFFER UP TO 4.6% APY
-
-📌 Leading high-yield savings accounts are offering interest rates of up to 4.6% APY.
-📊 Top savings rate: 4.6% APY
