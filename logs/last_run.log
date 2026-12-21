@@ -1,3 +1,28 @@
+=== run 2026-12-21T09:23:44Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+103/171 sources returned news, 1113 recent items
+217 new trusted stories, posting up to 1 this run
+skip (off-topic or nothing new): Bank of Japan to likely raise rates to 2% in 2027 then pause, ex-central bank policymaker says
+---
+🇮🇳 INDIA INFLATION STAYS HIGH
+
+📌 November retail inflation rose to 6.17%, staying above the target band.
+📊 Inflation: 6.17%
+💡 Higher inflation reduces the purchasing power of money over time.
+#Bonds
+
+📍 India · 📰 Economic Times · ✅ 3 sources
+https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the Economic Times article.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited source.
+  Groq Qwen: PASS - All factual claims regarding the inflation rate (6.17%), its direction (rose), its status relative to the target band, the location (India), and the source (Economic Times) are directly supported by t
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-1d127810b15a
+done: 1 post(s) this run
 === run 2026-12-21T07:39:56Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1473,28 +1498,3 @@ daily cap: 12, room left in the last 24h: 0
 daily cap reached, nothing to do this run
 === run 2026-12-18T05:55:20Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 27734c3358
-daily cap: 12, room left in the last 24h: 1
-98/171 sources returned news, 1082 recent items
-re-check of earlier post: 0 fail / 4 pass
-221 new trusted stories, posting up to 1 this run
----
-🇮🇳 INDIA STOCKS FALL
-
-📌 The share market dropped because bank and car shares fell.
-📊 Sensex: -384 pts
-📊 Nifty: 25,598
-💡 Lower stock prices mean investments are worth less right now.
-#Nifty
-
-📍 India · 📰 Economic Times · ✅ 6 sources
-https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZU84Z19VbWRuRVpkc0c5TGVKRDhIM3g1RmdTN29SRUhQMzQyMzVDWjBGX3l0cW1GTE1Ib2xNV1NSaTZPdWkxUXlPLVE0WUVYRHdPMGY1T1kyclQ3cV9NYUJuU2xJZWNJcDloUjlSMkVfUjV6OWJRdFV6d2dESGlyVTAydk1fbnpKOWhfblFVUkluSkpHMnI3U05Wa0RZUlQtUDdEMlZIQjNzOFNUUkNCUF81MlEyV2FuMHVjakxISmZ1dHRtSUp1NlViYUtRUFRwOEpvNWpDbGloV2RoNW1GenJHWERKZzZuWUhOMVdkRdIB9AFBVV95cUxQR2NPaDRzM2tpZlhSYlI2dFFnOXFPMXhfQVZrazk2TFlNRFNwblhnQjFoZ2Jid2lfTVE4TEItSlN0aWVwaUJpTGppYmlycHBLVVI5enRxQ1ltTVF2dU1ESWFTdV9zYlJ4NkdvZU9WbmFvNzl0dGM2MGVLTlB0M0pCeDVIX2FESTF6bnZTanNtRE13cGhZZDNPbUJIMmIyQk8wblNTdG9vNHlmSTE3U1pDZURaV2pJODQ1MXBTUWVUTnBtOGY1Q3lQNHJMbHFqUzJ6ZTZ4U19MSFV1NHMzcnZfQU1KUHdJZXE5S1VaRE82RHBPMzd5?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The exact Nifty level of 25,598 is not directly confirmed by the cited sources
-  -> blocked by fact-check
----
-🇬🇧 BANK OF ENGLAND KEEPS RATES ON HOLD
-
-📌 The UK central bank decided not to change its benchmark interest rate.
