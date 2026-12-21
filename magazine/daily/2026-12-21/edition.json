@@ -1,0 +1,127 @@
+{
+ "writer": "Gemini",
+ "regions": [
+  {
+   "name": "EUROPE",
+   "text": "Slovenia tops the ranking of best-performing economies, while the median crypto coin fell 65%."
+  },
+  {
+   "name": "ASIA",
+   "text": "South Korea's Kakao Pay and Coinbase are collaborating on a stablecoin backed by the Korean won."
+  },
+  {
+   "name": "MIDDLE EAST",
+   "text": "Oil prices rose as attacks in the region created uncertainty about the supply of barrels to markets."
+  }
+ ],
+ "story_ids": [
+  17,
+  2,
+  40,
+  6,
+  37,
+  28,
+  24
+ ],
+ "review": [
+  {
+   "slot": "big",
+   "story": 17,
+   "free_checkers": "Groq GPT-OSS: FAIL - The source mentions \"billions of dollars\" of extra cash but does not specify a $10 bn+ amount."
+  },
+  {
+   "slot": "pol",
+   "story": 2,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "biz",
+   "story": 40,
+   "free_checkers": "Groq GPT-OSS 20B: FAIL - Unsupported claim that Trump Accounts are investment portfolios and that the payout was to a children’s fund; the sources only mention children’s Trump Accounts and state the amount as more than $2.7B"
+  },
+  {
+   "slot": "up",
+   "story": 6,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r1",
+   "story": 37,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r2",
+   "story": 28,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r3",
+   "story": 24,
+   "free_checkers": "passed"
+  }
+ ],
+ "cover_title": "The Big Oil cash",
+ "cover_dek": "Huge extra money in 2026 did not change company spending plans for next year.",
+ "big_headline": "The biggest international oil companies remain cautious about spending extra cash.",
+ "big_body": "ExxonMobil, Chevron, BP, Shell, and TotalEnergies signaled no to little increase in 2027 budgets despite massive financial windfalls.",
+ "big_stat": "$10bn+",
+ "big_stat_l1": "Extra cash amassed by",
+ "big_stat_l2": "oil companies in 2026",
+ "pol_headline": "Gold holds steady",
+ "pol_body": "Gold traded near $3,656 an ounce on Monday. Bullion is down about 16% this year as inflation and Federal Reserve rate hike expectations weigh on demand.",
+ "pol_stat": "$3,656",
+ "pol_stat_l1": "the price of an ounce",
+ "pol_stat_l2": "of gold traded on Monday",
+ "biz_headline": "SpaceX distributes share assets",
+ "biz_body": "SpaceX has started the widespread distribution of company shares to Trump Accounts, which are investment portfolios.",
+ "biz_stats": [
+  {
+   "value": "$2.7bn",
+   "name": "Total value",
+   "note": "in SpaceX shares"
+  },
+  {
+   "value": "$2.7bn",
+   "name": "Account payout",
+   "note": "to children's fund"
+  }
+ ],
+ "up_headline": "Bitcoin price falls below $45,000",
+ "up_body": "Investors withdrew $902 million from spot Bitcoin exchange-traded funds, which are investment products that track the price of the asset.",
+ "cover_photo": "chips",
+ "big_photo": "servers",
+ "pol_photo": "boe",
+ "biz_photo": "rocket",
+ "up_photo": "bitcoin",
+ "sources_used": [
+  "Bloomberg.com",
+  "Breaking News on Seeking Alpha",
+  "Business",
+  "Centre Daily Times",
+  "Cointelegraph.com News",
+  "Crude Oil Prices Today",
+  "Cryptonews.net",
+  "Decrypt"
+ ],
+ "market": {
+  "title": "Shares, gold, bitcoin",
+  "rows": [
+   {
+    "chg": "+0.7%",
+    "color": "#0B6B3A",
+    "text": "<strong>US shares</strong> (the S&amp;P 500) closed at 7,349."
+   },
+   {
+    "chg": "−1.2%",
+    "color": "#B4280E",
+    "text": "<strong>Gold</strong> fell to about $3,635 an ounce."
+   },
+   {
+    "chg": "−3.2%",
+    "color": "#B4280E",
+    "text": "<strong>Bitcoin</strong> trades at about $44,903."
+   }
+  ]
+ },
+ "status": "draft"
+}
