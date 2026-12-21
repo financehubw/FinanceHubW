@@ -1,3 +1,11 @@
+=== run 2026-12-21T20:56:47Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 3
+86/171 sources returned news, 809 recent items
+158 new trusted stories, posting up to 0 this run
+done: 0 post(s) this run
 === run 2026-12-21T18:59:06Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1490,11 +1498,3 @@ https://news.google.com/rss/articles/CBMigwFBVV95cUxNanE5U2Z3UzFSckVnenRBdXV1RzR
 💡 Falling stock prices usually lower the value of investment portfolios.
 
 📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/market/stock-market-news/indian-stock-market-sensex-nifty-snap-2-week-winning-streak-as-crude-prices-rise-can-2026-returns-turn-positive-11797601340414.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All numbers, percentages, and statements are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the Mint source.
-  Groq Qwen: PASS - All factual claims regarding the stock market performance (Nifty -0.75%, Sensex -1.12%), the context (end of two-week winning streak), and the source attribution are directly supported by the provided
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-70fa7ea5c517
----
