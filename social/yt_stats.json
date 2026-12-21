@@ -7,9 +7,9 @@
  },
  "analytics": "ok",
  "traffic_sources": {
-  "SHORTS": 70833,
-  "YT_SEARCH": 2312,
-  "YT_OTHER_PAGE": 1374,
+  "SHORTS": 71150,
+  "YT_SEARCH": 2337,
+  "YT_OTHER_PAGE": 1383,
   "YT_CHANNEL": 278,
   "SUBSCRIBER": 31,
   "EXT_URL": 29,
@@ -21,8 +21,8 @@
   "PLAYLIST": 2
  },
  "countries": {
-  "US": 53096,
-  "CA": 3301,
+  "US": 53353,
+  "CA": 3320,
   "GB": 2444,
   "AU": 1316,
   "DE": 948,
@@ -660,7 +660,7 @@
    "posted": "2026-11-08T14:03:04Z",
    "title": "Reagan warned about a $1 trillion US debt in 1982 #Shorts",
    "duration": "PT17S",
-   "views": 9743,
+   "views": 9745,
    "likes": 63,
    "comments": 20,
    "avg_view_pct": 110.4,
@@ -803,7 +803,7 @@
    "views": 1092,
    "likes": 14,
    "comments": 2,
-   "avg_view_pct": 80.7,
+   "avg_view_pct": 80.5,
    "avg_view_sec": 22,
    "subs_gained": 1,
    "shares": 3
@@ -1391,7 +1391,7 @@
    "views": 972,
    "likes": 12,
    "comments": 3,
-   "avg_view_pct": 74.8,
+   "avg_view_pct": 75.0,
    "avg_view_sec": 14,
    "subs_gained": 0,
    "shares": 0
@@ -1444,7 +1444,7 @@
    "posted": "2026-11-21T09:32:31Z",
    "title": "Chairman Bernanke: Two broad missions of central banks #Shorts",
    "duration": "PT23S",
-   "views": 182,
+   "views": 183,
    "likes": 1,
    "comments": 1,
    "avg_view_pct": 53.8,
@@ -2273,7 +2273,7 @@
    "views": 1053,
    "likes": 11,
    "comments": 9,
-   "avg_view_pct": 59.3,
+   "avg_view_pct": 59.4,
    "avg_view_sec": 25,
    "subs_gained": 0,
    "shares": 1
@@ -2343,7 +2343,7 @@
    "views": 2223,
    "likes": 32,
    "comments": 1,
-   "avg_view_pct": 74.1,
+   "avg_view_pct": 74.0,
    "avg_view_sec": 30,
    "subs_gained": 1,
    "shares": 1
@@ -2567,9 +2567,9 @@
    "views": 1082,
    "likes": 5,
    "comments": 1,
-   "avg_view_pct": 47.3,
-   "avg_view_sec": 15,
-   "subs_gained": 1,
+   "avg_view_pct": 46.5,
+   "avg_view_sec": 14,
+   "subs_gained": 2,
    "shares": 0
   },
   {
@@ -2594,7 +2594,11 @@
    "duration": "PT37S",
    "views": 242,
    "likes": 1,
-   "comments": 2
+   "comments": 2,
+   "avg_view_pct": 45.3,
+   "avg_view_sec": 16,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "884gV_L0uiI",
@@ -2612,7 +2616,7 @@
    "posted": "2026-12-21T16:18:02Z",
    "title": "Fed Chair Powell: Is a rate increase off the table? #Shorts",
    "duration": "PT24S",
-   "views": 733,
+   "views": 946,
    "likes": 3,
    "comments": 1
   }
