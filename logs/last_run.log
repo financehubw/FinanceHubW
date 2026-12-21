@@ -1,3 +1,9 @@
+=== run 2026-12-21T05:23:25Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-21T03:28:04Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ published to: website, Instagram Story
 
 📌 The central bank raised its interest rate (the cost of borrowing money) by 0.25% to 1.5%.
 📊 Rate: 1.5%
-💡 Higher interest rates usually make loans costlier.
-#Japan
-
-📍 Japan · 📰 www.tmgm.com · ✅ 3 sources
-https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeDQ1VlY4aWpPNTZNR0VOTURKazh5QVRsQXFHY0xReEYwbEY2YjdVRVZic2NLdnhrU00wNWUyR1I0ZW1NTTlvMDk1MFRIelFzaHIycWhkSWRWTEpNTUFXcEVTNi1IX0xWT0tLN1FleTdYRHJHRHNPblprcFFqVVdEdGM2R3JVVUhaWkdvNURLdjBEb2J4YjRiMU9pZGJ2R0VlX1VuR1F1dWlPYzN3N2x2MGI0dDM3VnY3enFOUDNYSmhIbU5ySHFyUVJkVXRGY2dORGZvOWVRZDdNYmtrM1lzbGZR?oc=5
-  written by Gemini
