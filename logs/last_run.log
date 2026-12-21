@@ -1,3 +1,27 @@
+=== run 2026-12-21T18:59:06Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 0707d87d62
+daily cap: 12, room left in the last 24h: 2
+93/171 sources returned news, 921 recent items
+190 new trusted stories, posting up to 1 this run
+---
+🌍 OIL PRICES SHAKEN BY MIDDLE EAST ATTACKS
+
+📌 Attacks on tankers in the Middle East are impacting global oil and fuel markets.
+💡 Shifts in crude oil costs often affect what drivers pay at the pump.
+#Oil
+
+📍 Middle East · 📰 Marine Link · ✅ 6 sources
+https://news.google.com/rss/articles/CBMihAFBVV95cUxPZVZTMGVCYjRCalVrTHluMEt6TDlwY1pUQ2RPSWxuUVp0QUV4cjBtak81VHhReEJQOFlKYWE3RUcwZm45UUZYbFBxa2QzUVhiMU5HZkU5c3VDa0U1ZWNFeWp4d0RDZHJJcEZLX1NfVjd0RXZaUjI0TS1ZelNqZXFXWFhsamE?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are corroborated by the cited Marine Link and related sources, with no unsupported specifics.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the location, source, and general market impact are supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-d59d0e7090f1
+done: 1 post(s) this run
 === run 2026-12-21T17:02:08Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1474,27 +1498,3 @@ https://www.livemint.com/market/stock-market-news/indian-stock-market-sensex-nif
 published to: website, Instagram Story
   -> posted https://x.com/FinanceHubW/status/web-70fa7ea5c517
 ---
-🇮🇳 RBI GOVERNOR PUSHES FOR SHARPER RATE HIKES
-
-📌 RBI minutes show Governor Malhotra argued for bigger interest rate hikes.
-💡 Higher interest rates usually make loans costlier.
-#RBI
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/economy/rbi-minutes-show-governor-malhotra-made-strongest-case-for-sharper-rate-hike-monetary-policy-committee-mpc-11797598155451.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about Governor Malhotra advocating larger hikes and the general effect of higher rates are directly supported by the Mint article.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the RBI Governor's stance on rate hikes are directly supported by the source text.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
-skip (off-topic or nothing new): Rate cuts off the table for now, no preset path for monetary policy: RBI Governor Sanjay Malhotra
----
-🇺🇸 US STOCKS DRIFT IN MIXED TRADING
-
-📌 Wall Street's recent tech rally pauses as US stocks drift in mixed trading.
-#Stocks
-
-📍 US · 📰 The Globe and Mail · ✅ 12 sources
-https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTzNncmVuY291aDNzOFNLWEh1OHFRalhxR2x5dmR0Ri1VTWZfM3JCdUxSajkxQ2lvSW9yb0luYk1GemFSUzBEWXNBZW9meVpkMEpadnF6aEtFRHJIXzlzWGtTeW16cUtHMThVM2o0THNkQnozSlNJaWlMZXk0TkQ0ektWTVQtOEFSNUtFMDJ5YVVCa2hSakRuWFpaZnRRR2xZbUdLMWg3aVF5SV9PSVRtYk5DMTJndFdhLUlmVm1Ic2RmN25JQ3pxVmpldTRYdVNJd2pXM1VaNHhBT2tRZm5DV0Y1NHdhYU50bUhGdnRPOE1aZw?oc=5
