@@ -1,3 +1,70 @@
+=== run 2026-12-21T16:08:02Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+78/171 sources returned news, 791 recent items
+189 new trusted stories, posting up to 1 this run
+---
+🇺🇸 NASDAQ FACES PRESSURE
+
+📌 The tech stock index faces pressure as interest rate expectations rise.
+💡 Higher rates usually make loans costlier.
+#Nasdaq
+
+📍 US · 📰 BeritaJejaring.co.id · ✅ 3 sources
+https://news.google.com/rss/articles/CBMicEFVX3lxTE5uYXFOV2w2QkphczZPemdSeFI0VnRKQVpxUTZ6UExyZmg3V2NKNkZiemMyY1RTUlZUYkhGMTJjcTg1V2tsMjZNZFMwWEdNdE85blJDalg0d01SV3JPRzBQUGo2amRKV0JQVFNzX2xrRVg?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims are directly supported by the cited sources
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - The factual claims regarding the Nasdaq facing pressure due to rising interest rate expectations are directly supported by the provided sources, and the location and source attribution are correct.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: FAIL - The post says ✅ 3 sources, but the source list contains 4.
+  -> blocked by fact-check
+---
+🇺🇸 US STOCKS OPEN HIGHER
+
+📌 Major US stock indexes rose up to 0.44% at the opening bell.
+📊 $QQQ: +0.44%
+📊 $SPY: +0.44%
+💡 Broader market gains usually reflect positive investor sentiment.
+#StockMarket
+
+📍 US · 📰 Upstox · ✅ 2 sources
+https://news.google.com/rss/articles/CBMijAJBVV95cUxOTUNqUl9aMTJXWTlnQXJxbU53YkxuSGc2T1l2MjNVSkUyazJCbHJJZzhwWE1tc2tjWjBIWEIyLTVjR1l2Sm4xSk1QeFpVMVFIQnptc2c5SlU3OHBLeDVVUUtfVFA5TjB6Nk1VRGIxQkE4SWJrUFVwdHVpejhLQldHRVlSdklPWjRHSVRJSjZpMDhKeHV3TEduUExoM3ZuN2hrZk1tajBBeUtjbThWN1piM3lUQWVPSlUzNUZsZUpLR2MzN3Zhbk80NnpNTHF0TDlVSVkwaWxxaVE4YlNrZ2ZvZlNTaUJnMExzeWd6TVgwcV9uMVBnLXRyOG16MjctcjA4dEpRd19DWTJVZTRB?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The source mentions index gains up to 0.44% but does not specifically state $QQQ and $SPY rose 0.44%.
+  -> blocked by fact-check
+---
+🌐 BITMINE OWNS 5 PERCENT OF ALL ETHEREUM
+
+📌 Tom Lee's company reached its goal of buying 5 percent of all circulating Ethereum after 17 months.
+📊 $ETH: 6.1M coins
+#Crypto
+
+📍 Global · 📰 The Block · ✅ 10 sources
+https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post says Bitmine owns 5% of all Ethereum, but sources specify 5% of circulating Ethereum supply
+  -> blocked by fact-check
+skip (off-topic or nothing new): Gold Price Forecast: US PCE Inflation and Fed Rates
+---
+🇮🇳 SENSEX FALLS 377 POINTS
+
+📌 Indian stock markets dropped as oil prices crossed $90.
+📊 Sensex: -377 pts
+💡 Higher oil prices can make energy and goods costlier.
+#Nifty
+
+📍 India · 📰 International Business Times Australia · ✅ 2 sources
+https://news.google.com/rss/articles/CBMijwFBVV95cUxNMm5PSG5ncUt6cGtQZUVsM1RLQ0pIT182Z3JGWGJ6blViaWVYNFM3eWpZMDlzaTFjQU5yLVVNLVNQeC1xWldVaXctRnB6NXg1SE5MXzhvUG9JMGtTNDUyMExvTkh1T0ttelBVQmJSckpPMC1yVEh6enhrX19lRDYxWVExZk5penNVVUxyRmtPdw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the two cited sources.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
+  Groq Qwen: PASS - All factual claims regarding the Sensex drop, oil prices, and source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-4c3486b64fe5
+done: 1 post(s) this run
 === run 2026-12-21T14:58:53Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1431,70 +1498,3 @@ done: 2 post(s) this run
 === run 2026-12-18T14:38:11Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
---- special
-🇮🇳🌍 Nifty, Sensex, Wall Street, crypto and RBI/Fed policy, explained simply.
-
-New videos on FinanceHubW 👇
-https://www.youtube.com/@FinanceHubW
-published to: website, Instagram Story
-100/171 sources returned news, 1081 recent items
-re-check of earlier post: 3 fail / 0 pass
-249 new trusted stories, posting up to 1 this run
-skip (off-topic or nothing new): Gold heads for second straight weekly fall on hawkish Fed signals, dollar strength
----
-🇮🇳 RBI RULES OUT RATE CUTS AS INFLATION STAYS HIGH
-
-📌 India's central bank ruled out rate cuts as inflation stays above its 4% target.
-📊 Inflation target: 4%
-
-📍 India · 📰 Economic Times · ✅ 4 sources
-https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcjRJU3IxRGd2eWl6ekpUcnlGdDdyWDJEZnNuUXpVRExkUEFhSWc1U2Rid1N2VVlNM2JUY2RYVF9lQlUzTGJJUThMLTBmUkFJUDRGRlhHSzJ0LXQ4bXJBc2dDWmhWa1F5QmdQZHJ1aU9sZ045NmNsbVUyTVI4Z240bkZTSEtfR2xHRGg1TERpWTdOWnFxaTBtMVRLYVlUX290RHVsNHEzQnNyNk9fT1hKNEJlQ3ZUM0M0TEpSeHFXRTJrRmxVMXEzbDBYSnhSTDB5QlFJWHlWd0szTUVNUzlFb3ljZ1BsQlhhblU5QUxiSmZ2eERGaXUxYjQ2ZTNnMm_SAYQCQVVfeXFMTjBWVkZOY3BTSEtpSGxrekQycnNhd0xFOWpXSFZsLUlZQVFZRmZVaU51WWNveV9FNmJhM1V1N3ZSSUgtMVktcjA4MVRKc0U1ajVBdW1HZkptZmNxZTFRMDE1R05uZEFuRGRic3NIWnk2ejZLQUwwdFU0aFBaN2JlNHlXQnI1eEVRUV9ROF9Bb25HdWJEV3l5LVdsQjhGSEJKQmVpWUZGeEd1djFpUUJPVHN3Y0pST0Zaelo5V2hfaVByY3E3cnk4NWw3eXA2Ymd6Yl9uR0loaTRBVGM0YTVlWEZqak1SMFQ3UVcxb2loTG1GQjVPMjZuclJtMGJ3NFZROVJoci0?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited Economic Times and related sources
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the RBI ruling out rate cuts, the 4% inflation target, and the attribution to the Economic Times are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-56124cd36263
-done: 2 post(s) this run
-=== run 2026-12-18T13:16:19Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 4b0341ac65
-daily cap: 12, room left in the last 24h: 2
-88/171 sources returned news, 1023 recent items
-274 new trusted stories, posting up to 1 this run
----
-🇪🇺 ECB KEEPS FURTHER RATE HIKE ON THE TABLE
-
-📌 European Central Bank officials say another interest rate hike remains an option.
-💡 Higher interest rates usually make loans and mortgages more expensive.
-#ECB
-
-📍 Europe · 📰 AM · ✅ 2 sources
-https://news.google.com/rss/articles/CBMihwFBVV95cUxOWVNudV9zN1FtbW15aW15Y0xmSUhGVFVYZHZmSV9sOUFyYWxYY1Rud1FHQk11cmJDRmtkY2F1eWhwVlh2ZEdwRkdRYUhtNGNKMk9YaW1LRzR1TzI3aGJtMGZsc0szQmtzV2VDa280VGxndmVYRWNtVjg0T0lpSzd4ZHZ3SXlHeU0?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The source name (📰 AM) does not exactly match the listed sources (KELO-AM and investingLive).
-  -> blocked by fact-check
----
-🇮🇳 GOLD AND SILVER PRICES TUMBLE IN INDIA
-
-📌 Gold fell ₹1,944 and silver dropped ₹3,125, marking a second straight weekly drop.
-📊 MCX Gold: -₹1,944
-💡 Lower prices make buying physical gold and silver cheaper.
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/market/stock-market-news/gold-silver-prices-today-mcx-gold-falls-rs-1-944-silver-rs-3-125-is-strong-dollar-fed-rate-hike-fears-weighing-11797596723147.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All numeric, weekly trend, and location claims are directly supported; the general explanation is accurate.
-  Groq GPT-OSS 20B: PASS - All market facts are directly supported by the Mint article.
-  Groq Qwen: PASS - All factual claims regarding price drops, weekly trends, and sources are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-eda4ed457d14
-done: 1 post(s) this run
-=== run 2026-12-18T12:33:17Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
