@@ -1,3 +1,39 @@
+=== run 2026-12-21T13:24:21Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+100/171 sources returned news, 1159 recent items
+re-check of earlier post: 0 fail / 4 pass
+268 new trusted stories, posting up to 1 this run
+---
+🇮🇳 INDIAN STOCKS FALL
+
+📌 Sensex dropped 377 points and Nifty closed below 25,600.
+📊 Sensex: -377 pts
+📊 Nifty: Below 25,600
+💡 Lower stock values reduce the worth of investments and retirement funds.
+#Nifty
+
+📍 India · 📰 Reuters · ✅ 7 sources
+https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBheUEwVkRKQS1zQUJZSUYyNjV4eGlUeHBCczBPMllLYVU1cGV1Q18yTmViZWRLUGJBVE8yUDBFS0lxekxXZzBEcnVZcXlGSmRNNHlpLWFtYUVfR2VOSFlzQ3c2dkhfcEE?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post attributes the stock drop to Reuters, but the Reuters source cited is about oil prices, not the Sensex/Nifty decline
+  -> blocked by fact-check
+---
+🇮🇳 SEBI WARNS ON REAL ESTATE FRACTIONAL PLATFORMS
+
+📌 Market regulator warns public against unregulated platforms offering fractional real estate shares.
+
+📍 India · 📰 SEBI · 🏛️ Official
+https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the SEBI notice.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding SEBI's warning on unregulated fractional real estate platforms in India are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-609169dd48d0
+done: 1 post(s) this run
 === run 2026-12-21T11:21:14Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1462,39 +1498,3 @@ daily cap reached, nothing to do this run
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 9301de3982
-daily cap: 12, room left in the last 24h: 2
---- special
-🔔 Closing bell: what mattered today
-
-1️⃣ 🇯🇵 BOJ HIKES RATES TO 31-YEAR HIGH
-2️⃣ 🇯🇵 JAPAN RAISES KEY INTEREST RATE
-3️⃣ 🌏 ASIAN STOCKS RISE AFTER AI RALLY
-
-No hype, no tips. Just the facts, simply. @FinanceHubW
-published to: website, Instagram Story
-109/171 sources returned news, 1171 recent items
-re-check of earlier post: 1 fail / 2 pass
-265 new trusted stories, posting up to 1 this run
----
-🇮🇳 SENSEX AND NIFTY END HIGHER AS BANK AND IT SHARES RISE
-
-📌 Indian stock markets closed higher as state-run banks and tech shares gained.
-
-📍 India · 📰 Cnbc Tv18 · ✅ 10 sources
-https://news.google.com/rss/articles/CBMixwFBVV95cUxQV1A5RzYtMVRzbjhyVmJVZ1U4c1UwRUdTWWQySTdmLTA0RmZHTGNtVUpwNnFDa0w1cWVtY1luR01mSFZEWGdScWNZUFpOVGlVb3Bmck5RMW12RHVKTXNZR2hjc3pJaTVLNWtZaWoyUnBwRVQyOW55MEozcklCVEdpUG1LZFpDZURRSFRpWkNUeGc4X3Z3LU5XQ3FzdjlFSk1vZmFucFpqV0JiZ1V5RTNCNVphRkF0dEt0UFJaM2dhajB3aUQ1MHVz0gHHAUFVX3lxTFBXUDlHNi0xVHNuOHJWYlVnVThzVTBFR1NZZDJJN2YtMDRGZkdMY21VSnA2cUNrTDVxZW1jWW5HTWZIVkRYZ1JxY1lQWk5UaVVvcGZyTlExbXZEdUpNc1lHaGNzeklpNUs1a1lpajJScHBFVDI5bnkwSjNySUJUR2lQbUtkWkNlRFFIVGlaQ1R4ZzhfdnctTldDcXN2OUVKTW9mYW5wWmpXQmJnVXlFM0I1WmFGQXR0S3RQUlozZ2FqMHdpRDUwdXM?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about Sensex/Nifty closing higher, PSU banks rallying, and IT stocks gaining are directly supported by the CNBC TV18 source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited CNBC TV18 article.
-  Groq Qwen: PASS - All factual claims regarding the market direction, specific sector performance (PSU banks and IT), and source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-521789601d08
-done: 2 post(s) this run
-=== run 2026-12-18T09:07:22Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-18T07:07:47Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
