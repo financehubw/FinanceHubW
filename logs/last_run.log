@@ -1,3 +1,101 @@
+=== run 2026-12-21T01:36:58Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+82/171 sources returned news, 757 recent items
+160 new trusted stories, posting up to 2 this run
+---
+🇮🇳 PERNOD RICARD INDIA FILES FOR IPO
+
+📌 The maker of Royal Stag filed secret papers for a stock market listing.
+📊 IPO target: Up to $1B
+#IPO
+
+📍 India · 📰 Economic Times · ✅ 6 sources
+https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricards-indian-subsidiary-confidentially-files-for-ipo-reports/articleshow/136907714.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (IPO filing, Royal Stag maker, $1 B target, location, source) are directly supported by the Economic Times article and listed sources.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the entity, action, location, source, and IPO target are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-40c52533372a
+---
+🇺🇸 GOLD PASSES $3,650
+
+📌 Gold prices went above $3,650 as the US Dollar weakened.
+📊 $GOLD: $3,650+
+💡 A weaker dollar often makes gold more attractive to buyers.
+#Gold
+
+📍 US · 📰 FXStreet · ✅ 8 sources
+https://news.google.com/rss/articles/CBMivgFBVV95cUxPR0hBZW9ELWJPbWw1aUhuQjNhWkY3WmlZVHZBOGtsbmhJdGcyUjFjcGw4WFlkdUNTcndwdl9JaXE5MEdCNG8tdUQ0Rl95bDBnNk40UElURk1XQ1V0dVN0UHV2a2dfNHlIbGYwWGp5WnU4YXFhYWowUjdpbERQZ2x2bTJkaWFUZEYyeng3ZEhjMU9veWZaUTlyZ3FSOWFGek1OMEJrV2VuSzhMWllRUHN0ZWpHVUJSOTdWb2lLbzVR?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All price, dollar weakness, and location claims are directly supported by the FXStreet source; the general explanation is accurate.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited FXStreet article and the general explanation is accurate.
+  Groq Qwen: PASS - All factual claims regarding the gold price level, the cause (weaker dollar), and the source attribution are directly supported by the provided sources.
+  -> HOLD by risk gate: single stock: $GOLD
+skip (off-topic or nothing new): Dollar off highs but supported as traders prepare to stand down for holidays
+skip (off-topic or nothing new): Gold price today (December 21): Stable
+skip (off-topic or nothing new): Inflation cools, but Fed’s rate hikes on track
+---
+🌏 ASIAN SHARES RISE
+
+📌 Stock markets in Asia went up today.
+#Asia
+
+📍 Asia · 📰 Reuters · ✅ 5 sources
+https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims (Asian shares rose) are directly supported by the Reuters source.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - The claim that Asian shares rose is directly supported by the headlines of all provided sources, and the location and source attribution are correct.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: ~recursive/flint-latest:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🌏 ASIAN STOCKS OPEN HIGHER ON WALL STREET GAINS
+
+📌 Asian shares rose following Wall Street, helped by positive artificial intelligence news.
+📊 Brent Crude: $90+
+
+📍 Asia · 📰 Economic Times · ✅ 5 sources
+https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-open-higher-following-wall-street-gains/articleshow/136907602.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (Asian shares rising, AI news influence, Brent above $90) are directly supported by the Economic Times source.
+  Groq GPT-OSS 20B: FAIL - The claim of 5 sources is not supported; the list contains 6 items.
+  -> blocked by fact-check
+skip (off-topic or nothing new): Stock Market Today: Gift Nifty, FPI Inflows To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 21
+skip (off-topic or nothing new): Sensex today | Stock Market Live: Stock to buy today: GAIL (India) - BUY
+skip (off-topic or nothing new): Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further?
+---
+🇺🇸 ANTHROPIC TO JOIN NASDAQ-100
+
+📌 Anthropic is joining the Nasdaq-100 index (a list of top stock market companies).
+📊 Passive buying: $18.7 Billion
+
+📍 US · 📰 International Business Times · ✅ 2 sources
+https://news.google.com/rss/articles/CBMidkFVX3lxTE5CWkJ2Z2ZCSkg3a3NLcmFuZHFMUmNUWEk0bXhXUXQ3VU9hcWxDZ0xZNnI3Z0hFWDF6R1p5NEVBVVc2MzhuNmtydHM2eFdtRnl3MDZYakJDUzRiSmlRa3ZoVFc3bklmaDh0ZlVKM2syTzJvRFl6NWc?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims are directly supported by the cited International Business Times source.
+  Groq GPT-OSS 20B: FAIL - The post claims a specific passive‑buying amount of $18.7 B and that there are exactly two sources, neither of which is directly confirmed as facts in the cited articles.
+  -> blocked by fact-check
+---
+🇯🇵 ASIA STOCKS OPEN HIGHER ON CHIP GAINS
+
+📌 Japan and South Korea stock markets opened higher as chip shares gained.
+📊 Nikkei: +1%
+💡 Higher stock values usually reflect positive market sentiment.
+#Stocks
+
+📍 Japan · 📰 www.tokenpost.com · ✅ 4 sources
+https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JQWh5MjJtTjlqVVI5OHFjZHBmVnJGelotcnBmNzFTbHVrbC1jcHE0T25BUjJWWklzYnEwVXVwUjVQWFVCVjNITlVXX3JUQnNEUXkzYlc3ZTlrdw?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim of "Nikkei: +1%" is not directly supported; sources report the Nikkei rose "over 1%" rather than exactly 1%.
+  -> blocked by fact-check
+done: 1 post(s) this run
 === run 2026-12-20T23:48:05Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1399,102 +1497,4 @@ https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeDQ1VlY4aWpPNTZNR0VOTURKazh
 
 📍 Japan · 📰 The Globe and Mail · ✅ 22 sources
 https://news.google.com/rss/articles/CBMi6wFBVV95cUxPU205bzl6QTJZTFdsTFR2R1Rmb2JwQmo5YVRDVFdodWMzUk1WRXFOWnJoNUJUSXFhaTFVa0N4SWQ3bWE5YnJzVXJDUURPS2ZMM2R6LUxJSW40TVhpd2ZtLXJXT1g2T0xmUngxWklwV3VYY2syRWhVNWVSVUROMzdQZnRLT2o4TW9mYTh4MmpNZmZ6U3h1Y0JSWmlWTWhvdzZiTTN3MTF2T0pyemhUWnd6c2ZDLUdMX1dfNUd1ZkZQNUhYdHJiWUt6TU1TeXJVOFdGek11WHVzSWFCSUEtclZyeEk5V1dUcE82YUlV?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (rate 1.5%, Japan's central bank action, and general effect of higher rates) are directly supported by the listed sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the rate increase to 1.5% and the entity involved are directly supported by the provided sources, and the location and source attribution match.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-4bd6f2fb0027
-done: 2 post(s) this run
-=== run 2026-12-18T03:57:48Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-18T01:58:23Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-17T23:59:15Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-17T23:48:41Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-17T22:00:09Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-17T20:50:24Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-17T19:14:37Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-17T18:50:36Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-17T17:00:20Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: a3268f401e
-held post expired: 73fd1a8770
-daily cap: 12, room left in the last 24h: 2
-102/171 sources returned news, 1132 recent items
-254 new trusted stories, posting up to 2 this run
----
-🇺🇸 US STOCKS RISE AS TECH SHARES RALLY
-
-📌 US markets surged for a second day as technology and AI stocks bounced back.
-📊 Dow: +465 pts
-💡 Higher stock prices usually boost the value of pension and investment funds.
-
-📍 US · 📰 Mint · ✅ 8 sources
-https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-rises-3-nvidia-soars-10-as-ai-stocks-extend-wall-street-rally-for-2nd-day-accenture-q1-out-11797520843030.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All numeric, directional, and source claims are directly supported by the cited articles
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the market direction, specific index gains (Dow +465), and the second-day rally are supported by the provided sources, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-144d6671b6d2
----
-🌐 ETHEREUM TEAM WARNS OF NEW CRYPTO SECURITY ATTACK
-
-📌 Ethereum researchers found a major flaw in the code used to protect crypto wallets.
-💡 Weak security code can make stored digital assets easier to hack.
-
-📍 Global · 📰 The Block · ✅ 5 sources
-https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims a "major flaw in the code used to protect crypto wallets," which is not directly stated in the cited source that mentions an attack on elliptic‑curve cryptography, not a wallet code fl
-  -> blocked by fact-check
----
-🌐 OIL PRICES JUMP 3% AFTER MIDDLE EAST TANKER ATTACKS
-
-📌 Oil prices rose 3% to $89 a barrel after attacks on ships raised supply fears.
-📊 Brent crude: $89 (+3%)
-
-📍 Global · 📰 Economic Times · ✅ 10 sources
-https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-accenture-micron-nvidia-broadcom-intel-amd-chip-earnings-wall-street-futures-treasury-yield-fed-rate-hike-jobless-claims-housing-data-brent-oil-price-news-17th-december-2026/liveblog/136823094.cms
   written by Gemini
