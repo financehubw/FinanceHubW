@@ -1,3 +1,11 @@
+=== run 2026-12-21T23:14:00Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+84/171 sources returned news, 862 recent items
+178 new trusted stories, posting up to 0 this run
+done: 0 post(s) this run
 === run 2026-12-21T22:57:56Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1490,11 +1498,3 @@ https://news.google.com/rss/articles/CBMimwFBVV95cUxNajdxYk1LeG1pVFZyUUR1bUs4ajd
 🇨🇦 CANADIAN OIL AND GAS MERGERS SURGE
 
 📌 Canadian oil and gas M&A (company mergers) surged, driven by high crude prices.
-#Oil
-
-📍 Canada · 📰 TradingView · ✅ 3 sources
-https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbWhSYU1LdzlEY3dEQm9mVzZZa1R0QnlhQmZGSXBQQWVfOGR3bWk1dEpVSVA2Vmloc2JqU1dtVEREcWE2YUd1dFFwZDd3SXZJc1drajRpZEhvNVh2ek1ycmNhM2haY2JQWDh5SzVYcVVMNTRUbC11Si1MdS1vSDA3SC1Bb19hRkpPbFVBNFZaWlppZlZOTXltWkUtd0puSkFMbWNDUFk0TmFsLXVMTHlJSUY2YWwtTmdlQ2pfV3RpaS00WV8wSEhfZzR4SWxZTmFTODdYQkNUTzFWSHFZWXZjU0RHcE5GanM?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about a surge in Canadian oil and gas M&A driven by high crude prices are directly supported by the cited sources
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the surge in Canadian oil and gas M&A driven by high crude prices are directly supported by the provided sources, and the location and source attribution are correct.
