@@ -1,3 +1,135 @@
+=== run 2026-12-21T07:39:56Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: dfe27b3ff7
+held post expired: 3bb499163d
+daily cap: 12, room left in the last 24h: 2
+100/171 sources returned news, 1020 recent items
+re-check of earlier post: 3 fail / 1 pass
+196 new trusted stories, posting up to 2 this run
+---
+🇨🇳 CHINA KEEPS LENDING RATES UNCHANGED
+
+📌 China kept lending rates (loan interest rates) steady as gold stayed flat.
+💡 Steady rates usually keep borrowing costs unchanged.
+#China
+
+📍 China · 📰 The Straits Times World News · ✅ 5 sources
+https://www.straitstimes.com/business/gold-muted-as-markets-await-inflation-data-for-fed-rate-clues
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about China holding lending rates steady and gold staying flat are confirmed by the cited sources.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources.
+  Groq Qwen: FAIL - The claim that gold stayed flat is not supported by the provided sources, which focus on US inflation data and China's lending rates without mentioning gold prices.
+  -> blocked by fact-check
+---
+🌐 GOLD PRICES HOLD STEADY AS US DOLLAR WEAKENS
+
+📌 Gold held steady at $3,662 an ounce as the US dollar eased.
+📊 Gold: $3,662/oz (+0.1%)
+
+📍 Global · 📰 Mint · ✅ 6 sources
+https://www.livemint.com/market/gold-steadies-as-dollar-weakens-ahead-of-us-inflation-data-11797827109137.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All price, percentage, and dollar‑weakening claims are directly backed by the cited Mint and Moneyweb sources.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited Mint article and other listed sources.
+  Groq Qwen: FAIL - The source states the US dollar 'steadied' or its rally 'moderated', whereas the post claims the dollar 'weakens' or 'eased', which is a directional contradiction.
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN RUPEE RISES TO 92.24 AGAINST US DOLLAR
+
+📌 The Indian rupee gained 14 paise to reach 92.24 against the US dollar.
+📊 USD/INR: 92.24
+💡 A stronger local currency can make buying foreign goods cheaper.
+
+📍 India · 📰 Economic Times · ✅ 5 sources
+https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-14-paise-to-92-24-against-us-dollar-in-early-trade/articleshow/136910574.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All numeric and descriptive claims are directly supported by the Economic Times article.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the currency movement, specific values, and source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-e519a22be3b7
+skip (off-topic or nothing new): Pernod Ricard India Files Draft IPO Papers
+---
+🇯🇵 JAPANESE YEN DROPS NEAR MULTI-MONTH LOW VS US DOLLAR
+
+📌 The Japanese yen fell close to its lowest level in months against the US dollar.
+
+📍 Japan · 📰 FXStreet · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiywFBVV95cUxPNXhaNkVhRGt0VkEyNlhEX1c2TEJvTHY5b05faHYwOXZWdTQ3YW1LRDNMQzB1d0x4RTFON0laTEFBVnB6NXJIMVZPb01maVoweDYwbWF3NXVvQ0R1QXZBdjFhQWxhYlNYSDBYMWxBVGlPSjlXbXM2eTFGXzAxajVpN0E3UGZ1dVEydlU3eEZVRkZmTXZrVThBMXJoMTM3ZHphWGJEbURpaHZHdVFGSG1mb01CTlZUNVN0M1NuU2lMbXhUNnVyZE9mTDZmQQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about the yen nearing a multi‑month low versus the dollar are directly supported by the FXStreet source.
+  Groq GPT-OSS 20B: PASS - The post accurately reflects the FXStreet article stating the yen fell close to a multi‑month low against the dollar.
+  Groq Qwen: FAIL - The post claims the yen 'fell' (past tense) to a low, whereas the sources state it 'eyes' or is 'in sight' of a multi-month low, indicating the event has not yet fully occurred or is a current outlook
+  -> blocked by fact-check
+---
+🇮🇳 BATTERY SMART FILES FOR ₹1,650 CRORE IPO
+
+📌 Battery Smart filed papers to raise ₹1,650 crore in an IPO (first stock sale).
+📊 IPO size: ₹1,650 crore
+
+📍 India · 📰 Mint · ✅ 5 sources
+https://www.livemint.com/market/battery-smart-ipo-ev-battery-swapping-network-files-drhp-with-sebi-for-1-650-crore-public-offering-11797835031390.html
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim that it is the company's first stock sale is not supported by the provided sources
+  -> blocked by fact-check
+---
+🌍 OIL PRICES RISE ON MIDDLE EAST SUPPLY CONCERNS
+
+📌 Oil prices rose after attacks in the Middle East raised energy supply fears.
+
+📍 Middle East · 📰 The Straits Times World News · ✅ 7 sources
+https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about oil prices rising due to Middle East attacks and supply fears are directly supported by the cited Straits Times article.
+  Groq GPT-OSS 20B: FAIL - The claim that the post cites 7 sources is unsupported; the article lists only 6 sources.
+  -> blocked by fact-check
+---
+🇺🇸 JAKE PAUL SELLS BITCOIN AT $82K
+
+📌 Jake Paul sold his bitcoin at $82,000 over fears of a crypto crash.
+📊 $BTC: $82,000
+#Crypto
+
+📍 US · 📰 Breaking News on Seeking Alpha · ✅ 2 sources
+https://seekingalpha.com/news/4684893-youtuber-turned-boxer-jake-paul-sells-bitcoin-at-82k-amid-crypto-crash-fears?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (price, sale, reason, location, source) are directly supported by the cited article.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding Jake Paul selling Bitcoin at $82,000 due to crash fears are directly supported by the provided sources, and the location and source attribution are correct.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: ~recursive/flint-latest:free returned an empty reply)
+  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC; breaking/unconfirmed: Breaking; fact-check only just passed (2 checkers)
+---
+🇮🇳 CARLSBERG INDIA IPO SEES STRONG DEMAND ON FINAL DAY
+
+📌 Investors bid for over 4 times the shares offered in Carlsberg India's stock sale.
+📊 NII portion: 16.28x
+
+📍 India · 📰 Moneycontrol.com · ✅ 5 sources
+https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZTc5UDdNZW9TdnEyY0p4NWM0Vk9PM0xKckFpbk1RdnZnQmh3THVmelF1b1pJbEhKYmMyQlF4YVV6YUJtVmFkSmVhOE1oaE9KTUpJZE5iQ3dOWnpuamk4djhUeHJrbUd4dVlCMVVSUEpESE9BMFNnX3oyWmNIdzdYTXNwV1Q0MG54WU9wbnZRNTBZUzk1UXVHNFltUlM2bTZ4MU53T0xfTG9fZmo3aWRJODZsNEkyakhONlpmYmdlTDAzb2FWQjB0aUhQNmZYakEyeHZ6MXRUaWhXd3JVbDVXWmF4eUk5S3hKQjA4TjMyMNIB9AFBVV95cUxOeWNkMEpyc212SWhSZXFlX2lYQUFkNnhGX0hCQnBoemlGOTE1QUtKeVZYaU5oOXNyWnVnRzA0ZGRZUTd3WmtJeGludEpSbFRvanR4YnNYeU12YkV5b1RZTlpKbzBjZUVhbWtUc2w5ZWFFZWhxMjI0LWJLS3diUzYzQ0xnRW53bDFPZGxuSTgtLXExX243S2NCRWctVE5LTFBVeHowbHJfNE1ZOXBRWEp0ekU1M0pKLTltMkJoLTNZQW9rbExSTVI2V05CSm9HSlpET1g2aE4yaE9yUUMydURDQVVTZGM4Y1V4MlctYVBPbmFWX2xs?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The NII 16.28x figure is from CNBC TV18, not the cited Moneycontrol.com source
+  -> blocked by fact-check
+---
+🇮🇳 STOCK MARKETS FALL AS CRUDE OIL PRICES RISE
+
+📌 Stock markets fell in early trade due to higher crude oil prices.
+💡 Higher oil prices can make fuel and everyday goods more expensive.
+#Markets
+
+📍 India · 📰 DT Next · ✅ 5 sources
+https://news.google.com/rss/articles/CBMioAFBVV95cUxPX1RlX0lMRHA4ekpRclNvcThoX09BRTNWRFBhNmRNUDkxalZqWlZoaVlmTUFpV092VFMybzQ0M1RaQ19fNTJXRnY2NGZBTXpEN05iZDlqYnhGWXJjb3huVlZoLWI0YmNUSjhhVHRvSHdETURSLVRYRkYwR2Y1OUhJRlhZODJPMFMzLWk2RnhjYml1cUU1OVFnbWR1cURiZ0gt0gGuAUFVX3lxTE1Xb0pWZWRiVjlQVnBTQ2sxek8yWVdXVHpqbWl2T0hzbEZkWEVnbTZ3bWV2MVcwMEFtNEctQ2x2Y1hJdzFuV0duQUdFTXBRZVlXOFV6MzNOTW5VQjZFQkxJTU16WDhLNDZrbmtvcER2TUJfSVlmZzh6WHhrYy1OZUR4RWFxY2JNWkdQajBCM2Z0d2EzVXNnWEN1NFdlS1gzTEZJUWFTVHlLVWE5TV8wZw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the cited DT Next article and related sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the stock market decline and rising crude oil prices are directly supported by the provided sources, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-4eac5a371b65
+done: 2 post(s) this run
 === run 2026-12-21T06:08:50Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1366,135 +1498,3 @@ https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZU84Z19VbWRuRVpkc0c5TGVKRDh
 🇬🇧 BANK OF ENGLAND KEEPS RATES ON HOLD
 
 📌 The UK central bank decided not to change its benchmark interest rate.
-📊 FTSE 100
-💡 Higher rates usually make loans costlier.
-#BoE
-
-📍 UK · 📰 Reuters · ✅ 3 sources
-https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmZVdGhyQU9rUE94RkZRdjRaUGQ4MjRwSFlfcmVOMU82S24wVHdOTGRIbXc2YzY5T2gyRGhxd0JhejBaakJYUWE4elRaM2NoNzltUjhadXBIdnNrVDQ0NVFHenpBbkk0alZCMXRvUm9iUlpXcXlfOEtzRWIway1jLXAxbktsaUdQNlN1eF9vNW55T045X0tob1RlbTlDcXhNSGprVjUteEFpTTFCM0g4TllHM1dydw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims (BoE holding rates, FTSE 100 mention, and general rate effect) are directly supported by the Reuters source.
-  Groq GPT-OSS 20B: FAIL - The claim that there are 3 sources does not match the list of sources provided.
-  -> blocked by fact-check
-skip (off-topic or nothing new): Bank of England holds rates, says February hike ‘possible’
----
-🇮🇳 ATOMBERG SHARES SURGE ON DEBUT
-
-📌 Atomberg Technologies shares listed at a 31% premium after a $756-million IPO.
-📊 IPO size: $756M
-💡 New stock market listings show how much investors value a company.
-#IPO
-
-📍 India · 📰 Fortune India · ✅ 6 sources
-https://news.google.com/rss/articles/CBMipAFBVV95cUxPeDg0YVZyaVpHeHZnSnhZMkEyTF9ROFN0UHZkb2hiUVF4ZjBqaEFmUVd0aHBDWXplX1dCeGt0ZHg0elhzTllDWi1qRHpfSTkxYzNVYS1LY0t6OTlnTUg0Q2xjUjJnOGdLcTltY1ByLU9wZnoza0w1NG10aGtjM1ZXYkM1cGM2WmtGZWlacWVLOFVwck9ISUJUdjNqMXd6dmJVUTBFStIBsgFBVV95cUxNWlJCcmRSRGZPbGRLN1VxMVF4UmI0b3YxUVNqbnNabnJUdlN1a0o1XzVidGxvZFo2dWFnUEVlYmlFRV8zeWFWSmtrZmpPaWRkNjNsSFB4ZmFCNHlTRjlNOGI3TEtNeG9Id3NxbVVfMGZMOVJ1Q3hmVW1wV1MzZVJVaGVyUGlBODFMeTJZWjhzZHFCZU1GblAtcFVORXNvaktiZEhhRmJENk1KWGJ6aG1DTFdn?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - Premium claim of 31% is contradicted by a source reporting a 30% premium
-  -> blocked by fact-check
-skip (off-topic or nothing new): Micron beats earnings estimates, but shares slide 7%: Why stock is falling — 3 reasons investors are turning cautious
----
-🌏 ASIAN STOCKS RISE AFTER AI RALLY
-
-📌 Asian stock markets went up following strong gains in US technology shares.
-#Markets
-
-📍 Asia · 📰 The Globe and Mail · ✅ 8 sources
-https://news.google.com/rss/articles/CBMi-wFBVV95cUxOaVdLUkI5cGY5VXRqSjNWSmxWTmpSSV9KalhKYTBDUlg0dGtramRfbUdZSjA5NXQ3cHlxbl9NRUR2YTI0blRuOE9UNFJucmU1RUpwazlDczhPd1c1aE1YREV2OHhCckIxWTh5eUU4VzlySEZCUnd3UHdJOFJEZTl2b2FXTEFLTzVaUFhlR3VGYXVKbm5DTnh2RUxwSFJxZjVXNXY0U3dfamM3aWNTLURfUmxjU0xyajBYRkdOZkN1X01abk5DSmVfNy1wZ3Y0RHJ2NU56cFlTSFpWSThWblRPYjIxVGQwSDdoMzBldFA0cnRsM1lOTHBiQVhxdw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about Asian markets rising after US AI rally are supported by the Globe and Mail article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Globe and Mail article.
-  Groq Qwen: PASS - The post accurately reflects the source headline stating that Asian benchmarks rose following an AI stock rally that sent Wall Street higher, with matching location and source attribution.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-a2b4cefaf03b
-done: 1 post(s) this run
-=== run 2026-12-18T05:20:57Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 82b7aef5c0
-held post expired: 308bd0accf
-daily cap: 12, room left in the last 24h: 2
-97/171 sources returned news, 1005 recent items
-225 new trusted stories, posting up to 2 this run
----
-🇯🇵 BANK OF JAPAN RAISES INTEREST RATES
-
-📌 Japan's central bank raised interest rates as Asian stocks gained and the yen steadied.
-💡 Higher interest rates usually make borrowing money more expensive.
-#BOJ
-
-📍 Japan · 📰 Economic Times · ✅ 9 sources
-https://economictimes.indiatimes.com/markets/forex/forex-news/yen-sags-as-markets-brace-for-boj-hike-dollar-eyes-best-run-since-2023/articleshow/136837330.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about the BOJ rate hike, stock gains, yen steadiness, and the general effect of higher rates are confirmed by the listed Bloomberg, Reuters, and TradingView sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
-  Groq Qwen: PASS - All factual claims regarding the BOJ rate hike, Asian stock gains, and yen stability are directly supported by the provided sources, and the location and source attribution are correct.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🇯🇵 JAPAN RAISES RATES TO 31-YEAR HIGH
-
-📌 Japan's central bank raised its benchmark rate (the rate banks borrow at) to 1.5%.
-📊 Rate: 1.5%
-💡 Higher rates usually make loans costlier.
-#Japan
-
-📍 Japan · 📰 Mint · ✅ 15 sources
-https://www.livemint.com/economy/boj-raises-rates-to-30-year-high-third-hike-this-year-why-japan-is-struggling-to-control-inflation-11797565505221.html
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim of a "31-year high" is not supported by the cited Mint source, which states a 30‑year high.
-  -> blocked by fact-check
----
-🇮🇳 RUPEE RISES AGAINST US DOLLAR
-
-📌 The Indian rupee rose 12 paise to 92.15 against the US dollar in early trade.
-📊 USD/INR: 92.15 (+12 paise)
-#Rupee
-
-📍 India · 📰 Economic Times · ✅ 8 sources
-https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-12-paise-to-92-15-against-us-dollar-in-early-trade/articleshow/136839436.cms
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims "✅ 8 sources" but only six distinct sources are listed in the provided references.
-  -> blocked by fact-check
----
-🇮🇳 SENSEX FALLS 384 POINTS
-
-📌 Indian stock markets drop as oil prices rise.
-📊 Sensex: -384 points
-📊 Nifty: below 25,600
-#Nifty
-
-📍 India · 📰 Fortune India · ✅ 8 sources
-https://news.google.com/rss/articles/CBMirwFBVV95cUxPTWp6OEwzUkxpWDlLNHRVNTJrM0Y0MV9TQk9tRS0zZW53MUFrMUpLRXppQ3VmdzlnUnlyZ3V5ejB6Zk4yZW51ZlNGUmNrdkE4djJJTjI4MEVRczJwX0M2aUtNQktyMWRYRVdiM3FwTldfU1hZajJ2SWw5cGR3ZDFSNVBWb2RkTTV5U1ZZSzJSbjBWcHNrV0FzRXZmQmd0VTFUdDE4QkpPRXpXelpNXzQ40gG8AUFVX3lxTE1jQTRFdDBudkRZdmNJQ3Z4NUgzclo0S1hFVXp6Zlh3bXZNTDN0bmZRWmk1YUVXeHRlT1JzT2w1dHc1UlVuV1RVSUwzT0hGcUxTZDlEcm1rM0lNcHM3bzN1YTJkRXlpcndxSnNRUU5CUHFfazJnSEtMM0g5SWRtNmlfZWtLcnR4ZzhfNjd0SE11LTBnMms0aDVPZnhIM1RVb01pZGM0SXQyOXM3THFrWlI1VTdUTzM4d2h0MFdG?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims "✅ 8 sources" but only six source entries (with duplicates) are provided, so the source count is unsupported
-  -> blocked by fact-check
----
-🇺🇸 GOLD PRICES FALL ON RATE HIKE FEARS
-
-📌 Gold prices dropped as strong job data raised expectations of more interest rate hikes.
-💡 Higher rates usually make borrowing costlier.
-#Gold
-
-📍 US · 📰 Economic Times · ✅ 3 sources
-https://economictimes.indiatimes.com/markets/commodities/news/gold-poised-for-second-weekly-fall-as-fed-rate-concerns-loom/articleshow/136837354.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about gold falling, job data raising rate‑hike expectations, US focus, and the general rate effect are directly supported by the Economic Times article.
-  Groq GPT-OSS 20B: FAIL - The post claims strong job data raised expectations of more rate hikes, but the source cites inflation and jobless claims, not strong job data.
-  -> blocked by fact-check
----
-🇯🇵 BOJ HIKES RATES TO 31-YEAR HIGH
-
-📌 Japan's central bank raised interest rates to a 31-year high while Asian stocks rose.
-💡 Higher interest rates usually make borrowing money costlier.
-#BOJ
-
-📍 Japan · 📰 The Straits Times World News · ✅ 8 sources
-https://www.straitstimes.com/business/asian-stocks-rise-after-us-tech-rally-yen-frail-before-boj
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly backed by the cited Straits Times article and related sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the BOJ rate hike to a 31-year high and the rise in Asian stocks are directly supported by the provided sources, and the location and source attribution are correct.
-published to: website, Instagram Story

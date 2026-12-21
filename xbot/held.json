@@ -1,26 +1,5 @@
 [
  {
-  "id": "dfe27b3ff7",
-  "text": "🌐 TRADER CLOSES $56M BITCOIN AND ETHER BETS\n\n📌 A large trader closed $56.42M in $BTC and $ETH bets (longs), making $336,900.\n📊 Positions closed: $56.42M\n\n📍 Global · 📰 www.tokenpost.com · ✅ 2 sources\nhttps://news.google.com/rss/articles/CBMiWkFVX3lxTE5ER0M1OFZnWURSVUI2ZXpucTV0T1dIWU5BMENxaDhIUEZlYXB3YnpJODlrR3lfWTNRZnYyODdId1N0Q3FwYnhJNGNvN2w4U2RacnlmeGR1RFNfdw?oc=5",
-  "why": [
-   "crypto: BITCOIN",
-   "single stock: $BTC"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-20T06:50:47Z",
-  "approved": false
- },
- {
-  "id": "3bb499163d",
-  "text": "🇮🇷 IRAN RAIL IMPORTS SURGE 332 PERCENT\n\n📌 Iran increased its imports of rail equipment by 332% amid rising regional tensions.\n💡 Disruptions to trade routes can increase costs for moving goods and energy supplies.\n\n📍 Iran · 📰 All News · ✅ 3 sources\nhttps://www.investing.com/news/economy-news/irans-rail-imports-surge-332-as-new-threats-emerge-to-gulf-energy-trade-5096862",
-  "why": [
-   "fact-check only just passed (2 checkers)"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-20T06:59:04Z",
-  "approved": false
- },
- {
   "id": "03102ffcca",
   "text": "🇮🇳 SEBI MAY HALVE SME IPO ENTRY SIZE, EASE FPI RULES\n\n📌 India's market watchdog may cut the minimum investment for small business IPOs by half.\n\n📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 2 sources\nhttps://www.thehindubusinessline.com/markets/sebi-board-may-scrap-additional-fpi-disclosures-halve-sme-ipo-entry-size/article71838348.ece",
   "why": [
@@ -58,6 +37,19 @@
   ],
   "quote_tweet_id": null,
   "held_at": "2026-12-21T01:36:48Z",
+  "approved": false
+ },
+ {
+  "id": "e9441f569d",
+  "text": "🇺🇸 JAKE PAUL SELLS BITCOIN AT $82K\n\n📌 Jake Paul sold his bitcoin at $82,000 over fears of a crypto crash.\n📊 $BTC: $82,000\n#Crypto\n\n📍 US · 📰 Breaking News on Seeking Alpha · ✅ 2 sources\nhttps://seekingalpha.com/news/4684893-youtuber-turned-boxer-jake-paul-sells-bitcoin-at-82k-amid-crypto-crash-fears?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+  "why": [
+   "crypto: BITCOIN",
+   "single stock: $BTC",
+   "breaking/unconfirmed: Breaking",
+   "fact-check only just passed (2 checkers)"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-21T07:36:15Z",
   "approved": false
  }
 ]
