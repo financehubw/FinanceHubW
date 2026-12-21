@@ -1,3 +1,35 @@
+=== run 2026-12-21T22:57:56Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 3
+85/171 sources returned news, 882 recent items
+193 new trusted stories, posting up to 1 this run
+---
+🇺🇸 US PUTS 100% TARIFF ON ANTHRACITE COAL IMPORTS
+
+📌 The US set a 100% tax on anthracite coal imports, capping Korea's rate at 15%.
+📊 Coal import tariff: 100%
+
+📍 US · 📰 U.S. News & World Report · ✅ 7 sources
+https://news.google.com/rss/articles/CBMisAFBVV95cUxNTThYckVzMDdvY2tYVWhKazQxcmd6QkJ3NUNGM3dXb2Q4aVBuTjlnSmxpRng0eDJBSXNYV3BUb1JtQ2lFUHN2YzFUVmFjV24xYVhhYWljdHFsQUJwNG1VZWpCQ2dnOElYdVZOZ3lMeTVuTUZrdGVzc1F5cHh6VElHZjdWeU9IUWhWUV9Vc3BBc0pVRk9HM18tRTFlY05QUzBYSzZfajdkc1hPSU1aaUwyUg?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim that the tariff caps Korea's rate at 15% is not substantiated by the listed sources
+  -> blocked by fact-check
+---
+🇺🇸 FED FREEZES BIG BANK CAPITAL RULES THROUGH 2027
+
+📌 The Fed will keep extra capital rules for the biggest banks at 2026 levels through 2027.
+
+📍 US · 📰 FRB: Press Release · 🏛️ Official
+https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about the Fed maintaining extra capital rules at 2026 levels through 2027 are directly supported by the cited press release.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Federal Reserve press release.
+  Groq Qwen: PASS - All factual claims regarding the entity, action, duration, and levels are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-004bf70fb685
+done: 1 post(s) this run
 === run 2026-12-21T20:56:47Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1466,35 +1498,3 @@ https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbWhSYU1LdzlEY3dEQm9mVzZZa1R
   Groq GPT-OSS: PASS - All statements about a surge in Canadian oil and gas M&A driven by high crude prices are directly supported by the cited sources
   Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
   Groq Qwen: PASS - All factual claims regarding the surge in Canadian oil and gas M&A driven by high crude prices are directly supported by the provided sources, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-59f98d804da7
-done: 2 post(s) this run
-=== run 2026-12-18T16:50:10Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-87/171 sources returned news, 921 recent items
-202 new trusted stories, posting up to 2 this run
----
-🇺🇸 FED SAYS AI BOOM MAY FORCE HIGHER INTEREST RATES
-
-📌 NY Fed official Williams says AI demand pushes prices up and requires higher rates.
-💡 Higher rates usually make loans and credit cards more expensive.
-#Fed
-
-📍 US · 📰 CNBC · ✅ 12 sources
-https://news.google.com/rss/articles/CBMigwFBVV95cUxNanE5U2Z3UzFSckVnenRBdXV1RzRXOEg1X3FVZlhPQ3FRS2xHOW5qcG85OGE0Vm91X0liVGxHTGZUb0VIRjRCVXZiTllBVndfYnUwdW9IR2VjbVIzT3czenp3LUdXckdNSmhuQlBtWTVmSUNmOVN6TlJkSzJIU2M5UGhwd9IBiAFBVV95cUxOZzJwVlRWdGJqRlZFVzVmNHdNNnMwcUd5c3JtTmZ6WnJheGQ1TXp2WU1ZSDZzTnUyOXUtbkEzcTd5Z2tmOWJQbEtXdHR2Zkl2VzBmUFBWc2N5M2xqWk91WHBBVUwxcjNyMnZIMkUzVWp1bnF4YWg2MHNlMlhUNUdNQmRpU1FCbXdO?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims "✅ 12 sources" but only six sources are listed, which is unsupported.
-  -> blocked by fact-check
----
-🇮🇳 INDIAN STOCKS FALL AFTER TWO WEEKS OF GAINS
-
-📌 Indian stocks fell this week. Nifty dropped 0.75% and Sensex lost 1.12%.
-📊 Sensex: -1.12%
-💡 Falling stock prices usually lower the value of investment portfolios.
-
-📍 India · 📰 Mint · ✅ 2 sources
