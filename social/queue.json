@@ -6634,6 +6634,58 @@
    "sources": [
     "Procter & Gamble price history, Yahoo Finance (split-adjusted), at render time"
    ]
+  },
+  {
+   "file": "clip_auto_the_section_8_voucher_reform_act_1.mp4",
+   "title": "Biggert warns Cook County will lose $8 million in housing (2007)",
+   "caption": "Representative Judy Biggert details local funding losses resulting from proposed changes to the Section 8 housing formula. She warns that cuts to housing authorities will displace vulnerable families and seniors.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#Housing",
+    "#Section8",
+    "#Congress",
+    "#Economy",
+    "#Budget"
+   ],
+   "comment": "Should federal housing funding formulas be adjusted to protect local agencies?",
+   "thumb": "Cook County *loses $8M*",
+   "thumb_photo": "",
+   "thumb_tag": "IN CONGRESS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-22",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Money in Congress",
+   "ig_trial": true,
+   "polish": true
+  },
+  {
+   "file": "clip_auto_the_section_8_voucher_reform_act_2.mp4",
+   "title": "Miller notes LA housing voucher waiting list reaches 10 years (2007)",
+   "caption": "Representative Gary Miller highlights severe backlogs in subsidized housing programs across the United States. He calls for Section 8 reform to help families move toward self-sufficiency.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#RealEstate",
+    "#Section8",
+    "#LosAngeles",
+    "#HousingPolicy",
+    "#Congress"
+   ],
+   "comment": "How long should families be eligible to receive housing voucher assistance?",
+   "thumb": "LA housing *waitlist*",
+   "thumb_photo": "",
+   "thumb_tag": "IN CONGRESS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-22",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Money in Congress",
+   "ig_trial": true,
+   "polish": false
   }
  ]
 }
