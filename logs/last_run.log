@@ -1,3 +1,80 @@
+=== run 2026-12-22T23:04:17Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+83/171 sources returned news, 849 recent items
+166 new trusted stories, posting up to 1 this run
+---
+🌐 GOLD FALLS BELOW $3,600 AS OIL PRICES RISE
+
+📌 Gold dropped below $3,600 as higher oil costs stoked US interest rate hike fears.
+📊 Gold: Below $3,600
+
+📍 Global · 📰 Moneycontrol.com · ✅ 3 sources
+https://news.google.com/rss/articles/CBMi0AFBVV95cUxQanItbWExTm9DZXA1Ri1XS1AyOHU5dU9NcWttSGZ6VUo3Q2RKalJFd1RjNzBDUHRsVkdzTkZxY0s3WktvaENYdlI4M2tBZXJvcVNwODhib0NmSnRmYVRZNm45R2JzNlByVEhlWUp0OVRxcmVUUHRNMnVYZmJFRG5VWEpQTFRqWG56dVh1alFidkYxUTRoeXh2QjFFOEttRVY0RlV1OExseDBnajJPTXdqaTd0ZU9lOGg1dzBxcTFYSF9vNGM1UXlRZU5UZy1Ianl40gHWAUFVX3lxTE1faEgzRzRLdWZBenFYeThxeUM3SlRUWU1IS2JXdGlIcExxaUYyYVJIZlFrd0Y1em9LVTJNdk5tZmNsdkNZZFZhdEhOeUNuNEdBN21SWGhKQ0xLbUtaOGk3QWNzMkEtX0d1eXdvYjV5TFpfR0RXRHRuMWEyaXYteng2dHZLWGl2bDd5dTd5SzJJUEFIbTlMWFBna3hrZXlKRW1pWDhqQjh6cnZiNlc4eGVlaC11WXpDLWJHSDVhN2RVNHNycF9KUGdFVU5EYmlJT2Y2c1kyS3c?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited Moneycontrol article.
+  Groq GPT-OSS 20B: FAIL - The post claims 3 sources, but four distinct sources are listed.
+  -> blocked by fact-check
+---
+🌐 BITCOIN RECOVERS TO $49,000
+
+📌 Bitcoin crossed the $49,000 level, while Ethereum and Solana also gained.
+📊 $BTC: $49,000
+#Bitcoin
+
+📍 Global · 📰 bloomingbit · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCMV8wNC14em8xc1g1N3l1bXdZNUV6cS1tSExBU2RZQnpSdnV2ZDdFR20xa0VKZGc3SzlZdVRUMWdZbHE0OXZGR3hrLUw1X3RmSE0zNA?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about Bitcoin, Ethereum, Solana prices and recovery are directly supported by the cited bloomingbit and Coinpaper articles.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding Bitcoin's price recovery to $49,000 and the gains in Ethereum and Solana are directly supported by the provided sources, and the metadata matches.
+  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
+---
+🌐 ZCASH SURGES 25% AFTER QUANTUM RESEARCH
+
+📌 Zcash jumped 25% and bitcoin rose after a tech firm published research on quantum threats.
+📊 $BTC: $48,000
+#Crypto
+
+📍 Global · 📰 The Block · ✅ 10 sources
+https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611
+  written by Gemini
+  Groq GPT-OSS: PASS - All numbers, percentages, entities, and price details are directly backed by the listed sources.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources.
+  Groq Qwen: FAIL - (plain-text verdict)
+  -> blocked by fact-check
+---
+🇰🇷 JAPAN OVERTAKES SOUTH KOREA IN GDP PER CAPITA
+
+📌 Japan surpassed South Korea in per capita GDP last year by a gap of just $6.
+📊 Gap: $6
+#Korea
+
+📍 South Korea · 📰 재경일보 · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPeVdia0JqN29EUlBtWG5LaVVEVWxhMkNLS3ZwcmNOVlcxNlFYQzZMQ1FVUy1KNHlhNVBITmVLZi1nNlZBTmRQdEwwUE1qVkZ5cjlfV213eXoyZ0drLWJzMHZB?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post attributes the claim to 재경일보, but the overtaking and $6 gap are reported by 파이낸셜뉴스, causing a source mismatch
+  -> blocked by fact-check
+skip (off-topic or nothing new): Inflation Is Expected to Cool, but Another Fed Rate Hike Looks Likely
+---
+🇺🇸 TECH STOCKS FALL ON WALL STREET
+
+📌 Technology shares dropped, ending Wall Street's four-day winning streak.
+#Stocks
+
+📍 US · 📰 Idaho State Journal · ✅ 13 sources
+https://news.google.com/rss/articles/CBMi6AFBVV95cUxORHhtdFN6OEx6NjJXYk1zb3AtR2M4STA1RzRKWEszS1NrZjZLN1gwNllVVW5XQjlEcFgxLUVTTkw1ZUl1Q25RRjlLOGdPdGp0aE9XOWlJcGJBLWhJbUZDc3QzSGZBM3lDOVBtNlV4enZHZWlCZEM2ajZUYTZ3UllmbnMtYVJfcWJOa0hWVjBFYlVWSXA4aXVLRVRpLTNqVXdMbjNJOEF0RTdLUFJHMjVrMjJnV2lxZFFWeEllNzF4eHBUc0hSaU9XV05lMVNoS0V5NlRZZ2xzMmczcHM5dW9tQ3BsSzNZcF9D?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims are directly supported by the cited Idaho State Journal source
+  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
+  Groq Qwen: PASS - The post accurately reflects the source headlines regarding tech stocks falling and breaking a four-day winning streak, with matching location and source attribution.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-c02cbc1c8cba
+done: 1 post(s) this run
 === run 2026-12-22T21:50:56Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1421,80 +1498,3 @@ https://news.google.com/rss/articles/CBMilwFBVV95cUxPTk5qYWV3RlZXNzNUYTl1aDRrLTV
 📍 Global · 📰 www.tokenpost.com · ✅ 2 sources
 https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ER0M1OFZnWURSVUI2ZXpucTV0T1dIWU5BMENxaDhIUEZlYXB3YnpJODlrR3lfWTNRZnYyODdId1N0Q3FwYnhJNGNvN2w4U2RacnlmeGR1RFNfdw?oc=5
   written by Gemini
-  Groq GPT-OSS: PASS - All amounts, profit, trade type, and source details are directly confirmed by the cited articles.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the amount, assets, direction, profit, and source attribution are directly supported by the provided sources.
-  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
-skip (off-topic or nothing new): Parliament’s winter session, Sensex rejig, IPO rush: What’s in focus next week
-skip (off-topic or nothing new): Japan's parliament wraps up, BOJ governor speech, Thai rate decision
-skip (off-topic or nothing new): Crypto outlook 2027: Four structural shifts that could redefine the digital asset ecosystem
----
-🇮🇷 IRAN RAIL IMPORTS SURGE 332 PERCENT
-
-📌 Iran increased its imports of rail equipment by 332% amid rising regional tensions.
-💡 Disruptions to trade routes can increase costs for moving goods and energy supplies.
-
-📍 Iran · 📰 All News · ✅ 3 sources
-https://www.investing.com/news/economy-news/irans-rail-imports-surge-332-as-new-threats-emerge-to-gulf-energy-trade-5096862
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited source
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - The factual claims regarding the 332% surge in rail imports and the context of regional tensions are directly supported by the source titles, and the location and source attribution are correct.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: ~recursive/flint-latest:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🌍 STRAIT OF HORMUZ ENERGY FLOWS RECOVERED TO 80 PERCENT
-
-📌 Energy shipments through the Strait of Hormuz have returned to 80% of normal levels.
-
-📍 Middle East · 📰 The Times of India · ✅ 3 sources
-https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZmNtZ0VDS0F5dU5IZG1nSTczZV9iOEUwRXZGQTJrbjNPUlRXTXZwOTY5a3MwQ08tTEdiRVA3VVBlcXZtb01LQ1JOVFkzNUhJQ29QQ1F4M3BRZnZyVkJ3UUFtWTVkanRwWjFOdXBMcXVSSEF0NDF2UWdwZ2dwbzExSVdEeDZKbF9wT1czbkdnbjBCTHc1UzBUXzA2bWswZ19PNmhzeGswS01xb0llSnl4NGxJaFpZYTNFMkhSMVVtSno3aFZWdU9oSVlaV3hOeEd2dG00b05n0gHbAUFVX3lxTE9JcUJjLUw4X3ZtYUpzYWc3UU81NDJZQWJlRTJyNk00WUs1cG1fdGxpTllkbXJkNWNadXV6RHdVZHNIR3JQVUp4TmdWTElXazJySVVNaXhoUmJhZFNLMGtoTHZONU5CVS1UZmwyUEdYTnMzZmVLY2dlYUExMy1FTkFuSDdfRTRnYVFwSEJfbV8tWFpvSl9sZng4X1BkeWVWVVJJWlhSZF85ZXF4eGN0cUFDc241SEpzM0RaSlZ6OGxQc0JVRWtUdndyZERIUjYtcHU0TC1FTEZJVXFKYw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (80% recovery, only Iranian oil blocked, location) are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the listed sources.
-  Groq Qwen: PASS - All factual claims regarding the 80% recovery of energy flows and the attribution to Marco Rubio are directly supported by the provided sources, and the location and source name match.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-fbaa0ebc2858
----
-🇮🇳 MSEDCL PLANS 10,000 CRORE IPO BY MARCH 2027
-
-📌 The state power company plans an IPO (selling shares to the public) worth 10,000 crore.
-📊 IPO size: 10,000 crore
-
-📍 India · 📰 Business Standard · ✅ 3 sources
-https://news.google.com/rss/articles/CBMiygFBVV95cUxQbzdOeGJpSWdmN1M0V3padlh6bnUwWmtFX3ZIQ0ZBOXRtNkVnQW1UcllMUGF5YUNkRHVkRnZkNWYxb0ozZmNPcWxKS1JXYkJsU1ZjeUFlQkhOWmJsekJRek1ubkJXTG54RURoTzBfdTU4Sk5kSFc3eDllMEl6LXRwZFJxQV9wdDJ5ZzI5MGVGdzhFaTlJS1pzZUxWOGVMVTRhcUV0X2U1OG5SN1FNaW96MEJHZ1JGN01uQ0RiT2V5dUNCdkc5M1B2SGRB0gHPAUFVX3lxTE1DYlVhZXpHMklEek4tUFZyQVVNWFVHaU5Za0RHWlVmRk9NcnZuZXplaVZPQUM0Z3dHazc4VXMtLVdsYmxINUUwMU9mWl9Vd2ljempETzZmbEMtT3hJQTBrSVMwWVlVUUljbVNwcmFjdzh1dzBzQlR0TFpWVTJCa0dyS0lUQ0lHZEczNm55ekVJZUlycUN0SEgzZVFua29hbmFiTjEyV3lMQ1RqRkRNNXZsbjFUMVhjbk0zSXZCV0Rjc2ZqN3R2RGFNUEYwOEpwTQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (IPO size, timeline, company type, source, location) are directly confirmed by the Business Standard articles.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited Business Standard and related sources.
-  Groq Qwen: PASS - All factual claims regarding the IPO size, timeline, and purpose are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-c2bfc1bafb8b
-done: 2 post(s) this run
-=== run 2026-12-20T05:33:06Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-20T04:49:43Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-20T03:09:55Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-20T01:11:49Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-65/171 sources returned news, 483 recent items
-100 new trusted stories, posting up to 1 this run
----
-🇬🇧 MEDWAY CREDIT UNION ENTERS ADMINISTRATION
