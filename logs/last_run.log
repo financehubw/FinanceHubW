@@ -1,3 +1,11 @@
+=== run 2026-12-22T21:50:56Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+86/171 sources returned news, 872 recent items
+173 new trusted stories, posting up to 0 this run
+done: 0 post(s) this run
 === run 2026-12-22T21:40:02Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1490,11 +1498,3 @@ daily cap: 12, room left in the last 24h: 1
 100 new trusted stories, posting up to 1 this run
 ---
 🇬🇧 MEDWAY CREDIT UNION ENTERS ADMINISTRATION
-
-📌 Medway Credit Union stopped trading; member funds will be returned by Dec 24, 2026.
-💡 Deposit protection schemes help protect customer savings when a firm fails.
-#Banking
-
-📍 UK · 📰 FCA · 🏛️ Official
-https://www.fca.org.uk/news/news-stories/medway-credit-union-limited-enters-administration
-  written by Gemini
