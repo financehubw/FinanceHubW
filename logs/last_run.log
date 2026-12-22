@@ -1,3 +1,11 @@
+=== run 2026-12-22T00:27:12Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+85/171 sources returned news, 779 recent items
+165 new trusted stories, posting up to 0 this run
+done: 0 post(s) this run
 === run 2026-12-21T23:14:00Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1490,11 +1498,3 @@ https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-n
 
 📍 US · 📰 24/7 Wall St. · ✅ 2 sources
 https://news.google.com/rss/articles/CBMimwFBVV95cUxNajdxYk1LeG1pVFZyUUR1bUs4ajd6WXRGQjNyODk5cC14d2xhNWU2bUVIeUZURVEzV3VMeFpmYWlBSl9aYjFIdHNHSFJzZmZKeDMydml2LS1HRlFvSTMweS1aTkVCS0FBVkdaNF9iMFZmRkl4dkFFUU44a3VtSllYSkhLTVFBTHhVNXY4NTNwNDI1UHltdzNCVUVpYw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the 24/7 Wall St. source.
-  Groq GPT-OSS 20B: FAIL - The post claims there are 2 sources, but three sources are listed.
-  -> blocked by fact-check
----
-🇨🇦 CANADIAN OIL AND GAS MERGERS SURGE
-
-📌 Canadian oil and gas M&A (company mergers) surged, driven by high crude prices.
