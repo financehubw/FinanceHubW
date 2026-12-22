@@ -342,10 +342,19 @@ def render(job):
             fy = float(TAGS.get(f"{Path(src).parent.name}/{Path(src).name}", {}).get("focus_y") or 0.5)
             src, pillar = prep_still(src, out.with_suffix(".still.png"), fy, fill=pol["class"] == "crop")
             base = "scale=1920:1080"
-        mv = [("1.04+0.08*on/{n}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),
-              ("1.12", "(iw-iw/zoom)*on/{n}", "ih/2-(ih/zoom/2)"),
-              ("1.12-0.08*on/{n}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),
-              ("1.12", "(iw-iw/zoom)*(1-on/{n})", "(ih-ih/zoom)*0.4")][(k % 2) * 2 if pillar else k % 4]
+        # v4: an editor's mix of moves instead of one repeating cycle. Picked from a hash of the shot id so neighbours
+        # differ without a visible pattern: slow push, pull-out, lateral pans, a detail push on the photo's focus,
+        # and on short shots a near-hold with a slight drift (a still that breathes rather than a template zoom).
+        fyv = min(0.8, max(0.2, locals().get("fy", 0.45)))
+        moves = [("1.04+0.08*on/{n}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),
+                 ("1.14-0.10*on/{n}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),
+                 ("1.12", "(iw-iw/zoom)*on/{n}", "(ih-ih/zoom)*0.5"),
+                 ("1.12", "(iw-iw/zoom)*(1-on/{n})", "(ih-ih/zoom)*0.4"),
+                 ("1.22+0.14*on/{n}", "iw/2-(iw/zoom/2)", f"(ih-ih/zoom)*{fyv:.2f}"),
+                 ("1.03", "(iw-iw/zoom)*(0.45+0.1*on/{n})", "ih/2-(ih/zoom/2)")]
+        hsh = zlib.crc32(row["shot"].encode())
+        pick = (5 if dur < 3.5 else hsh % 5) if not pillar else (0, 1)[hsh % 2]
+        mv = moves[pick]
         z, x, y = (s.format(n=n) for s in mv)
         vf = f"{base},scale=3840:2160,zoompan=z='{z}':x='{x}':y='{y}':d={n}:s=1920x1080:fps=25,format=yuv420p"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(src), "-t", f"{dur:.3f}", "-vf", vf, "-an", *ENC, str(tmp)], check=True)
@@ -480,6 +489,53 @@ def sound_design(total, sr, rows=None):
         q = int(0.9 * sr); tq = np.arange(q) / sr
         thump = np.sin(2 * math.pi * (62 * tq - 9 * tq ** 2)) * np.exp(-tq / 0.22) * np.minimum(1, tq / 0.004)
         i = int(st * sr); j = min(n, i + q); trans[i:j] += db(-20) * thump[:j - i]
+    # v4: natural sound under the archive (procedural, royalty-free), chosen from what the photo shows, laid as
+    # J/L cuts: it starts 0.4 s before the picture and tails 0.3 s past it, so sound leads the eye instead of
+    # switching on with the cut.
+    def amb(kind, m):
+        tt = np.arange(m) / sr
+        if kind == "street":
+            x = sosfilt(butter(2, 350, "lowpass", fs=sr, output="sos"), rng.standard_normal(m)) + 0.6 * bp(rng.standard_normal(m), 600, 1400) * 0.2
+            x = norm(x) * (0.7 + 0.3 * np.sin(2 * math.pi * 0.11 * tt + rng.uniform(0, 6)))
+        elif kind == "crowd":
+            x = np.zeros(m)
+            for _ in range(6):
+                v = bp(rng.standard_normal(m), rng.uniform(250, 500), rng.uniform(1800, 3000))
+                x += norm(v) * (0.5 + 0.5 * np.sin(2 * math.pi * rng.uniform(2.5, 5.5) * tt + rng.uniform(0, 6))) ** 2
+            x = norm(x)
+        elif kind == "office":
+            x = 0.25 * norm(bp(rng.standard_normal(m), 200, 1500))
+            kk = int(0.03 * sr); tk = np.arange(kk) / sr
+            clk = bp(rng.standard_normal(kk), 1200, 5000) * np.exp(-tk / 0.004)
+            tpos = 0.0
+            while tpos < m / sr - 0.05:
+                tpos += rng.exponential(0.16) + 0.05
+                i = int(tpos * sr)
+                if i + kk < m:
+                    x[i:i + kk] += 0.8 * norm(clk) * rng.uniform(0.6, 1.0)
+            x = norm(x)
+        else:   # engines idling (gas lines, traffic queues)
+            x = np.sin(2 * math.pi * 33 * tt) + 0.5 * np.sin(2 * math.pi * 66 * tt + 1) + 0.6 * norm(sosfilt(butter(2, 180, "lowpass", fs=sr, output="sos"), rng.standard_normal(m)))
+            x = norm(x) * (0.8 + 0.2 * np.sin(2 * math.pi * 1.7 * tt))
+        return x
+    KEYS = [("engine", ("gas line", "gas station", "gasoline", "fuel", "queue")),
+            ("crowd", ("exchange", "trading", "floor", "crowd", "protest", "supermarket", "store", "shopp", "market")),
+            ("office", ("office", "typing", "typewriter", "newsroom", "desk", "meeting", "cabinet", "commission")),
+            ("street", ("street", "city", "traffic", "cars ", "town", "downtown"))]
+    for r in (rows or []):
+        if r["type"] != "ARC":
+            continue
+        txt = (r.get("visual", "") + " " + r.get("excerpt", "") + " " + (r.get("source") or "")).lower()
+        kind = next((kk for kk, words in KEYS if any(re.search(r"\b" + re.escape(w), txt) for w in words)), None)
+        if not kind or (d1 is not None and d0 - 1 <= r["start"] <= d1):   # keep the Camp David weekend to the drone
+            continue
+        s0, s1 = max(0.0, float(r["start"]) - 0.4), min(total, float(r["end"]) + 0.3)
+        m = int((s1 - s0) * sr)
+        if m < sr // 2:
+            continue
+        tt = np.arange(m) / sr
+        env = np.minimum(1, tt / 0.4) * np.minimum(1, (tt[-1] - tt) / 0.3)
+        place(amb(kind, m) * env, s0, db(-40))
     return out, trans
 
 

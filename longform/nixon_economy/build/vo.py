@@ -27,6 +27,31 @@ VOICE, SPEED = os.environ.get("KOKORO_VOICE", "am_michael"), 0.95
 CTA = ("If you want to see how the inflation of the nineteen-seventies was finally broken, watch this next. "
        "And subscribe: we explain how money really works, one decision at a time.")
 ARCHIVAL_S, TITLE_S, SILENCE_S, BEAT_GAP, SENT_GAP = 8.0, 3.0, 1.3, 0.35, 0.18
+# v4 editor pass: breathing room after the lines that land a point, a longer beat after questions and short punch
+# lines, and a soft inhale before each new paragraph, so the read is not one even machine rhythm.
+LAND = ("suspend", "gold window", "Nothing leaked", "It is not", "nobody could", "twenty-seven years",
+        "seven-eighths", "twelve cents", "backed by nothing but trust", "Rescue or mistake", "who keeps the next one")
+
+
+def gap_after(text):
+    words = len(text.split())
+    g = SENT_GAP
+    if text.rstrip().endswith("?"):
+        g += 0.45
+    if words <= 6:
+        g += 0.35
+    if any(k.lower() in text.lower() for k in LAND):
+        g += 0.9
+    return g
+
+
+def breath(rng):
+    """A quiet inhale: band-limited noise with a soft rise and fall, about 0.32 s, well under the voice."""
+    from scipy.signal import butter, sosfilt
+    n = int(0.32 * SR); t = np.arange(n) / n
+    w = sosfilt(butter(2, [500, 2600], "bandpass", fs=SR, output="sos"), rng.standard_normal(n))
+    w = w / (np.abs(w).max() + 1e-9) * np.sin(np.pi * t) ** 1.5
+    return (w * 10 ** (-34 / 20)).astype(np.float32)
 
 
 def clean(s):
@@ -111,6 +136,7 @@ def main():
     say = tts()
     audio, t = [], 0.0
     beats, sents, chapters, slots = [], [], {}, []
+    rng = np.random.default_rng(1971); new_par = True
     def pad(sec):
         nonlocal t
         audio.append(np.zeros(int(sec * SR), np.float32)); t += sec
@@ -122,6 +148,7 @@ def main():
                 beats[-1]["end"] = round(t, 2)
             if sents:
                 pad(BEAT_GAP)
+            new_par = True
             beats.append({"id": len(beats), "ch": val, "start": round(t, 2), "text": ""})
         elif kind == "archival":
             slots.append({"start": round(t, 2), "end": round(t + ARCHIVAL_S, 2), "quote": val, "asset": "A01"})
@@ -132,10 +159,13 @@ def main():
             pad(SILENCE_S)
         else:
             a = say(val)
+            if new_par and sents:   # inhale in the pause before a new paragraph
+                b = breath(rng); audio.append(b); t += len(b) / SR; pad(0.06)
+            new_par = False
             sents.append({"id": f"s{len(sents):03d}", "beat": beats[-1]["id"], "start": round(t, 2), "end": round(t + len(a) / SR, 2), "text": val})
             beats[-1]["text"] = (beats[-1]["text"] + " " + val).strip()
             audio.append(a); t += len(a) / SR
-            pad(SENT_GAP)
+            pad(gap_after(val))
             print(f"{t:7.1f}s {val[:70]}", flush=True)
     pad(2.0)
     beats[-1]["end"] = round(t, 2)
