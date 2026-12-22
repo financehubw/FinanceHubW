@@ -1,3 +1,9 @@
+=== run 2026-12-22T16:05:40Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-22T15:52:52Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://asia.nikkei.com/economy/bank-of-japan/boj-chief-ueda-puts-wage-talks-con
   Groq GPT-OSS: PASS - All factual statements about Ueda's focus on wage talks and a 2027 consumption tax cut are directly supported by the Nikkei Asia source.
   Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited Nikkei Asia article.
   Groq Qwen: PASS - All factual claims regarding the BOJ chief, the specific topics (wage talks, tax cuts), the year (2027), and the source attribution are directly supported by the provided source title.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-afd97629856c
----
-🇪🇺 ESMA UPDATES RULES FOR EU FINANCIAL MARKETS
-
-📌 The EU markets watchdog issued new guidance on trade reporting and market transparency.
