@@ -1,3 +1,81 @@
+=== run 2026-12-22T08:26:36Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: e9441f569d
+daily cap: 12, room left in the last 24h: 2
+101/171 sources returned news, 1236 recent items
+re-check of earlier post: 2 fail / 3 pass
+260 new trusted stories, posting up to 2 this run
+---
+🌏 ASIAN CURRENCIES STEADY
+
+📌 Asian money stayed mostly steady while waiting for U.S. price data.
+#Forex
+
+📍 Asia · 📰 Investing.com UK · ✅ 3 sources
+https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbEpSRDRPbTBOS1NjcUN6WVJ3YndVNUJhREdOdXM1dmYxVXZzSnVYaThzWUJ2UGhrbktJNzJ4NmR0MjZOYXQwd3I0OG9INGZyTDJILXp6R1Q2dFNNdWw3TzBYeVpqYnNCM0VOYllxR2YtRDNrNk9WcVVydHNkSlBvTXh0M2swZ2d2ZWdIamFmd1ZPUG1rR2l3MzZXRWxBMU95MXVpOWtzdlBuaW9Sa2RfcHhQbm9mQXpt?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims "✅ 3 sources" but the source list contains four entries
+  -> blocked by fact-check
+---
+🇮🇳 SENSEX CRASHES OVER 1000 POINTS
+
+📌 Indian share markets dropped sharply, with the Sensex falling over 1,000 points.
+📊 Sensex: 82,256
+
+📍 India · 📰 Mint · ✅ 4 sources
+https://www.livemint.com/market/stock-market-news/why-market-is-down-today-sensex-crashes-1100-points-nifty-50-near-25-300-top-3-reasons-for-stock-market-crash-11797923028293.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All numeric and factual statements are directly supported by the Mint article.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - The post's claims about the Sensex falling over 1,000 points and touching 82,256 are directly supported by the Mint source, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-5f80a809daee
+---
+🌐 GOLD AND SILVER PRICES FALL
+
+📌 Gold and silver prices dropped across global markets along with stocks.
+📊 Gold fall: Rs 889
+💡 Lower metal prices can change the cost of jewelry and bullion investments.
+#Gold
+
+📍 Global · 📰 Mint · ✅ 6 sources
+https://www.livemint.com/money/personal-finance/what-is-gold-silver-ratio-how-it-impacts-prices-why-investors-must-check-it-for-buying-rates-formula-logic-explained-11797914640853.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (price drops, Rs 889 decline, global market impact) are confirmed by the cited sources
+  Groq GPT-OSS 20B: FAIL - The claim about the Rs 889 gold price drop is sourced from ETV Bharat, not Mint, so the source attribution is incorrect.
+  -> blocked by fact-check
+skip (off-topic or nothing new): Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today’s Trade
+---
+🌐 OIL PRICES EDGE LOWER ON RISING MIDDLE EAST SUPPLY
+
+📌 Oil prices dipped slightly as higher supply from Saudi Arabia balanced out shipping risks.
+
+📍 Global · 📰 Reuters · ✅ 6 sources
+https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about oil prices dipping slightly, Saudi supply, and shipping risks are directly supported by the listed sources.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources.
+  Groq Qwen: FAIL - The post claims supply rose from 'Saudi Arabia', but the sources attribute the rising supply to the 'Middle East' generally, and only one source mentions Saudi Arabia specifically in the context of of
+  -> blocked by fact-check
+---
+🇺🇸 TRUMP SETS 100% COAL TARIFF
+
+📌 US puts a 100% tariff (tax on imports) on foreign anthracite coal.
+📊 Tariff: 100%
+💡 Higher import taxes usually raise costs for local industries.
+#Trade
+
+📍 US · 📰 Business Standard · ✅ 5 sources
+https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdG9zSzJ6eEdsd2NmWDJVYWxDaWxyeTlna21SS08tb1RFRDBhTzBDbC1oYVFkbWdicVdxb0JYS1FtQVZ1cTNXRG9Ud01ocHA5NmdLbVBXaFVaanN2QzB4WjVRS1plemc5YXFmaFozUm03T1R0OFJnQ1pmQ3dlS0JDR2hXOFQ1WTg4WG9oSndSYWcwMlpHR1hlQjljWU5wWVZnRkI4bXhvWUQ4alAyMGxMdk5nTXRVbTRmYVYtZXViVGIxVWNrVE5sbWZKVTZoekF40gHWAUFVX3lxTE5DRzF2c2trVjhNbi0zdURRM2k4WEF1Sk5UZ3hMNXJ3ZXFtdXBqMDVac3BrOFVfX2txaHhkSmZ0UnpnNjZXcnpDdWo5NXpXMDN6aGROakFDQ2NISFI4VEpQeENMSDQwWUhCTGwzQkVmV3dWTTA3WFlPUHhSMW1hakYySHJPeDJaRGJHY1dpZU1GNGFmNG0xNjhJU20xWE5Oc2l1aWdYQktiUXoxaHpyZnN1LXloY3NnY09CcVhYQW9GXy13SmZKTUhVM2dXX1lVNDZZYWxxTmc?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly confirmed by the Business Standard article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the 100% tariff on anthracite coal, the entity (US/Trump), and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-297c509c0d30
+done: 2 post(s) this run
 === run 2026-12-22T06:58:51Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1420,81 +1498,3 @@ done: 2 post(s) this run
   now, keep, n = dt.datetime.utcnow(), [], 0
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
 daily cap: 12, room left in the last 24h: 3
-74/171 sources returned news, 629 recent items
-160 new trusted stories, posting up to 1 this run
----
-🇺🇸 RETIREE'S $500K IN CDS TRIGGERS TAX ON SOCIAL SECURITY
-
-📌 A retiree put $500,000 into 5% CDs, making his Social Security income taxable.
-📊 CD deposits: $500,000
-
-📍 US · 📰 Yahoo Finance · ✅ 2 sources
-https://news.google.com/rss/articles/CBMipgFBVV95cUxNYlFZbWpLU24xZW1JNjJzd2xOWUtaTU92TEtiWFhHT0JINDN6ZGdrbGNBSm1TZHo3OWNTdlN1dUJCWnhnSTBLdzhSMGc0VWJjajZnZUFzeVg4UF9jc2tZSlRiRFh1UF9JZ21HR21YYmszcEdEV1E5c2VBV20waE9GU0FIcnBuUHV5ZGNCNWFfaFY4bzE4U3FzYlVqQzZjTXdJOUhzZjh3?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims (amount, rate, tax impact, location, sources) are directly supported by the cited articles.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the $500,000 in 5% CDs and the impact on Social Security taxes are directly supported by the provided sources.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: PASS - All factual claims regarding the amount, interest rate, and tax implications are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-ad2323e3721d
-done: 1 post(s) this run
-=== run 2026-12-19T14:00:23Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-73/171 sources returned news, 711 recent items
-142 new trusted stories, posting up to 1 this run
----
-🌐 BITCOIN JUMPS PAST $47,000 IN 6% SURGE
-
-📌 Bitcoin rose over 6% to cross $47,000 as the wider crypto market rallied.
-📊 $BTC: Above $47,000 (+6%)
-
-📍 Global · 📰 CoinDesk · ✅ 4 sources
-https://news.google.com/rss/articles/CBMixwFBVV95cUxPdFFKNTBxUFlqWGdKdjI5cC1Ld3l1UmRYSzZZbkxsWU9wZ0VXVFVCVzNsUzdYYmdrVk9zY1N6RFJDNUNFME4zVDBxZ2Q4MUgwaVIzMjBtS2tFX0pkcl8wZ1VwMFNOR2w2SUxyNC1vdWF2UWdsaWpHeGJRSWlfQ3pOaWczU1hvM0l0czZTOWJMY0hsU2ZJSHEwNFFoclEzbTQ3MGtSMFphdFpvSHhVeXZ4aHk1U3pmUWVfNkdQMlY0QUZTamlxZjRv?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All price, percentage, and rally claims are directly confirmed by the listed CoinDesk and other sources.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the listed sources.
-  Groq Qwen: PASS - All factual claims regarding the price, percentage increase, and source attribution are directly supported by the provided sources.
-  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
----
-🌐 STOCKS POST BIGGEST 3-DAY RALLY SINCE APRIL 2025
-
-📌 Stocks saw their biggest 3-day rally since April 2025 despite central bank rate hikes.
-
-📍 Global · 📰 Investor's Business Daily · ✅ 2 sources
-https://news.google.com/rss/articles/CBMitgFBVV95cUxPaF9nRldGbHFMa0lpZldjUXRIeWhwNGViQnpUMG90UlU0cFJTWGFTOXBURXB5QXM2RS12WWhxVktKQTgtR1dXdDNvWnRyOTB1VFJxZXh5eklIWGJqaUkybTdxU251UTBfUmpCNU9GOFpubVdwNk9SUFhtRWlMc2RBcllrMzJhc3JjYU9yVVZGZEtYLTN2Qjl4eTFJeGVJUHpNTVowb0ppLUxkUldCM0VRMXV0ZzNsdw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about the biggest 3‑day rally since April 2025 and the context of ECB and BOJ rate hikes are directly supported by the cited sources.
-  Groq GPT-OSS 20B: FAIL - The post claims two sources but only lists one, which is unsupported.
-  -> blocked by fact-check
----
-🇮🇳 BATTERY SMART FILES FOR 1,650 CRORE IPO
-
-📌 Battery Smart asked regulators to launch a stock market debut worth 1,650 crore rupees.
-📊 IPO: ₹1,650 Crore
-#IPO
-
-📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 3 sources
-https://www.thehindubusinessline.com/markets/battery-smart-files-drhp-with-sebi-for-1650-crore-ipo/article71835158.ece
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about the ₹1,650 crore IPO, company name, and source are directly supported.
-  Groq GPT-OSS 20B: FAIL - Source name does not match the actual source (BusinessLine)
-  -> blocked by fact-check
----
-🇮🇳 INDIAN MARKETS CLOSED FOR CHRISTMAS
-
-📌 Nifty, Sensex and MCX will stay closed on December 25, 2026 for Christmas.
-#Nifty
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/market/stock-market-news/stock-market-holiday-next-week-nifty-sensex-to-remain-closed-on-christmas-day-dec-25-check-mcx-holiday-schedule-11797686760609.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about the closure of Nifty, Sensex and MCX on Dec 25 2026 are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint source.
-  Groq Qwen: PASS - All factual claims regarding the closure of Nifty, Sensex, and MCX on December 25, 2026, are directly supported by the provided sources, and the location and source attribution are correct.
-published to: website, Instagram Story
