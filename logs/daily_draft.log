@@ -1,41 +1,35 @@
 /home/runner/work/FinanceHubW/FinanceHubW/magazine/daily_free.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   d = dt.datetime.utcnow().date()          # today's edition (published the same evening, Mon-Fri)
-102/171 sources returned news, 1064 recent items
+103/171 sources returned news, 1180 recent items
+  big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  big #23 draft 2: Groq GPT-OSS: FAIL - The slide claims oil prices rose 1% due to Middle East attacks, which is not substantiated by the cited sources.
   big: rejected: these numbers are not in the source: 100
-  big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  big: rejected: big_headline must be 1-90 characters (it is 94); these numbers are not in the source: 100
-  big: story #16 failed in 175s
-  big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  big: story #23 failed in 4s
-  big: rejected: big_stat_l1 must be 1-26 characters (it is 27); big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  big #17 draft 2: Groq GPT-OSS: FAIL - The source mentions "billions of dollars" of extra cash but does not specify a $10 bn+ amount.
-  big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  big: story #17 ok in 4s
-  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  pol: rejected: pol_stat must be 1-7 characters (it is 11)
-  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  pol: story #11 failed in 4s
-  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count); these numbers are not in the source: 46000
-  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  pol: story #6 failed in 15s
-  pol: rejected: pol_body must be 1-170 characters (it is 177)
-  pol #2 draft 2: Groq GPT-OSS: PASS - All numeric and contextual claims are directly supported by the Mint source. | Groq GPT-OSS 20B: PASS - All numerical and factual statements are directly supported by the cited sources. | Groq Qwen: PASS - All factual claims regarding the gold price, year-to-date performance, and market drivers are directly supported by the Mint source.
-  pol: story #2 ok in 34s
-  biz: rejected: biz_stats needs exactly two figures; each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
-  biz #40 draft 2: Groq GPT-OSS: PASS - All factual statements about the $2.7 bn share distribution to Trump Accounts are confirmed by the cited sources | Groq GPT-OSS 20B: FAIL - Unsupported claim that Trump Accounts are investment portfolios and that the payout was to a children’s fund; the sources only mention children’s Trump Accounts and state the amount as more than $2.7B
-  biz: rejected: biz_stats note must be 1-18 characters
-  biz: story #40 ok in 146s
-  up #6 draft 1: Groq GPT-OSS: PASS - Both price drop below $45,000 and $902 million ETF outflows are stated in the cited sources | Groq GPT-OSS 20B: PASS - All numerical and factual statements are supported by the cited sources. | Groq Qwen: PASS - The slide's claims that Bitcoin fell below $45,000 and that investors withdrew $902 million from spot Bitcoin ETFs are directly supported by the Cryptonews.net source.
-  up: story #6 ok in 2s
-  r1: rejected: these numbers are not in the source: 50
-  r1 #37 draft 2: Groq GPT-OSS: PASS - Both claims are directly supported by the cited sources | Groq GPT-OSS 20B: FAIL - The source does not specify that Slovenia ranks first in Europe, only that it tops The Economist’s global ranking of best‑performing economies.
-  r1 #37 draft 3: Groq GPT-OSS: PASS - Both claims are directly supported by the cited Business and Decrypt sources. | Groq GPT-OSS 20B: PASS - All claims are directly supported by the provided sources. | Groq Qwen: PASS - The slide accurately reflects the sources, which state that Slovenia tops the ranking of best-performing economies and that the median crypto coin fell 65%.
-  r1: story #37 ok in 29s
-  r2 #28 draft 1: Groq GPT-OSS: PASS - All statements about Kakao Pay and Coinbase collaborating on a Korean won-backed stablecoin are confirmed by the cited sources. | Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources. | Groq Qwen: PASS - The slide accurately reflects the sources, which confirm that Kakao Pay and Coinbase are collaborating on a stablecoin backed by the Korean won.
-  r2: story #28 ok in 4s
-  r3 #24 draft 1: Groq GPT-OSS: PASS - All claims about oil prices rising and attacks causing supply uncertainty are directly supported by the cited articles. | Groq GPT-OSS 20B: PASS - All factual statements are supported by the cited sources. | Groq Qwen: PASS - The slide's claims that oil prices rose due to Middle East attacks creating supply uncertainty are directly supported by the headlines and analyst quotes in the sources.
-  r3: story #24 ok in 3s
-Draft ready for review: magazine/daily/2026-12-21/edition.json (not published)
+  big: story #23 ok in 226s
+  pol #12 draft 1: Groq GPT-OSS: PASS - All factual claims about the December consumer confidence index of 92.2 and its link to job worries, falling stocks, and Fed rate hikes are supported by the cited sources. | Groq GPT-OSS 20B: PASS - All factual claims are supported by the cited sources. | Groq Qwen: PASS - The slide accurately reflects the sources regarding the drop in US consumer confidence to 92.2 in December and the cited reasons (job worries, falling stocks).
+  pol: story #12 ok in 2s
+  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
+  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); these numbers are not in the source: 100.0, 8.0
+  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
+  biz: story #1 failed in 8s
+  biz: rejected: these numbers are not in the source: 2.0
+  biz: rejected: these numbers are not in the source: 2.0
+  biz #2 draft 3: Groq GPT-OSS: PASS - All numbers, events, and entities are confirmed by the Mint source (and corroborated by others). | Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources. | Groq Qwen: PASS - All factual claims regarding the House approval, the specific stock movements (Nvidia -5.3%, Nasdaq 100 -2%), and the cause (chip export curbs) are supported by the Mint source.
+  biz: story #2 ok in 10s
+  up #21 draft 1: Groq GPT-OSS: PASS - All factual claims about the dollar near a 21‑month high and markets awaiting US inflation data are supported by the cited sources. | Groq GPT-OSS 20B: PASS - All factual statements are supported by the cited sources. | Groq Qwen: PASS - The slide's claims about the dollar holding near a 21-month high and markets waiting for US inflation data are directly supported by the provided source headlines.
+  up: story #21 ok in 2s
+  r1 #15 draft 1: Groq GPT-OSS: PASS - The source explicitly states an estimate of up to £33 billion per year added to UK GDP by 2035 from tokenisation. | Groq GPT-OSS 20B: PASS - The slide’s claim that tokenisation could add up to £33 billion a year to UK GDP by 2035 is directly supported by the FCA source. | Groq Qwen: PASS - The slide's claim that tokenization could add up to £33 billion a year to UK GDP by 2035 is directly supported by the source text, which cites an estimate to that effect.
+  r1: story #15 ok in 2s
+  r2: rejected: region text must be 1-100 characters
+  r2 #27 draft 2: Groq GPT-OSS: PASS - The source confirms ESMA authorised fairCT as the Consolidated Tape Provider for bonds, matching the slide claim. | Groq GPT-OSS 20B: PASS - The slide accurately reflects ESMA’s authorization of fairCT as the Consolidated Tape Provider for bonds. | Groq Qwen: PASS - The slide accurately reflects the source's statement that ESMA authorised fairCT as the bond data provider (specifically the Consolidated Tape Provider).
+  r2: story #27 ok in 3s
+  r2 #32 draft 1: Groq GPT-OSS: PASS - Both sources confirm the $13 billion auction and the 5.440% high yield. | Groq GPT-OSS 20B: PASS - All numerical and factual details are directly supported by the cited sources. | Groq Qwen: PASS - All factual claims regarding the amount, bond type, and high yield are directly supported by the provided sources.
+  r2: story #32 ok in 7s
+  r3 #5 draft 1: Groq GPT-OSS: PASS - Sources confirm S&P cut Nvidia's rating to AA- citing potential export‑control violations | Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources. | Groq Qwen: PASS - The slide accurately reflects the sources, which confirm S&P cut Nvidia's rating to AA- due to potential export-control violations.
+  r3: story #5 ok in 5s
+  r3: rejected: region text must be 1-100 characters
+  r3 #7 draft 2: Groq GPT-OSS: PASS - All claims about the CFTC suing California and it being the 13th state sued are confirmed by the sources. | Groq GPT-OSS 20B: PASS - All factual claims are supported by the sources. | Groq Qwen: PASS - The sources explicitly confirm that the CFTC sued California and that it is the 13th state the agency has sued.
+  r3: story #7 ok in 24s
+  r3: rejected: this repeats the big story (attacks, east, middle, oil); it must be a different story
+  r3 #3 draft 2: Groq GPT-OSS: PASS - The source article explicitly states the Canadian dollar hit an 11‑day high, supporting the slide claim. | Groq GPT-OSS 20B: PASS - The statement that the Canadian dollar reached an 11‑day high is directly supported by the Globe and Mail articles cited. | Groq Qwen: PASS - The claim that the Canadian dollar reached an 11-day high is directly supported by the headlines in the provided sources.
+  r3: story #3 ok in 3s
+no story passed the checks for the r3 slide; nothing published
