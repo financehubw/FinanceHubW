@@ -1,14 +1,14 @@
 # Shorts catalog
 
-Every Short FinanceHubW has published, newest first: 185 so far, 77,083 YouTube views in total.
+Every Short FinanceHubW has published, newest first: 185 so far, 77,089 YouTube views in total.
 Views and watch-through (the average share of the Short that people watch) come from the YouTube Data and Analytics
 APIs and refresh daily. Each video file is kept in the [`shorts` release](../../releases/tag/shorts).
 
-_Updated 22 Dec 2026, 00:28 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
+_Updated 22 Dec 2026, 04:20 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
 
 | Cover | Short | Posted | Views | Watched | Links |
 |---|---|---|--:|--:|---|
-| <a href="https://youtube.com/shorts/YD_sxAzjj9U"><img src="site/media/shorts/thumbs/clip_auto_federal_reserve_chair_testifies_on_monetary_policy_report_ju_2.jpg" height="112" alt=""></a> | **Fed Chair Powell: Is a rate increase off the table?**<br><sub>Real footage · Fed Watch</sub> | 21 Dec | 957 |  | [YouTube](https://youtube.com/shorts/YD_sxAzjj9U) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_auto_federal_reserve_chair_testifies_on_monetary_policy_report_ju_2.mp4) |
+| <a href="https://youtube.com/shorts/YD_sxAzjj9U"><img src="site/media/shorts/thumbs/clip_auto_federal_reserve_chair_testifies_on_monetary_policy_report_ju_2.jpg" height="112" alt=""></a> | **Fed Chair Powell: Is a rate increase off the table?**<br><sub>Real footage · Fed Watch</sub> | 21 Dec | 963 |  | [YouTube](https://youtube.com/shorts/YD_sxAzjj9U) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_auto_federal_reserve_chair_testifies_on_monetary_policy_report_ju_2.mp4) |
 | <a href="https://youtube.com/shorts/884gV_L0uiI"><img src="site/media/shorts/thumbs/clip_auto_federal_reserve_chair_testifies_on_monetary_policy_report_ju_1.jpg" height="112" alt=""></a> | **Fed Chair Powell: When will the Federal Reserve cut interest rates?**<br><sub>Real footage · Fed Watch</sub> | 20 Dec | 883 |  | [YouTube](https://youtube.com/shorts/884gV_L0uiI) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_auto_federal_reserve_chair_testifies_on_monetary_policy_report_ju_1.mp4) |
 | <a href="https://youtube.com/shorts/5lL-sPBOF9M"><img src="site/media/shorts/thumbs/clip_auto_oversight_of_federal_financial_management_part_2_2.jpg" height="112" alt=""></a> | **GAO head Gene Dodaro: Social Security facing negative cash flow**<br><sub>Real footage · Money in Congress</sub> | 19 Dec | 242 | 45% | [YouTube](https://youtube.com/shorts/5lL-sPBOF9M) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_auto_oversight_of_federal_financial_management_part_2_2.mp4) |
 | <a href="https://youtube.com/shorts/KU-L7iUBbbk"><img src="site/media/shorts/thumbs/clip_auto_oversight_of_federal_financial_management_part_2_1.jpg" height="112" alt=""></a> | **GAO head Gene Dodaro: U.S. is on unsustainable fiscal path**<br><sub>Real footage · Money in Congress</sub> | 18 Dec | 1,141 | 63% | [YouTube](https://youtube.com/shorts/KU-L7iUBbbk) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_auto_oversight_of_federal_financial_management_part_2_1.mp4) |
