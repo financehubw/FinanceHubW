@@ -4,7 +4,7 @@ Every Short FinanceHubW has published, newest first: 185 so far, 77,317 YouTube 
 Views and watch-through (the average share of the Short that people watch) come from the YouTube Data and Analytics
 APIs and refresh daily. Each video file is kept in the [`shorts` release](../../releases/tag/shorts).
 
-_Updated 22 Dec 2026, 12:23 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
+_Updated 22 Dec 2026, 13:55 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
 
 | Cover | Short | Posted | Views | Watched | Links |
 |---|---|---|--:|--:|---|
