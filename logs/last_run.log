@@ -1,3 +1,130 @@
+=== run 2026-12-22T04:33:22Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 3
+96/171 sources returned news, 924 recent items
+206 new trusted stories, posting up to 3 this run
+---
+🇺🇸 US TREASURY YIELDS SURGE PAST 5% AS GOLD DROPS
+
+📌 US Treasury bond yields topped 5% as gold fell to a near three-week low.
+📊 US Treasury yields: >5%
+
+📍 US · 📰 BigGo Finance · ✅ 3 sources
+https://news.google.com/rss/articles/CBMidkFVX3lxTFBQTG5aQXZnbVNMRUtkX1JfR2U4cEpvTkJyZTRNR0xPT3ZmUm50dTYyajdrbjhtSUpNZmRxdk9iZkZvZUJrMnZBRWdydkFaQ1FMX3hWMG14cWdOM0I5Ujg0M1RfZTBBbC1xTWdLTjdDUGVhYmVLWFE?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All yield and gold price claims are directly supported by the BigGo Finance source.
+  Groq GPT-OSS 20B: FAIL - The post incorrectly states it has 3 sources, while 5 are listed.
+  -> blocked by fact-check
+---
+🌐 GOLD PRICES DROP TO NEAR THREE-WEEK LOW
+
+📌 Gold fell 0.1% to $3,613.85 an ounce as traders expect more US rate hikes.
+📊 Spot gold: $3,613.85 (-0.1%)
+
+📍 Global · 📰 Economic Times · ✅ 5 sources
+https://economictimes.indiatimes.com/markets/commodities/news/gold-hits-near-three-week-low-us-inflation-data-in-focus/articleshow/136936763.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (price, percentage change, three‑week low, and trader expectations of more US rate hikes) are directly confirmed by the Economic Times source.
+  Groq GPT-OSS 20B: FAIL - The post claims 5 sources, but 6 are listed.
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN STOCKS SLIP AS SENSEX AND NIFTY FALL
+
+📌 Indian benchmark share indices fell in early trade, led down by financial stocks.
+📊 Crude oil: Tops $90
+
+📍 India · 📰 NDTV Profit · ✅ 4 sources
+https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQ2RGNWR6U0pVT0xJR3hPY2thbV9EbURHQnRpbXN5aEt4NHlRMWhoTlR3bUIxeDZFZ2J2Ml84UFlsdHhMV1ZJMEpLcmF0ekdFakxNekQ0OEdGNTVuVnRGcF81MF8xQk9XX21RMkZ3TV94T2E3V1NXNUlLR1h3ZmZIZHNzSUJra0pSWWUyNGlfWjBlNHp6WVNYYXc0ZVFuZ1g5c1RsazJYSFNXZVgzQkRWcGJkLVM1SnpxV01PUHlPWkxYMnNkSVp6ZG9JTThQRUJ6dzAySExYTFBPaXFxRGRCY0Vlb213bW00SXdaNnBRdjF6aWxoclZz0gH_AUFVX3lxTE5LMzAyUGFLNG9XWXRCMXE4TmZKZ21sQlF4T0JhUGpmRW1yR25DUTlZaVBSVjlMSUp4QS1SNmZNRm1jaFZESEhCYUtnd2NWOFNpNm16UmJzX0pWWXZYcnpxWFJsaWdsYld4ME12RWNWalVsSDBtbElRTlRXVmc0ZGNhQzIybmJkYlZsaThEZUY1dEZVM0NHSTF4OVRoTUhOdm13NjdvaDNRVFo4ZWVHaTdId0htXzRwVDY3WnlTeDR1Qzg5ZkliMVJmYTA2ZXNlWFVmLUJLa3hVSkMtZTRFbGlJcUVTY0RQcUxjcm9RYkNKOEg4NTZTQ3c3RFBxS0tpTQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about Sensex/Nifty falling, early trade, financial stocks leading, and crude oil above $90 are directly supported by the cited NDTV Profit and other listed sources.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the listed sources.
+  Groq Qwen: PASS - All factual claims regarding the decline of Sensex and Nifty, the leadership of financial stocks, and crude oil topping $90 are directly supported by the provided sources, and the location and source 
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-a5816fced9f8
+---
+🇮🇳 GOLD AND SILVER RATES UPDATED ACROSS INDIAN CITIES
+
+📌 Retail prices for 24K, 22K, and 18K gold and silver were issued across Indian cities.
+
+📍 India · 📰 Mint · ✅ 8 sources
+https://www.livemint.com/money/gold-24k-22k-18k-999-fine-silver-prices-today-22-dec-retail-rates-city-chennai-delhi-mumbai-bangalore-coimbatore-kolkata-11797901963225.html
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim of "✅ 8 sources" is not supported by the cited Livemint article
+  -> blocked by fact-check
+---
+🇮🇳 RUPEE FALLS AGAINST US DOLLAR
+
+📌 The Indian rupee dropped to 92.54 against the US dollar.
+📊 Rupee: 92.54 per dollar
+💡 Weaker currency can make imported goods and travel costlier.
+#Rupee
+
+📍 India · 📰 Moneycontrol.com · ✅ 5 sources
+https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSFVRd2tPaHNfOVFGU096ZThJMkxNZFhlUTloNWVEUXQxdlB1Zlc3S2lCSEpNRnBibkZNTWtLVTFZTGZvYU40MGw5Qi1DcGdmZ2VMMF9xTHk4MEktY0NjSWVrNFhSTlZnREcteHJHQzgyR3RPUl9vNXlqVUVUbHoxVXdBQnpHeVBqRi1JUWZsS3RTSVIwb0pjdXNFZFp1MFo3M1B1Vm1NNnUzRU1lOU10dVlLMGF2VFpNQldMWFdjQVU5eUFKR1ZHZ3BjWWZuQ0Q1NWRuSNIB2gFBVV95cUxNdFF1bW1PMmVDNW44aUxOOUFQRWlIZk5kLWJRTnlmcTQ5dlJQUVJhcTQxY0YwLWJMODBrSEhNcEY2enB5NEszVEVQeGJVdFlYTjBEWjhtSTA2Wkp6X0EyTWpQLXFtWXRlbG5tVGUyYnNnSG12QUh3Mm1fNE9ZV2l0bDFwNUpMZDNYNkRSZTNsRzFqR3YtMEJhVWVFdHN5TUNZS1ZZY2M2Yk1rVi1NSU1oaG5NeEJteGNDVlhrRy0zQzJnRzJ1c0UwT2VxVnBLbHlIU2N0aENvUGJNdw?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post attributes the 92.54 rupee rate to Moneycontrol, but Moneycontrol reports 92.43, not 92.54
+  -> blocked by fact-check
+---
+🇮🇳 SENSEX AND NIFTY FALL
+
+📌 Indian stock markets drop as oil prices and US-Iran tensions draw focus.
+📊 Sensex: Fall
+💡 Lower market values can reduce the worth of retirement and investment funds.
+#Nifty
+
+📍 India · 📰 Outlook Money · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa0pHRENULV9ySEQ1dmx0aEZPQ0FucHVlYTBwSzhwem1KbjRUcUhLbjdnY05saTdRYzFFZmNNd09LRXFibDJDVDJmc3JvdFB2VDh0TjN1QXIwdVg3SDljNGI2RUYxU1FjNUIwd1NmNllETVkzWTNJbDhPY0pWamxuMy1QTUZKUU9TZWV4OHlMZnliZ084cjZlZnljVmtoLXNjUjdHbk1DMzdVRi1BZTRELVV4OGRzSk5qcFdtSUloTzBRN1XSAdABQVVfeXFMTlJlbGNDUUtCdGloLWROdVVHNnc5ZFlvd0tnUzh2Mk9uQkRIZ3kwSWhSeTBxYWRWdGx0dThHNTkyR2tuMG9xZnhCakJKOEhoaW1fQzVmOEVuSGJZYlV4WFNIeVVlRkN5WW9Zb0JHV01wOVZuY1ZmUy1kQTVfdkp4Q2l4TklucEM3QzdwUDAxTE5mclZOdXBKZjBiaGNtNGJ6S1RhVFB4YmU2Wlc0N1pvVlBXVmFVMlRaZTBHTGU0TjBGcmZieERGaEdqalRMMVZwUw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly backed by the Outlook Money and Times Now articles.
+  Groq GPT-OSS 20B: FAIL - The post lists only Outlook Money as the source, but the provided sources also include Times Now, so the source attribution does not match the sources.
+  -> blocked by fact-check
+skip (off-topic or nothing new): Bond traders keep their guard up for testing January
+skip (off-topic or nothing new): Gold Rate Today in Sitamarhi 22nd December, 2026 : 22 & 24 Carat, Todays Gold Price in Sitamarhi
+---
+🇨🇳 US PASSES STRICT CHIP EXPORTS CONTROLS ON CHINA
+
+📌 The US approved new rules to limit chip exports to China, hitting Asian tech shares.
+#Tech
+
+📍 China · 📰 Nikkei Asia · ✅ 6 sources
+https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china
+  written by Gemini
+  Groq GPT-OSS: FAIL - The 📍 location is listed as China, but the source reports actions taken by the US Congress, not an event in China.
+  -> blocked by fact-check
+---
+🌐 BITCOIN FACES FIRST BACK-TO-BACK YEARLY LOSSES
+
+📌 Bitcoin ETFs lost $7.4 billion and the coin faces its first back-to-back yearly drops.
+📊 $BTC outflows: $7.4B
+#Crypto
+
+📍 Global · 📰 www.tokenpost.com · ✅ 3 sources
+https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UU2FETXNINUFZVndKRnpIYzlJbi1nTmZNclQtQXFJSjdTRkR0TEIwUEhqQjUtdWhkdlN2dE9pcDR0NS1yNXZCWU5makYyLWl3TlMteUhUalhMQQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about $7.4 B ETF outflows and Bitcoin’s first consecutive annual losses are directly supported by the cited sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - The factual claims regarding the $7.4 billion in ETF outflows and Bitcoin facing its first consecutive annual losses are directly supported by the provided sources, and the location and source attribu
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: ~recursive/flint-latest:free returned an empty reply)
+  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC; fact-check only just passed (2 checkers)
+---
+🇺🇸 TRUMP IMPOSES 100% TARIF ON ANTHRACITE COAL
+
+📌 Trump placed a 100% tariff (tax on imports) on anthracite coal imports.
+📊 Tariff: 100%
+💡 Import taxes can raise prices for goods made using this coal.
+
+📍 US · 📰 Bilyonaryo Business · ✅ 4 sources
+https://news.google.com/rss/articles/CBMirgFBVV95cUxNRVhJNVlPeVZLbVhMcVBzSlpkUWYzR1h6RnFNeGs2cjZwMGZIbDQxU0dKaHNKNmJoWktOLTE0TmRELTJfdWtMY1pUSTRMcXgxX2Vxc0xjdlFRZW1zVk9XUFotc1YwbDBrakl1S2d0MnlOUklUYy00ZmxJN2tMa2NLaXJRdlBVLVFRWGNPbGowd2d4MTZxWFhDUXlSYUJoT3FfbENQbG41ZWFWVzZ3bXc?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - No credible source confirms that Trump imposed a 100% tariff on anthracite coal imports
+  -> blocked by fact-check
+skip (off-topic or nothing new): Dalal Street Remains Volatile: Sensex Opens Nearly 100 Points Up, Nifty Tests 25,600
+done: 1 post(s) this run
 === run 2026-12-22T02:32:42Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1371,130 +1498,3 @@ https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-mor
 📍 Global · 📰 Crypto News · ✅ 3 sources
 https://news.google.com/rss/articles/CBMidEFVX3lxTE9YLTRTQ19fS3RTOVRjLXB4V1pYNzZFUG42TU85UTdOX0ptZ3VfeWMyZmhON2NUVDJwX3JGenBmZFVNQV9hOWo5eTRTUkZsWERKY256Tk1qclc3X25KczZGdXc3ODBLZml3cnA5X1NKUzlqdE84?oc=5
   written by Gemini
-  Groq GPT-OSS: PASS - All figures, percentages, weekly scope, and general explanation are directly supported by the cited sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the percentage drop, sales volume, and source attribution are directly supported by the provided sources.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: ~recursive/flint-latest:free returned an empty reply)
-  -> HOLD by risk gate: crypto: Crypto; fact-check only just passed (2 checkers)
----
-🇮🇳 INDIA 8TH PAY PANEL MAY LIFT WAGE BILL BY UP TO 1% OF GDP
-
-📌 New pay rules could lift India's government wage and pension bill by up to 1% of GDP.
-📊 Wage and pension bill rise: 10% to 20%
-
-📍 India · 📰 Economic Times · ✅ 3 sources
-https://economictimes.indiatimes.com/news/economy/policy/eighth-pay-commission-may-raise-government-salary-pension-bill-by-up-to-1-of-gdp-morgan-stanley/articleshow/136868833.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about a 1% GDP increase and 10‑20% rise are directly supported by the Economic Times source
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the 1% GDP impact, 10-20% bill rise, and source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-f74b635e92ca
-done: 1 post(s) this run
-=== run 2026-12-19T05:41:48Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: ee2f5c3869
-held post expired: 407ae1ddb4
-daily cap: 12, room left in the last 24h: 2
-79/171 sources returned news, 731 recent items
-156 new trusted stories, posting up to 2 this run
----
-🌐 STOCKS JUMP AND YEN RISES AFTER JAPAN RATE HIKE
-
-📌 US stocks rose for the week and Japan raised interest rates (the cost of borrowing money).
-📊 Nasdaq: +7.7% in 3 days
-💡 Higher rates usually make loans costlier.
-
-📍 Global · 📰 Economic Times
-https://economictimes.indiatimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms
-  written by Gemini
-  Groq GPT-OSS: FAIL - The place tag 'Global' does not match the source (Economic Times)
-  -> blocked by fact-check
----
-🌐 GOLD PRICES FALL FOR SECOND STRAIGHT WEEK
-
-📌 Spot gold dropped 1 percent as the dollar rose and interest rates are expected to stay high.
-📊 Spot gold: -1.0%
-
-📍 Global · 📰 Economic Times
-https://economictimes.indiatimes.com/markets/commodities/news/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary/articleshow/136868443.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the Economic Times article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source
-  Groq Qwen: PASS - All factual claims regarding the 1% drop, the second weekly fall, the rising dollar, and high interest rate expectations are directly supported by the source text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-4480f7eb996d
----
-🇯🇵 JAPAN RAISES INTEREST RATE TO 1.5%
-
-📌 Japan's central bank raised its policy rate (the rate banks borrow at) to 1.5%.
-📊 BOJ rate: 1.5%
-💡 Higher rates usually make loans costlier.
-#Japan
-
-📍 Japan · 📰 Economic Times
-https://economictimes.indiatimes.com/markets/forex/forex-news/yen-lower-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/articleshow/136868516.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (rate increase to 1.5%, BOJ rate, source attribution) are confirmed by the Economic Times article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source.
-  Groq Qwen: PASS - All factual claims regarding the BOJ rate hike to 1.5%, the location, and the source attribution are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-e2d68b879a82
-done: 2 post(s) this run
-=== run 2026-12-19T05:00:03Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-19T03:51:29Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-19T01:52:23Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-18T23:53:09Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-18T23:51:23Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-18T21:53:54Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-18T20:30:45Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-18T19:13:03Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-18T18:40:43Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
