@@ -30,5 +30,15 @@
   "quote_tweet_id": null,
   "held_at": "2026-12-22T10:25:50Z",
   "approved": false
+ },
+ {
+  "id": "7781a36528",
+  "text": "🇺🇸 US CHIP STOCKS TUMBLE ON CHINA EXPORT LIMITS\n\n📌 Nvidia fell 5.3% after US lawmakers voted to tighten chip export rules to China.\n📊 $NVDA: -5.3%\n\n📍 US · 📰 Mint · ✅ 3 sources\nhttps://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-falls-5-amd-drops-8-as-chip-export-curbs-trigger-ai-stock-selloff-nasdaq-100-sinks-2-11797954495485.html",
+  "why": [
+   "single stock: $NVDA"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-22T17:54:36Z",
+  "approved": false
  }
 ]
