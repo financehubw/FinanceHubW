@@ -1,17 +1,17 @@
 {
  "voice": "ext:out/vo/onyx",
- "duration": 1323.99,
+ "duration": 1411.53,
  "chapters": {
   "CH1": 0.0,
-  "CH2": 72.98,
-  "CH3": 210.75,
-  "CH4": 361.7,
-  "CH5": 585.67,
-  "CH6": 761.78,
-  "CH7": 921.68,
-  "CH8": 1090.97,
-  "CH9": 1220.35,
-  "END": 1311.83
+  "CH2": 80.68,
+  "CH3": 227.13,
+  "CH4": 385.29,
+  "CH5": 623.22,
+  "CH6": 810.45,
+  "CH7": 978.19,
+  "CH8": 1159.12,
+  "CH9": 1296.1,
+  "END": 1398.99
  },
  "beats": [
   {
@@ -26,728 +26,728 @@
    "ch": "CH1",
    "start": 9.3,
    "text": "That one sentence ended a promise the dollar had kept for twenty-seven years. Any government on Earth could hand America thirty-five dollars... and get an ounce of gold back.",
-   "end": 19.29
+   "end": 20.19
   },
   {
    "id": 2,
    "ch": "CH1",
-   "start": 19.64,
+   "start": 20.54,
    "text": "After that Sunday night... nobody could. Ever.",
-   "end": 22.86
+   "end": 25.74
   },
   {
    "id": 3,
    "ch": "CH1",
-   "start": 23.21,
+   "start": 26.09,
    "text": "Within three years, prices were rising eleven percent a year. Gold would be worth five times as much. Today, a dollar buys about what twelve cents bought that night.",
-   "end": 34.18
+   "end": 38.34
   },
   {
    "id": 4,
    "ch": "CH1",
-   "start": 34.53,
+   "start": 38.69,
    "text": "So did Richard Nixon save the American economy... or break it?",
-   "end": 38.45
+   "end": 43.44
   },
   {
    "id": 5,
    "ch": "CH1",
-   "start": 38.8,
+   "start": 43.79,
    "text": "It was a quiet Sunday evening in the middle of summer. Most Americans had no idea anything was wrong. For three days before that broadcast, Nixon and a handful of advisers had been hidden at Camp David. No phones out. Nothing leaked. What they decided would touch every paycheck in America, every price tag, and every central bank on Earth.",
-   "end": 62.64
+   "end": 69.61
   },
   {
    "id": 6,
    "ch": "CH1",
-   "start": 62.99,
+   "start": 69.96,
    "text": "He called it a new prosperity. Critics called it the start of half a century of inflation. To judge it fairly, we have to go back to a hotel in the mountains of New Hampshire.",
-   "end": 72.98
+   "end": 80.68
   },
   {
    "id": 7,
    "ch": "CH2",
-   "start": 73.33,
+   "start": 81.03,
    "text": "July nineteen forty-four. The war in Europe isn't over yet, but delegates from forty-four Allied nations meet at Bretton Woods, New Hampshire. Their goal: never again the currency wars and trade collapse of the nineteen-thirties.",
-   "end": 86.83
+   "end": 95.26
   },
   {
    "id": 8,
    "ch": "CH2",
-   "start": 87.18,
+   "start": 95.61,
    "text": "Their solution was a chain. Every major currency would be pegged to the U.S. dollar at a fixed rate. And the dollar would be pegged to gold, at thirty-five dollars an ounce.",
-   "end": 97.52
+   "end": 106.68
   },
   {
    "id": 9,
    "ch": "CH2",
-   "start": 97.87,
+   "start": 107.03,
    "text": "Think of it like a coat check. A foreign central bank hands over its dollars, and America promises to hand back gold, on request, at a fixed price. The ticket is only worth something as long as the coats are really there.",
-   "end": 110.67
+   "end": 120.21
   },
   {
    "id": 10,
    "ch": "CH2",
-   "start": 111.02,
+   "start": 120.56,
    "text": "That promise is called convertibility: the right to turn a currency into gold at a fixed price. Ordinary Americans couldn't do it. Since nineteen thirty-three, private citizens had been barred from holding most gold. Only foreign governments and central banks could present dollars at the Treasury's \"gold window\".",
-   "end": 128.86
+   "end": 140.03
   },
   {
    "id": 11,
    "ch": "CH2",
-   "start": 129.21,
+   "start": 140.38,
    "text": "Why would anyone hold dollars instead of gold? Because dollars paid interest, bought oil and machinery, and were accepted everywhere. And America held the coats. In nineteen forty-nine, the U.S. owned around seventy percent of the world's official gold.",
-   "end": 144.15
+   "end": 156.5
   },
   {
    "id": 12,
    "ch": "CH2",
-   "start": 144.5,
+   "start": 156.85,
    "text": "For two decades it worked. Europe and Japan rebuilt. Trade boomed. The dollar became the world's money.",
-   "end": 152.09
+   "end": 166.22
   },
   {
    "id": 13,
    "ch": "CH2",
-   "start": 152.44,
+   "start": 166.57,
    "text": "But the design hid a flaw, spotted in nineteen sixty by the Belgian-American economist Robert Triffin. For the world to have enough dollars to trade with, America had to keep sending dollars abroad, through spending, investment, and aid. The more dollars piled up overseas, the less believable the gold promise became.",
-   "end": 170.97
+   "end": 185.48
   },
   {
    "id": 14,
    "ch": "CH2",
-   "start": 171.32,
+   "start": 185.83,
    "text": "It's the coat check that keeps handing out tickets... without adding coats.",
-   "end": 175.45
+   "end": 190.34
   },
   {
    "id": 15,
    "ch": "CH2",
-   "start": 175.8,
+   "start": 190.69,
    "text": "By the early nineteen-sixties, foreign dollar holdings already exceeded America's gold reserves. Central banks quietly agreed not to all redeem at once. A \"London Gold Pool\" sold gold to hold the market price near thirty-five dollars. In nineteen sixty-eight, the pool collapsed.",
-   "end": 192.98
+   "end": 208.6
   },
   {
    "id": 16,
    "ch": "CH2",
-   "start": 193.33,
+   "start": 208.95,
    "text": "So when Nixon took office in January nineteen sixty-nine, he didn't inherit a working system. He inherited a promise that everyone knew couldn't be kept forever. The only question was who would blink first... and when.",
-   "end": 205.97
+   "end": 221.97
   },
   {
    "id": 17,
    "ch": "CH2",
-   "start": 206.32,
+   "start": 222.32,
    "text": "And in the next two years, three pressures would make that moment arrive much faster.",
-   "end": 210.75
+   "end": 227.13
   },
   {
    "id": 18,
    "ch": "CH3",
-   "start": 211.1,
+   "start": 227.48,
    "text": "Pressure number one: war and spending. Through the late nineteen-sixties, Washington paid for the war in Vietnam and the Great Society programs at home at the same time. It did so without raising taxes enough to cover both until late in the decade.",
-   "end": 226.08
+   "end": 243.19
   },
   {
    "id": 19,
    "ch": "CH3",
-   "start": 226.43,
+   "start": 243.54,
    "text": "When a government spends more than an economy can produce, prices rise. That's inflation: the slow loss of what a dollar can buy. In nineteen sixty-five, consumer prices rose under two percent. By nineteen sixty-nine and seventy, they were rising more than five percent a year.",
-   "end": 242.83
+   "end": 260.32
   },
   {
    "id": 20,
    "ch": "CH3",
-   "start": 243.18,
+   "start": 260.67,
    "text": "For a family, that meant the weekly grocery bill quietly climbing, while paychecks lagged behind.",
-   "end": 248.7
+   "end": 266.57
   },
   {
    "id": 21,
    "ch": "CH3",
-   "start": 249.05,
+   "start": 266.92,
    "text": "Pressure number two: the economy stalled anyway. The Federal Reserve tightened to fight prices, and in nineteen seventy the country slipped into recession. Unemployment rose from about three and a half percent to around six percent.",
-   "end": 262.32
+   "end": 280.57
   },
   {
    "id": 22,
    "ch": "CH3",
-   "start": 262.67,
+   "start": 280.92,
    "text": "That combination was new and frightening: prices rising and jobs disappearing. Economists later gave it a name... stagflation.",
-   "end": 270.93
+   "end": 289.56
   },
   {
    "id": 23,
    "ch": "CH3",
-   "start": 271.28,
+   "start": 289.91,
    "text": "Pressure number three: trade. Germany and Japan had rebuilt with modern factories and cheap, fixed exchange rates. Their cars, steel, and electronics poured into American stores. In nineteen seventy-one, the United States was heading toward its first full-year trade deficit since eighteen ninety-three.",
-   "end": 289.02
+   "end": 308.38
   },
   {
    "id": 24,
    "ch": "CH3",
-   "start": 289.37,
+   "start": 308.73,
    "text": "A trade deficit means a country buys more from abroad than it sells. More dollars flowing out. More tickets in foreign hands.",
-   "end": 297.47
+   "end": 317.91
   },
   {
    "id": 25,
    "ch": "CH3",
-   "start": 297.82,
+   "start": 318.26,
    "text": "By the spring of nineteen seventy-one, money was fleeing the dollar. In May, West Germany stopped defending its fixed rate and let the mark float. In early August, a congressional subcommittee issued a report titled \"Action Now to Strengthen the U.S. Dollar.\" Then, days later, Britain reportedly asked Washington to protect its dollar reserves... with gold.",
-   "end": 319.06
+   "end": 340.23
   },
   {
    "id": 26,
    "ch": "CH3",
-   "start": 319.41,
+   "start": 340.58,
    "text": "America's gold stock had fallen from roughly twenty-five billion dollars after the war to about ten billion. The foreign claims against it were far larger.",
-   "end": 328.88
+   "end": 350.43
   },
   {
    "id": 27,
    "ch": "CH3",
-   "start": 329.23,
+   "start": 350.78,
    "text": "And there was one more pressure, maybe the most important. Nixon had lost the nineteen-sixty presidential race narrowly, and he believed a sluggish economy had cost him. The nineteen seventy-two election was fifteen months away.",
-   "end": 342.73
+   "end": 364.66
   },
   {
    "id": 28,
    "ch": "CH3",
-   "start": 343.08,
+   "start": 365.01,
    "text": "So the problems were real: inflation, unemployment, a trade gap, and a run on the gold window. The question is whether the cure matched the disease.",
-   "end": 351.79
+   "end": 375.0
   },
   {
    "id": 29,
    "ch": "CH3",
-   "start": 352.14,
+   "start": 375.35,
    "text": "On Friday, August thirteenth, Nixon summoned his economic team to Camp David. What they decided there would become known around the world... as the Nixon Shock.",
-   "end": 361.7
+   "end": 385.29
   },
   {
    "id": 30,
    "ch": "CH4",
-   "start": 362.05,
+   "start": 385.64,
    "text": "In the room: Treasury Secretary John Connally, a forceful Texan; Fed Chairman Arthur Burns; budget chief George Shultz; and a Treasury under-secretary named Paul Volcker. Remember that last name. It returns at the end of this story.",
-   "end": 375.95
+   "end": 400.27
   },
   {
    "id": 31,
    "ch": "CH4",
-   "start": 376.3,
+   "start": 400.62,
    "text": "Over the weekend they built a package with three parts. Each one aimed at a different problem. And each would have consequences nobody in that room fully predicted.",
-   "end": 385.76
+   "end": 410.46
   },
   {
    "id": 32,
    "ch": "CH4",
-   "start": 386.11,
+   "start": 410.81,
    "text": "Part one: close the gold window.",
-   "end": 396.34
+   "end": 422.67
   },
   {
    "id": 33,
    "ch": "CH4",
-   "start": 396.69,
+   "start": 423.02,
    "text": "The problem it solved: a gold run America could not survive. The stated goal: to defend the dollar against \"international money speculators\". The immediate effect: foreign governments could no longer swap dollars for American gold. The word was \"temporarily\". It was never reversed.",
-   "end": 414.19
+   "end": 441.6
   },
   {
    "id": 34,
    "ch": "CH4",
-   "start": 414.54,
+   "start": 441.95,
    "text": "Who benefited? The U.S. Treasury kept its remaining gold, and Washington gained freedom to set policy without guarding the gold price. Who paid? Foreign central banks, suddenly holding billions in dollars with no gold behind them.",
-   "end": 429.56
+   "end": 459.3
   },
   {
    "id": 35,
    "ch": "CH4",
-   "start": 429.91,
+   "start": 459.65,
    "text": "Part two: a ten percent surcharge on imports. The problem: the trade deficit and an overvalued dollar. The real goal was leverage. America would drop the tax only if allies raised the value of their currencies. American manufacturers cheered. Foreign exporters, and American shoppers paying more for imported goods, did not.",
-   "end": 450.1
+   "end": 480.92
   },
   {
    "id": 36,
    "ch": "CH4",
-   "start": 450.45,
+   "start": 481.27,
    "text": "Part three was the most dramatic: a ninety-day freeze on wages and prices across almost the entire economy. Wage and price controls mean the government, not the market, decides how much prices and pay may rise.",
-   "end": 463.41
+   "end": 494.61
   },
   {
    "id": 37,
    "ch": "CH4",
-   "start": 463.76,
+   "start": 494.96,
    "text": "This was remarkable coming from a Republican who had once worked in the World War Two price-control office and disliked it. But the goal was simple: break the expectation that prices would keep rising.",
-   "end": 475.19
+   "end": 506.77
   },
   {
    "id": 38,
    "ch": "CH4",
-   "start": 475.54,
+   "start": 507.12,
    "text": "Nixon also proposed tax cuts for businesses and car buyers to boost jobs.",
-   "end": 480.36
+   "end": 512.32
   },
   {
    "id": 39,
    "ch": "CH4",
-   "start": 480.71,
+   "start": 512.67,
    "text": "And the public reaction? Overwhelmingly positive. Contemporary surveys found broad support for the freeze, even among union members. The next morning, the stock market had its biggest one-day point gain in history up to then.",
-   "end": 494.77
+   "end": 528.26
   },
   {
    "id": 40,
    "ch": "CH4",
-   "start": 495.12,
+   "start": 528.61,
    "text": "Abroad, the reaction was very different. Japan, already rattled by Nixon's surprise China announcement a month earlier, called this the second \"Nixon shock\". Tokyo's currency market stayed open, and Japan's central bank bought over a billion dollars in two days to defend the old rate. European currency trading was thrown into disarray.",
-   "end": 515.34
+   "end": 549.56
   },
   {
    "id": 41,
    "ch": "CH4",
-   "start": 515.69,
+   "start": 549.91,
    "text": "At a meeting of finance ministers in Rome that fall, Connally summed up America's position in one line: \"The dollar is our currency, but it's your problem.\"",
-   "end": 524.84
+   "end": 559.44
   },
   {
    "id": 42,
    "ch": "CH4",
-   "start": 525.19,
+   "start": 559.79,
    "text": "The pressure worked, at least on paper. In December nineteen seventy-one, at the Smithsonian Institution in Washington, the major economies agreed new exchange rates. The dollar was devalued, gold officially rose from thirty-five to thirty-eight dollars, and the import surcharge was dropped. Nixon called it \"the most significant monetary agreement in the history of the world.\"",
-   "end": 547.35
+   "end": 582.33
   },
   {
    "id": 43,
    "ch": "CH4",
-   "start": 547.7,
+   "start": 582.68,
    "text": "It would last about fourteen months.",
-   "end": 550.02
+   "end": 585.73
   },
   {
    "id": 44,
    "ch": "CH4",
-   "start": 550.37,
+   "start": 586.08,
    "text": "Meanwhile, the freeze became \"Phase Two\": a Pay Board and a Price Commission reviewed raises and price increases for big companies. Inflation did slow, from about five and a half percent to around three percent in nineteen seventy-two. Unemployment eased. Growth picked up.",
-   "end": 567.04
+   "end": 603.83
   },
   {
    "id": 45,
    "ch": "CH4",
-   "start": 567.39,
+   "start": 604.18,
    "text": "And that November, Nixon won reelection in a forty-nine-state landslide.",
-   "end": 572.03
+   "end": 609.2
   },
   {
    "id": 46,
    "ch": "CH4",
-   "start": 572.38,
+   "start": 609.55,
    "text": "By the scoreboard of nineteen seventy-two, the plan was a triumph. But economics keeps score over years, not elections. And underneath the calm, pressure was building, in grocery stores, in boardrooms, and at the Federal Reserve.",
-   "end": 585.67
+   "end": 623.22
   },
   {
    "id": 47,
    "ch": "CH5",
-   "start": 586.02,
+   "start": 623.57,
    "text": "To see what happened next, follow a typical American household through the early seventies. Not a real family. A composite built from government data.",
-   "end": 595.26
+   "end": 633.89
   },
   {
    "id": 48,
    "ch": "CH5",
-   "start": 595.61,
+   "start": 634.24,
    "text": "In nineteen seventy-one, the household's paycheck is frozen for ninety days, but so is the rent and most of the grocery bill. For many families, the freeze felt like relief. Someone was finally doing something.",
-   "end": 608.32
+   "end": 647.68
   },
   {
    "id": 49,
    "ch": "CH5",
-   "start": 608.67,
+   "start": 648.03,
    "text": "Mortgage rates sat around seven and a half percent. Gasoline cost roughly thirty-six cents a gallon. Savings in a bank account earned interest, but the law capped what banks could pay.",
-   "end": 619.8
+   "end": 659.54
   },
   {
    "id": 50,
    "ch": "CH5",
-   "start": 620.15,
+   "start": 659.89,
    "text": "The trouble was that controls hold a price still, while the real costs underneath keep moving. Feed grain, fertilizer, and imports were getting more expensive. The dollar's devaluation made foreign goods dearer. And when a farmer or a factory can't charge a price that covers its costs... it produces less.",
-   "end": 638.23
+   "end": 678.35
   },
   {
    "id": 51,
    "ch": "CH5",
-   "start": 638.58,
+   "start": 678.7,
    "text": "Nowhere was this clearer than with food. In nineteen seventy-two and seventy-three, world grain prices surged, helped by a huge Soviet grain purchase.",
-   "end": 647.7
+   "end": 688.2
   },
   {
    "id": 52,
    "ch": "CH5",
-   "start": 648.05,
+   "start": 688.55,
    "text": "In June nineteen seventy-three, with inflation climbing again, Nixon ordered a second freeze. This time it backfired fast. Ranchers held cattle back from market rather than sell at a loss. Meat counters emptied. News reports described poultry farmers drowning hundreds of thousands of chicks they couldn't afford to feed at frozen prices.",
-   "end": 668.69
+   "end": 710.27
   },
   {
    "id": 53,
    "ch": "CH5",
-   "start": 669.04,
+   "start": 710.62,
    "text": "Shortages are what price controls look like from the inside. The price tag says one thing. The shelf says another.",
-   "end": 676.5
+   "end": 719.16
   },
   {
    "id": 54,
    "ch": "CH5",
-   "start": 676.85,
+   "start": 719.51,
    "text": "Then came the oil shock. In October nineteen seventy-three, Arab oil producers cut supplies to the United States over its support for Israel in the Yom Kippur War. The price of crude roughly quadrupled within months.",
-   "end": 690.16
+   "end": 733.55
   },
   {
    "id": 55,
    "ch": "CH5",
-   "start": 690.51,
+   "start": 733.9,
    "text": "Because gasoline was still under federal price and allocation rules, it couldn't rise to balance supply and demand. So Americans paid in time instead. Lines stretched around blocks. Some states rationed by license plate: odd numbers one day, even the next.",
-   "end": 706.62
+   "end": 751.09
   },
   {
    "id": 56,
    "ch": "CH5",
-   "start": 706.97,
+   "start": 751.44,
    "text": "The controls were finally allowed to expire in April nineteen seventy-four. And the prices they had been holding back came rushing out.",
-   "end": 714.55
+   "end": 759.4
   },
   {
    "id": 57,
    "ch": "CH5",
-   "start": 714.9,
+   "start": 759.75,
    "text": "Consumer prices rose about eleven percent in nineteen seventy-four. For our household, the money in that savings account, capped at around five percent interest, was now losing value every year.",
-   "end": 726.46
+   "end": 771.69
   },
   {
    "id": 58,
    "ch": "CH5",
-   "start": 726.81,
+   "start": 772.04,
    "text": "By nineteen seventy-five, unemployment hit nine percent, the highest since the Great Depression era. Inflation and job losses... at the same time. Stagflation was no longer a theory. It was the kitchen-table reality.",
-   "end": 740.81
+   "end": 787.12
   },
   {
    "id": 59,
    "ch": "CH5",
-   "start": 741.16,
+   "start": 787.47,
    "text": "Who benefited? Borrowers with fixed-rate mortgages, whose debts shrank in real terms. Owners of real assets: land, houses, gold. Who paid? Savers, people on fixed incomes and pensions, and workers whose raises trailed prices.",
-   "end": 756.59
+   "end": 804.88
   },
   {
    "id": 60,
    "ch": "CH5",
-   "start": 756.94,
+   "start": 805.23,
    "text": "And if households were confused, investors were about to have a very bad two years.",
-   "end": 761.78
+   "end": 810.45
   },
   {
    "id": 61,
    "ch": "CH6",
-   "start": 762.13,
+   "start": 810.8,
    "text": "Go back to Monday, August sixteenth, nineteen seventy-one. The Dow Jones Industrial Average jumped almost thirty-three points, nearly four percent, on record trading volume. Investors loved the package: tax cuts, a cheaper dollar for exporters, and a promise to tame inflation.",
-   "end": 779.13
+   "end": 828.18
   },
   {
    "id": 62,
    "ch": "CH6",
-   "start": 779.48,
+   "start": 828.53,
    "text": "For the next eighteen months, stocks climbed. In January nineteen seventy-three, the Dow closed above one thousand fifty for the first time.",
-   "end": 787.52
+   "end": 836.95
   },
   {
    "id": 63,
    "ch": "CH6",
-   "start": 787.87,
+   "start": 837.3,
    "text": "Then it fell... for almost two years. By December nineteen seventy-four, the Dow had lost about forty-five percent. And because inflation was eating the value of every dollar, the real loss was even worse.",
-   "end": 799.97
+   "end": 849.78
   },
   {
    "id": 64,
    "ch": "CH6",
-   "start": 800.32,
+   "start": 850.13,
    "text": "Why? Start with interest rates: the price of borrowing money. When investors expect inflation, they demand higher interest to lend. Bond prices fall. Future corporate profits are worth less today.",
-   "end": 813.1
+   "end": 864.44
   },
   {
    "id": 65,
    "ch": "CH6",
-   "start": 813.45,
+   "start": 864.79,
    "text": "And inflation expectations were climbing. Once the gold anchor was gone, the only thing holding the dollar's value was trust in policy. And policy, many economists argue, was too loose.",
-   "end": 824.94
+   "end": 877.01
   },
   {
    "id": 66,
    "ch": "CH6",
-   "start": 825.29,
+   "start": 877.36,
    "text": "That brings us back to Arthur Burns. White House tapes, released decades later, record Nixon pressing Burns to keep money flowing ahead of the election. The Fed's money supply grew rapidly in nineteen seventy-two. Historians still debate how much was Nixon's pressure and how much was Burns' own judgment. But the timing is hard to ignore.",
-   "end": 845.6
+   "end": 898.05
   },
   {
    "id": 67,
    "ch": "CH6",
-   "start": 845.95,
+   "start": 898.4,
    "text": "For businesses, the controls created a different problem: planning became guesswork. Firms had to file price increases with a federal commission. Some delayed investment. Some sold more abroad, where prices weren't capped.",
-   "end": 859.15
+   "end": 912.33
   },
   {
    "id": 68,
    "ch": "CH6",
-   "start": 859.5,
+   "start": 912.68,
    "text": "Capital doesn't like uncertainty. Controls that could be imposed, loosened, refrozen, and lifted in the space of three years were the definition of uncertainty.",
-   "end": 869.49
+   "end": 923.4
   },
   {
    "id": 69,
    "ch": "CH6",
-   "start": 869.84,
+   "start": 923.75,
    "text": "The cheaper dollar did help exporters. American goods became cheaper abroad, and farm exports in particular boomed. But the same devaluation raised import costs, adding to inflation at home.",
-   "end": 881.94
+   "end": 936.58
   },
   {
    "id": 70,
    "ch": "CH6",
-   "start": 882.29,
+   "start": 936.93,
    "text": "And then there was gold itself. On the free market, gold had already risen above its official price. After the window closed, nothing held it down. By the end of nineteen seventy-four, gold traded above one hundred eighty dollars an ounce, more than five times its old official price.",
-   "end": 898.64
+   "end": 954.01
   },
   {
    "id": 71,
    "ch": "CH6",
-   "start": 898.99,
+   "start": 954.36,
    "text": "The same month, Americans were allowed to own gold again for the first time in four decades.",
-   "end": 904.18
+   "end": 959.93
   },
   {
    "id": 72,
    "ch": "CH6",
-   "start": 904.53,
+   "start": 960.28,
    "text": "For markets, the lesson of the Nixon years was brutal: a short-term boom, followed by a crash, inflation, and a decade of stocks going nowhere in real terms.",
-   "end": 913.88
+   "end": 970.01
   },
   {
    "id": 73,
    "ch": "CH6",
-   "start": 914.23,
+   "start": 970.36,
    "text": "But if Wall Street was shaken, the rest of the world was being forced to invent an entirely new monetary system... on the fly.",
-   "end": 921.68
+   "end": 978.19
   },
   {
    "id": 74,
    "ch": "CH7",
-   "start": 922.03,
+   "start": 978.54,
    "text": "Picture the world's central banks in August nineteen seventy-one. Their reserves, their savings, were mostly in U.S. dollars, held on the promise of gold. Overnight, that promise was suspended.",
-   "end": 933.7
+   "end": 991.84
   },
   {
    "id": 75,
    "ch": "CH7",
-   "start": 934.05,
+   "start": 992.19,
    "text": "Europe was angry, and divided. Governments were divided over whether to float their currencies or rebuild a fixed system. Many Europeans saw the move as America exporting its inflation to them.",
-   "end": 946.04
+   "end": 1004.91
   },
   {
    "id": 76,
    "ch": "CH7",
-   "start": 946.39,
+   "start": 1005.26,
    "text": "Japan was hit hardest. The yen had been fixed at three hundred sixty to the dollar since nineteen forty-nine. At the Smithsonian, it was revalued to three hundred and eight. Japanese exporters suddenly faced a sixteen percent price disadvantage.",
-   "end": 961.17
+   "end": 1020.77
   },
   {
    "id": 77,
    "ch": "CH7",
-   "start": 961.52,
+   "start": 1021.12,
    "text": "But the Smithsonian deal had the same weakness as Bretton Woods: fixed rates, and no gold behind the dollar. Money kept flowing out of dollars. In February nineteen seventy-three, the U.S. devalued again, to forty-two dollars and twenty-two cents an ounce. Within weeks, currency markets closed again.",
-   "end": 979.25
+   "end": 1039.93
   },
   {
    "id": 78,
    "ch": "CH7",
-   "start": 979.6,
+   "start": 1040.28,
    "text": "In March nineteen seventy-three, the major currencies stopped trying. They began to float, meaning their values would be set daily by buyers and sellers, not by governments promising a fixed rate. The Bretton Woods system, born in a New Hampshire hotel, was over.",
-   "end": 994.67
+   "end": 1055.73
   },
   {
    "id": 79,
    "ch": "CH7",
-   "start": 995.02,
+   "start": 1056.08,
    "text": "It wasn't officially buried until nineteen seventy-six, when IMF members agreed in Jamaica to accept floating rates.",
-   "end": 1002.43
+   "end": 1063.87
   },
   {
    "id": 80,
    "ch": "CH7",
-   "start": 1002.78,
+   "start": 1064.22,
    "text": "Now look at the oil exporters. Oil was priced in dollars. As the dollar lost value through the early seventies, the real income of oil-producing countries fell. That was one of several reasons OPEC states pushed for higher prices, alongside politics and the war in October nineteen seventy-three. It's not right to say the Nixon Shock caused the oil crisis. But it was part of the background.",
-   "end": 1026.23
+   "end": 1088.75
   },
   {
    "id": 81,
    "ch": "CH7",
-   "start": 1026.58,
+   "start": 1089.1,
    "text": "Then a twist. Oil-exporting countries suddenly earned far more dollars than they could spend. Much of that money was deposited in Western banks and lent onward, often to developing countries. That \"petrodollar recycling\" helped set up the Latin American debt crisis of the nineteen-eighties.",
-   "end": 1043.75
+   "end": 1107.0
   },
   {
    "id": 82,
    "ch": "CH7",
-   "start": 1044.1,
+   "start": 1107.35,
    "text": "Floating currencies brought new risks: exchange rates that could swing ten or twenty percent in a year. Businesses had to hedge. Banks invented new markets to manage the risk.",
-   "end": 1054.76
+   "end": 1118.74
   },
   {
    "id": 83,
    "ch": "CH7",
-   "start": 1055.11,
+   "start": 1119.09,
    "text": "They also brought new freedoms. Countries could set interest rates for their own economy instead of defending a peg. Capital could move more freely. Global finance grew enormously.",
-   "end": 1066.69
+   "end": 1132.1
   },
   {
    "id": 84,
    "ch": "CH7",
-   "start": 1067.04,
+   "start": 1132.45,
    "text": "And the dollar? Many expected it to lose its global role without gold. Instead, it stayed at the center: the main currency for trade, oil, and central bank reserves. Because there was no alternative as large, as liquid, or as trusted.",
-   "end": 1081.57
+   "end": 1148.16
   },
   {
    "id": 85,
    "ch": "CH7",
-   "start": 1081.92,
+   "start": 1148.51,
    "text": "The coat check had closed. But the world kept the tickets... and kept using them as money.",
-   "end": 1087.22
+   "end": 1154.54
   },
   {
    "id": 86,
    "ch": "CH7",
-   "start": 1087.57,
+   "start": 1154.89,
    "text": "So what did all of this leave behind, for the next fifty years?",
-   "end": 1090.97
+   "end": 1159.12
   },
   {
    "id": 87,
    "ch": "CH8",
-   "start": 1091.32,
+   "start": 1159.47,
    "text": "First, the decade. Inflation rose again in the late seventies, after a second oil shock in nineteen seventy-nine. By March nineteen eighty, U.S. consumer prices were rising nearly fifteen percent a year.",
-   "end": 1104.11
+   "end": 1172.99
   },
   {
    "id": 88,
    "ch": "CH8",
-   "start": 1104.46,
+   "start": 1173.34,
    "text": "The man called in to stop it? Paul Volcker. The same Treasury official in the room at Camp David. As Fed chairman, he raised interest rates as high as twenty percent. It caused a deep recession. It also broke the inflation.",
-   "end": 1119.28
+   "end": 1190.04
   },
   {
    "id": 89,
    "ch": "CH8",
-   "start": 1119.63,
+   "start": 1190.39,
    "text": "Here's the irony: the gold window closed in nineteen seventy-one partly to give policymakers more freedom. It took nearly a decade, and a painful recession, to prove that freedom could be used with discipline.",
-   "end": 1131.69
+   "end": 1203.73
   },
   {
    "id": 90,
    "ch": "CH8",
-   "start": 1132.04,
+   "start": 1204.08,
    "text": "Second: the fiat era. Fiat money is currency whose value rests on law and trust, not on gold or any commodity. Since nineteen seventy-one, every major currency on Earth has been fiat.",
-   "end": 1143.9
+   "end": 1216.67
   },
   {
    "id": 91,
    "ch": "CH8",
-   "start": 1144.25,
+   "start": 1217.02,
    "text": "Critics argue this made it easier for governments to run deficits and pile up debt, and that the dollar has lost most of its purchasing power since. Defenders answer that the gold standard caused its own disasters, including deepening the Great Depression, and that independent central banks have delivered decades of low inflation since the nineteen-nineties.",
-   "end": 1164.2
+   "end": 1237.35
   },
   {
    "id": 92,
    "ch": "CH8",
-   "start": 1164.55,
+   "start": 1237.7,
    "text": "Both points are supported by evidence. Which matters more is a judgment, not a fact.",
-   "end": 1170.02
+   "end": 1243.9
   },
   {
    "id": 93,
    "ch": "CH8",
-   "start": 1170.37,
+   "start": 1244.25,
    "text": "Third: what the Nixon Shock did not do, on its own. It did not, alone, cause stagflation. War spending, oil shocks, poor harvests, and Fed policy all played a part. It did not end American financial power. If anything, the dollar's global role grew.",
-   "end": 1186.12
+   "end": 1260.73
   },
   {
    "id": 94,
    "ch": "CH8",
-   "start": 1186.47,
+   "start": 1261.08,
    "text": "But it did change who keeps the promise. Before nineteen seventy-one, the dollar's value rested on a metal. After it, the value rests on people: central bankers, finance ministers, and the voters who elect the officials that appoint them.",
-   "end": 1200.4
+   "end": 1275.39
   },
   {
    "id": 95,
    "ch": "CH8",
-   "start": 1200.75,
+   "start": 1275.74,
    "text": "And the lesson of nineteen seventy-two, that a central bank under election pressure can do lasting damage, shaped the push for central bank independence that followed.",
-   "end": 1210.07
+   "end": 1285.44
   },
   {
    "id": 96,
    "ch": "CH8",
-   "start": 1210.42,
+   "start": 1285.79,
    "text": "Every argument today about the Fed, about debt, about gold or crypto as an alternative, traces back in some way to a Sunday night broadcast in nineteen seventy-one.",
-   "end": 1220.35
+   "end": 1296.1
   },
   {
    "id": 97,
    "ch": "CH9",
-   "start": 1220.7,
+   "start": 1296.45,
    "text": "So... did Nixon save the economy, or break it? Let's score each move on its own.",
-   "end": 1226.02
+   "end": 1302.6
   },
   {
    "id": 98,
    "ch": "CH9",
-   "start": 1226.37,
+   "start": 1302.95,
    "text": "The strongest case for Nixon: The gold promise was already broken. The numbers no longer added up, and a run on the gold window was underway. Someone had to end convertibility. Many economists, including Milton Friedman, had argued for floating rates for years. Ending it on America's terms, with leverage to force a currency realignment, arguably avoided a messier collapse.",
-   "end": 1249.69
+   "end": 1328.6
   },
   {
    "id": 99,
    "ch": "CH9",
-   "start": 1250.04,
+   "start": 1328.95,
    "text": "The strongest case against: The way it was done was shaped by an election. Wage and price controls treated the symptom, not the cause, and created shortages. Monetary policy was kept loose when it should have tightened. And when the controls came off, the inflation they had hidden arrived all at once, followed by a decade of pain.",
-   "end": 1269.12
+   "end": 1348.76
   },
   {
    "id": 100,
    "ch": "CH9",
-   "start": 1269.47,
+   "start": 1349.11,
    "text": "Most economic historians today land somewhere between: closing the gold window was probably inevitable; the controls and the pressure on the Fed were the mistakes.",
-   "end": 1278.94
+   "end": 1359.86
   },
   {
    "id": 101,
    "ch": "CH9",
-   "start": 1279.29,
+   "start": 1360.21,
    "text": "So what does that night mean for you? Every price you pay is set in money backed by nothing but trust. Since then, the dollar has lost about seven-eighths of its buying power. And yet it is still the world's main reserve currency, at about fifty-eight percent of global reserves.",
-   "end": 1295.11
+   "end": 1378.66
   },
   {
    "id": 102,
    "ch": "CH9",
-   "start": 1295.46,
+   "start": 1379.01,
    "text": "Perhaps the deepest lesson is this: Money feels like a fact of nature. It is not. It's a promise. And promises can be rewritten... on a Sunday night, in eighteen minutes of television.",
-   "end": 1308.61
+   "end": 1394.49
   },
   {
    "id": 103,
    "ch": "CH9",
-   "start": 1308.96,
+   "start": 1394.84,
    "text": "The only question is who keeps the next one.",
-   "end": 1311.83
+   "end": 1398.99
   },
   {
    "id": 104,
    "ch": "END",
-   "start": 1312.18,
+   "start": 1399.34,
    "text": "If you want to see how the inflation of the nineteen-seventies was finally broken, watch this next. And subscribe: we explain how money really works, one decision at a time.",
-   "end": 1323.99
+   "end": 1411.53
   }
  ],
  "sentences": [
@@ -761,2178 +761,2178 @@
   {
    "id": "s001",
    "beat": 1,
-   "start": 13.86,
-   "end": 19.11,
+   "start": 14.76,
+   "end": 20.01,
    "text": "Any government on Earth could hand America thirty-five dollars... and get an ounce of gold back."
   },
   {
    "id": "s002",
    "beat": 2,
-   "start": 19.64,
-   "end": 21.98,
+   "start": 20.92,
+   "end": 23.26,
    "text": "After that Sunday night... nobody could."
   },
   {
    "id": "s003",
    "beat": 2,
-   "start": 22.16,
-   "end": 22.68,
+   "start": 24.69,
+   "end": 25.21,
    "text": "Ever."
   },
   {
    "id": "s004",
    "beat": 3,
-   "start": 23.21,
-   "end": 26.6,
+   "start": 26.47,
+   "end": 29.86,
    "text": "Within three years, prices were rising eleven percent a year."
   },
   {
    "id": "s005",
    "beat": 3,
-   "start": 26.78,
-   "end": 29.22,
+   "start": 30.04,
+   "end": 32.48,
    "text": "Gold would be worth five times as much."
   },
   {
    "id": "s006",
    "beat": 3,
-   "start": 29.4,
-   "end": 32.7,
+   "start": 32.66,
+   "end": 35.96,
    "text": "Today, a dollar buys about what twelve cents bought that night."
   },
   {
    "id": "s007",
    "beat": 4,
-   "start": 34.53,
-   "end": 38.27,
+   "start": 39.07,
+   "end": 42.81,
    "text": "So did Richard Nixon save the American economy... or break it?"
   },
   {
    "id": "s008",
    "beat": 5,
-   "start": 41.8,
-   "end": 44.56,
+   "start": 47.17,
+   "end": 49.93,
    "text": "It was a quiet Sunday evening in the middle of summer."
   },
   {
    "id": "s009",
    "beat": 5,
-   "start": 44.74,
-   "end": 47.89,
+   "start": 50.11,
+   "end": 53.26,
    "text": "Most Americans had no idea anything was wrong."
   },
   {
    "id": "s010",
    "beat": 5,
-   "start": 48.07,
-   "end": 53.63,
+   "start": 53.44,
+   "end": 59.0,
    "text": "For three days before that broadcast, Nixon and a handful of advisers had been hidden at Camp David."
   },
   {
    "id": "s011",
    "beat": 5,
-   "start": 53.81,
-   "end": 55.02,
+   "start": 59.18,
+   "end": 60.39,
    "text": "No phones out."
   },
   {
    "id": "s012",
    "beat": 5,
-   "start": 55.2,
-   "end": 56.31,
+   "start": 60.92,
+   "end": 62.03,
    "text": "Nothing leaked."
   },
   {
    "id": "s013",
    "beat": 5,
-   "start": 56.49,
-   "end": 62.46,
+   "start": 63.46,
+   "end": 69.43,
    "text": "What they decided would touch every paycheck in America, every price tag, and every central bank on Earth."
   },
   {
    "id": "s014",
    "beat": 6,
-   "start": 62.99,
-   "end": 64.89,
+   "start": 70.34,
+   "end": 72.24,
    "text": "He called it a new prosperity."
   },
   {
    "id": "s015",
    "beat": 6,
-   "start": 65.07,
-   "end": 68.28,
+   "start": 72.77,
+   "end": 75.98,
    "text": "Critics called it the start of half a century of inflation."
   },
   {
    "id": "s016",
    "beat": 6,
-   "start": 68.46,
-   "end": 72.8,
+   "start": 76.16,
+   "end": 80.5,
    "text": "To judge it fairly, we have to go back to a hotel in the mountains of New Hampshire."
   },
   {
    "id": "s017",
    "beat": 7,
-   "start": 73.33,
-   "end": 75.44,
+   "start": 81.41,
+   "end": 83.52,
    "text": "July nineteen forty-four."
   },
   {
    "id": "s018",
    "beat": 7,
-   "start": 75.62,
-   "end": 82.02,
+   "start": 84.05,
+   "end": 90.45,
    "text": "The war in Europe isn't over yet, but delegates from forty-four Allied nations meet at Bretton Woods, New Hampshire."
   },
   {
    "id": "s019",
    "beat": 7,
-   "start": 82.2,
-   "end": 86.65,
+   "start": 90.63,
+   "end": 95.08,
    "text": "Their goal: never again the currency wars and trade collapse of the nineteen-thirties."
   },
   {
    "id": "s020",
    "beat": 8,
-   "start": 87.18,
-   "end": 89.03,
+   "start": 95.99,
+   "end": 97.84,
    "text": "Their solution was a chain."
   },
   {
    "id": "s021",
    "beat": 8,
-   "start": 89.21,
-   "end": 93.37,
+   "start": 98.37,
+   "end": 102.53,
    "text": "Every major currency would be pegged to the U.S. dollar at a fixed rate."
   },
   {
    "id": "s022",
    "beat": 8,
-   "start": 93.55,
-   "end": 97.34,
+   "start": 102.71,
+   "end": 106.5,
    "text": "And the dollar would be pegged to gold, at thirty-five dollars an ounce."
   },
   {
    "id": "s023",
    "beat": 9,
-   "start": 97.87,
-   "end": 99.65,
+   "start": 107.41,
+   "end": 109.19,
    "text": "Think of it like a coat check."
   },
   {
    "id": "s024",
    "beat": 9,
-   "start": 99.83,
-   "end": 106.61,
+   "start": 109.37,
+   "end": 116.15,
    "text": "A foreign central bank hands over its dollars, and America promises to hand back gold, on request, at a fixed price."
   },
   {
    "id": "s025",
    "beat": 9,
-   "start": 106.79,
-   "end": 110.49,
+   "start": 116.33,
+   "end": 120.03,
    "text": "The ticket is only worth something as long as the coats are really there."
   },
   {
    "id": "s026",
    "beat": 10,
-   "start": 111.02,
-   "end": 116.35,
+   "start": 120.94,
+   "end": 126.27,
    "text": "That promise is called convertibility: the right to turn a currency into gold at a fixed price."
   },
   {
    "id": "s027",
    "beat": 10,
-   "start": 116.53,
-   "end": 118.57,
+   "start": 126.45,
+   "end": 128.49,
    "text": "Ordinary Americans couldn't do it."
   },
   {
    "id": "s028",
    "beat": 10,
-   "start": 118.75,
-   "end": 123.34,
+   "start": 129.02,
+   "end": 133.61,
    "text": "Since nineteen thirty-three, private citizens had been barred from holding most gold."
   },
   {
    "id": "s029",
    "beat": 10,
-   "start": 123.52,
-   "end": 128.68,
+   "start": 133.79,
+   "end": 138.95,
    "text": "Only foreign governments and central banks could present dollars at the Treasury's \"gold window\"."
   },
   {
    "id": "s030",
    "beat": 11,
-   "start": 129.21,
-   "end": 131.92,
+   "start": 140.76,
+   "end": 143.47,
    "text": "Why would anyone hold dollars instead of gold?"
   },
   {
    "id": "s031",
    "beat": 11,
-   "start": 132.1,
-   "end": 136.69,
+   "start": 144.1,
+   "end": 148.69,
    "text": "Because dollars paid interest, bought oil and machinery, and were accepted everywhere."
   },
   {
    "id": "s032",
    "beat": 11,
-   "start": 136.87,
-   "end": 138.68,
+   "start": 148.87,
+   "end": 150.68,
    "text": "And America held the coats."
   },
   {
    "id": "s033",
    "beat": 11,
-   "start": 138.86,
-   "end": 143.97,
+   "start": 151.21,
+   "end": 156.32,
    "text": "In nineteen forty-nine, the U.S. owned around seventy percent of the world's official gold."
   },
   {
    "id": "s034",
    "beat": 12,
-   "start": 144.5,
-   "end": 146.34,
+   "start": 157.23,
+   "end": 159.07,
    "text": "For two decades it worked."
   },
   {
    "id": "s035",
    "beat": 12,
-   "start": 146.52,
-   "end": 148.51,
+   "start": 159.6,
+   "end": 161.59,
    "text": "Europe and Japan rebuilt."
   },
   {
    "id": "s036",
    "beat": 12,
-   "start": 148.69,
-   "end": 149.77,
+   "start": 162.12,
+   "end": 163.2,
    "text": "Trade boomed."
   },
   {
    "id": "s037",
    "beat": 12,
-   "start": 149.95,
-   "end": 151.91,
+   "start": 163.73,
+   "end": 165.69,
    "text": "The dollar became the world's money."
   },
   {
    "id": "s038",
    "beat": 13,
-   "start": 152.44,
-   "end": 158.67,
+   "start": 166.95,
+   "end": 173.18,
    "text": "But the design hid a flaw, spotted in nineteen sixty by the Belgian-American economist Robert Triffin."
   },
   {
    "id": "s039",
    "beat": 13,
-   "start": 158.85,
-   "end": 165.99,
+   "start": 173.36,
+   "end": 180.5,
    "text": "For the world to have enough dollars to trade with, America had to keep sending dollars abroad, through spending, investment, and aid."
   },
   {
    "id": "s040",
    "beat": 13,
-   "start": 166.17,
-   "end": 170.79,
+   "start": 180.68,
+   "end": 185.3,
    "text": "The more dollars piled up overseas, the less believable the gold promise became."
   },
   {
    "id": "s041",
    "beat": 14,
-   "start": 171.32,
-   "end": 175.27,
+   "start": 186.21,
+   "end": 190.16,
    "text": "It's the coat check that keeps handing out tickets... without adding coats."
   },
   {
    "id": "s042",
    "beat": 15,
-   "start": 175.8,
-   "end": 181.29,
+   "start": 191.07,
+   "end": 196.56,
    "text": "By the early nineteen-sixties, foreign dollar holdings already exceeded America's gold reserves."
   },
   {
    "id": "s043",
    "beat": 15,
-   "start": 181.47,
-   "end": 185.02,
+   "start": 196.74,
+   "end": 200.29,
    "text": "Central banks quietly agreed not to all redeem at once."
   },
   {
    "id": "s044",
    "beat": 15,
-   "start": 185.2,
-   "end": 190.22,
+   "start": 200.47,
+   "end": 205.49,
    "text": "A \"London Gold Pool\" sold gold to hold the market price near thirty-five dollars."
   },
   {
    "id": "s045",
    "beat": 15,
-   "start": 190.4,
-   "end": 192.8,
+   "start": 205.67,
+   "end": 208.07,
    "text": "In nineteen sixty-eight, the pool collapsed."
   },
   {
    "id": "s046",
    "beat": 16,
-   "start": 193.33,
-   "end": 198.78,
+   "start": 209.33,
+   "end": 214.78,
    "text": "So when Nixon took office in January nineteen sixty-nine, he didn't inherit a working system."
   },
   {
    "id": "s047",
    "beat": 16,
-   "start": 198.96,
-   "end": 202.52,
+   "start": 214.96,
+   "end": 218.52,
    "text": "He inherited a promise that everyone knew couldn't be kept forever."
   },
   {
    "id": "s048",
    "beat": 16,
-   "start": 202.7,
-   "end": 205.79,
+   "start": 218.7,
+   "end": 221.79,
    "text": "The only question was who would blink first... and when."
   },
   {
    "id": "s049",
    "beat": 17,
-   "start": 206.32,
-   "end": 210.57,
+   "start": 222.7,
+   "end": 226.95,
    "text": "And in the next two years, three pressures would make that moment arrive much faster."
   },
   {
    "id": "s050",
    "beat": 18,
-   "start": 211.1,
-   "end": 213.28,
+   "start": 227.86,
+   "end": 230.04,
    "text": "Pressure number one: war and spending."
   },
   {
    "id": "s051",
    "beat": 18,
-   "start": 213.46,
-   "end": 220.8,
+   "start": 230.57,
+   "end": 237.91,
    "text": "Through the late nineteen-sixties, Washington paid for the war in Vietnam and the Great Society programs at home at the same time."
   },
   {
    "id": "s052",
    "beat": 18,
-   "start": 220.98,
-   "end": 225.9,
+   "start": 238.09,
+   "end": 243.01,
    "text": "It did so without raising taxes enough to cover both until late in the decade."
   },
   {
    "id": "s053",
    "beat": 19,
-   "start": 226.43,
-   "end": 230.54,
+   "start": 243.92,
+   "end": 248.03,
    "text": "When a government spends more than an economy can produce, prices rise."
   },
   {
    "id": "s054",
    "beat": 19,
-   "start": 230.72,
-   "end": 233.99,
+   "start": 248.21,
+   "end": 251.48,
    "text": "That's inflation: the slow loss of what a dollar can buy."
   },
   {
    "id": "s055",
    "beat": 19,
-   "start": 234.17,
-   "end": 238.03,
+   "start": 251.66,
+   "end": 255.52,
    "text": "In nineteen sixty-five, consumer prices rose under two percent."
   },
   {
    "id": "s056",
    "beat": 19,
-   "start": 238.21,
-   "end": 242.65,
+   "start": 255.7,
+   "end": 260.14,
    "text": "By nineteen sixty-nine and seventy, they were rising more than five percent a year."
   },
   {
    "id": "s057",
    "beat": 20,
-   "start": 243.18,
-   "end": 248.52,
+   "start": 261.05,
+   "end": 266.39,
    "text": "For a family, that meant the weekly grocery bill quietly climbing, while paychecks lagged behind."
   },
   {
    "id": "s058",
    "beat": 21,
-   "start": 249.05,
-   "end": 251.88,
+   "start": 267.3,
+   "end": 270.13,
    "text": "Pressure number two: the economy stalled anyway."
   },
   {
    "id": "s059",
    "beat": 21,
-   "start": 252.06,
-   "end": 257.8,
+   "start": 270.31,
+   "end": 276.05,
    "text": "The Federal Reserve tightened to fight prices, and in nineteen seventy the country slipped into recession."
   },
   {
    "id": "s060",
    "beat": 21,
-   "start": 257.98,
-   "end": 262.14,
+   "start": 276.23,
+   "end": 280.39,
    "text": "Unemployment rose from about three and a half percent to around six percent."
   },
   {
    "id": "s061",
    "beat": 22,
-   "start": 262.67,
-   "end": 267.44,
+   "start": 281.3,
+   "end": 286.07,
    "text": "That combination was new and frightening: prices rising and jobs disappearing."
   },
   {
    "id": "s062",
    "beat": 22,
-   "start": 267.62,
-   "end": 270.75,
+   "start": 286.25,
+   "end": 289.38,
    "text": "Economists later gave it a name... stagflation."
   },
   {
    "id": "s063",
    "beat": 23,
-   "start": 271.28,
-   "end": 273.16,
+   "start": 290.29,
+   "end": 292.17,
    "text": "Pressure number three: trade."
   },
   {
    "id": "s064",
    "beat": 23,
-   "start": 273.34,
-   "end": 278.31,
+   "start": 292.7,
+   "end": 297.67,
    "text": "Germany and Japan had rebuilt with modern factories and cheap, fixed exchange rates."
   },
   {
    "id": "s065",
    "beat": 23,
-   "start": 278.49,
-   "end": 282.24,
+   "start": 297.85,
+   "end": 301.6,
    "text": "Their cars, steel, and electronics poured into American stores."
   },
   {
    "id": "s066",
    "beat": 23,
-   "start": 282.42,
-   "end": 288.84,
+   "start": 301.78,
+   "end": 308.2,
    "text": "In nineteen seventy-one, the United States was heading toward its first full-year trade deficit since eighteen ninety-three."
   },
   {
    "id": "s067",
    "beat": 24,
-   "start": 289.37,
-   "end": 293.36,
+   "start": 309.11,
+   "end": 313.1,
    "text": "A trade deficit means a country buys more from abroad than it sells."
   },
   {
    "id": "s068",
    "beat": 24,
-   "start": 293.54,
-   "end": 295.12,
+   "start": 313.28,
+   "end": 314.86,
    "text": "More dollars flowing out."
   },
   {
    "id": "s069",
    "beat": 24,
-   "start": 295.3,
-   "end": 297.29,
+   "start": 315.39,
+   "end": 317.38,
    "text": "More tickets in foreign hands."
   },
   {
    "id": "s070",
    "beat": 25,
-   "start": 297.82,
-   "end": 301.4,
+   "start": 318.64,
+   "end": 322.22,
    "text": "By the spring of nineteen seventy-one, money was fleeing the dollar."
   },
   {
    "id": "s071",
    "beat": 25,
-   "start": 301.58,
-   "end": 305.78,
+   "start": 322.4,
+   "end": 326.6,
    "text": "In May, West Germany stopped defending its fixed rate and let the mark float."
   },
   {
    "id": "s072",
    "beat": 25,
-   "start": 305.96,
-   "end": 312.25,
+   "start": 326.78,
+   "end": 333.07,
    "text": "In early August, a congressional subcommittee issued a report titled \"Action Now to Strengthen the U.S."
   },
   {
    "id": "s073",
    "beat": 25,
-   "start": 312.43,
-   "end": 313.04,
+   "start": 333.25,
+   "end": 333.86,
    "text": "Dollar.\""
   },
   {
    "id": "s074",
    "beat": 25,
-   "start": 313.22,
-   "end": 318.88,
+   "start": 334.39,
+   "end": 340.05,
    "text": "Then, days later, Britain reportedly asked Washington to protect its dollar reserves... with gold."
   },
   {
    "id": "s075",
    "beat": 26,
-   "start": 319.41,
-   "end": 325.7,
+   "start": 340.96,
+   "end": 347.25,
    "text": "America's gold stock had fallen from roughly twenty-five billion dollars after the war to about ten billion."
   },
   {
    "id": "s076",
    "beat": 26,
-   "start": 325.88,
-   "end": 328.7,
+   "start": 347.43,
+   "end": 350.25,
    "text": "The foreign claims against it were far larger."
   },
   {
    "id": "s077",
    "beat": 27,
-   "start": 329.23,
-   "end": 332.22,
+   "start": 351.16,
+   "end": 354.15,
    "text": "And there was one more pressure, maybe the most important."
   },
   {
    "id": "s078",
    "beat": 27,
-   "start": 332.4,
-   "end": 338.93,
+   "start": 354.33,
+   "end": 360.86,
    "text": "Nixon had lost the nineteen-sixty presidential race narrowly, and he believed a sluggish economy had cost him."
   },
   {
    "id": "s079",
    "beat": 27,
-   "start": 339.11,
-   "end": 342.55,
+   "start": 361.04,
+   "end": 364.48,
    "text": "The nineteen seventy-two election was fifteen months away."
   },
   {
    "id": "s080",
    "beat": 28,
-   "start": 343.08,
-   "end": 348.72,
+   "start": 365.39,
+   "end": 371.03,
    "text": "So the problems were real: inflation, unemployment, a trade gap, and a run on the gold window."
   },
   {
    "id": "s081",
    "beat": 28,
-   "start": 348.9,
-   "end": 351.61,
+   "start": 372.11,
+   "end": 374.82,
    "text": "The question is whether the cure matched the disease."
   },
   {
    "id": "s082",
    "beat": 29,
-   "start": 352.14,
-   "end": 357.04,
+   "start": 375.73,
+   "end": 380.63,
    "text": "On Friday, August thirteenth, Nixon summoned his economic team to Camp David."
   },
   {
    "id": "s083",
    "beat": 29,
-   "start": 357.22,
-   "end": 361.52,
+   "start": 380.81,
+   "end": 385.11,
    "text": "What they decided there would become known around the world... as the Nixon Shock."
   },
   {
    "id": "s084",
    "beat": 30,
-   "start": 362.05,
-   "end": 371.69,
+   "start": 386.02,
+   "end": 395.66,
    "text": "In the room: Treasury Secretary John Connally, a forceful Texan; Fed Chairman Arthur Burns; budget chief George Shultz; and a Treasury under-secretary named Paul Volcker."
   },
   {
    "id": "s085",
    "beat": 30,
-   "start": 371.87,
-   "end": 373.55,
+   "start": 395.84,
+   "end": 397.52,
    "text": "Remember that last name."
   },
   {
    "id": "s086",
    "beat": 30,
-   "start": 373.73,
-   "end": 375.77,
+   "start": 398.05,
+   "end": 400.09,
    "text": "It returns at the end of this story."
   },
   {
    "id": "s087",
    "beat": 31,
-   "start": 376.3,
-   "end": 379.31,
+   "start": 401.0,
+   "end": 404.01,
    "text": "Over the weekend they built a package with three parts."
   },
   {
    "id": "s088",
    "beat": 31,
-   "start": 379.49,
-   "end": 381.5,
+   "start": 404.19,
+   "end": 406.2,
    "text": "Each one aimed at a different problem."
   },
   {
    "id": "s089",
    "beat": 31,
-   "start": 381.68,
-   "end": 385.58,
+   "start": 406.38,
+   "end": 410.28,
    "text": "And each would have consequences nobody in that room fully predicted."
   },
   {
    "id": "s090",
    "beat": 32,
-   "start": 386.11,
-   "end": 388.16,
+   "start": 411.19,
+   "end": 413.24,
    "text": "Part one: close the gold window."
   },
   {
    "id": "s091",
    "beat": 33,
-   "start": 396.69,
-   "end": 400.47,
+   "start": 423.4,
+   "end": 427.18,
    "text": "The problem it solved: a gold run America could not survive."
   },
   {
    "id": "s092",
    "beat": 33,
-   "start": 400.65,
-   "end": 405.16,
+   "start": 427.36,
+   "end": 431.87,
    "text": "The stated goal: to defend the dollar against \"international money speculators\"."
   },
   {
    "id": "s093",
    "beat": 33,
-   "start": 405.34,
-   "end": 410.31,
+   "start": 432.05,
+   "end": 437.02,
    "text": "The immediate effect: foreign governments could no longer swap dollars for American gold."
   },
   {
    "id": "s094",
    "beat": 33,
-   "start": 410.49,
-   "end": 412.27,
+   "start": 437.2,
+   "end": 438.98,
    "text": "The word was \"temporarily\"."
   },
   {
    "id": "s095",
    "beat": 33,
-   "start": 412.45,
-   "end": 414.01,
+   "start": 439.51,
+   "end": 441.07,
    "text": "It was never reversed."
   },
   {
    "id": "s096",
    "beat": 34,
-   "start": 414.54,
-   "end": 415.62,
+   "start": 442.33,
+   "end": 443.41,
    "text": "Who benefited?"
   },
   {
    "id": "s097",
    "beat": 34,
-   "start": 415.8,
-   "end": 416.72,
+   "start": 444.39,
+   "end": 445.31,
    "text": "The U.S."
   },
   {
    "id": "s098",
    "beat": 34,
-   "start": 416.9,
-   "end": 423.36,
+   "start": 445.84,
+   "end": 452.3,
    "text": "Treasury kept its remaining gold, and Washington gained freedom to set policy without guarding the gold price."
   },
   {
    "id": "s099",
    "beat": 34,
-   "start": 423.54,
-   "end": 424.32,
+   "start": 452.48,
+   "end": 453.26,
    "text": "Who paid?"
   },
   {
    "id": "s100",
    "beat": 34,
-   "start": 424.5,
-   "end": 429.38,
+   "start": 454.24,
+   "end": 459.12,
    "text": "Foreign central banks, suddenly holding billions in dollars with no gold behind them."
   },
   {
    "id": "s101",
    "beat": 35,
-   "start": 429.91,
-   "end": 432.77,
+   "start": 460.03,
+   "end": 462.89,
    "text": "Part two: a ten percent surcharge on imports."
   },
   {
    "id": "s102",
    "beat": 35,
-   "start": 432.95,
-   "end": 436.12,
+   "start": 463.07,
+   "end": 466.24,
    "text": "The problem: the trade deficit and an overvalued dollar."
   },
   {
    "id": "s103",
    "beat": 35,
-   "start": 436.3,
-   "end": 438.24,
+   "start": 466.42,
+   "end": 468.36,
    "text": "The real goal was leverage."
   },
   {
    "id": "s104",
    "beat": 35,
-   "start": 438.42,
-   "end": 442.8,
+   "start": 468.89,
+   "end": 473.27,
    "text": "America would drop the tax only if allies raised the value of their currencies."
   },
   {
    "id": "s105",
    "beat": 35,
-   "start": 442.98,
-   "end": 445.17,
+   "start": 473.45,
+   "end": 475.64,
    "text": "American manufacturers cheered."
   },
   {
    "id": "s106",
    "beat": 35,
-   "start": 445.35,
-   "end": 449.92,
+   "start": 476.17,
+   "end": 480.74,
    "text": "Foreign exporters, and American shoppers paying more for imported goods, did not."
   },
   {
    "id": "s107",
    "beat": 36,
-   "start": 450.45,
-   "end": 457.16,
+   "start": 481.65,
+   "end": 488.36,
    "text": "Part three was the most dramatic: a ninety-day freeze on wages and prices across almost the entire economy."
   },
   {
    "id": "s108",
    "beat": 36,
-   "start": 457.34,
-   "end": 463.23,
+   "start": 488.54,
+   "end": 494.43,
    "text": "Wage and price controls mean the government, not the market, decides how much prices and pay may rise."
   },
   {
    "id": "s109",
    "beat": 37,
-   "start": 463.76,
-   "end": 470.44,
+   "start": 495.34,
+   "end": 502.02,
    "text": "This was remarkable coming from a Republican who had once worked in the World War Two price-control office and disliked it."
   },
   {
    "id": "s110",
    "beat": 37,
-   "start": 470.62,
-   "end": 475.01,
+   "start": 502.2,
+   "end": 506.59,
    "text": "But the goal was simple: break the expectation that prices would keep rising."
   },
   {
    "id": "s111",
    "beat": 38,
-   "start": 475.54,
-   "end": 480.18,
+   "start": 507.5,
+   "end": 512.14,
    "text": "Nixon also proposed tax cuts for businesses and car buyers to boost jobs."
   },
   {
    "id": "s112",
    "beat": 39,
-   "start": 480.71,
-   "end": 482.24,
+   "start": 513.05,
+   "end": 514.58,
    "text": "And the public reaction?"
   },
   {
    "id": "s113",
    "beat": 39,
-   "start": 482.42,
-   "end": 484.32,
+   "start": 515.56,
+   "end": 517.46,
    "text": "Overwhelmingly positive."
   },
   {
    "id": "s114",
    "beat": 39,
-   "start": 484.5,
-   "end": 489.39,
+   "start": 517.99,
+   "end": 522.88,
    "text": "Contemporary surveys found broad support for the freeze, even among union members."
   },
   {
    "id": "s115",
    "beat": 39,
-   "start": 489.57,
-   "end": 494.59,
+   "start": 523.06,
+   "end": 528.08,
    "text": "The next morning, the stock market had its biggest one-day point gain in history up to then."
   },
   {
    "id": "s116",
    "beat": 40,
-   "start": 495.12,
-   "end": 497.54,
+   "start": 528.99,
+   "end": 531.41,
    "text": "Abroad, the reaction was very different."
   },
   {
    "id": "s117",
    "beat": 40,
-   "start": 497.72,
-   "end": 504.38,
+   "start": 531.94,
+   "end": 538.6,
    "text": "Japan, already rattled by Nixon's surprise China announcement a month earlier, called this the second \"Nixon shock\"."
   },
   {
    "id": "s118",
    "beat": 40,
-   "start": 504.56,
-   "end": 511.75,
+   "start": 538.78,
+   "end": 545.97,
    "text": "Tokyo's currency market stayed open, and Japan's central bank bought over a billion dollars in two days to defend the old rate."
   },
   {
    "id": "s119",
    "beat": 40,
-   "start": 511.93,
-   "end": 515.16,
+   "start": 546.15,
+   "end": 549.38,
    "text": "European currency trading was thrown into disarray."
   },
   {
    "id": "s120",
    "beat": 41,
-   "start": 515.69,
-   "end": 521.71,
+   "start": 550.29,
+   "end": 556.31,
    "text": "At a meeting of finance ministers in Rome that fall, Connally summed up America's position in one line:"
   },
   {
    "id": "s121",
    "beat": 41,
-   "start": 521.89,
-   "end": 524.66,
+   "start": 556.49,
+   "end": 559.26,
    "text": "\"The dollar is our currency, but it's your problem.\""
   },
   {
    "id": "s122",
    "beat": 42,
-   "start": 525.19,
-   "end": 527.32,
+   "start": 560.17,
+   "end": 562.3,
    "text": "The pressure worked, at least on paper."
   },
   {
    "id": "s123",
    "beat": 42,
-   "start": 527.5,
-   "end": 535.1,
+   "start": 562.48,
+   "end": 570.08,
    "text": "In December nineteen seventy-one, at the Smithsonian Institution in Washington, the major economies agreed new exchange rates."
   },
   {
    "id": "s124",
    "beat": 42,
-   "start": 535.28,
-   "end": 542.27,
+   "start": 570.26,
+   "end": 577.25,
    "text": "The dollar was devalued, gold officially rose from thirty-five to thirty-eight dollars, and the import surcharge was dropped."
   },
   {
    "id": "s125",
    "beat": 42,
-   "start": 542.45,
-   "end": 547.17,
+   "start": 577.43,
+   "end": 582.15,
    "text": "Nixon called it \"the most significant monetary agreement in the history of the world.\""
   },
   {
    "id": "s126",
    "beat": 43,
-   "start": 547.7,
-   "end": 549.84,
+   "start": 583.06,
+   "end": 585.2,
    "text": "It would last about fourteen months."
   },
   {
    "id": "s127",
    "beat": 44,
-   "start": 550.37,
-   "end": 557.79,
+   "start": 586.46,
+   "end": 593.88,
    "text": "Meanwhile, the freeze became \"Phase Two\": a Pay Board and a Price Commission reviewed raises and price increases for big companies."
   },
   {
    "id": "s128",
    "beat": 44,
-   "start": 557.97,
-   "end": 563.79,
+   "start": 594.06,
+   "end": 599.88,
    "text": "Inflation did slow, from about five and a half percent to around three percent in nineteen seventy-two."
   },
   {
    "id": "s129",
    "beat": 44,
-   "start": 563.97,
-   "end": 565.55,
+   "start": 600.06,
+   "end": 601.64,
    "text": "Unemployment eased."
   },
   {
    "id": "s130",
    "beat": 44,
-   "start": 565.73,
-   "end": 566.86,
+   "start": 602.17,
+   "end": 603.3,
    "text": "Growth picked up."
   },
   {
    "id": "s131",
    "beat": 45,
-   "start": 567.39,
-   "end": 571.85,
+   "start": 604.56,
+   "end": 609.02,
    "text": "And that November, Nixon won reelection in a forty-nine-state landslide."
   },
   {
    "id": "s132",
    "beat": 46,
-   "start": 572.38,
-   "end": 576.25,
+   "start": 609.93,
+   "end": 613.8,
    "text": "By the scoreboard of nineteen seventy-two, the plan was a triumph."
   },
   {
    "id": "s133",
    "beat": 46,
-   "start": 576.43,
-   "end": 579.49,
+   "start": 613.98,
+   "end": 617.04,
    "text": "But economics keeps score over years, not elections."
   },
   {
    "id": "s134",
    "beat": 46,
-   "start": 579.67,
-   "end": 585.49,
+   "start": 617.22,
+   "end": 623.04,
    "text": "And underneath the calm, pressure was building, in grocery stores, in boardrooms, and at the Federal Reserve."
   },
   {
    "id": "s135",
    "beat": 47,
-   "start": 586.02,
-   "end": 590.83,
+   "start": 623.95,
+   "end": 628.76,
    "text": "To see what happened next, follow a typical American household through the early seventies."
   },
   {
    "id": "s136",
    "beat": 47,
-   "start": 591.01,
-   "end": 592.58,
+   "start": 628.94,
+   "end": 630.51,
    "text": "Not a real family."
   },
   {
    "id": "s137",
    "beat": 47,
-   "start": 592.76,
-   "end": 595.08,
+   "start": 631.04,
+   "end": 633.36,
    "text": "A composite built from government data."
   },
   {
    "id": "s138",
    "beat": 48,
-   "start": 595.61,
-   "end": 602.86,
+   "start": 634.62,
+   "end": 641.87,
    "text": "In nineteen seventy-one, the household's paycheck is frozen for ninety days, but so is the rent and most of the grocery bill."
   },
   {
    "id": "s139",
    "beat": 48,
-   "start": 603.04,
-   "end": 605.7,
+   "start": 642.05,
+   "end": 644.71,
    "text": "For many families, the freeze felt like relief."
   },
   {
    "id": "s140",
    "beat": 48,
-   "start": 605.88,
-   "end": 608.14,
+   "start": 644.89,
+   "end": 647.15,
    "text": "Someone was finally doing something."
   },
   {
    "id": "s141",
    "beat": 49,
-   "start": 608.67,
-   "end": 611.53,
+   "start": 648.41,
+   "end": 651.27,
    "text": "Mortgage rates sat around seven and a half percent."
   },
   {
    "id": "s142",
    "beat": 49,
-   "start": 611.71,
-   "end": 615.03,
+   "start": 651.45,
+   "end": 654.77,
    "text": "Gasoline cost roughly thirty-six cents a gallon."
   },
   {
    "id": "s143",
    "beat": 49,
-   "start": 615.21,
-   "end": 619.62,
+   "start": 654.95,
+   "end": 659.36,
    "text": "Savings in a bank account earned interest, but the law capped what banks could pay."
   },
   {
    "id": "s144",
    "beat": 50,
-   "start": 620.15,
-   "end": 625.19,
+   "start": 660.27,
+   "end": 665.31,
    "text": "The trouble was that controls hold a price still, while the real costs underneath keep moving."
   },
   {
    "id": "s145",
    "beat": 50,
-   "start": 625.37,
-   "end": 629.05,
+   "start": 665.49,
+   "end": 669.17,
    "text": "Feed grain, fertilizer, and imports were getting more expensive."
   },
   {
    "id": "s146",
    "beat": 50,
-   "start": 629.23,
-   "end": 632.44,
+   "start": 669.35,
+   "end": 672.56,
    "text": "The dollar's devaluation made foreign goods dearer."
   },
   {
    "id": "s147",
    "beat": 50,
-   "start": 632.62,
-   "end": 638.05,
+   "start": 672.74,
+   "end": 678.17,
    "text": "And when a farmer or a factory can't charge a price that covers its costs... it produces less."
   },
   {
    "id": "s148",
    "beat": 51,
-   "start": 638.58,
-   "end": 640.85,
+   "start": 679.08,
+   "end": 681.35,
    "text": "Nowhere was this clearer than with food."
   },
   {
    "id": "s149",
    "beat": 51,
-   "start": 641.03,
-   "end": 647.52,
+   "start": 681.53,
+   "end": 688.02,
    "text": "In nineteen seventy-two and seventy-three, world grain prices surged, helped by a huge Soviet grain purchase."
   },
   {
    "id": "s150",
    "beat": 52,
-   "start": 648.05,
-   "end": 653.34,
+   "start": 688.93,
+   "end": 694.22,
    "text": "In June nineteen seventy-three, with inflation climbing again, Nixon ordered a second freeze."
   },
   {
    "id": "s151",
    "beat": 52,
-   "start": 653.52,
-   "end": 655.28,
+   "start": 694.4,
+   "end": 696.16,
    "text": "This time it backfired fast."
   },
   {
    "id": "s152",
    "beat": 52,
-   "start": 655.46,
-   "end": 659.18,
+   "start": 696.69,
+   "end": 700.41,
    "text": "Ranchers held cattle back from market rather than sell at a loss."
   },
   {
    "id": "s153",
    "beat": 52,
-   "start": 659.36,
-   "end": 661.07,
+   "start": 700.59,
+   "end": 702.3,
    "text": "Meat counters emptied."
   },
   {
    "id": "s154",
    "beat": 52,
-   "start": 661.25,
-   "end": 668.51,
+   "start": 702.83,
+   "end": 710.09,
    "text": "News reports described poultry farmers drowning hundreds of thousands of chicks they couldn't afford to feed at frozen prices."
   },
   {
    "id": "s155",
    "beat": 53,
-   "start": 669.04,
-   "end": 672.51,
+   "start": 711.0,
+   "end": 714.47,
    "text": "Shortages are what price controls look like from the inside."
   },
   {
    "id": "s156",
    "beat": 53,
-   "start": 672.69,
-   "end": 674.67,
+   "start": 714.65,
+   "end": 716.63,
    "text": "The price tag says one thing."
   },
   {
    "id": "s157",
    "beat": 53,
-   "start": 674.85,
-   "end": 676.32,
+   "start": 717.16,
+   "end": 718.63,
    "text": "The shelf says another."
   },
   {
    "id": "s158",
    "beat": 54,
-   "start": 676.85,
-   "end": 678.54,
+   "start": 719.89,
+   "end": 721.58,
    "text": "Then came the oil shock."
   },
   {
    "id": "s159",
    "beat": 54,
-   "start": 678.72,
-   "end": 686.71,
+   "start": 722.11,
+   "end": 730.1,
    "text": "In October nineteen seventy-three, Arab oil producers cut supplies to the United States over its support for Israel in the Yom Kippur War."
   },
   {
    "id": "s160",
    "beat": 54,
-   "start": 686.89,
-   "end": 689.98,
+   "start": 730.28,
+   "end": 733.37,
    "text": "The price of crude roughly quadrupled within months."
   },
   {
    "id": "s161",
    "beat": 55,
-   "start": 690.51,
-   "end": 697.01,
+   "start": 734.28,
+   "end": 740.78,
    "text": "Because gasoline was still under federal price and allocation rules, it couldn't rise to balance supply and demand."
   },
   {
    "id": "s162",
    "beat": 55,
-   "start": 697.19,
-   "end": 699.55,
+   "start": 740.96,
+   "end": 743.32,
    "text": "So Americans paid in time instead."
   },
   {
    "id": "s163",
    "beat": 55,
-   "start": 699.73,
-   "end": 701.69,
+   "start": 743.85,
+   "end": 745.81,
    "text": "Lines stretched around blocks."
   },
   {
    "id": "s164",
    "beat": 55,
-   "start": 701.87,
-   "end": 706.44,
+   "start": 746.34,
+   "end": 750.91,
    "text": "Some states rationed by license plate: odd numbers one day, even the next."
   },
   {
    "id": "s165",
    "beat": 56,
-   "start": 706.97,
-   "end": 711.35,
+   "start": 751.82,
+   "end": 756.2,
    "text": "The controls were finally allowed to expire in April nineteen seventy-four."
   },
   {
    "id": "s166",
    "beat": 56,
-   "start": 711.53,
-   "end": 714.37,
+   "start": 756.38,
+   "end": 759.22,
    "text": "And the prices they had been holding back came rushing out."
   },
   {
    "id": "s167",
    "beat": 57,
-   "start": 714.9,
-   "end": 719.22,
+   "start": 760.13,
+   "end": 764.45,
    "text": "Consumer prices rose about eleven percent in nineteen seventy-four."
   },
   {
    "id": "s168",
    "beat": 57,
-   "start": 719.4,
-   "end": 726.28,
+   "start": 764.63,
+   "end": 771.51,
    "text": "For our household, the money in that savings account, capped at around five percent interest, was now losing value every year."
   },
   {
    "id": "s169",
    "beat": 58,
-   "start": 726.81,
-   "end": 732.4,
+   "start": 772.42,
+   "end": 778.01,
    "text": "By nineteen seventy-five, unemployment hit nine percent, the highest since the Great Depression era."
   },
   {
    "id": "s170",
    "beat": 58,
-   "start": 732.58,
-   "end": 735.65,
+   "start": 778.19,
+   "end": 781.26,
    "text": "Inflation and job losses... at the same time."
   },
   {
    "id": "s171",
    "beat": 58,
-   "start": 735.83,
-   "end": 738.33,
+   "start": 781.44,
+   "end": 783.94,
    "text": "Stagflation was no longer a theory."
   },
   {
    "id": "s172",
    "beat": 58,
-   "start": 738.51,
-   "end": 740.63,
+   "start": 784.47,
+   "end": 786.59,
    "text": "It was the kitchen-table reality."
   },
   {
    "id": "s173",
    "beat": 59,
-   "start": 741.16,
-   "end": 742.25,
+   "start": 787.85,
+   "end": 788.94,
    "text": "Who benefited?"
   },
   {
    "id": "s174",
    "beat": 59,
-   "start": 742.43,
-   "end": 746.58,
+   "start": 789.92,
+   "end": 794.07,
    "text": "Borrowers with fixed-rate mortgages, whose debts shrank in real terms."
   },
   {
    "id": "s175",
    "beat": 59,
-   "start": 746.76,
-   "end": 749.99,
+   "start": 794.25,
+   "end": 797.48,
    "text": "Owners of real assets: land, houses, gold."
   },
   {
    "id": "s176",
    "beat": 59,
-   "start": 750.17,
-   "end": 750.95,
+   "start": 797.66,
+   "end": 798.44,
    "text": "Who paid?"
   },
   {
    "id": "s177",
    "beat": 59,
-   "start": 751.13,
-   "end": 756.41,
+   "start": 799.42,
+   "end": 804.7,
    "text": "Savers, people on fixed incomes and pensions, and workers whose raises trailed prices."
   },
   {
    "id": "s178",
    "beat": 60,
-   "start": 756.94,
-   "end": 761.6,
+   "start": 805.61,
+   "end": 810.27,
    "text": "And if households were confused, investors were about to have a very bad two years."
   },
   {
    "id": "s179",
    "beat": 61,
-   "start": 762.13,
-   "end": 765.63,
+   "start": 811.18,
+   "end": 814.68,
    "text": "Go back to Monday, August sixteenth, nineteen seventy-one."
   },
   {
    "id": "s180",
    "beat": 61,
-   "start": 765.81,
-   "end": 772.58,
+   "start": 814.86,
+   "end": 821.63,
    "text": "The Dow Jones Industrial Average jumped almost thirty-three points, nearly four percent, on record trading volume."
   },
   {
    "id": "s181",
    "beat": 61,
-   "start": 772.76,
-   "end": 778.95,
+   "start": 821.81,
+   "end": 828.0,
    "text": "Investors loved the package: tax cuts, a cheaper dollar for exporters, and a promise to tame inflation."
   },
   {
    "id": "s182",
    "beat": 62,
-   "start": 779.48,
-   "end": 781.9,
+   "start": 828.91,
+   "end": 831.33,
    "text": "For the next eighteen months, stocks climbed."
   },
   {
    "id": "s183",
    "beat": 62,
-   "start": 782.08,
-   "end": 787.34,
+   "start": 831.51,
+   "end": 836.77,
    "text": "In January nineteen seventy-three, the Dow closed above one thousand fifty for the first time."
   },
   {
    "id": "s184",
    "beat": 63,
-   "start": 787.87,
-   "end": 789.99,
+   "start": 837.68,
+   "end": 839.8,
    "text": "Then it fell... for almost two years."
   },
   {
    "id": "s185",
    "beat": 63,
-   "start": 790.17,
-   "end": 794.63,
+   "start": 839.98,
+   "end": 844.44,
    "text": "By December nineteen seventy-four, the Dow had lost about forty-five percent."
   },
   {
    "id": "s186",
    "beat": 63,
-   "start": 794.81,
-   "end": 799.79,
+   "start": 844.62,
+   "end": 849.6,
    "text": "And because inflation was eating the value of every dollar, the real loss was even worse."
   },
   {
    "id": "s187",
    "beat": 64,
-   "start": 800.32,
-   "end": 800.86,
+   "start": 850.51,
+   "end": 851.05,
    "text": "Why?"
   },
   {
    "id": "s188",
    "beat": 64,
-   "start": 801.04,
-   "end": 804.0,
+   "start": 852.03,
+   "end": 854.99,
    "text": "Start with interest rates: the price of borrowing money."
   },
   {
    "id": "s189",
    "beat": 64,
-   "start": 804.18,
-   "end": 808.35,
+   "start": 855.17,
+   "end": 859.34,
    "text": "When investors expect inflation, they demand higher interest to lend."
   },
   {
    "id": "s190",
    "beat": 64,
-   "start": 808.53,
-   "end": 810.1,
+   "start": 859.52,
+   "end": 861.09,
    "text": "Bond prices fall."
   },
   {
    "id": "s191",
    "beat": 64,
-   "start": 810.28,
-   "end": 812.92,
+   "start": 861.62,
+   "end": 864.26,
    "text": "Future corporate profits are worth less today."
   },
   {
    "id": "s192",
    "beat": 65,
-   "start": 813.45,
-   "end": 816.09,
+   "start": 865.17,
+   "end": 867.81,
    "text": "And inflation expectations were climbing."
   },
   {
    "id": "s193",
    "beat": 65,
-   "start": 816.27,
-   "end": 821.53,
+   "start": 868.34,
+   "end": 873.6,
    "text": "Once the gold anchor was gone, the only thing holding the dollar's value was trust in policy."
   },
   {
    "id": "s194",
    "beat": 65,
-   "start": 821.71,
-   "end": 824.76,
+   "start": 873.78,
+   "end": 876.83,
    "text": "And policy, many economists argue, was too loose."
   },
   {
    "id": "s195",
    "beat": 66,
-   "start": 825.29,
-   "end": 827.35,
+   "start": 877.74,
+   "end": 879.8,
    "text": "That brings us back to Arthur Burns."
   },
   {
    "id": "s196",
    "beat": 66,
-   "start": 827.53,
-   "end": 833.75,
+   "start": 879.98,
+   "end": 886.2,
    "text": "White House tapes, released decades later, record Nixon pressing Burns to keep money flowing ahead of the election."
   },
   {
    "id": "s197",
    "beat": 66,
-   "start": 833.93,
-   "end": 837.72,
+   "start": 886.38,
+   "end": 890.17,
    "text": "The Fed's money supply grew rapidly in nineteen seventy-two."
   },
   {
    "id": "s198",
    "beat": 66,
-   "start": 837.9,
-   "end": 843.15,
+   "start": 890.35,
+   "end": 895.6,
    "text": "Historians still debate how much was Nixon's pressure and how much was Burns' own judgment."
   },
   {
    "id": "s199",
    "beat": 66,
-   "start": 843.33,
-   "end": 845.42,
+   "start": 895.78,
+   "end": 897.87,
    "text": "But the timing is hard to ignore."
   },
   {
    "id": "s200",
    "beat": 67,
-   "start": 845.95,
-   "end": 850.39,
+   "start": 898.78,
+   "end": 903.22,
    "text": "For businesses, the controls created a different problem: planning became guesswork."
   },
   {
    "id": "s201",
    "beat": 67,
-   "start": 850.57,
-   "end": 854.19,
+   "start": 903.4,
+   "end": 907.02,
    "text": "Firms had to file price increases with a federal commission."
   },
   {
    "id": "s202",
    "beat": 67,
-   "start": 854.37,
-   "end": 855.95,
+   "start": 907.2,
+   "end": 908.78,
    "text": "Some delayed investment."
   },
   {
    "id": "s203",
    "beat": 67,
-   "start": 856.13,
-   "end": 858.97,
+   "start": 909.31,
+   "end": 912.15,
    "text": "Some sold more abroad, where prices weren't capped."
   },
   {
    "id": "s204",
    "beat": 68,
-   "start": 859.5,
-   "end": 861.77,
+   "start": 913.06,
+   "end": 915.33,
    "text": "Capital doesn't like uncertainty."
   },
   {
    "id": "s205",
    "beat": 68,
-   "start": 861.95,
-   "end": 869.31,
+   "start": 915.86,
+   "end": 923.22,
    "text": "Controls that could be imposed, loosened, refrozen, and lifted in the space of three years were the definition of uncertainty."
   },
   {
    "id": "s206",
    "beat": 69,
-   "start": 869.84,
-   "end": 872.12,
+   "start": 924.13,
+   "end": 926.41,
    "text": "The cheaper dollar did help exporters."
   },
   {
    "id": "s207",
    "beat": 69,
-   "start": 872.3,
-   "end": 876.86,
+   "start": 926.94,
+   "end": 931.5,
    "text": "American goods became cheaper abroad, and farm exports in particular boomed."
   },
   {
    "id": "s208",
    "beat": 69,
-   "start": 877.04,
-   "end": 881.76,
+   "start": 931.68,
+   "end": 936.4,
    "text": "But the same devaluation raised import costs, adding to inflation at home."
   },
   {
    "id": "s209",
    "beat": 70,
-   "start": 882.29,
-   "end": 884.17,
+   "start": 937.31,
+   "end": 939.19,
    "text": "And then there was gold itself."
   },
   {
    "id": "s210",
    "beat": 70,
-   "start": 884.35,
-   "end": 888.03,
+   "start": 939.72,
+   "end": 943.4,
    "text": "On the free market, gold had already risen above its official price."
   },
   {
    "id": "s211",
    "beat": 70,
-   "start": 888.21,
-   "end": 890.99,
+   "start": 943.58,
+   "end": 946.36,
    "text": "After the window closed, nothing held it down."
   },
   {
    "id": "s212",
    "beat": 70,
-   "start": 891.17,
-   "end": 898.46,
+   "start": 946.54,
+   "end": 953.83,
    "text": "By the end of nineteen seventy-four, gold traded above one hundred eighty dollars an ounce, more than five times its old official price."
   },
   {
    "id": "s213",
    "beat": 71,
-   "start": 898.99,
-   "end": 904.0,
+   "start": 954.74,
+   "end": 959.75,
    "text": "The same month, Americans were allowed to own gold again for the first time in four decades."
   },
   {
    "id": "s214",
    "beat": 72,
-   "start": 904.53,
-   "end": 907.56,
+   "start": 960.66,
+   "end": 963.69,
    "text": "For markets, the lesson of the Nixon years was brutal:"
   },
   {
    "id": "s215",
    "beat": 72,
-   "start": 907.74,
-   "end": 913.7,
+   "start": 963.87,
+   "end": 969.83,
    "text": "a short-term boom, followed by a crash, inflation, and a decade of stocks going nowhere in real terms."
   },
   {
    "id": "s216",
    "beat": 73,
-   "start": 914.23,
-   "end": 921.5,
+   "start": 970.74,
+   "end": 978.01,
    "text": "But if Wall Street was shaken, the rest of the world was being forced to invent an entirely new monetary system... on the fly."
   },
   {
    "id": "s217",
    "beat": 74,
-   "start": 922.03,
-   "end": 925.78,
+   "start": 978.92,
+   "end": 982.67,
    "text": "Picture the world's central banks in August nineteen seventy-one."
   },
   {
    "id": "s218",
    "beat": 74,
-   "start": 925.96,
-   "end": 931.05,
+   "start": 982.85,
+   "end": 987.94,
    "text": "Their reserves, their savings, were mostly in U.S. dollars, held on the promise of gold."
   },
   {
    "id": "s219",
    "beat": 74,
-   "start": 931.23,
-   "end": 933.52,
+   "start": 988.12,
+   "end": 990.41,
    "text": "Overnight, that promise was suspended."
   },
   {
    "id": "s220",
    "beat": 75,
-   "start": 934.05,
-   "end": 936.15,
+   "start": 992.57,
+   "end": 994.67,
    "text": "Europe was angry, and divided."
   },
   {
    "id": "s221",
    "beat": 75,
-   "start": 936.33,
-   "end": 941.15,
+   "start": 995.2,
+   "end": 1000.02,
    "text": "Governments were divided over whether to float their currencies or rebuild a fixed system."
   },
   {
    "id": "s222",
    "beat": 75,
-   "start": 941.33,
-   "end": 945.86,
+   "start": 1000.2,
+   "end": 1004.73,
    "text": "Many Europeans saw the move as America exporting its inflation to them."
   },
   {
    "id": "s223",
    "beat": 76,
-   "start": 946.39,
-   "end": 948.05,
+   "start": 1005.64,
+   "end": 1007.3,
    "text": "Japan was hit hardest."
   },
   {
    "id": "s224",
    "beat": 76,
-   "start": 948.23,
-   "end": 952.78,
+   "start": 1007.83,
+   "end": 1012.38,
    "text": "The yen had been fixed at three hundred sixty to the dollar since nineteen forty-nine."
   },
   {
    "id": "s225",
    "beat": 76,
-   "start": 952.96,
-   "end": 956.25,
+   "start": 1012.56,
+   "end": 1015.85,
    "text": "At the Smithsonian, it was revalued to three hundred and eight."
   },
   {
    "id": "s226",
    "beat": 76,
-   "start": 956.43,
-   "end": 960.99,
+   "start": 1016.03,
+   "end": 1020.59,
    "text": "Japanese exporters suddenly faced a sixteen percent price disadvantage."
   },
   {
    "id": "s227",
    "beat": 77,
-   "start": 961.52,
-   "end": 967.42,
+   "start": 1021.5,
+   "end": 1027.4,
    "text": "But the Smithsonian deal had the same weakness as Bretton Woods: fixed rates, and no gold behind the dollar."
   },
   {
    "id": "s228",
    "beat": 77,
-   "start": 967.6,
-   "end": 969.66,
+   "start": 1027.58,
+   "end": 1029.64,
    "text": "Money kept flowing out of dollars."
   },
   {
    "id": "s229",
    "beat": 77,
-   "start": 969.84,
-   "end": 976.29,
+   "start": 1030.17,
+   "end": 1036.62,
    "text": "In February nineteen seventy-three, the U.S. devalued again, to forty-two dollars and twenty-two cents an ounce."
   },
   {
    "id": "s230",
    "beat": 77,
-   "start": 976.47,
-   "end": 979.07,
+   "start": 1036.8,
+   "end": 1039.4,
    "text": "Within weeks, currency markets closed again."
   },
   {
    "id": "s231",
    "beat": 78,
-   "start": 979.6,
-   "end": 983.54,
+   "start": 1040.66,
+   "end": 1044.6,
    "text": "In March nineteen seventy-three, the major currencies stopped trying."
   },
   {
    "id": "s232",
    "beat": 78,
-   "start": 983.72,
-   "end": 990.71,
+   "start": 1044.78,
+   "end": 1051.77,
    "text": "They began to float, meaning their values would be set daily by buyers and sellers, not by governments promising a fixed rate."
   },
   {
    "id": "s233",
    "beat": 78,
-   "start": 990.89,
-   "end": 994.49,
+   "start": 1051.95,
+   "end": 1055.55,
    "text": "The Bretton Woods system, born in a New Hampshire hotel, was over."
   },
   {
    "id": "s234",
    "beat": 79,
-   "start": 995.02,
-   "end": 1002.25,
+   "start": 1056.46,
+   "end": 1063.69,
    "text": "It wasn't officially buried until nineteen seventy-six, when IMF members agreed in Jamaica to accept floating rates."
   },
   {
    "id": "s235",
    "beat": 80,
-   "start": 1002.78,
-   "end": 1004.68,
+   "start": 1064.6,
+   "end": 1066.5,
    "text": "Now look at the oil exporters."
   },
   {
    "id": "s236",
    "beat": 80,
-   "start": 1004.86,
-   "end": 1006.73,
+   "start": 1067.03,
+   "end": 1068.9,
    "text": "Oil was priced in dollars."
   },
   {
    "id": "s237",
    "beat": 80,
-   "start": 1006.91,
-   "end": 1012.54,
+   "start": 1069.43,
+   "end": 1075.06,
    "text": "As the dollar lost value through the early seventies, the real income of oil-producing countries fell."
   },
   {
    "id": "s238",
    "beat": 80,
-   "start": 1012.72,
-   "end": 1020.47,
+   "start": 1075.24,
+   "end": 1082.99,
    "text": "That was one of several reasons OPEC states pushed for higher prices, alongside politics and the war in October nineteen seventy-three."
   },
   {
    "id": "s239",
    "beat": 80,
-   "start": 1020.65,
-   "end": 1024.02,
+   "start": 1083.17,
+   "end": 1086.54,
    "text": "It's not right to say the Nixon Shock caused the oil crisis."
   },
   {
    "id": "s240",
    "beat": 80,
-   "start": 1024.2,
-   "end": 1026.05,
+   "start": 1086.72,
+   "end": 1088.57,
    "text": "But it was part of the background."
   },
   {
    "id": "s241",
    "beat": 81,
-   "start": 1026.58,
-   "end": 1027.64,
+   "start": 1089.48,
+   "end": 1090.54,
    "text": "Then a twist."
   },
   {
    "id": "s242",
    "beat": 81,
-   "start": 1027.82,
-   "end": 1032.05,
+   "start": 1091.07,
+   "end": 1095.3,
    "text": "Oil-exporting countries suddenly earned far more dollars than they could spend."
   },
   {
    "id": "s243",
    "beat": 81,
-   "start": 1032.23,
-   "end": 1037.89,
+   "start": 1095.48,
+   "end": 1101.14,
    "text": "Much of that money was deposited in Western banks and lent onward, often to developing countries."
   },
   {
    "id": "s244",
    "beat": 81,
-   "start": 1038.07,
-   "end": 1043.57,
+   "start": 1101.32,
+   "end": 1106.82,
    "text": "That \"petrodollar recycling\" helped set up the Latin American debt crisis of the nineteen-eighties."
   },
   {
    "id": "s245",
    "beat": 82,
-   "start": 1044.1,
-   "end": 1049.75,
+   "start": 1107.73,
+   "end": 1113.38,
    "text": "Floating currencies brought new risks: exchange rates that could swing ten or twenty percent in a year."
   },
   {
    "id": "s246",
    "beat": 82,
-   "start": 1049.93,
-   "end": 1051.61,
+   "start": 1113.56,
+   "end": 1115.24,
    "text": "Businesses had to hedge."
   },
   {
    "id": "s247",
    "beat": 82,
-   "start": 1051.79,
-   "end": 1054.58,
+   "start": 1115.77,
+   "end": 1118.56,
    "text": "Banks invented new markets to manage the risk."
   },
   {
    "id": "s248",
    "beat": 83,
-   "start": 1055.11,
-   "end": 1057.13,
+   "start": 1119.47,
+   "end": 1121.49,
    "text": "They also brought new freedoms."
   },
   {
    "id": "s249",
    "beat": 83,
-   "start": 1057.31,
-   "end": 1061.97,
+   "start": 1122.02,
+   "end": 1126.68,
    "text": "Countries could set interest rates for their own economy instead of defending a peg."
   },
   {
    "id": "s250",
    "beat": 83,
-   "start": 1062.15,
-   "end": 1064.06,
+   "start": 1126.86,
+   "end": 1128.77,
    "text": "Capital could move more freely."
   },
   {
    "id": "s251",
    "beat": 83,
-   "start": 1064.24,
-   "end": 1066.51,
+   "start": 1129.3,
+   "end": 1131.57,
    "text": "Global finance grew enormously."
   },
   {
    "id": "s252",
    "beat": 84,
-   "start": 1067.04,
-   "end": 1068.11,
+   "start": 1132.83,
+   "end": 1133.9,
    "text": "And the dollar?"
   },
   {
    "id": "s253",
    "beat": 84,
-   "start": 1068.29,
-   "end": 1071.74,
+   "start": 1134.88,
+   "end": 1138.33,
    "text": "Many expected it to lose its global role without gold."
   },
   {
    "id": "s254",
    "beat": 84,
-   "start": 1071.92,
-   "end": 1077.28,
+   "start": 1138.51,
+   "end": 1143.87,
    "text": "Instead, it stayed at the center: the main currency for trade, oil, and central bank reserves."
   },
   {
    "id": "s255",
    "beat": 84,
-   "start": 1077.46,
-   "end": 1081.39,
+   "start": 1144.05,
+   "end": 1147.98,
    "text": "Because there was no alternative as large, as liquid, or as trusted."
   },
   {
    "id": "s256",
    "beat": 85,
-   "start": 1081.92,
-   "end": 1083.59,
+   "start": 1148.89,
+   "end": 1150.56,
    "text": "The coat check had closed."
   },
   {
    "id": "s257",
    "beat": 85,
-   "start": 1083.77,
-   "end": 1087.04,
+   "start": 1151.09,
+   "end": 1154.36,
    "text": "But the world kept the tickets... and kept using them as money."
   },
   {
    "id": "s258",
    "beat": 86,
-   "start": 1087.57,
-   "end": 1090.79,
+   "start": 1155.27,
+   "end": 1158.49,
    "text": "So what did all of this leave behind, for the next fifty years?"
   },
   {
    "id": "s259",
    "beat": 87,
-   "start": 1091.32,
-   "end": 1092.59,
+   "start": 1159.85,
+   "end": 1161.12,
    "text": "First, the decade."
   },
   {
    "id": "s260",
    "beat": 87,
-   "start": 1092.77,
-   "end": 1098.47,
+   "start": 1161.65,
+   "end": 1167.35,
    "text": "Inflation rose again in the late seventies, after a second oil shock in nineteen seventy-nine."
   },
   {
    "id": "s261",
    "beat": 87,
-   "start": 1098.65,
-   "end": 1103.93,
+   "start": 1167.53,
+   "end": 1172.81,
    "text": "By March nineteen eighty, U.S. consumer prices were rising nearly fifteen percent a year."
   },
   {
    "id": "s262",
    "beat": 88,
-   "start": 1104.46,
-   "end": 1106.24,
+   "start": 1173.72,
+   "end": 1175.5,
    "text": "The man called in to stop it?"
   },
   {
    "id": "s263",
    "beat": 88,
-   "start": 1106.42,
-   "end": 1107.5,
+   "start": 1176.13,
+   "end": 1177.21,
    "text": "Paul Volcker."
   },
   {
    "id": "s264",
    "beat": 88,
-   "start": 1107.68,
-   "end": 1110.79,
+   "start": 1177.74,
+   "end": 1180.85,
    "text": "The same Treasury official in the room at Camp David."
   },
   {
    "id": "s265",
    "beat": 88,
-   "start": 1110.97,
-   "end": 1114.79,
+   "start": 1181.03,
+   "end": 1184.85,
    "text": "As Fed chairman, he raised interest rates as high as twenty percent."
   },
   {
    "id": "s266",
    "beat": 88,
-   "start": 1114.97,
-   "end": 1116.93,
+   "start": 1185.03,
+   "end": 1186.99,
    "text": "It caused a deep recession."
   },
   {
    "id": "s267",
    "beat": 88,
-   "start": 1117.11,
-   "end": 1119.1,
+   "start": 1187.52,
+   "end": 1189.51,
    "text": "It also broke the inflation."
   },
   {
    "id": "s268",
    "beat": 89,
-   "start": 1119.63,
-   "end": 1125.74,
+   "start": 1190.77,
+   "end": 1196.88,
    "text": "Here's the irony: the gold window closed in nineteen seventy-one partly to give policymakers more freedom."
   },
   {
    "id": "s269",
    "beat": 89,
-   "start": 1125.92,
-   "end": 1131.51,
+   "start": 1197.96,
+   "end": 1203.55,
    "text": "It took nearly a decade, and a painful recession, to prove that freedom could be used with discipline."
   },
   {
    "id": "s270",
    "beat": 90,
-   "start": 1132.04,
-   "end": 1133.67,
+   "start": 1204.46,
+   "end": 1206.09,
    "text": "Second: the fiat era."
   },
   {
    "id": "s271",
    "beat": 90,
-   "start": 1133.85,
-   "end": 1139.31,
+   "start": 1206.62,
+   "end": 1212.08,
    "text": "Fiat money is currency whose value rests on law and trust, not on gold or any commodity."
   },
   {
    "id": "s272",
    "beat": 90,
-   "start": 1139.49,
-   "end": 1143.72,
+   "start": 1212.26,
+   "end": 1216.49,
    "text": "Since nineteen seventy-one, every major currency on Earth has been fiat."
   },
   {
    "id": "s273",
    "beat": 91,
-   "start": 1144.25,
-   "end": 1152.26,
+   "start": 1217.4,
+   "end": 1225.41,
    "text": "Critics argue this made it easier for governments to run deficits and pile up debt, and that the dollar has lost most of its purchasing power since."
   },
   {
    "id": "s274",
    "beat": 91,
-   "start": 1152.44,
-   "end": 1164.02,
+   "start": 1225.59,
+   "end": 1237.17,
    "text": "Defenders answer that the gold standard caused its own disasters, including deepening the Great Depression, and that independent central banks have delivered decades of low inflation since the nineteen-nineties."
   },
   {
    "id": "s275",
    "beat": 92,
-   "start": 1164.55,
-   "end": 1166.86,
+   "start": 1238.08,
+   "end": 1240.39,
    "text": "Both points are supported by evidence."
   },
   {
    "id": "s276",
    "beat": 92,
-   "start": 1167.04,
-   "end": 1169.84,
+   "start": 1240.92,
+   "end": 1243.72,
    "text": "Which matters more is a judgment, not a fact."
   },
   {
    "id": "s277",
    "beat": 93,
-   "start": 1170.37,
-   "end": 1173.29,
+   "start": 1244.63,
+   "end": 1247.55,
    "text": "Third: what the Nixon Shock did not do, on its own."
   },
   {
    "id": "s278",
    "beat": 93,
-   "start": 1173.47,
-   "end": 1175.88,
+   "start": 1247.73,
+   "end": 1250.14,
    "text": "It did not, alone, cause stagflation."
   },
   {
    "id": "s279",
    "beat": 93,
-   "start": 1176.06,
-   "end": 1180.19,
+   "start": 1250.67,
+   "end": 1254.8,
    "text": "War spending, oil shocks, poor harvests, and Fed policy all played a part."
   },
   {
    "id": "s280",
    "beat": 93,
-   "start": 1180.37,
-   "end": 1183.17,
+   "start": 1254.98,
+   "end": 1257.78,
    "text": "It did not end American financial power."
   },
   {
    "id": "s281",
    "beat": 93,
-   "start": 1183.35,
-   "end": 1185.94,
+   "start": 1257.96,
+   "end": 1260.55,
    "text": "If anything, the dollar's global role grew."
   },
   {
    "id": "s282",
    "beat": 94,
-   "start": 1186.47,
-   "end": 1188.73,
+   "start": 1261.46,
+   "end": 1263.72,
    "text": "But it did change who keeps the promise."
   },
   {
    "id": "s283",
    "beat": 94,
-   "start": 1188.91,
-   "end": 1192.65,
+   "start": 1263.9,
+   "end": 1267.64,
    "text": "Before nineteen seventy-one, the dollar's value rested on a metal."
   },
   {
    "id": "s284",
    "beat": 94,
-   "start": 1192.83,
-   "end": 1200.22,
+   "start": 1267.82,
+   "end": 1275.21,
    "text": "After it, the value rests on people: central bankers, finance ministers, and the voters who elect the officials that appoint them."
   },
   {
    "id": "s285",
    "beat": 95,
-   "start": 1200.75,
-   "end": 1209.89,
+   "start": 1276.12,
+   "end": 1285.26,
    "text": "And the lesson of nineteen seventy-two, that a central bank under election pressure can do lasting damage, shaped the push for central bank independence that followed."
   },
   {
    "id": "s286",
    "beat": 96,
-   "start": 1210.42,
-   "end": 1220.17,
+   "start": 1286.17,
+   "end": 1295.92,
    "text": "Every argument today about the Fed, about debt, about gold or crypto as an alternative, traces back in some way to a Sunday night broadcast in nineteen seventy-one."
   },
   {
    "id": "s287",
    "beat": 97,
-   "start": 1220.7,
-   "end": 1223.6,
+   "start": 1296.83,
+   "end": 1299.73,
    "text": "So... did Nixon save the economy, or break it?"
   },
   {
    "id": "s288",
    "beat": 97,
-   "start": 1223.78,
-   "end": 1225.84,
+   "start": 1300.36,
+   "end": 1302.42,
    "text": "Let's score each move on its own."
   },
   {
    "id": "s289",
    "beat": 98,
-   "start": 1226.37,
-   "end": 1228.24,
+   "start": 1303.33,
+   "end": 1305.2,
    "text": "The strongest case for Nixon:"
   },
   {
    "id": "s290",
    "beat": 98,
-   "start": 1228.42,
-   "end": 1230.73,
+   "start": 1305.73,
+   "end": 1308.04,
    "text": "The gold promise was already broken."
   },
   {
    "id": "s291",
    "beat": 98,
-   "start": 1230.91,
-   "end": 1235.15,
+   "start": 1308.57,
+   "end": 1312.81,
    "text": "The numbers no longer added up, and a run on the gold window was underway."
   },
   {
    "id": "s292",
    "beat": 98,
-   "start": 1235.33,
-   "end": 1237.67,
+   "start": 1313.89,
+   "end": 1316.23,
    "text": "Someone had to end convertibility."
   },
   {
    "id": "s293",
    "beat": 98,
-   "start": 1237.85,
-   "end": 1242.77,
+   "start": 1316.76,
+   "end": 1321.68,
    "text": "Many economists, including Milton Friedman, had argued for floating rates for years."
   },
   {
    "id": "s294",
    "beat": 98,
-   "start": 1242.95,
-   "end": 1249.51,
+   "start": 1321.86,
+   "end": 1328.42,
    "text": "Ending it on America's terms, with leverage to force a currency realignment, arguably avoided a messier collapse."
   },
   {
    "id": "s295",
    "beat": 99,
-   "start": 1250.04,
-   "end": 1251.84,
+   "start": 1329.33,
+   "end": 1331.13,
    "text": "The strongest case against:"
   },
   {
    "id": "s296",
    "beat": 99,
-   "start": 1252.02,
-   "end": 1254.44,
+   "start": 1331.66,
+   "end": 1334.08,
    "text": "The way it was done was shaped by an election."
   },
   {
    "id": "s297",
    "beat": 99,
-   "start": 1254.62,
-   "end": 1259.24,
+   "start": 1334.26,
+   "end": 1338.88,
    "text": "Wage and price controls treated the symptom, not the cause, and created shortages."
   },
   {
    "id": "s298",
    "beat": 99,
-   "start": 1259.42,
-   "end": 1262.69,
+   "start": 1339.06,
+   "end": 1342.33,
    "text": "Monetary policy was kept loose when it should have tightened."
   },
   {
    "id": "s299",
    "beat": 99,
-   "start": 1262.87,
-   "end": 1268.94,
+   "start": 1342.51,
+   "end": 1348.58,
    "text": "And when the controls came off, the inflation they had hidden arrived all at once, followed by a decade of pain."
   },
   {
    "id": "s300",
    "beat": 100,
-   "start": 1269.47,
-   "end": 1278.76,
+   "start": 1349.49,
+   "end": 1358.78,
    "text": "Most economic historians today land somewhere between: closing the gold window was probably inevitable; the controls and the pressure on the Fed were the mistakes."
   },
   {
    "id": "s301",
    "beat": 101,
-   "start": 1279.29,
-   "end": 1281.21,
+   "start": 1360.59,
+   "end": 1362.51,
    "text": "So what does that night mean for you?"
   },
   {
    "id": "s302",
    "beat": 101,
-   "start": 1281.39,
-   "end": 1285.0,
+   "start": 1363.14,
+   "end": 1366.75,
    "text": "Every price you pay is set in money backed by nothing but trust."
   },
   {
    "id": "s303",
    "beat": 101,
-   "start": 1285.18,
-   "end": 1289.05,
+   "start": 1367.83,
+   "end": 1371.7,
    "text": "Since then, the dollar has lost about seven-eighths of its buying power."
   },
   {
    "id": "s304",
    "beat": 101,
-   "start": 1289.23,
-   "end": 1294.93,
+   "start": 1372.78,
+   "end": 1378.48,
    "text": "And yet it is still the world's main reserve currency, at about fifty-eight percent of global reserves."
   },
   {
    "id": "s305",
    "beat": 102,
-   "start": 1295.46,
-   "end": 1297.6,
+   "start": 1379.39,
+   "end": 1381.53,
    "text": "Perhaps the deepest lesson is this:"
   },
   {
    "id": "s306",
    "beat": 102,
-   "start": 1297.78,
-   "end": 1300.0,
+   "start": 1382.06,
+   "end": 1384.28,
    "text": "Money feels like a fact of nature."
   },
   {
    "id": "s307",
    "beat": 102,
-   "start": 1300.18,
-   "end": 1301.14,
+   "start": 1384.46,
+   "end": 1385.42,
    "text": "It is not."
   },
   {
    "id": "s308",
    "beat": 102,
-   "start": 1301.32,
-   "end": 1302.36,
+   "start": 1386.85,
+   "end": 1387.89,
    "text": "It's a promise."
   },
   {
    "id": "s309",
    "beat": 102,
-   "start": 1302.54,
-   "end": 1307.13,
+   "start": 1388.42,
+   "end": 1393.01,
    "text": "And promises can be rewritten... on a Sunday night, in eighteen minutes of television."
   },
   {
    "id": "s310",
    "beat": 103,
-   "start": 1308.96,
-   "end": 1311.65,
+   "start": 1395.22,
+   "end": 1397.91,
    "text": "The only question is who keeps the next one."
   },
   {
    "id": "s311",
    "beat": 104,
-   "start": 1312.18,
-   "end": 1321.81,
+   "start": 1399.72,
+   "end": 1409.35,
    "text": "If you want to see how the inflation of the nineteen-seventies was finally broken, watch this next. And subscribe: we explain how money really works, one decision at a time."
   }
  ],
@@ -2944,8 +2944,8 @@
    "asset": "A01"
   },
   {
-   "start": 388.34,
-   "end": 396.34,
+   "start": 414.67,
+   "end": 422.67,
    "quote": "I have directed Secretary Connally to suspend temporarily the convertibility of the dollar into gold or other reserve assets\u2026",
    "asset": "A01"
   }
