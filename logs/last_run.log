@@ -1,4 +1,4 @@
-=== run 2026-12-23T11:56:45Z
+=== run 2026-12-23T12:09:23Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
@@ -6,42 +6,89 @@
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
 held post expired: f5cadf80a5
 daily cap: 12, room left in the last 24h: 1
-89/171 sources returned news, 945 recent items
-243 new trusted stories, posting up to 1 this run
-skip (off-topic or nothing new): Treasury yields are little changed ahead of PCE inflation data
+105/171 sources returned news, 1108 recent items
+262 new trusted stories, posting up to 1 this run
+---
+🇺🇸 US TREASURY YIELDS HOLD STEADY AHEAD OF INFLATION DATA
+
+📌 US government bond yields were little changed before new inflation data is released.
+💡 Bond yields influence interest rates on mortgages and personal loans.
+
+📍 US · 📰 CNBC · ✅ 10 sources
+https://news.google.com/rss/articles/CBMib0FVX3lxTFBTZmRkWnkydXhJSGlzVzMydEpueU9KZ0E5NUtVcnNvb3FpLTdkbG1yRU8xVE5QNXRKSzhoZThCY2hicUFvNGZnaTBERmV6LUx1Ty1MUmhZVkJPYWRTOGRtRUJCMGF3N19hSnZleGU4UdIBdEFVX3lxTE5KZ2xXSVhfaXhNV05UOWtUSE5lVGJUVzhiZVFkLVBqYXMxeDZwNmlScjZaZ2dFNVNmUDh4Z0tlYU1fM0EzTFFuY3dGX1ZFTW5LR3hDWGdlSlN6bFdDWXJUWEhaZy1TU1k4TmlZNGJrRHNYRFdz?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims "✅ 10 sources" but only six distinct sources are listed, so the source count is unsupported.
+  -> blocked by fact-check
 ---
 🇺🇸 STOCK FUTURES RISE AHEAD OF INFLATION DATA
 
-📌 US stock futures ticked up before key inflation and growth reports.
+📌 U.S. stock futures and crypto prices rose as markets awaited key inflation and economic reports.
 📊 Dow Futures: +0.33%
-💡 Inflation reports show price trends and help shape interest rates.
 
-📍 US · 📰 CoinGape · ✅ 4 sources
+📍 US · 📰 CoinGape · ✅ 5 sources
 https://news.google.com/rss/articles/CBMikwFBVV95cUxOVHJDSXJ4RHpzN1JDdWJYZmgyNUNzcy1YMy1VUVdtNlV6b3lqX3NWUG1kYVR2Rmw4cnJqZWlvVEZTYVp0ZVQ5MGZPQjNYQ1BUZ1M3bnBWT3lvb0xiT0U5N0lQMXBWSDVmUmVUeUtvVjZJaWgzS3EzYjA3RTdIRmkxMDhYUUhCeHBndjJkVl9ZRHB6WTg?oc=5
   written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (futures rise, +0.33% Dow, inflation context) are directly backed by the listed sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
-  Groq Qwen: PASS - All factual claims, including the specific 0.33% rise in Dow futures and the context of upcoming inflation data, are directly supported by the provided sources.
+  Groq GPT-OSS: PASS - All numbers, market moves, and context are directly confirmed by the cited sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the rise in U.S. stock futures, the specific 0.33% increase in Dow futures, the context of upcoming inflation data, and the attribution to CoinGape are directly supported 
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: PASS - All factual claims, including the Dow Futures percentage and the reason for the rise, are directly supported by the provided sources.
+  -> HOLD by risk gate: crypto: crypto
+---
+🇺🇸 GOLD HOVERS NEAR LOWS BEFORE US INFLATION DATA
+
+📌 Gold prices hold steady near $3,600 as traders wait for US inflation figures.
+📊 Gold: $3,600
+
+📍 US · 📰 Bloomberg.com · ✅ 6 sources
+https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzlNMGxoOU9qWVFlWWR1NU5LYTVBaXNRcnpLNnc5YmdZci0xM3hKWWNlMU84UXhPa0lEX05lTnRrUE5FS3c3S2RBVHV3dGZqVWxhOFI4dGJIVlQyTlc1UFhHV1JwQWhwNGp4b0RsTUZidlNMQTNPQmN3T0FVUFZkYldaMTZYRVh1T2RORmk3bFVvVmNNUE15amZTcDJuSzV2YktlOHUyNExabE9XY1dSeWk3MWtDdw?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post states gold is at $3,600, but sources only say it is near $3,600, not the exact price.
+  -> blocked by fact-check
+---
+🇯🇵 JAPAN PLANS RECORD 2027 BUDGET
+
+📌 Japan plans a record spending budget of 151.7 trillion yen ($938 billion) for 2027.
+📊 151.7 trillion yen
+
+📍 Japan · 📰 Nikkei Asia · ✅ 3 sources
+https://asia.nikkei.com/economy/japan-s-fiscal-2027-budget-to-jump-a-quarter-to-record-938bn
+  written by Gemini
+  Groq GPT-OSS: PASS - All numbers, currency conversion, fiscal year, and record status are confirmed by the Nikkei Asia source.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the budget amount, currency, fiscal year, and record status are directly supported by the provided sources.
   Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
   OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
   -> HOLD by risk gate: fact-check only just passed (2 checkers)
 skip (off-topic or nothing new): Mint Explainer: Will gold regain its shine in 2027?
-skip (off-topic or nothing new): Sterling holds at multi-month lows against dollar ahead of US inflation data
 ---
-🇪🇺 EUROPEAN STOCKS RISE
+🇮🇳 RUPEE FALLS FOR 6TH DAY
 
-📌 European shares grew for the fifth day led by banks and defense.
-💡 Stock market gains can lift retirement accounts and investments.
-#Europe
+📌 The Indian rupee closed slightly lower at 92.83 against the US dollar.
+📊 Rupee: 92.83 per dollar
 
-📍 Europe · 📰 Economic Times · ✅ 6 sources
-https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSGpjUXBUS1NIaHNZTHhKYXRHZkpveGlnaDVZTmdmdXNtOTNfZmNOaWQ4U0laYlZsNThBVkxWUDJhRk05cnR3Vjl1UnM3aXpwemwyYktlUEw5YjA5UEpEVERwd0FxVlROX2JwLS0xOUsyWEtscXV6czZJM1JLOG5sZF9HbHJPN0dOWTBlZ3FUcDBNcnVoQ2NEeVJmNjdkZ2pwcXJnVHNyQVhEZWlpNjhpZXhzN1RYbXFraTBnRzlIVm80Y2J6ZXdzSHk4amtFdFUyVlJiTUM4cGFkcmFjNUwtUWxtVlbSAeoBQVVfeXFMUFBfY3FldmtFMWlmX2lUTkN2MkZ3RzdrcGFYNFlFdC1ROGN6UTVDb0hmb2oxbnlhbjJ4SFpSSWN0c2o0eTdVVUVVVG80S0J4SG1WUV9FLVRiaE4zekhLN3dNdFE5NUtvbmZIMGJ1RC03cG9YT3JEam1yallMLVMxOV9QZjR4M3I0LWVWTVB6MWN2ZXJ6VTZSWl83RndFTjEtWVliTjIwQkZ4MkZuRHczd1I3SXZqM2M1UFdqWG5WY2g5bTBVbm9GWFgydkZid0E2SldFaFNyVWUwZXhTTHRnNF9WZ0taMWlKcGhR?oc=5
+📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 6 sources
+https://www.thehindubusinessline.com/markets/forex/rupee-ends-1-paisa-lower-at-9283-against-us-dollar/article71848498.ece
   written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited sources
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the listed sources.
-  Groq Qwen: PASS - All factual claims regarding the fifth day of gains, leadership by banks and defense, and the source attribution are directly supported by the provided sources.
+  Groq GPT-OSS: PASS - All numbers, dates, and statements are directly supported by the cited sources.
+  Groq GPT-OSS 20B: FAIL - Source name in the post does not match the actual source (The Hindu BusinessLine)
+  -> blocked by fact-check
+---
+🇮🇳 SENSEX AND NIFTY RECOVER LATE
+
+📌 Indian stock indexes wiped out their losses in the last hour of trading.
+📊 Sensex: +134 points
+💡 Market swings can change stock values quickly during the day.
+#Nifty
+
+📍 India · 📰 Cnbc Tv18 · ✅ 4 sources
+https://news.google.com/rss/articles/CBMihgJBVV95cUxORnZXX2lRSDZITWItaFF3OXkxUjgxVmZLZ1RQcHlLSjRLWk1ENkxMZTdEeGtBcVRucDNFWEdxSG9Bd1BSZXZsem1wdHlRVlRWZjl5cV9QbzVPbUQwY2ltRFhhMS1mQVNCOE9vMlJEVmpEXzFCTzFteHVseWc4YVlhbGVMaVlKaC0wRkV1amlzRG9EcTRscS1pT0w1NGVpQ1VYeFBRODg4bWZkTmU5VWlMRmdORDhrLTBEVkhfZTZoX1N4akFjZkFtdnN6eWxQSEpkYmNJQ0l4aEppYVBPQVRQNXVJdWxKcGpXdUdNZFQxZVhBUlp5TjRWU280Z0c4ZE1Gc185VV930gGLAkFVX3lxTE44Q0ZPZmFOVTJnZnROUzZvcDRMZW9XUm1OMmN6cGR6RzRZUjg4NXcxX3A1ZUpnVTBZR21JQmpnSGFCc3U3OXFRY2JlcVVzQTMyQzRYbmUxbm1OZUI3cVpRZkxTeldCYlJHSVdJT05PM1VMUXhSSUxRU08tZXJXOGdsUzhqNG5uNkNCOWdaSGh2bnBDZktvRHZHdVU0TnJmR1ZFZi02UVB1b3ZVMjlBWVQ3Ny1oZnlEbjI2bk82bkFWZHRvV2k1MEViVllTX0cxZGNqSWxlY2o4V2xuOUdYWVBTTlkwQ2NjVU5LajlWUlhhYXk1WS1yUG5DTDJfek0xNU43SzNmX01KQncyaw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (Sensex up 134 points, indexes erasing losses in final hour) are directly supported by the CNBC TV18 source.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited CNBC TV18 source.
+  Groq Qwen: PASS - All factual claims regarding the market recovery, specific Sensex gain of 134 points, and source attribution are directly supported by the provided sources.
 published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-d197d9fa9938
+  -> posted https://x.com/FinanceHubW/status/web-3fa064a0497a
 done: 1 post(s) this run
 === run 2026-12-23T09:54:46Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
@@ -1451,50 +1498,3 @@ https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-
   written by Gemini
   Groq GPT-OSS: PASS - All factual statements (Asian shares rising, AI news influence, Brent above $90) are directly supported by the Economic Times source.
   Groq GPT-OSS 20B: FAIL - The claim of 5 sources is not supported; the list contains 6 items.
-  -> blocked by fact-check
-skip (off-topic or nothing new): Stock Market Today: Gift Nifty, FPI Inflows To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 21
-skip (off-topic or nothing new): Sensex today | Stock Market Live: Stock to buy today: GAIL (India) - BUY
-skip (off-topic or nothing new): Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further?
----
-🇺🇸 ANTHROPIC TO JOIN NASDAQ-100
-
-📌 Anthropic is joining the Nasdaq-100 index (a list of top stock market companies).
-📊 Passive buying: $18.7 Billion
-
-📍 US · 📰 International Business Times · ✅ 2 sources
-https://news.google.com/rss/articles/CBMidkFVX3lxTE5CWkJ2Z2ZCSkg3a3NLcmFuZHFMUmNUWEk0bXhXUXQ3VU9hcWxDZ0xZNnI3Z0hFWDF6R1p5NEVBVVc2MzhuNmtydHM2eFdtRnl3MDZYakJDUzRiSmlRa3ZoVFc3bklmaDh0ZlVKM2syTzJvRFl6NWc?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the cited International Business Times source.
-  Groq GPT-OSS 20B: FAIL - The post claims a specific passive‑buying amount of $18.7 B and that there are exactly two sources, neither of which is directly confirmed as facts in the cited articles.
-  -> blocked by fact-check
----
-🇯🇵 ASIA STOCKS OPEN HIGHER ON CHIP GAINS
-
-📌 Japan and South Korea stock markets opened higher as chip shares gained.
-📊 Nikkei: +1%
-💡 Higher stock values usually reflect positive market sentiment.
-#Stocks
-
-📍 Japan · 📰 www.tokenpost.com · ✅ 4 sources
-https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JQWh5MjJtTjlqVVI5OHFjZHBmVnJGelotcnBmNzFTbHVrbC1jcHE0T25BUjJWWklzYnEwVXVwUjVQWFVCVjNITlVXX3JUQnNEUXkzYlc3ZTlrdw?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim of "Nikkei: +1%" is not directly supported; sources report the Nikkei rose "over 1%" rather than exactly 1%.
-  -> blocked by fact-check
-done: 1 post(s) this run
-=== run 2026-12-20T23:48:05Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-80/171 sources returned news, 632 recent items
-108 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-20T23:29:52Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-76/171 sources returned news, 600 recent items
-105 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-20T21:30:31Z
