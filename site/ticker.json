@@ -1,36 +1,36 @@
 {
- "updated": "22 Dec 2026",
- "generated": "2026-12-22T17:40+00:00",
+ "updated": "23 Dec 2026",
+ "generated": "2026-12-23T01:43+00:00",
  "items": [
   {
    "symbol": "^BSESN",
    "label": "SENSEX",
-   "value": "82,756",
-   "change": "-0.63%"
+   "value": "83,278",
+   "change": "-0.45%"
   },
   {
    "symbol": "^NSEI",
    "label": "NIFTY 50",
-   "value": "25,465",
-   "change": "-0.38%"
+   "value": "25,563",
+   "change": "-0.65%"
   },
   {
    "symbol": "^GSPC",
    "label": "S&P 500",
-   "value": "7,285",
-   "change": "-0.87%"
+   "value": "7,318",
+   "change": "-0.42%"
   },
   {
    "symbol": "GC=F",
    "label": "GOLD $/oz",
-   "value": "$3,603",
-   "change": "-0.90%"
+   "value": "$3,614",
+   "change": "-0.61%"
   },
   {
    "symbol": "BTC-USD",
    "label": "BTC",
-   "value": "$44,974",
-   "change": "-0.02%"
+   "value": "$47,135",
+   "change": "+4.78%"
   },
   {
    "symbol": "^TNX",
