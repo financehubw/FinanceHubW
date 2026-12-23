@@ -1,3 +1,127 @@
+=== run 2026-12-23T07:58:56Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+--- special
+📚 FINANCE WORD OF THE DAY
+
+🔤 Bull Market
+💬 A long period when share prices keep rising.
+🧠 Think of a bull pushing its horns upward.
+
+#LearnFinance #FinanceHubW
+published to: website, Instagram Story
+102/171 sources returned news, 1063 recent items
+238 new trusted stories, posting up to 1 this run
+---
+🇺🇸 GOLD PRICES DOWN 16 PERCENT IN 2026
+
+📌 Gold prices fell over 16 percent this year as markets wait for US inflation data.
+📊 Gold: $3,599.36 per ounce
+💡 Higher interest rates make gold less attractive compared to cash.
+
+📍 US · 📰 Mint · ✅ 7 sources
+https://www.livemint.com/market/stock-market-news/gold-rates-already-crashed-over-16-in-2026-can-upcoming-us-inflation-data-ease-fed-rate-hike-fears-buy-sell-or-hold-11798001186953.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the Livemint article and related sources.
+  Groq GPT-OSS 20B: FAIL - The article refers to a 2023 decline, not 2026, so the year and percentage claim are unsupported.
+  -> blocked by fact-check
+---
+🌏 ASIA MARKETS MOVE IN OPPOSITE DIRECTIONS
+
+📌 Japan stocks fell after interest rate hike hints, while Hong Kong stocks rose on new chip news.
+💡 Higher rates usually make loans costlier
+#Markets
+
+📍 Asia · 📰 TradingView · ✅ 3 sources
+https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdzh1bldXQng2NHBHS2g2Z3J0UFR0d0VlUUxoczRvT2R6WmJCcjR2ZEdsaERWTnBxTzF2QXNuWjh5TUpRbTJLdVQ4Tk1rVWtRNEtFdjNuXzRYNi0yLWNHdmlrZ0M3TzEyUk1YZmFnbGg1TlhMVXdCMEptenFIQ2dZQ3ZsYjdQRmNrTGRDUFBjdVRuSEpRbERnMVF6U2NaUFRKYVkwaW5JWHZVYlIzUHA1MTY0S0RvVHdBZE1ULVZYeWlIQXRRVjJrMlJCc1lpbTQ0QzI0c0V1cFZjdEMxVk5VZU9ISFdsX3U4UjI0eGQzYW0?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about Japan and Hong Kong market moves are directly confirmed by the TradingView article.
+  Groq GPT-OSS 20B: FAIL - The claim that there are 3 sources is not supported by the provided source list.
+  -> blocked by fact-check
+---
+🌐 OIL PRICES FALL AS TRUMP RULES OUT IRAN STRIKE
+
+📌 Oil prices dropped after US leaders said there are no plans to attack Iran soon.
+📊 Brent crude: $93.06 (-0.9%)
+
+📍 Global · 📰 Mint · ✅ 11 sources
+https://www.livemint.com/market/oil-declines-after-trump-says-no-immediate-plan-to-strike-iran-11797998909688.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All numerical and factual statements are directly supported by the cited Mint article.
+  Groq GPT-OSS 20B: FAIL - The claim that there are 11 sources is not directly supported by the provided list, which contains only five unique sources.
+  -> blocked by fact-check
+---
+🌐 GOLD AND SILVER HIT 15-MONTH LOWS
+
+📌 Gold and silver prices drop close to their lowest points in 15 months.
+💡 A stronger dollar makes metals costlier for buyers using other currencies.
+#Gold
+
+📍 Global · 📰 Business Today · ✅ 2 sources
+https://news.google.com/rss/articles/CBMi_wFBVV95cUxPYVllZExRV2tLcTRvSXU2VnRJdnZ4dFVuQmJfUHlRZWoteXV5bWhUcUFGLXRYWllWY1pkeGdXeTlReVN2WEhsWFl4RGZTcG9LcmQyMXBVWmFKSl9Wa28wX0o3dnJpMEl2S2dhZEJBVmVGeEdLeC0tLXZJbkZ1bk1vcHlFZFBjbE5WM3NWYlBWZl9rUjBuTk80ZjZvdFM1ek9jMGM0aElGNTVSMkFkNGpmSTZVTzc3YjM3OG1nRU40eUZiYTlIMnktbzQxZzVFcFZPV3B0RWJQajRVMnl4ai1DMmFGVVpsMHlwa3Vkam0zM21YOHZVT1cwMDNjYnlQNGvSAYQCQVVfeXFMUEt2SVlyNnFNbkxqRldJdlZ6VlExT3E5bFA4STIxUllsVDkzNUVlbHlXWlM0RmRFbjBKYU5TZ2lzRUk2Tm1nVTQtcTI4eXhrdElnV2xpLVFVRHZNeUtndEQxb0xxWlZwRkZBSzFqYjhVZmdLc01PV2c1TG55ZHZHbDZFSnBTVVJDdDZreXY2cDdpd0xZZ09QTy14UzBqZTR5T2w3XzFjbTdrRXByekY2ZGMtY0U0WWpNNkVxQTJRb0hNY1BlcF9IcmE2cWt3MUZ2RjZTLVZtZ1dIZ0hiQzEycGwxQ1dZcVd5T1I0emF1akc5elp1aVF5bXVjMHQ4cmtQUl9JTnk?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post says gold and silver "hit" 15‑month lows, but the source only says they are hovering near 15‑month lows.
+  -> blocked by fact-check
+---
+🇹🇭 BANK OF THAILAND KEEPS KEY RATE AT 1%
+
+📌 Thailand's central bank kept its main interest rate unchanged at 1%.
+📊 Rate: 1%
+
+📍 Thailand · 📰 kaohoon international · ✅ 3 sources
+https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2QlQ1Q1ZQb1hCM2VYN1hqX2FYdmY4VjlZTWhSai1iRDR4ckFEalB4cF9UbDREM2w0ZXlSakNpaGszSGxWcDBtcDBkQnRWRjR1Y1gxMElMTk14LW1nSXNyTTJWMA?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about the rate being unchanged at 1% are directly supported by the cited sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
+  Groq Qwen: PASS - All factual claims regarding the Bank of Thailand holding the rate at 1% are directly supported by the provided sources, and the location and source attribution are correct.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🌐 GOLD PRICE FORECAST FOR 2027
+
+📌 Global banks forecast gold prices could reach between $4,100 and $5,000 per ounce by 2027.
+📊 Gold: $3,597 per ounce
+#Gold
+
+📍 Global · 📰 Mint · ✅ 3 sources
+https://www.livemint.com/money/personal-finance/gold-price-forecast-2027-can-bullion-rebound-to-5-000-what-ubs-morgan-stanley-goldman-world-bank-and-others-expect-11798003997715.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims (forecast range, current price, source, location) are directly supported by the Livemint article.
+  Groq GPT-OSS 20B: FAIL - The claim that the post uses 3 sources is not supported by the provided source list, which contains more than three distinct sources.
+  -> blocked by fact-check
+skip (off-topic or nothing new): Gold rate today MCX: Prices remain below ₹1.24 lakh; key factors investors should watch for next move in yellow metal
+skip (off-topic or nothing new): Yuan edges higher against dollar ahead of US inflation data; China-US chip tensions in focus
+---
+🇮🇳 GOLD PRICES EDGE HIGHER
+
+📌 Prices for 22-carat gold went up across major brands like Malabar Gold and Kalyan Jewellers.
+#Gold
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/money/gold-rate-on-december-23-check-how-much-22k-gold-prices-cost-at-malabar-gold-kalyan-jewellers-tanishq-across-cities-11798005591785.html
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims "✅ 2 sources" but only one distinct source (Livemint) is provided
+  -> blocked by fact-check
+---
+🇮🇳 SEBI TIGHTENS RULES FOR GOLD AND SILVER ETFS
+
+📌 Physical metal backing funds must now be stored with SEBI-registered vault managers.
+#Gold
+
+📍 India · 📰 Mint · ✅ 3 sources
+https://www.livemint.com/money/personal-finance/gold-silver-etfs-where-is-physical-metal-backing-your-investment-stored-sebi-changes-vaulting-rules-11797996797418.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about SEBI requiring physical metal to be stored with SEBI-registered vault managers are directly supported by the Mint article.
+  Groq GPT-OSS 20B: PASS - The claim that SEBI now requires custodians to store physical metals backing gold and silver ETFs only with SEBI‑registered vault managers is directly supported by the Mint article cited.
+  Groq Qwen: PASS - The post accurately reflects the source information regarding SEBI's new requirement for gold and silver ETFs to store physical metal with SEBI-registered vault managers, and the location and source a
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-e5cf08c2bfab
+done: 2 post(s) this run
 === run 2026-12-23T05:52:20Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1374,127 +1498,3 @@ https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbEZfVGw4aFhGSkhSS1VabzRmTmF
   Groq GPT-OSS: PASS - All statements are directly supported by the Business Standard article and no unsupported specifics are included.
   Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
   Groq Qwen: PASS - The post accurately reflects the source headline regarding the conflict between inflation and currency goals in India's monetary policy, and the general explanation is correct.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: ~recursive/flint-latest:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🇮🇳 RBI TO INJECT ₹1 LAKH CRORE INTO BANKS
-
-📌 RBI will add ₹1 lakh crore into Indian banks to ease a cash shortage.
-📊 Cash injected: ₹1 lakh crore
-💡 More cash helps banks handle their daily funding needs.
-#RBI
-
-📍 India · 📰 Mint · ✅ 3 sources
-https://www.livemint.com/money/rbi-vrr-auction-rbi-to-inject-1-lakh-crore-into-banking-system-on-december-21-to-ease-cash-shortage-11797778196676.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about the ₹1 lakh crore injection and its purpose are directly confirmed by the Mint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint source and the explanation is a general, widely accepted effect.
-  Groq Qwen: PASS - All factual claims regarding the amount, entity, purpose, and source are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-aa1e8b63d6b9
-done: 2 post(s) this run
-=== run 2026-12-20T16:15:06Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-79/171 sources returned news, 609 recent items
-136 new trusted stories, posting up to 2 this run
-skip (off-topic or nothing new): BOJ’s Top Threat In 2027 Isn’t Oil Or The Fed—It’s Tokyo.
----
-🇮🇳 INDIA TRADE DEALS COULD BOOST EXPORTS BY $162 BILLION
-
-📌 New trade pacts could boost India's exports by $162 billion, CII says.
-📊 Export boost: $162 billion
-
-📍 India · 📰 Mint · ✅ 6 sources
-https://www.livemint.com/economy/india-may-get-162-bn-annual-export-boost-from-us-eu-uk-and-canada-deals-cii-11797760904461.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (the $162 billion export boost, CII attribution, India location, and Mint source) are directly supported by the cited article.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the Mint source.
-  Groq Qwen: PASS - The claim that CII estimates a $162 billion export boost is directly supported by the Mint source, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-592583f24f22
----
-🌐 OIL PRICES EXPECTED TO REMAIN VOLATILE
-
-📌 Oil prices may swing as Brent crude is expected in the $88-$95 range.
-📊 Brent Crude: $88-$95
-
-📍 Global · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 2 sources
-https://www.thehindubusinessline.com/markets/commodities/west-asia-tensions-us-inventory-data-to-keep-crude-oil-volatile-next-week-analysts/article71837909.ece
-  written by Gemini
-  Groq GPT-OSS: PASS - The post's Brent price range and volatility claim are directly supported by the cited article.
-  Groq GPT-OSS 20B: FAIL - Source name does not match the cited article
-  -> blocked by fact-check
----
-🇮🇳 SEBI MAY HALVE SME IPO ENTRY SIZE, EASE FPI RULES
-
-📌 India's market watchdog may cut the minimum investment for small business IPOs by half.
-
-📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 2 sources
-https://www.thehindubusinessline.com/markets/sebi-board-may-scrap-additional-fpi-disclosures-halve-sme-ipo-entry-size/article71838348.ece
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about SEBI potentially halving SME IPO entry size and easing FPI disclosures are directly supported by the cited article.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - The post accurately reflects the source headlines regarding SEBI potentially halving SME IPO entry size and easing FPI rules, with correct location and source attribution.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: ~recursive/flint-latest:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🇺🇸 US SENATE APPROVES NEW REGULATORS FOR SEC, CFTC
-
-📌 The US Senate approved four nominees to the SEC and CFTC, along with a CFPB chief.
-📊 Nominees approved: 4
-
-📍 US · 📰 TradingView · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiswFBVV95cUxOTlNfSXVXS2ZXX0o2TnV6cngzTWZGVllNTFp6Q0lFMXRXbjd6MGNQbURSTHdrNEs1dUlOdVk0Z0ZpR1BwTFhueS0wV1hRQ2FzWXR1emhPNnBSd2FzZEZfTUNHNWo1cGF1OVRadTNYT2t3UkxjdDdMQmdDeGRCMTZicVBaOGI3dGp3UmlKSElUSFdORjJscUF0d2xXOHE2cW5aXzZxdWltWC1pSnFOdnpLQU41Yw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about the Senate approving four SEC/CFTC nominees and a CFPB chief are supported by the cited sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: FAIL - The source title explicitly states the Senate approved a CFPB Chief AND SEC/CFTC members, implying a total of at least 5 nominees, whereas the post claims only 4 nominees were approved.
-  -> blocked by fact-check
----
-🇺🇸 US SENATE CONFIRMS 4 SEC AND CFTC COMMISSIONERS
-
-📌 The US Senate confirmed four new commissioners to lead the SEC and CFTC regulators.
-📊 Confirmed: 4 commissioners (2 Dem, 2 Rep)
-
-📍 US · 📰 The Block · ✅ 2 sources
-https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim that the commissioners will "lead" the SEC and CFTC is not supported; commissioners are members, not heads, and the source does not state they will lead the agencies
-  -> blocked by fact-check
----
-🇶🇦 QATAR ECONOMY TO GROW 18.8% IN 2027: IMF
-
-📌 The IMF projects Qatar's economy will grow by 18.8% in 2027.
-📊 Qatar 2027 GDP growth: 18.8%
-💡 Faster economic growth usually brings more jobs and business activity.
-
-📍 Qatar · 📰 IndexBox · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRERHMUwzTkIyZXlJZmVlREJBVEZsblloQjVWaWNoU0QtQk9oZHExYW9iVkxVeUxLYm1XQTZoZG8tdEFjZWF1N1lTdlFiZ2VpNlYtdG11ZnZtOEhabGtwVVRQdG1QZXpKTVZ4dUpBN0VFMkRIUld1aVJXQVZmak1jYVJvUnRPeE1fdFJJ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about the IMF's 18.8% 2027 growth projection for Qatar are directly supported by the cited IndexBox source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources and the general explanation is accurate.
-  Groq Qwen: PASS - All factual claims regarding the 18.8% growth projection for 2027 and the attribution to the IMF are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-85ff7b45a313
-done: 2 post(s) this run
-=== run 2026-12-20T14:00:10Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 52a1acbaf6
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-20T12:47:35Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-20T12:05:12Z
