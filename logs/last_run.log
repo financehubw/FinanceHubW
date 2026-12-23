@@ -1,3 +1,121 @@
+=== run 2026-12-23T19:25:12Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 7781a36528
+daily cap: 12, room left in the last 24h: 2
+89/171 sources returned news, 877 recent items
+190 new trusted stories, posting up to 2 this run
+skip (off-topic or nothing new): The Fed Is Poised for Its First January Rate Hike in 21 Years
+---
+🇷🇺 RUSSIA OIL REVENUE HITS 6-YEAR LOW
+
+📌 Russia's oil and gas income drops to 7.94 trillion rubles ($96 billion) this year.
+📊 Revenue: 7.94 trillion rubles ($96B)
+#Oil
+
+📍 Russia · 📰 Oilprice.com · ✅ 4 sources
+https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All numerical and factual statements are directly supported by the cited Oilprice.com article.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the revenue amount (7.94 trillion rubles/$96 billion), the six-year low status, and the source attribution are directly supported by the provided text.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇪🇺 UKRAINE SIGNS CRYPTO LAW
+
+📌 Ukraine signed a law to legalize and tax crypto profits starting in July 2027.
+📊 $BTC
+💡 New taxes and rules usually change how investors trade digital assets.
+#Crypto
+
+📍 Europe · 📰 Bitcoin Magazine · ✅ 3 sources
+https://bitcoinmagazine.com/news/zelenskyy-signs-ukraine-crypto-legalize
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited sources
+  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
+  Groq Qwen: PASS - All factual claims regarding the signing of the law, the July 2027 effective date, and the source attribution are directly supported by the provided sources.
+  -> HOLD by risk gate: crypto: CRYPTO; single stock: $BTC
+---
+🌐 GOLD PRICES FALL
+
+📌 Gold prices drop as bets on US interest rate hikes continue.
+📊 Gold: -EGP 25
+📊 Premium: EGP 198
+💡 Higher rates usually make borrowing costs go up.
+#Gold
+
+📍 Global · 📰 Mining.com · ✅ 4 sources
+https://news.google.com/rss/articles/CBMiowFBVV95cUxQSWVtLV9McUhvTGxSc2xiSWoteTJoOU1UZEE5Qmttb2hNTlh0SEFLdVV1Q3pEWHl5ZjZmN01Va1Q0UUpTNkI4SGhDSkZvNkkyYUI4V19qZ25jbC1Qd2xqcFpqVE5aY3l3Sksxa0hlZGkyYWF2UmZaSmROa0VzZVo0ZFFoTFJpNkVTUUFlRXctbHFkWVUwTHgzY29yUlZKeTQ0V2lj?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (price drop, -EGP 25, premium EGP 198, rate‑hike bets) are directly supported by the listed sources
+  Groq GPT-OSS 20B: FAIL - The post claims there are 4 sources, but five sources are listed.
+  -> blocked by fact-check
+---
+🇺🇸 BITCOIN NEARS $47K
+
+📌 Bitcoin trades near $47K while US inflation drives up rate hike expectations.
+📊 $BTC: $47,000
+📊 December ETF outflows: $2B
+💡 Higher rates usually make loans costlier
+#Crypto
+
+📍 US · 📰 Cointelegraph.com News · ✅ 2 sources
+https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly confirmed by the Cointelegraph article.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
+  Groq Qwen: PASS - All factual claims regarding Bitcoin's price, inflation impact, and ETF outflows are directly supported by the provided sources.
+  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
+---
+🇺🇸 STOCKS RISE AS RARE EARTH MINERS SURGE
+
+📌 US stocks climbed as rare earth mining companies saw a big price rally.
+📊 S&P 500: Higher
+💡 Stock market gains often boost retirement funds and investment values.
+#Stocks
+
+📍 US · 📰 Nasdaq · ✅ 2 sources
+https://news.google.com/rss/articles/CBMif0FVX3lxTE9tNUJKMXZ1QTNjMks0WTc1SHd2aER6OFQ0M2F2enZwWldEZnRueWotSDNQRV9QODFQOHh5RlRldVhvajdobFJSNW8yUk9VNl9sNjFLZEdaRThZWTRWS2lKSHlwOXZ5NXRnbVF6Q2p0dTNzUlhMa3JLWUcwcEpCWjQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about US stocks rising, S&P 500 higher, and rare earth miners rally are confirmed by the Nasdaq source, and the general explanation is accurate.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited Nasdaq source and the general explanation is accurate.
+  Groq Qwen: PASS - All factual claims regarding the rise in US stocks and rare earth miners are supported by the provided sources, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-3686c176006a
+---
+🇺🇸 BITCOIN FACES MAJOR TEST IN 2027
+
+📌 Bitcoin's four-year cycle faces a test in 2027 due to rate hikes and quantum concerns.
+📊 $BTC
+💡 Higher rates usually make borrowing costlier.
+
+📍 US · 📰 International: Top News And Analysis · ✅ 2 sources
+https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about the 2027 test, rate hikes, quantum concerns, and the general rate effect are directly supported by the source
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source and the general statement is accurate.
+  Groq Qwen: PASS - All factual claims regarding the 2027 test, rate hikes, and quantum concerns are directly supported by the sources, and the location and source attribution are correct.
+  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
+---
+🇮🇳 SEBI ALLOWS NEW PSU BOND INVESTMENTS
+
+📌 Clearing corporations can now invest in state bonds, PSU bonds and gilt funds.
+#SEBI
+
+📍 India · 📰 SEBI · 🏛️ Official
+https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about SEBI allowing clearing corporations to invest in state, PSU bonds and gilt funds are directly confirmed by the SEBI circular.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources.
+  Groq Qwen: PASS - The post accurately reflects the source information regarding SEBI allowing clearing corporations to invest in state bonds, PSU bonds, and gilt funds, with correct location and source attribution.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-6b57ab43b7c6
+done: 2 post(s) this run
 === run 2026-12-23T17:36:33Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1380,121 +1498,3 @@ https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke
 🇺🇸 JAKE PAUL SELLS BITCOIN AT $82K
 
 📌 Jake Paul sold his bitcoin at $82,000 over fears of a crypto crash.
-📊 $BTC: $82,000
-#Crypto
-
-📍 US · 📰 Breaking News on Seeking Alpha · ✅ 2 sources
-https://seekingalpha.com/news/4684893-youtuber-turned-boxer-jake-paul-sells-bitcoin-at-82k-amid-crypto-crash-fears?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (price, sale, reason, location, source) are directly supported by the cited article.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding Jake Paul selling Bitcoin at $82,000 due to crash fears are directly supported by the provided sources, and the location and source attribution are correct.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: ~recursive/flint-latest:free returned an empty reply)
-  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC; breaking/unconfirmed: Breaking; fact-check only just passed (2 checkers)
----
-🇮🇳 CARLSBERG INDIA IPO SEES STRONG DEMAND ON FINAL DAY
-
-📌 Investors bid for over 4 times the shares offered in Carlsberg India's stock sale.
-📊 NII portion: 16.28x
-
-📍 India · 📰 Moneycontrol.com · ✅ 5 sources
-https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZTc5UDdNZW9TdnEyY0p4NWM0Vk9PM0xKckFpbk1RdnZnQmh3THVmelF1b1pJbEhKYmMyQlF4YVV6YUJtVmFkSmVhOE1oaE9KTUpJZE5iQ3dOWnpuamk4djhUeHJrbUd4dVlCMVVSUEpESE9BMFNnX3oyWmNIdzdYTXNwV1Q0MG54WU9wbnZRNTBZUzk1UXVHNFltUlM2bTZ4MU53T0xfTG9fZmo3aWRJODZsNEkyakhONlpmYmdlTDAzb2FWQjB0aUhQNmZYakEyeHZ6MXRUaWhXd3JVbDVXWmF4eUk5S3hKQjA4TjMyMNIB9AFBVV95cUxOeWNkMEpyc212SWhSZXFlX2lYQUFkNnhGX0hCQnBoemlGOTE1QUtKeVZYaU5oOXNyWnVnRzA0ZGRZUTd3WmtJeGludEpSbFRvanR4YnNYeU12YkV5b1RZTlpKbzBjZUVhbWtUc2w5ZWFFZWhxMjI0LWJLS3diUzYzQ0xnRW53bDFPZGxuSTgtLXExX243S2NCRWctVE5LTFBVeHowbHJfNE1ZOXBRWEp0ekU1M0pKLTltMkJoLTNZQW9rbExSTVI2V05CSm9HSlpET1g2aE4yaE9yUUMydURDQVVTZGM4Y1V4MlctYVBPbmFWX2xs?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The NII 16.28x figure is from CNBC TV18, not the cited Moneycontrol.com source
-  -> blocked by fact-check
----
-🇮🇳 STOCK MARKETS FALL AS CRUDE OIL PRICES RISE
-
-📌 Stock markets fell in early trade due to higher crude oil prices.
-💡 Higher oil prices can make fuel and everyday goods more expensive.
-#Markets
-
-📍 India · 📰 DT Next · ✅ 5 sources
-https://news.google.com/rss/articles/CBMioAFBVV95cUxPX1RlX0lMRHA4ekpRclNvcThoX09BRTNWRFBhNmRNUDkxalZqWlZoaVlmTUFpV092VFMybzQ0M1RaQ19fNTJXRnY2NGZBTXpEN05iZDlqYnhGWXJjb3huVlZoLWI0YmNUSjhhVHRvSHdETURSLVRYRkYwR2Y1OUhJRlhZODJPMFMzLWk2RnhjYml1cUU1OVFnbWR1cURiZ0gt0gGuAUFVX3lxTE1Xb0pWZWRiVjlQVnBTQ2sxek8yWVdXVHpqbWl2T0hzbEZkWEVnbTZ3bWV2MVcwMEFtNEctQ2x2Y1hJdzFuV0duQUdFTXBRZVlXOFV6MzNOTW5VQjZFQkxJTU16WDhLNDZrbmtvcER2TUJfSVlmZzh6WHhrYy1OZUR4RWFxY2JNWkdQajBCM2Z0d2EzVXNnWEN1NFdlS1gzTEZJUWFTVHlLVWE5TV8wZw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements are directly supported by the cited DT Next article and related sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the stock market decline and rising crude oil prices are directly supported by the provided sources, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-4eac5a371b65
-done: 2 post(s) this run
-=== run 2026-12-21T06:08:50Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-21T05:23:25Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-21T03:28:04Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
---- special
-🌅 MORNING BRIEF | 3 things to know today
-
-1️⃣ 🇮🇳 PERNOD RICARD INDIA FILES FOR IPO
-2️⃣ 🇺🇸 US MARKETS EYE KEY INFLATION AND JOBS DATA THIS WEEK
-3️⃣ 🇺🇸 INVESTORS WATCH US INFLATION AND TECH UPDATES THIS WEEK
-
-Follow @FinanceHubW to understand money, every day
-published to: website, Instagram Story
-89/171 sources returned news, 821 recent items
-165 new trusted stories, posting up to 0 this run
-done: 1 post(s) this run
-=== run 2026-12-21T01:36:58Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-82/171 sources returned news, 757 recent items
-160 new trusted stories, posting up to 2 this run
----
-🇮🇳 PERNOD RICARD INDIA FILES FOR IPO
-
-📌 The maker of Royal Stag filed secret papers for a stock market listing.
-📊 IPO target: Up to $1B
-#IPO
-
-📍 India · 📰 Economic Times · ✅ 6 sources
-https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricards-indian-subsidiary-confidentially-files-for-ipo-reports/articleshow/136907714.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (IPO filing, Royal Stag maker, $1 B target, location, source) are directly supported by the Economic Times article and listed sources.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the entity, action, location, source, and IPO target are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-40c52533372a
----
-🇺🇸 GOLD PASSES $3,650
-
-📌 Gold prices went above $3,650 as the US Dollar weakened.
-📊 $GOLD: $3,650+
-💡 A weaker dollar often makes gold more attractive to buyers.
-#Gold
-
-📍 US · 📰 FXStreet · ✅ 8 sources
-https://news.google.com/rss/articles/CBMivgFBVV95cUxPR0hBZW9ELWJPbWw1aUhuQjNhWkY3WmlZVHZBOGtsbmhJdGcyUjFjcGw4WFlkdUNTcndwdl9JaXE5MEdCNG8tdUQ0Rl95bDBnNk40UElURk1XQ1V0dVN0UHV2a2dfNHlIbGYwWGp5WnU4YXFhYWowUjdpbERQZ2x2bTJkaWFUZEYyeng3ZEhjMU9veWZaUTlyZ3FSOWFGek1OMEJrV2VuSzhMWllRUHN0ZWpHVUJSOTdWb2lLbzVR?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All price, dollar weakness, and location claims are directly supported by the FXStreet source; the general explanation is accurate.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited FXStreet article and the general explanation is accurate.
-  Groq Qwen: PASS - All factual claims regarding the gold price level, the cause (weaker dollar), and the source attribution are directly supported by the provided sources.
-  -> HOLD by risk gate: single stock: $GOLD
-skip (off-topic or nothing new): Dollar off highs but supported as traders prepare to stand down for holidays
-skip (off-topic or nothing new): Gold price today (December 21): Stable
-skip (off-topic or nothing new): Inflation cools, but Fed’s rate hikes on track
----
-🌏 ASIAN SHARES RISE
-
-📌 Stock markets in Asia went up today.
-#Asia
-
-📍 Asia · 📰 Reuters · ✅ 5 sources
-https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5
