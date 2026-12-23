@@ -1,0 +1,127 @@
+{
+ "writer": "Gemini",
+ "regions": [
+  {
+   "name": "EUROPE",
+   "text": "Russia will collect 7.94 trillion rubles ($96 billion) in oil and gas revenue."
+  },
+  {
+   "name": "MIDDLE EAST",
+   "text": "The energy agency warns the war involving Iran will reshape global energy for 25 years."
+  },
+  {
+   "name": "ASIA",
+   "text": "Controls on rare earth exports are being weighed 18 days before a suspension expires on Jan. 10."
+  }
+ ],
+ "story_ids": [
+  1,
+  36,
+  3,
+  15,
+  2,
+  34,
+  39
+ ],
+ "review": [
+  {
+   "slot": "big",
+   "story": 1,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "pol",
+   "story": 36,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "biz",
+   "story": 3,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "up",
+   "story": 15,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r1",
+   "story": 2,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r2",
+   "story": 34,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r3",
+   "story": 39,
+   "free_checkers": "passed"
+  }
+ ],
+ "cover_title": "Fed inflation measure",
+ "cover_dek": "Core inflation reached a three-year high, bolstering rate-hike bets.",
+ "big_headline": "Core PCE inflation, the Fed's preferred price gauge, hit a three-year high.",
+ "big_body": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month. Chip stocks weakened while rate-hike bets rose.",
+ "big_stat": "3.7%",
+ "big_stat_l1": "Expected year over year",
+ "big_stat_l2": "November PCE inflation rise",
+ "pol_headline": "Oil prices drop",
+ "pol_body": "Brent crude, a global measure of oil prices, fell about 3% to $91.01 a barrel on Wednesday. This ended a five-day run of rising prices that started at $83.10 a week ago.",
+ "pol_stat": "$91.01",
+ "pol_stat_l1": "price of a barrel",
+ "pol_stat_l2": "of Brent crude on Wednesday",
+ "biz_headline": "Ukraine legalizes crypto",
+ "biz_body": "President Volodymyr Zelenskyy signed a law setting licensing rules and taxes for digital assets starting in July 2027.",
+ "biz_stats": [
+  {
+   "value": "18%",
+   "name": "Income tax rate",
+   "note": "on profits"
+  },
+  {
+   "value": "5%",
+   "name": "Optional rate",
+   "note": "for older coins"
+  }
+ ],
+ "up_headline": "UK plans tokenisation roadmap",
+ "up_body": "The FCA and Bank of England set out initiatives to digitise markets, which could add up to £33 billion a year to UK GDP by 2035.",
+ "cover_photo": "dollars",
+ "big_photo": "fed",
+ "pol_photo": "tokyo",
+ "biz_photo": "mine",
+ "up_photo": "bitcoin",
+ "sources_used": [
+  "Baird Maritime",
+  "Bitcoin Magazine",
+  "Cointelegraph.com News",
+  "Crude Oil Prices Today",
+  "Economy",
+  "FCA",
+  "FXEmpire",
+  "HuffPost"
+ ],
+ "market": {
+  "title": "Shares, gold, bitcoin",
+  "rows": [
+   {
+    "chg": "+0.1%",
+    "color": "#0B6B3A",
+    "text": "<strong>US shares</strong> (the S&amp;P 500) closed at 7,355."
+   },
+   {
+    "chg": "+0.4%",
+    "color": "#0B6B3A",
+    "text": "<strong>Gold</strong> rose to about $3,622 an ounce."
+   },
+   {
+    "chg": "−2.1%",
+    "color": "#B4280E",
+    "text": "<strong>Bitcoin</strong> trades at about $46,969."
+   }
+  ]
+ },
+ "status": "published"
+}

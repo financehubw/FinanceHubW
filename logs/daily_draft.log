@@ -1,35 +1,49 @@
 /home/runner/work/FinanceHubW/FinanceHubW/magazine/daily_free.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   d = dt.datetime.utcnow().date()          # today's edition (published the same evening, Mon-Fri)
-103/171 sources returned news, 1180 recent items
-  big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  big #23 draft 2: Groq GPT-OSS: FAIL - The slide claims oil prices rose 1% due to Middle East attacks, which is not substantiated by the cited sources.
-  big: rejected: these numbers are not in the source: 100
-  big: story #23 ok in 226s
-  pol #12 draft 1: Groq GPT-OSS: PASS - All factual claims about the December consumer confidence index of 92.2 and its link to job worries, falling stocks, and Fed rate hikes are supported by the cited sources. | Groq GPT-OSS 20B: PASS - All factual claims are supported by the cited sources. | Groq Qwen: PASS - The slide accurately reflects the sources regarding the drop in US consumer confidence to 92.2 in December and the cited reasons (job worries, falling stocks).
-  pol: story #12 ok in 2s
+101/171 sources returned news, 1115 recent items
+  big #1 draft 1: Groq GPT-OSS: PASS - All factual statements are directly supported by the cited sources. | Groq GPT-OSS 20B: PASS - All factual claims are supported by the provided sources. | Groq Qwen: PASS - All factual claims regarding the three-year high, Dow Jones poll expectations (flat MoM, 3.7% YoY), and market reactions are supported by the provided sources.
+  big: story #1 ok in 202s
+  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  pol: story #11 failed in 195s
+  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  pol: story #2 failed in 4s
+  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count); this repeats the big story (hike, rate, reached); it must be a different story
+  pol: rejected: pol_headline must be 1-30 characters (it is 31); pol_stat must be 1-7 characters (it is 10); this repeats the big story (hike, rate, reached); it must be a different story
+  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  pol: story #7 failed in 14s
+  pol #36 draft 1: Groq GPT-OSS: PASS - All numbers, dates, and descriptions are directly supported by the cited Guardian article. | Groq GPT-OSS 20B: PASS - All numerical and factual statements are directly supported by the cited Guardian and Reuters reports. | Groq Qwen: PASS - All factual claims regarding the price drop, specific figures, duration of the previous trend, and the day of the week are directly supported by the provided sources.
+  pol: story #36 ok in 3s
+  biz: rejected: biz_stats needs exactly two figures; each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
+  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
+  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
+  biz: story #16 failed in 7s
+  biz: rejected: biz_stats note must be 1-18 characters; each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
+  biz: rejected: biz_stats note must be 1-18 characters; each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
   biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
-  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); these numbers are not in the source: 100.0, 8.0
-  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
-  biz: story #1 failed in 8s
-  biz: rejected: these numbers are not in the source: 2.0
-  biz: rejected: these numbers are not in the source: 2.0
-  biz #2 draft 3: Groq GPT-OSS: PASS - All numbers, events, and entities are confirmed by the Mint source (and corroborated by others). | Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources. | Groq Qwen: PASS - All factual claims regarding the House approval, the specific stock movements (Nvidia -5.3%, Nasdaq 100 -2%), and the cause (chip export curbs) are supported by the Mint source.
-  biz: story #2 ok in 10s
-  up #21 draft 1: Groq GPT-OSS: PASS - All factual claims about the dollar near a 21‑month high and markets awaiting US inflation data are supported by the cited sources. | Groq GPT-OSS 20B: PASS - All factual statements are supported by the cited sources. | Groq Qwen: PASS - The slide's claims about the dollar holding near a 21-month high and markets waiting for US inflation data are directly supported by the provided source headlines.
-  up: story #21 ok in 2s
-  r1 #15 draft 1: Groq GPT-OSS: PASS - The source explicitly states an estimate of up to £33 billion per year added to UK GDP by 2035 from tokenisation. | Groq GPT-OSS 20B: PASS - The slide’s claim that tokenisation could add up to £33 billion a year to UK GDP by 2035 is directly supported by the FCA source. | Groq Qwen: PASS - The slide's claim that tokenization could add up to £33 billion a year to UK GDP by 2035 is directly supported by the source text, which cites an estimate to that effect.
-  r1: story #15 ok in 2s
-  r2: rejected: region text must be 1-100 characters
-  r2 #27 draft 2: Groq GPT-OSS: PASS - The source confirms ESMA authorised fairCT as the Consolidated Tape Provider for bonds, matching the slide claim. | Groq GPT-OSS 20B: PASS - The slide accurately reflects ESMA’s authorization of fairCT as the Consolidated Tape Provider for bonds. | Groq Qwen: PASS - The slide accurately reflects the source's statement that ESMA authorised fairCT as the bond data provider (specifically the Consolidated Tape Provider).
-  r2: story #27 ok in 3s
-  r2 #32 draft 1: Groq GPT-OSS: PASS - Both sources confirm the $13 billion auction and the 5.440% high yield. | Groq GPT-OSS 20B: PASS - All numerical and factual details are directly supported by the cited sources. | Groq Qwen: PASS - All factual claims regarding the amount, bond type, and high yield are directly supported by the provided sources.
-  r2: story #32 ok in 7s
-  r3 #5 draft 1: Groq GPT-OSS: PASS - Sources confirm S&P cut Nvidia's rating to AA- citing potential export‑control violations | Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources. | Groq Qwen: PASS - The slide accurately reflects the sources, which confirm S&P cut Nvidia's rating to AA- due to potential export-control violations.
-  r3: story #5 ok in 5s
+  biz: story #2 failed in 7s
+  biz: rejected: biz_stats value must be 1-7 characters; this repeats the big story (hike, inflation, price, rate); it must be a different story
+  biz: rejected: biz_stats name must be 1-16 characters; this repeats the big story (high, hike, inflation, price); it must be a different story
+  biz: rejected: biz_stats needs exactly two figures; biz_stats value must be 1-7 characters
+  biz: story #7 failed in 8s
+  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
+  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
+  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
+  biz: story #11 failed in 14s
+  biz #3 draft 1: Groq GPT-OSS: PASS - All claims about the law, its July 2027 start, licensing rules, 18% tax and optional 5% rate for pre‑law coins are confirmed by the cited sources. | Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources. | Groq Qwen: PASS - All factual claims regarding the signing of the law, the effective date of July 2027, the 18% tax rate on profits, and the 5% optional rate for older coins are supported by the provided sources.
+  biz: story #3 ok in 3s
+  up: rejected: up_body must be 1-140 characters (it is 141)
+  up #15 draft 2: Groq GPT-OSS: PASS - All factual statements are directly supported by the FCA and Bank of England source. | Groq GPT-OSS 20B: PASS - All claims are directly supported by the FCA source. | Groq Qwen: PASS - All factual claims regarding the FCA and Bank of England's roadmap, the £33 billion GDP impact by 2035, and the purpose of digitizing markets are directly supported by the source text.
+  up: story #15 ok in 12s
+  r1 #2 draft 1: Groq GPT-OSS: PASS - The slide's claim of 7.94 trillion rubles ($96 billion) in oil and gas revenue is directly supported by the cited Oilprice.com article. | Groq GPT-OSS 20B: PASS - The slide’s claim matches the cited source’s figure of 7.94 trillion rubles ($96 billion) for Russia’s oil and gas revenue. | Groq Qwen: PASS - The specific figures for revenue (7.94 trillion rubles/$96 billion) and the subject (Russia) are directly supported by the Oilprice.com source.
+  r1: story #2 ok in 2s
+  r2 #34 draft 1: Groq GPT-OSS: PASS - All statements are directly supported by the cited IEA statements about a 25‑year impact. | Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources. | Groq Qwen: PASS - The slide accurately reflects the IEA chief's warning that the Iran war will reshape global energy for 25 years, as supported by the Oilprice.com source.
+  r2: story #34 ok in 3s
   r3: rejected: region text must be 1-100 characters
-  r3 #7 draft 2: Groq GPT-OSS: PASS - All claims about the CFTC suing California and it being the 13th state sued are confirmed by the sources. | Groq GPT-OSS 20B: PASS - All factual claims are supported by the sources. | Groq Qwen: PASS - The sources explicitly confirm that the CFTC sued California and that it is the 13th state the agency has sued.
-  r3: story #7 ok in 24s
-  r3: rejected: this repeats the big story (attacks, east, middle, oil); it must be a different story
-  r3 #3 draft 2: Groq GPT-OSS: PASS - The source article explicitly states the Canadian dollar hit an 11‑day high, supporting the slide claim. | Groq GPT-OSS 20B: PASS - The statement that the Canadian dollar reached an 11‑day high is directly supported by the Globe and Mail articles cited. | Groq Qwen: PASS - The claim that the Canadian dollar reached an 11-day high is directly supported by the headlines in the provided sources.
-  r3: story #3 ok in 3s
-no story passed the checks for the r3 slide; nothing published
+  r3: rejected: region text must be 1-100 characters
+  r3 #39 draft 3: Groq GPT-OSS: PASS - Both the weighing of export controls and the 18‑day timing before the Jan 10 suspension expiry are stated in the cited sources. | Groq GPT-OSS 20B: PASS - The statement that China is weighing rare earth export controls 18 days before a suspension expires on Jan. 10 is directly supported by the Oilprice.com source, and the Guardian source confirms China  | Groq Qwen: PASS - The slide accurately reflects the source text regarding the 18-day timeline before the Jan. 10 expiration of rare earth export controls.
+  r3: story #39 ok in 16s
+Draft ready for review: magazine/daily/2026-12-23/edition.json (not published)
