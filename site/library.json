@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "type": "daily",
+   "date": "2026-12-23",
+   "label": "Wed 23 Dec 2026",
+   "title": "Fed inflation measure",
+   "summary": "Core inflation reached a three-year high, bolstering rate-hike bets.",
+   "base": "media/daily/2026-12-23/",
+   "first": 1,
+   "slides": 7
+  },
+  {
    "type": "briefing",
    "date": "2026-12-22",
    "label": "Tue 22 Dec 2026",
