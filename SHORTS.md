@@ -1,10 +1,10 @@
 # Shorts catalog
 
-Every Short FinanceHubW has published, newest first: 186 so far, 78,317 YouTube views in total.
+Every Short FinanceHubW has published, newest first: 186 so far, 78,318 YouTube views in total.
 Views and watch-through (the average share of the Short that people watch) come from the YouTube Data and Analytics
 APIs and refresh daily. Each video file is kept in the [`shorts` release](../../releases/tag/shorts).
 
-_Updated 23 Dec 2026, 03:42 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
+_Updated 23 Dec 2026, 05:54 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
 
 | Cover | Short | Posted | Views | Watched | Links |
 |---|---|---|--:|--:|---|
@@ -35,7 +35,7 @@ _Updated 23 Dec 2026, 03:42 UTC by [`social/archive_shorts.py`](social/archive_s
 | <a href="https://youtube.com/shorts/gHukrmdPyi8"><img src="site/media/shorts/thumbs/clip_what_is_money_1947_2.jpg" height="112" alt=""></a> | **1947 educational film: What gives paper currency its value?**<br><sub>Real footage · Money History, in Real Footage</sub> | 6 Dec | 924 | 51% | [YouTube](https://youtube.com/shorts/gHukrmdPyi8) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_what_is_money_1947_2.mp4) |
 | <a href="https://youtube.com/shorts/jqct6C6yfWY"><img src="site/media/shorts/thumbs/hf_bank_freeze.jpg" height="112" alt=""></a> | **Your bank can freeze your money overnight**<br><sub>Money lesson · Money Truth, India</sub> | 6 Dec | 20 | 81% | [YouTube](https://youtube.com/shorts/jqct6C6yfWY) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/hf_bank_freeze.mp4) |
 | <a href="https://youtube.com/shorts/g6Ktj44YCKs"><img src="site/media/shorts/thumbs/clip_what_is_money_1947_1.jpg" height="112" alt=""></a> | **1947 educational film: Why modern society cannot run on barter**<br><sub>Real footage · Money History, in Real Footage</sub> | 6 Dec | 1,053 | 59% | [YouTube](https://youtube.com/shorts/g6Ktj44YCKs) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_what_is_money_1947_1.mp4) |
-| <a href="https://youtube.com/shorts/cacPRW8Ume8"><img src="site/media/shorts/thumbs/clip_jfk_tax_cut_1962_2.jpg" height="112" alt=""></a> | **President Kennedy: Tax cuts will benefit consumers and businessmen**<br><sub>Real footage · Money History, in Real Footage</sub> | 5 Dec | 3,225 | 76% | [YouTube](https://youtube.com/shorts/cacPRW8Ume8) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_jfk_tax_cut_1962_2.mp4) |
+| <a href="https://youtube.com/shorts/cacPRW8Ume8"><img src="site/media/shorts/thumbs/clip_jfk_tax_cut_1962_2.jpg" height="112" alt=""></a> | **President Kennedy: Tax cuts will benefit consumers and businessmen**<br><sub>Real footage · Money History, in Real Footage</sub> | 5 Dec | 3,226 | 76% | [YouTube](https://youtube.com/shorts/cacPRW8Ume8) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_jfk_tax_cut_1962_2.mp4) |
 | <a href="https://youtube.com/shorts/3ZDy3hWCnEU"><img src="site/media/shorts/thumbs/whatif_nvda_2010.jpg" height="112" alt=""></a> | **$1,000 in Nvidia in 2010 is now worth this**<br><sub>Data race · What If You Invested?</sub> | 5 Dec | 78 | 99% | [YouTube](https://youtube.com/shorts/3ZDy3hWCnEU) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/whatif_nvda_2010.mp4) |
 | <a href="https://youtube.com/shorts/JXjP26PPYzw"><img src="site/media/shorts/thumbs/clip_jfk_tax_cut_1962_1.jpg" height="112" alt=""></a> | **President Kennedy: Across-the-board cut in corporate and personal taxes**<br><sub>Real footage · Money History, in Real Footage</sub> | 5 Dec | 786 | 80% | [YouTube](https://youtube.com/shorts/JXjP26PPYzw) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_jfk_tax_cut_1962_1.mp4) |
 | <a href="https://youtube.com/shorts/rkb61y-ObuU"><img src="site/media/shorts/thumbs/clip_truman_meat_1946_2.jpg" height="112" alt=""></a> | **President Truman: Lifting meat caps does not end overall price control**<br><sub>Real footage · Money History, in Real Footage</sub> | 5 Dec | 79 | 21% | [YouTube](https://youtube.com/shorts/rkb61y-ObuU) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_truman_meat_1946_2.mp4) |
