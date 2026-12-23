@@ -1,3 +1,25 @@
+=== run 2026-12-23T01:01:49Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+90/171 sources returned news, 837 recent items
+175 new trusted stories, posting up to 1 this run
+---
+🇯🇵 JAPAN CENTRAL BANK AGREES TO KEEP RAISING RATES
+
+📌 Japan's central bank agreed to keep raising rates after hitting 1.5% in December.
+📊 BOJ Rate: 1.5%
+
+📍 Japan · 📰 The Straits Times World News · ✅ 5 sources
+https://www.straitstimes.com/business/bank-of-japan-board-agreed-to-keep-hiking-rates-october-minutes-show
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (rate level, December timing, agreement to keep raising) are directly supported by the cited Straits Times article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source.
+  Groq Qwen: PASS - All factual claims regarding the BOJ's decision to keep raising rates and the 1.5% rate level are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-d11c99001c41
+done: 1 post(s) this run
 === run 2026-12-22T23:04:17Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1476,25 +1498,3 @@ done: 1 post(s) this run
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
 daily cap: 12, room left in the last 24h: 2
 77/171 sources returned news, 626 recent items
-127 new trusted stories, posting up to 2 this run
----
-🌐 BITCOIN HOLDS ABOVE $46,000
-
-📌 Bitcoin stayed above $46,000 despite money leaving crypto funds.
-📊 $BTC: Above $46,000
-#Crypto
-
-📍 Global · 📰 Yahoo Finance · ✅ 4 sources
-https://news.google.com/rss/articles/CBMilwFBVV95cUxPTk5qYWV3RlZXNzNUYTl1aDRrLTVxXy1SMXk5SFFScGJKWXVnOHZhSnQtOVBaUGxRTHVfMlQzdl8zeF9MWl90UEprWEVUeXdOeGxMZ09KQ1E4dkQ1OVRtdXpJOEcxTF9BR1RrdkxTVzgyMzYzX2daTHFUbkxmZmZVOXZpcFJyOUZEUnIyQ0UyZkFBSUxhQUtB?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim about money leaving crypto funds is not directly supported; the source mentions ETF outflows, not crypto fund withdrawals.
-  -> blocked by fact-check
----
-🌐 TRADER CLOSES $56M BITCOIN AND ETHER BETS
-
-📌 A large trader closed $56.42M in $BTC and $ETH bets (longs), making $336,900.
-📊 Positions closed: $56.42M
-
-📍 Global · 📰 www.tokenpost.com · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ER0M1OFZnWURSVUI2ZXpucTV0T1dIWU5BMENxaDhIUEZlYXB3YnpJODlrR3lfWTNRZnYyODdId1N0Q3FwYnhJNGNvN2w4U2RacnlmeGR1RFNfdw?oc=5
-  written by Gemini
