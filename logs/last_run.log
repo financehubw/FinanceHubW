@@ -1,3 +1,78 @@
+=== run 2026-12-23T09:54:46Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+98/171 sources returned news, 1095 recent items
+228 new trusted stories, posting up to 2 this run
+---
+🇺🇸 US STOCK FUTURES RISE AHEAD OF INFLATION DATA
+
+📌 Stock futures climb as markets await the November US PCE inflation data release.
+💡 Inflation data shapes expectations for future interest rates.
+#USMarkets
+
+📍 US · 📰 Goodreturns · ✅ 6 sources
+https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaWdJZ0RlbWN5OFNxU3RCOURWczlySmdvaFJBOFBhNFJLc2NXMGVfQkRDNV8zbnhLYmFtN3BhOGZaVW9xeFB5ZVhjR1hUeTFDRHVQSkhFVXR3dUlSbWxuZUZ5dXF0UEdleE1Cblo3TEZpOHo2YkQ5RXFOeEpzWmF4Ym14ZDNfZTg4REZBSGtEcWNoZEppLVFyd2tEZTUzX0doVWktaE40blZyRElVUUhPYkFaZDNtVXB2U2hnaW9QQ1BsUWJ1Z1FaYVNsRGxpYWIyeHNkeUlMdHVmd2Zl?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - Limapagi source reports futures falling, contradicting the claim that futures rose ahead of the data.
+  -> blocked by fact-check
+---
+🇮🇳 SENSEX AND NIFTY FALL AS IT STOCKS DROP
+
+📌 The share market fell because technology company shares dropped in value.
+📊 Sensex: 82,711.59 (-0.14%)
+
+📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 5 sources
+https://www.thehindubusinessline.com/markets/it-stocks-weigh-on-sensex-nifty-rupee-nears-93/article71848233.ece
+  written by Gemini
+  Groq GPT-OSS: PASS - All numbers, market direction, cause (IT stocks), and source details are directly supported by the cited article.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the Sensex value, percentage drop, and the cause (IT stocks) are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-357996104817
+---
+🌏 ASIAN CURRENCIES DROP AGAINST RISING DOLLAR
+
+📌 Asian currencies fell as the US dollar grew stronger before US inflation data.
+💡 A stronger dollar can make imported goods costlier for other countries.
+#Forex
+
+📍 Asia · 📰 Economies.com · ✅ 6 sources
+https://news.google.com/rss/articles/CBMisgFBVV95cUxOaWNvdUNIRkY4eTRuTFpfdHZQdjZSOUQtTlJma05qcDVlTkc2am43cGtyMHJNTThWSlpwVnBSNzVoRzNNbHREYklyQ2NONmxLeE9mb0xNb05BTlRqRlBHei1WLVRxR1IzNDB6ZWgzZWlTWU11UnpUVzJpSzBaYWtkbTNMSDlNdUpWNUp0cmxGT19yN1lTOV9jTG5qSHMyMzh4MHBhRUF3enZRdS1TVGlBOXF3?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about Asian currencies falling, a stronger dollar, and timing before US inflation data are directly supported by the cited sources.
+  Groq GPT-OSS 20B: FAIL - The post cites Economies.com as the source but claims Asian currencies fell, while the Economies.com article focuses on the Australian dollar, not all Asian currencies, and the place is listed as Asia
+  -> blocked by fact-check
+---
+🇮🇳 SEBI TARGETS 2027 FOR BOND TOKENISATION
+
+📌 SEBI plans to finish a corporate bond tokenisation (digital ownership of assets) pilot by mid-2027.
+#SEBI
+
+📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 2 sources
+https://www.thehindubusinessline.com/markets/sebi-eyes-mid-2027-for-completing-corporate-bond-tokenisation-pilot/article71848151.ece
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited article.
+  Groq GPT-OSS 20B: FAIL - Source name does not match the actual article source
+  -> blocked by fact-check
+---
+🌐 OIL PRICES FALL AS TRUMP RULES OUT IRAN ATTACK
+
+📌 Oil prices dropped after Donald Trump said he has no immediate plan to attack Iran.
+#Oil
+
+📍 Global · 📰 Reuters · ✅ 8 sources
+https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about oil prices falling and Trump's comment are directly supported by the Reuters source
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the drop in oil prices and Trump's statement about no immediate plan to attack Iran are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: PASS - All factual claims, the location, and the source are directly supported by the provided references.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-174251658827
+done: 2 post(s) this run
 === run 2026-12-23T07:58:56Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1423,78 +1498,3 @@ https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ
   Groq GPT-OSS: PASS - All statements about the Senate approving AI chip export control bills and sending them to the House are directly supported by the CNBC source.
   Groq GPT-OSS 20B: FAIL - Number of sources claim unsupported
   -> blocked by fact-check
----
-🇺🇸 US MARKETS EYE KEY INFLATION AND JOBS DATA THIS WEEK
-
-📌 Key US reports on inflation, housing, and the job market are due out this week.
-💡 Inflation data shows how fast everyday prices are rising across the country.
-
-📍 US · 📰 CNBC · ✅ 2 sources
-https://news.google.com/rss/articles/CBMivgFBVV95cUxPNUFuUm42MW1Vb18tMjd2ZGJNSXkzbWM3YUFCSWw0Nk5GTjgwM3dwQ1FSSVhaTkFIMWVfSmNjSkJTX0pzd1U2RjIxWU5PWDhaaDc0TU1fdDR4d2ZsSEJuWkNrWjR4TTh1WU5TM29rbkhYUTdRMDhPb0tyYnh5anh2aVVlVk5zdVNVZk9DRElYOUhxQkdQXzNNYTlYMmNQczRpR3ZEYWpSRFRTYTFzcXFMMGRzdDhYUTBUbm50N1Nn?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about upcoming US inflation, housing, and jobs reports are directly supported by the CNBC source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited CNBC article and the US Top News and Analysis source.
-  Groq Qwen: PASS - The post accurately reflects the source's mention of upcoming inflation, housing, and labor market reports, and the general explanation of inflation is correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-f492b1c3ea04
----
-🇺🇸 INVESTORS WATCH US INFLATION AND TECH UPDATES THIS WEEK
-
-📌 Markets focus on upcoming US inflation data and key tech news this week.
-💡 Inflation data shows how fast prices for everyday goods and services are rising.
-#Inflation
-
-📍 US · 📰 Barron's
-https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTG54NEl2ZGxVVkRvOGpfeGZ0R1h5RlNfbVFTWUY3ZjhfN28yd00yUXY1RzdyaTAtOVNpaEpYUjhTYUtJSm9Tb19VeDAzRE5jV0VuSlpwMUxjc0FCb3BBTG9rZ3JILXZyZTBCSlQwT0F1QjZXQ1dzQWIxZVhLUE5hYU0zVVQ5NkJ1?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements are directly supported by the Barron's article and no unsupported specifics are included.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the Barron's article.
-  Groq Qwen: PASS - The post accurately reflects the source title regarding US inflation data and tech updates (Anthropic/Nasdaq 100) for the week, with correct location and source attribution.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-090ae6e20445
-done: 2 post(s) this run
-=== run 2026-12-20T18:46:45Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-27/171 sources returned news, 178 recent items
-89 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-20T17:22:28Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 567618d7b4
-daily cap: 12, room left in the last 24h: 2
-80/171 sources returned news, 620 recent items
-130 new trusted stories, posting up to 2 this run
----
-🇮🇳 DALAL STREET EYES US GDP, INFLATION AND OIL PRICES
-
-📌 Investors are tracking US growth, inflation data, and oil prices this week.
-#DalalStreet
-
-📍 India · 📰 Moneycontrol.com
-https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNFhKZTVkTlBUbDNJY3pNU2szUTlaU0xDRTJVQlB4QWpwSDVRb2FBUVI0V2pJb2syc2xWVGpDeU54b3hEOWMyNlcxUmRWZHlVc192bDZ5eExmdmJ4UVBJRkR1d0xTNDVOX0FqdTdnWXZzVmtpeGpXcUllT1FDNE1iMjF3NzQ5czd5MUtyU2VlVXV3ZEFXYXdranJHMWo5Q3g0THlUaDl1YUs5RTJ1a0ctRksxRE16cFF1UExjRWhVNEZqU3htZjJDdWRYV1VvMTVqZ1l3R2tMc1pILUdvV0xuemtCVUpEZ9IB5gFBVV95cUxQNFhKZTVkTlBUbDNJY3pNU2szUTlaU0xDRTJVQlB4QWpwSDVRb2FBUVI0V2pJb2syc2xWVGpDeU54b3hEOWMyNlcxUmRWZHlVc192bDZ5eExmdmJ4UVBJRkR1d0xTNDVOX0FqdTdnWXZzVmtpeGpXcUllT1FDNE1iMjF3NzQ5czd5MUtyU2VlVXV3ZEFXYXdranJHMWo5Q3g0THlUaDl1YUs5RTJ1a0ctRksxRE16cFF1UExjRWhVNEZqU3htZjJDdWRYV1VvMTVqZ1l3R2tMc1pILUdvV0xuemtCVUpEZw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about investors tracking US growth, inflation data, and oil prices this week are supported by the Moneycontrol article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Moneycontrol article.
-  Groq Qwen: PASS - The post accurately reflects the source title regarding Dalal Street tracking US GDP, inflation (PCE), and oil prices, with matching location and source attribution.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-4fec08f1325b
----
-🇮🇳 INDIA FACES TENSION OVER INFLATION AND CURRENCY GOALS
-
-📌 India's monetary policy faces a conflict between inflation and currency goals.
-💡 Balancing price rises and currency strength can influence interest rates.
-#RBI
-
-📍 India · 📰 Business Standard
-https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbEZfVGw4aFhGSkhSS1VabzRmTmFwY0tCUk5qYU9MV1JzZHpzZ0F2TWllQ2g0YWZ5bEdSb3FJR0l5V0c2NXhzY2JRZXJ1N05HemVlcnE3UnF2UUtwelB1d1BrSnMyX1p2WUVJS1djRUJJNk9XZFF3R0FHSUQ5dWhsWjl6c3hsaDlBU3FESVZxVDhTS1YzRHk5b3Y0eXM5YVZBakhtTEhYNnc4X1hVSF9oTWJlb3FsVVNPaU1CM3lPWS1ZSzdkTFYzdXAyQ2NfU044UjM4ZDZ0blIyZG5tY2c?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements are directly supported by the Business Standard article and no unsupported specifics are included.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - The post accurately reflects the source headline regarding the conflict between inflation and currency goals in India's monetary policy, and the general explanation is correct.
