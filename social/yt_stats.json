@@ -7,9 +7,9 @@
  },
  "analytics": "ok",
  "traffic_sources": {
-  "SHORTS": 72015,
-  "YT_SEARCH": 2358,
-  "YT_OTHER_PAGE": 1404,
+  "SHORTS": 73175,
+  "YT_SEARCH": 2376,
+  "YT_OTHER_PAGE": 1425,
   "YT_CHANNEL": 278,
   "SUBSCRIBER": 31,
   "EXT_URL": 29,
@@ -21,8 +21,8 @@
   "PLAYLIST": 2
  },
  "countries": {
-  "US": 54229,
-  "CA": 3320,
+  "US": 55320,
+  "CA": 3353,
   "GB": 2444,
   "AU": 1316,
   "DE": 948,
@@ -635,7 +635,7 @@
    "views": 1880,
    "likes": 9,
    "comments": 1,
-   "avg_view_pct": 88.9,
+   "avg_view_pct": 89.0,
    "avg_view_sec": 16,
    "subs_gained": 1,
    "shares": 1
@@ -2063,7 +2063,7 @@
    "views": 84,
    "likes": 0,
    "comments": 1,
-   "avg_view_pct": 72.8,
+   "avg_view_pct": 73.5,
    "avg_view_sec": 15,
    "subs_gained": 0,
    "shares": 0
@@ -2259,7 +2259,7 @@
    "views": 3226,
    "likes": 68,
    "comments": 4,
-   "avg_view_pct": 75.5,
+   "avg_view_pct": 75.6,
    "avg_view_sec": 17,
    "subs_gained": 5,
    "shares": 19
@@ -2609,7 +2609,7 @@
    "views": 1108,
    "likes": 9,
    "comments": 1,
-   "avg_view_pct": 61.5,
+   "avg_view_pct": 61.4,
    "avg_view_sec": 12,
    "subs_gained": 0,
    "shares": 0
@@ -2622,7 +2622,11 @@
    "duration": "PT24S",
    "views": 1047,
    "likes": 3,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 52.2,
+   "avg_view_sec": 12,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "pxQgMrUvylg",
@@ -2630,7 +2634,7 @@
    "posted": "2026-12-22T15:02:36Z",
    "title": "SEC Chair Gensler: We are not a climate regulator #Shorts",
    "duration": "PT24S",
-   "views": 993,
+   "views": 992,
    "likes": 2,
    "comments": 1
   },
@@ -2640,7 +2644,7 @@
    "posted": "2026-12-23T15:41:30Z",
    "title": "SEC Chair Gensler: Predictive data analytics proposal is technology neutral #Shorts",
    "duration": "PT17S",
-   "views": 291,
+   "views": 495,
    "likes": 1,
    "comments": 1
   }
