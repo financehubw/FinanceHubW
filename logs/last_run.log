@@ -1,3 +1,42 @@
+=== run 2026-12-23T02:53:22Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 6b82627abd
+daily cap: 12, room left in the last 24h: 1
+87/171 sources returned news, 877 recent items
+184 new trusted stories, posting up to 1 this run
+---
+🌏 ASIAN STOCKS RISE AS TRUMP QUESTIONS CHIP RULES
+
+📌 Asian stocks rose after Donald Trump questioned chip export rules. Kospi gained 1.9%.
+📊 Kospi: +1.9%
+📊 US Treasury Yields: >5%
+#Stocks
+
+📍 Asia · 📰 Economic Times · ✅ 8 sources
+https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-trump-cautious-on-chip-curbs/articleshow/136966119.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the Economic Times source.
+  Groq GPT-OSS 20B: FAIL - The claim that there are 8 sources is unsupported; the list contains only 6.
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN STOCKS SET TO OPEN FLAT AS OIL RISES
+
+📌 Indian shares pointed to a flat start as crude oil hit $94.
+📊 Crude oil: $94
+💡 Higher oil prices usually make fuel and transport more costly.
+#Nifty
+
+📍 India · 📰 Mint · ✅ 5 sources
+https://www.livemint.com/market/indian-shares-seen-opening-flat-oil-surge-dents-sentiment-11797992646409.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited Mint article and related sources.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
+  Groq Qwen: PASS - All factual claims regarding the flat market open, the $94 oil price, and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-f3f2f3fe9fa9
+done: 1 post(s) this run
 === run 2026-12-23T01:01:49Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1459,42 +1498,3 @@ published to: website, Instagram Story
   -> posted https://x.com/FinanceHubW/status/web-5b5da514e679
 done: 1 post(s) this run
 === run 2026-12-20T10:47:13Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-20T08:52:21Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: fb27d915cc
-held post expired: fbe65fefc0
-daily cap: 12, room left in the last 24h: 1
-82/171 sources returned news, 632 recent items
-re-check of earlier post: 3 fail / 1 pass
-131 new trusted stories, posting up to 1 this run
----
-🇮🇳 GOLD PRICES HOLD STEADY AFTER ₹1,900 WEEKLY DROP
-
-📌 Gold rates held steady on Sunday after falling by ₹1,900 during the week.
-📊 Weekly drop: ₹1,900
-💡 Gold jewelry and coins cost less after a price drop.
-
-📍 India · 📰 Flickonclick · ✅ 7 sources
-https://news.google.com/rss/articles/CBMib0FVX3lxTE9DeTFqYzM2aGZnNVRmQ3BCQ3gtUnpYd3lNMFFqaGtZb0dXRGlad1FNd1kzVFVVUXhLV2IxV1BHSUFhMU9lQWVjVTVlWXlobXAyT3J2Z2RpTDVFZjVodkE2X2g4MWt6UHR3SDJhX3pVVQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about the ₹1,900 weekly drop and steady rates are directly supported by the Flickonclick source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Flickonclick source and the general explanation is accurate.
-  Groq Qwen: PASS - The factual claims regarding the steady gold prices and the specific weekly drop amount are directly supported by the primary source title.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-e9943957c58d
-done: 1 post(s) this run
-=== run 2026-12-20T06:59:09Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-77/171 sources returned news, 626 recent items
