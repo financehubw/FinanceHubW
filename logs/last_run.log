@@ -1,3 +1,48 @@
+=== run 2026-12-23T11:56:45Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: f5cadf80a5
+daily cap: 12, room left in the last 24h: 1
+89/171 sources returned news, 945 recent items
+243 new trusted stories, posting up to 1 this run
+skip (off-topic or nothing new): Treasury yields are little changed ahead of PCE inflation data
+---
+🇺🇸 STOCK FUTURES RISE AHEAD OF INFLATION DATA
+
+📌 US stock futures ticked up before key inflation and growth reports.
+📊 Dow Futures: +0.33%
+💡 Inflation reports show price trends and help shape interest rates.
+
+📍 US · 📰 CoinGape · ✅ 4 sources
+https://news.google.com/rss/articles/CBMikwFBVV95cUxOVHJDSXJ4RHpzN1JDdWJYZmgyNUNzcy1YMy1VUVdtNlV6b3lqX3NWUG1kYVR2Rmw4cnJqZWlvVEZTYVp0ZVQ5MGZPQjNYQ1BUZ1M3bnBWT3lvb0xiT0U5N0lQMXBWSDVmUmVUeUtvVjZJaWgzS3EzYjA3RTdIRmkxMDhYUUhCeHBndjJkVl9ZRHB6WTg?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (futures rise, +0.33% Dow, inflation context) are directly backed by the listed sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
+  Groq Qwen: PASS - All factual claims, including the specific 0.33% rise in Dow futures and the context of upcoming inflation data, are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+skip (off-topic or nothing new): Mint Explainer: Will gold regain its shine in 2027?
+skip (off-topic or nothing new): Sterling holds at multi-month lows against dollar ahead of US inflation data
+---
+🇪🇺 EUROPEAN STOCKS RISE
+
+📌 European shares grew for the fifth day led by banks and defense.
+💡 Stock market gains can lift retirement accounts and investments.
+#Europe
+
+📍 Europe · 📰 Economic Times · ✅ 6 sources
+https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSGpjUXBUS1NIaHNZTHhKYXRHZkpveGlnaDVZTmdmdXNtOTNfZmNOaWQ4U0laYlZsNThBVkxWUDJhRk05cnR3Vjl1UnM3aXpwemwyYktlUEw5YjA5UEpEVERwd0FxVlROX2JwLS0xOUsyWEtscXV6czZJM1JLOG5sZF9HbHJPN0dOWTBlZ3FUcDBNcnVoQ2NEeVJmNjdkZ2pwcXJnVHNyQVhEZWlpNjhpZXhzN1RYbXFraTBnRzlIVm80Y2J6ZXdzSHk4amtFdFUyVlJiTUM4cGFkcmFjNUwtUWxtVlbSAeoBQVVfeXFMUFBfY3FldmtFMWlmX2lUTkN2MkZ3RzdrcGFYNFlFdC1ROGN6UTVDb0hmb2oxbnlhbjJ4SFpSSWN0c2o0eTdVVUVVVG80S0J4SG1WUV9FLVRiaE4zekhLN3dNdFE5NUtvbmZIMGJ1RC03cG9YT3JEam1yallMLVMxOV9QZjR4M3I0LWVWTVB6MWN2ZXJ6VTZSWl83RndFTjEtWVliTjIwQkZ4MkZuRHczd1I3SXZqM2M1UFdqWG5WY2g5bTBVbm9GWFgydkZid0E2SldFaFNyVWUwZXhTTHRnNF9WZ0taMWlKcGhR?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited sources
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the listed sources.
+  Groq Qwen: PASS - All factual claims regarding the fifth day of gains, leadership by banks and defense, and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-d197d9fa9938
+done: 1 post(s) this run
 === run 2026-12-23T09:54:46Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1453,48 +1498,3 @@ daily cap: 12, room left in the last 24h: 1
 105 new trusted stories, posting up to 0 this run
 done: 0 post(s) this run
 === run 2026-12-20T21:30:31Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-73/171 sources returned news, 569 recent items
-110 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-20T21:13:26Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-72/171 sources returned news, 543 recent items
-110 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-20T19:20:01Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 3
-76/171 sources returned news, 583 recent items
-139 new trusted stories, posting up to 2 this run
----
-🇫🇷 FRANCE CAN BLOCK BITCOIN TRADES UNDER NEW TAX RULES
-
-📌 Platforms must block crypto withdrawals if users fail to provide tax details.
-📊 Deadline: Jan. 1
-
-📍 France · 📰 CryptoSlate · ✅ 2 sources
-https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about France blocking crypto withdrawals/trades, the Jan 1 deadline, and source attribution are directly supported by the cited CryptoSlate and PrimeXBT articles.
-  Groq GPT-OSS 20B: FAIL - The post claims there are 2 sources, but lists three, making that factual claim unsupported.
-  -> blocked by fact-check
----
-🇺🇸 US SENATE APPROVES AI CHIP EXPORT CONTROLS
-
-📌 The Senate passed bills to tighten rules on selling AI chips abroad, sending them to the House.
-
-📍 US · 📰 CNBC · ✅ 7 sources
-https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about the Senate approving AI chip export control bills and sending them to the House are directly supported by the CNBC source.
-  Groq GPT-OSS 20B: FAIL - Number of sources claim unsupported
-  -> blocked by fact-check

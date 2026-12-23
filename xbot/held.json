@@ -1,15 +1,5 @@
 [
  {
-  "id": "f5cadf80a5",
-  "text": "🇺🇸 GALAXY DIGITAL TO PAY BITGO $100M\n\n📌 A court ordered Galaxy Digital to pay BitGo $100 million over a failed merger.\n📊 BitGo shares: +8%\n#Crypto\n\n📍 US · 📰 The Block · ✅ 6 sources\nhttps://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
-  "why": [
-   "crypto: Crypto"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-22T10:25:50Z",
-  "approved": false
- },
- {
   "id": "7781a36528",
   "text": "🇺🇸 US CHIP STOCKS TUMBLE ON CHINA EXPORT LIMITS\n\n📌 Nvidia fell 5.3% after US lawmakers voted to tighten chip export rules to China.\n📊 $NVDA: -5.3%\n\n📍 US · 📰 Mint · ✅ 3 sources\nhttps://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-falls-5-amd-drops-8-as-chip-export-curbs-trigger-ai-stock-selloff-nasdaq-100-sinks-2-11797954495485.html",
   "why": [
@@ -38,6 +28,16 @@
   ],
   "quote_tweet_id": null,
   "held_at": "2026-12-23T07:58:43Z",
+  "approved": false
+ },
+ {
+  "id": "565f9873d5",
+  "text": "🇺🇸 STOCK FUTURES RISE AHEAD OF INFLATION DATA\n\n📌 US stock futures ticked up before key inflation and growth reports.\n📊 Dow Futures: +0.33%\n💡 Inflation reports show price trends and help shape interest rates.\n\n📍 US · 📰 CoinGape · ✅ 4 sources\nhttps://news.google.com/rss/articles/CBMikwFBVV95cUxOVHJDSXJ4RHpzN1JDdWJYZmgyNUNzcy1YMy1VUVdtNlV6b3lqX3NWUG1kYVR2Rmw4cnJqZWlvVEZTYVp0ZVQ5MGZPQjNYQ1BUZ1M3bnBWT3lvb0xiT0U5N0lQMXBWSDVmUmVUeUtvVjZJaWgzS3EzYjA3RTdIRmkxMDhYUUhCeHBndjJkVl9ZRHB6WTg?oc=5",
+  "why": [
+   "fact-check only just passed (2 checkers)"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-23T11:56:35Z",
   "approved": false
  }
 ]
