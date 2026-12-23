@@ -1,3 +1,28 @@
+=== run 2026-12-23T04:58:28Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 07907c1e47
+daily cap: 12, room left in the last 24h: 1
+91/171 sources returned news, 860 recent items
+169 new trusted stories, posting up to 1 this run
+---
+🇺🇸 GOLD HOLDS STEADY NEAR $3,600
+
+📌 Gold prices stayed flat near $3,600 as markets await US inflation data.
+📊 Gold: $3,600
+💡 Inflation data helps central banks decide whether to raise or cut interest rates.
+#Gold
+
+📍 US · 📰 FXStreet · ✅ 3 sources
+https://news.google.com/rss/articles/CBMixwFBVV95cUxOVzA0c3ZqWENTdFhmc0dTWVRYa3F5THl4X25xV3JXS1NqQ2RNaHBLbGowelhQbXJpYmtLQXBmNnE0NzRqWXZWbnM1OENCYmZ4eGFXbUtLNGxMdW4ybmVoanlfdVVZblA2LXl0eHhWREZ3bDVYTklYQUZVOFVuVEdMWGxWVXM3NDlGSzY4WElOampKNXE5NlJxYWlITU1SMkNtOGcxNk5SeEJzUXFRdC1JcEFraTA2VlFndHNDMVNkazk4d3R3RkZr?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about gold price, flatness, and US inflation data are directly supported by the FXStreet source.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the FXStreet source.
+  Groq Qwen: PASS - All factual claims regarding gold price, market sentiment, and source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-f0b9dba463af
+done: 1 post(s) this run
 === run 2026-12-23T02:57:44Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1473,28 +1498,3 @@ models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, Open
 daily cap: 12, room left in the last 24h: 1
 74/171 sources returned news, 619 recent items
 137 new trusted stories, posting up to 1 this run
-skip (off-topic or nothing new): Corpay, Inc. (CPAY) stock price, news, quote and history
----
-🇮🇳 FOREIGN INVESTORS BUY RS 10,393 CRORE IN INDIA
-
-📌 Foreign investors bought Rs 10,393 crore of Indian shares last week.
-📊 FPI Buying: ₹10,393 crore
-
-📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 8 sources
-https://www.thehindubusinessline.com/markets/oil-fii-trading-activity-us-gdp-inflation-data-key-market-drivers-next-week-analysts/article71837801.ece
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited source.
-  Groq GPT-OSS 20B: FAIL - The post claims there are 8 sources, but only five are listed, which is unsupported.
-  -> blocked by fact-check
----
-🇮🇳 GOLD RETURNS TURN NEGATIVE IN 2026
-
-📌 Gold gave negative returns in 2026 after a strong two-year rally.
-📊 Base investment: ₹1 lakh
-💡 Past price gains do not guarantee future positive returns.
-#Gold
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/money/personal-finance/fd-vs-debt-mutual-funds-vs-gold-vs-savings-account-where-would-rs-1-lakh-have-earned-the-highest-returns-in-2026-11797763461417.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about gold's negative returns in 2026 and the prior rally are directly supported by the Livemint article.
