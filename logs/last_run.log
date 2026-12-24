@@ -1,3 +1,97 @@
+=== run 2026-12-24T13:59:04Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 565f9873d5
+held post expired: c3f57a948e
+held post expired: 356072b5c2
+daily cap: 12, room left in the last 24h: 2
+92/171 sources returned news, 1028 recent items
+re-check of earlier post: 5 fail / 0 pass
+259 new trusted stories, posting up to 2 this run
+---
+🇺🇸 US STOCK FUTURES RISE ON US-CHINA TRADE TRUCE
+
+📌 US stock futures rose after the US and China reached a trade truce.
+💡 Better trade ties between major economies often boost market confidence.
+#Stocks
+
+📍 US · 📰 Reuters · ✅ 3 sources
+https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims are directly supported by the Reuters source.
+  Groq GPT-OSS 20B: FAIL - The post claims there are 3 sources, but 5 are listed.
+  -> blocked by fact-check
+---
+🇷🇺 RUSSIA'S LARGEST BANK LAUNCHES CRYPTO TRADING
+
+📌 Sberbank added $BTC and $ETH trading to its app after 40,000+ wallet requests.
+📊 $BTC: +3%
+
+📍 Russia · 📰 Cointelegraph.com News · ✅ 5 sources
+https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims are directly supported by the cited sources.
+  Groq GPT-OSS 20B: FAIL - The claim that there are 5 sources is incorrect; the post lists 6 sources.
+  -> blocked by fact-check
+skip (off-topic or nothing new): India’s Inflation May Surge To 6.4% In FY27, Fitch Signals Another RBI Rate Hike To 6.25%
+---
+🇮🇳 INDIAN MARKETS FALL AS NIFTY DROPS BELOW 25,300
+
+📌 India's Nifty index fell below 25,300 as stock markets extended losses.
+📊 $NIFTY: Below 25,300
+
+📍 India · 📰 prameyanews.com · ✅ 3 sources
+https://news.google.com/rss/articles/CBMipAFBVV95cUxNdkZ4Qll4QnRwWTJiR00weFhwaW5Mc05Ha2xDSHNrSHpxUzdyUnlLOVRZNWNYWkNNN1Zfek5RRGhzNl9LdGZva1A1ZHNJMEYwTXBfdmRfRUdCM2lEOUVVZWdDbC05am9yTVRjbkxCZG9ZT05nNnp5M2R6WnZ6ZUM4ZzdvNXFOaXJla0FZNkduNm1oYVg5VkFlamxpbVp3Z29ucE5vXw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about Nifty dropping below 25,300 and market losses are directly supported by the cited sources
+  Groq GPT-OSS 20B: FAIL - The post claims there are 3 sources, but four distinct sources are listed.
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN BONDS FALL AS OIL PRICES SPIKE
+
+📌 Indian bonds saw their first weekly loss in three weeks as yields rose to 7.27%.
+📊 2036 bond yield: 7.2706%
+
+📍 India · 📰 Economic Times
+https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the Economic Times article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source.
+  Groq Qwen: PASS - All factual claims regarding the bond yield, weekly loss duration, and source attribution are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-a5703f72a0e2
+---
+🌐 GLOBAL STOCKS RISE ON US-CHINA TRADE TRUCE
+
+📌 Shares and Bitcoin rose following an easing in US-China trade tensions.
+💡 Lower trade tensions usually help cross-border business.
+#Stocks
+
+📍 Global · 📰 Cryptonews.net · ✅ 4 sources
+https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pdmF6c1ZOZG5QM0xEbHU4N2NZOFhqQkRzb25BcmJOZktaQlYxVkNXR3k3T0FrNlIxMW5hTFhDWDBpV1BnZE9jMHNQNTdEaElDdkJfcmxnUGg?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - Sources mention Asian stocks and Bitcoin, not a worldwide rise in global stocks
+  -> blocked by fact-check
+skip (off-topic or nothing new): Donald Trump Calls Fed, Not China, the 'Biggest Problem' Facing America After December Interest Rate Hike
+---
+🇺🇸 US STOCKS POINT TO A HIGHER OPEN
+
+📌 Futures for the Dow, S&P 500, and Nasdaq show a positive start today.
+💡 Higher futures (bets on market prices) show positive trader mood before opening.
+#WallStreet
+
+📍 US · 📰 Upstox · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiggJBVV95cUxQLWEyY3o5V2Z6R2o1LW91bDBtRi1qaU1iY3Y2cUR0QzhrWm8wVEZidlpjUHlzcnNSemhCaTZUT1pqY0dlSWlMYjlwa1BxRHBuNHcwaXJJQVM1U3p6RHc2S3hneDhqQWJObGpwZno3UjFESm5vVTA4Xy1lUGNxcnUxQkFjeTFPVlExcXY3dy1VdzhVVmZ3NndINm5fSEtvblJHTjZKNDB3ejk4MkI2NEE3N3IxQThpRDhDRjlha1lfcjJYcE1IblNLM0Q4aEFNREhjMFZGZXdtay1XeE9Db2R2MDRwRW9IQ3l4bkp2a016b3BhVldXb202R2tRRWlSdFZhRkE?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about positive Dow, S&P 500, and Nasdaq futures are directly confirmed by the Upstox source.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - The post accurately reflects the source headlines indicating positive futures for the Dow, S&P 500, and Nasdaq, and the source attribution matches.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: PASS - All factual claims and sources are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-f711e4983d8f
+done: 2 post(s) this run
 === run 2026-12-24T11:54:12Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1403,98 +1497,4 @@ skip (off-topic or nothing new): Bond traders keep their guard up for testing Ja
 skip (off-topic or nothing new): Gold Rate Today in Sitamarhi 22nd December, 2026 : 22 & 24 Carat, Todays Gold Price in Sitamarhi
 ---
 🇨🇳 US PASSES STRICT CHIP EXPORTS CONTROLS ON CHINA
-
-📌 The US approved new rules to limit chip exports to China, hitting Asian tech shares.
-#Tech
-
-📍 China · 📰 Nikkei Asia · ✅ 6 sources
-https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china
-  written by Gemini
-  Groq GPT-OSS: FAIL - The 📍 location is listed as China, but the source reports actions taken by the US Congress, not an event in China.
-  -> blocked by fact-check
----
-🌐 BITCOIN FACES FIRST BACK-TO-BACK YEARLY LOSSES
-
-📌 Bitcoin ETFs lost $7.4 billion and the coin faces its first back-to-back yearly drops.
-📊 $BTC outflows: $7.4B
-#Crypto
-
-📍 Global · 📰 www.tokenpost.com · ✅ 3 sources
-https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UU2FETXNINUFZVndKRnpIYzlJbi1nTmZNclQtQXFJSjdTRkR0TEIwUEhqQjUtdWhkdlN2dE9pcDR0NS1yNXZCWU5makYyLWl3TlMteUhUalhMQQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about $7.4 B ETF outflows and Bitcoin’s first consecutive annual losses are directly supported by the cited sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - The factual claims regarding the $7.4 billion in ETF outflows and Bitcoin facing its first consecutive annual losses are directly supported by the provided sources, and the location and source attribu
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: ~recursive/flint-latest:free returned an empty reply)
-  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC; fact-check only just passed (2 checkers)
----
-🇺🇸 TRUMP IMPOSES 100% TARIF ON ANTHRACITE COAL
-
-📌 Trump placed a 100% tariff (tax on imports) on anthracite coal imports.
-📊 Tariff: 100%
-💡 Import taxes can raise prices for goods made using this coal.
-
-📍 US · 📰 Bilyonaryo Business · ✅ 4 sources
-https://news.google.com/rss/articles/CBMirgFBVV95cUxNRVhJNVlPeVZLbVhMcVBzSlpkUWYzR1h6RnFNeGs2cjZwMGZIbDQxU0dKaHNKNmJoWktOLTE0TmRELTJfdWtMY1pUSTRMcXgxX2Vxc0xjdlFRZW1zVk9XUFotc1YwbDBrakl1S2d0MnlOUklUYy00ZmxJN2tMa2NLaXJRdlBVLVFRWGNPbGowd2d4MTZxWFhDUXlSYUJoT3FfbENQbG41ZWFWVzZ3bXc?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - No credible source confirms that Trump imposed a 100% tariff on anthracite coal imports
-  -> blocked by fact-check
-skip (off-topic or nothing new): Dalal Street Remains Volatile: Sensex Opens Nearly 100 Points Up, Nifty Tests 25,600
-done: 1 post(s) this run
-=== run 2026-12-22T02:32:42Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 5b6bf59262
-held post expired: ab4ce4e994
-daily cap: 12, room left in the last 24h: 3
-95/171 sources returned news, 825 recent items
-171 new trusted stories, posting up to 1 this run
----
-🌏 🔄 UPDATE: ASIAN STOCKS LITTLE CHANGED AFTER US RALLY
-
-📌 Asian stocks traded flat as Australia rose while Japan and South Korea fell.
-📊 Treasury yields: near 5%
-#Markets
-
-📍 Asia · 📰 Economic Times
-https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-muted-in-early-trade-after-us-rally/articleshow/136936040.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about flat Asian stocks, Australia up, Japan and South Korea down, and Treasury yields near 5% are directly supported by the Economic Times article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source
-  Groq Qwen: PASS - All factual claims regarding market movements, specific country performance, and Treasury yields are directly supported by the source text.
----
-🌐 GOLD DROPS ON FED RATE HIKE CONCERNS
-
-📌 Gold prices fell as rising oil prices fueled worries over US interest rate hikes.
-💡 Higher interest rates usually make borrowing money more expensive.
-#Gold
-
-📍 Global · 📰 WSJ · ✅ 3 sources
-https://news.google.com/rss/articles/CBMisgFBVV95cUxPbndwZDZ0bXozYVpJVkg4OExHQzc5ZXFBMnducGd2cjNhZFdkSm1rU05iUExZWTIwbjh4QmZCN2hKcWVtV2pxT0xBZXh1N19zUG5ZbWFCOHM5dUsyeldKM3ZCMkhGcTZZTGRjcmFtSk5mUGJHanptU2ZtdkVfR0F2ME5faVdzeUdIeEltMGtCVlZLaVFkS2VHSDRiaXhPTFJJY25jOUZpYm5sSjZiaUk5R3h3?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about gold falling, oil price rise, and Fed rate‑hike concerns are supported by the cited WSJ and Investing.com articles, and the general explanation about higher rates is corre
-  Groq GPT-OSS 20B: FAIL - Source attribution mismatch
-  -> blocked by fact-check
----
-🇺🇸 US DOLLAR HOLDS STEADY AHEAD OF INFLATION DATA
-
-📌 The US dollar stayed steady as markets await a key US inflation report.
-💡 Inflation numbers often shape central bank decisions on interest rates.
-#Dollar
-
-📍 US · 📰 Reuters · ✅ 3 sources
-https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements are directly supported by the Reuters article and the general explanation is accurate.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - The post accurately reflects the source headlines regarding the US dollar holding steady ahead of inflation data, and the general explanation provided is factually correct.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: ~recursive/flint-latest:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🇮🇳 ACKO SEEKS 1,250 CRORE RUPEES IN IPO
 
