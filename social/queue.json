@@ -6755,6 +6755,58 @@
    "sources": [
     "ExxonMobil price history, Yahoo Finance (split-adjusted), at render time"
    ]
+  },
+  {
+   "file": "clip_auto_senator_elizabeth_warren_s_first_banking_committee_hearing_1.mp4",
+   "title": "Elizabeth Warren says banks are too big for trial (2013)",
+   "caption": "Senator Elizabeth Warren questioned banking regulators during a Senate Banking Committee hearing. She argued that settlements prevent public scrutiny and accountability for major financial institutions.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#elizabethwarren",
+    "#banking",
+    "#wallstreet",
+    "#finance",
+    "#regulation"
+   ],
+   "comment": "Do financial regulators settle too easily with major Wall Street banks?",
+   "thumb": "Too big for *trial*",
+   "thumb_photo": "",
+   "thumb_tag": "BANKS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-24",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true,
+   "polish": true
+  },
+  {
+   "file": "clip_auto_senator_elizabeth_warren_s_first_banking_committee_hearing_2.mp4",
+   "title": "Elizabeth Warren asks why banks trade below book value (2013)",
+   "caption": "Senator Elizabeth Warren pressed regulators on why major Wall Street firms traded at discounts to book value. She cited investor skepticism regarding honest balance sheets and institutional manageability.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#elizabethwarren",
+    "#banking",
+    "#stocks",
+    "#wallstreet",
+    "#economy"
+   ],
+   "comment": "Are mega-banks too complex for regulators and executives to manage?",
+   "thumb": "Are bank *books honest*?",
+   "thumb_photo": "",
+   "thumb_tag": "BANKS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-24",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true,
+   "polish": true
   }
  ]
 }
