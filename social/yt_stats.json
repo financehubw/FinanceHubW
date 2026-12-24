@@ -7,12 +7,12 @@
  },
  "analytics": "ok",
  "traffic_sources": {
-  "SHORTS": 73168,
-  "YT_SEARCH": 2375,
-  "YT_OTHER_PAGE": 1424,
-  "YT_CHANNEL": 278,
+  "SHORTS": 74217,
+  "YT_SEARCH": 2409,
+  "YT_OTHER_PAGE": 1444,
+  "YT_CHANNEL": 279,
   "SUBSCRIBER": 31,
-  "EXT_URL": 29,
+  "EXT_URL": 30,
   "NO_LINK_OTHER": 7,
   "HASHTAGS": 7,
   "SOUND_PAGE": 4,
@@ -21,9 +21,9 @@
   "PLAYLIST": 2
  },
  "countries": {
-  "US": 55320,
-  "CA": 3353,
-  "GB": 2444,
+  "US": 56178,
+  "CA": 3435,
+  "GB": 2475,
   "AU": 1316,
   "DE": 948,
   "IN": 908,
@@ -803,7 +803,7 @@
    "views": 1102,
    "likes": 14,
    "comments": 2,
-   "avg_view_pct": 80.5,
+   "avg_view_pct": 81.2,
    "avg_view_sec": 22,
    "subs_gained": 1,
    "shares": 3
@@ -1262,7 +1262,7 @@
    "posted": "2026-11-18T16:16:51Z",
    "title": "President Reagan, 1985: Did tax rate cuts trigger the economic expansion? #Shorts",
    "duration": "PT24S",
-   "views": 1072,
+   "views": 1073,
    "likes": 12,
    "comments": 2,
    "avg_view_pct": 79.7,
@@ -2088,10 +2088,10 @@
    "posted": "2026-12-02T22:31:54Z",
    "title": "President Reagan: Inflation falls while 11 million remain unemployed #Shorts",
    "duration": "PT23S",
-   "views": 720,
+   "views": 721,
    "likes": 7,
    "comments": 1,
-   "avg_view_pct": 66.2,
+   "avg_view_pct": 66.0,
    "avg_view_sec": 15,
    "subs_gained": 0,
    "shares": 0
@@ -2133,7 +2133,7 @@
    "views": 169,
    "likes": 5,
    "comments": 1,
-   "avg_view_pct": 46.1,
+   "avg_view_pct": 46.7,
    "avg_view_sec": 13,
    "subs_gained": 1,
    "shares": 0
@@ -2189,8 +2189,8 @@
    "views": 69,
    "likes": 1,
    "comments": 1,
-   "avg_view_pct": 70.8,
-   "avg_view_sec": 16,
+   "avg_view_pct": 68.2,
+   "avg_view_sec": 15,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2578,7 +2578,7 @@
    "posted": "2026-12-18T16:17:49Z",
    "title": "GAO head Gene Dodaro: U.S. is on unsustainable fiscal path #Shorts",
    "duration": "PT35S",
-   "views": 1141,
+   "views": 1143,
    "likes": 11,
    "comments": 9,
    "avg_view_pct": 63.1,
@@ -2623,7 +2623,7 @@
    "views": 1048,
    "likes": 3,
    "comments": 1,
-   "avg_view_pct": 52.2,
+   "avg_view_pct": 52.9,
    "avg_view_sec": 12,
    "subs_gained": 0,
    "shares": 0
@@ -2634,9 +2634,13 @@
    "posted": "2026-12-22T15:02:36Z",
    "title": "SEC Chair Gensler: We are not a climate regulator #Shorts",
    "duration": "PT24S",
-   "views": 1017,
+   "views": 1018,
    "likes": 2,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 60.6,
+   "avg_view_sec": 14,
+   "subs_gained": 1,
+   "shares": 0
   },
   {
    "id": "d7jtxGY9rmM",
@@ -2654,8 +2658,8 @@
    "posted": "2026-12-24T15:03:19Z",
    "title": "FDIC Chair Gruenberg: Evaluating First Republic bank loss estimates #Shorts",
    "duration": "PT26S",
-   "views": 833,
-   "likes": 7,
+   "views": 1085,
+   "likes": 6,
    "comments": 1
   }
  ]
