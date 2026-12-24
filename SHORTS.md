@@ -1,14 +1,14 @@
 # Shorts catalog
 
-Every Short FinanceHubW has published, newest first: 188 so far, 80,392 YouTube views in total.
+Every Short FinanceHubW has published, newest first: 188 so far, 80,410 YouTube views in total.
 Views and watch-through (the average share of the Short that people watch) come from the YouTube Data and Analytics
 APIs and refresh daily. Each video file is kept in the [`shorts` release](../../releases/tag/shorts).
 
-_Updated 24 Dec 2026, 21:42 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
+_Updated 24 Dec 2026, 22:48 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
 
 | Cover | Short | Posted | Views | Watched | Links |
 |---|---|---|--:|--:|---|
-| <a href="https://youtube.com/shorts/07RSM6GPjB0"><img src="site/media/shorts/thumbs/clip_auto_senator_vance_rebukes_fdic_chair_gruenberg_1.jpg" height="112" alt=""></a> | **FDIC Chair Gruenberg: Evaluating First Republic bank loss estimates**<br><sub>Real footage · Fed Watch</sub> | 24 Dec | 1,085 |  | [YouTube](https://youtube.com/shorts/07RSM6GPjB0) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_auto_senator_vance_rebukes_fdic_chair_gruenberg_1.mp4) |
+| <a href="https://youtube.com/shorts/07RSM6GPjB0"><img src="site/media/shorts/thumbs/clip_auto_senator_vance_rebukes_fdic_chair_gruenberg_1.jpg" height="112" alt=""></a> | **FDIC Chair Gruenberg: Evaluating First Republic bank loss estimates**<br><sub>Real footage · Fed Watch</sub> | 24 Dec | 1,103 |  | [YouTube](https://youtube.com/shorts/07RSM6GPjB0) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_auto_senator_vance_rebukes_fdic_chair_gruenberg_1.mp4) |
 | <a href="https://youtube.com/shorts/d7jtxGY9rmM"><img src="site/media/shorts/thumbs/clip_auto_securities_and_exchange_commission_chair_gary_gensler_testif_2.jpg" height="112" alt=""></a> | **SEC Chair Gensler: Predictive data analytics proposal is technology neutral**<br><sub>Real footage · Money in Congress</sub> | 23 Dec | 851 |  | [YouTube](https://youtube.com/shorts/d7jtxGY9rmM) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_auto_securities_and_exchange_commission_chair_gary_gensler_testif_2.mp4) |
 | <a href="https://youtube.com/shorts/pxQgMrUvylg"><img src="site/media/shorts/thumbs/clip_auto_securities_and_exchange_commission_chair_gary_gensler_testif_1.jpg" height="112" alt=""></a> | **SEC Chair Gensler: We are not a climate regulator**<br><sub>Real footage · Money in Congress</sub> | 22 Dec | 1,018 | 61% | [YouTube](https://youtube.com/shorts/pxQgMrUvylg) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_auto_securities_and_exchange_commission_chair_gary_gensler_testif_1.mp4) |
 | <a href="https://youtube.com/shorts/YD_sxAzjj9U"><img src="site/media/shorts/thumbs/clip_auto_federal_reserve_chair_testifies_on_monetary_policy_report_ju_2.jpg" height="112" alt=""></a> | **Fed Chair Powell: Is a rate increase off the table?**<br><sub>Real footage · Fed Watch</sub> | 21 Dec | 1,048 | 53% | [YouTube](https://youtube.com/shorts/YD_sxAzjj9U) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_auto_federal_reserve_chair_testifies_on_monetary_policy_report_ju_2.mp4) |
