@@ -1,3 +1,60 @@
+=== run 2026-12-24T10:09:31Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+100/171 sources returned news, 1042 recent items
+re-check of earlier post: 3 fail / 2 pass
+220 new trusted stories, posting up to 2 this run
+---
+🇪🇺 ECB LIKELY TO PAUSE INTEREST RATE HIKES
+
+📌 An ECB official says the bank may stop raising interest rates at its next meeting.
+
+📍 Europe · 📰 Global Banking & Finance Review · ✅ 4 sources
+https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXpyUmQxT3pKWlJnOWxXZDJ3b2U3ekFtWnNwSldKQTJfTi1RMEdzU19TamZqelE3ZE9zLVU3cGxwMTdiX3lkb0hmY3pZdnNtczYwb2pBbGFlbGNSTWVIYkRMZUpha0c5OVFzZ3ItUGJzM190YjFmTUNOem9aTnAyOGhhc2lxQzFmMzhQOXVscG9zR3JPRTVZ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims are directly supported by the cited source.
+  Groq GPT-OSS 20B: PASS - The post accurately reflects the statement from the cited source that an ECB official said the bank may pause rate hikes at its next meeting.
+  Groq Qwen: PASS - The post accurately reflects the source headlines stating that ECB official Stournaras said the bank is likely to pause rate hikes, with correct location and source attribution.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-5a770a041236
+---
+🌐 GOLD PRICE RISES AS US DOLLAR FALLS
+
+📌 Gold rose to $3,655.61 as the US dollar fell.
+📊 Gold: $3,655.61
+💡 A weaker US dollar often makes gold cheaper for foreign buyers.
+#Gold
+
+📍 Global · 📰 Reuters · ✅ 2 sources
+https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (price $3,655.61, dollar weakening) are supported by the cited Reuters and PrimeXBT sources, and the general explanation is correct.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the gold price, dollar movement, and source attribution are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: ~recursive/flint-latest:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇮🇳 FITCH RAISES INDIA INFLATION FORECAST
+
+📌 Fitch raised India's inflation forecast to 6.4% and expects one more RBI rate hike.
+📊 Inflation: 6.4%
+💡 Higher rates usually make loans costlier.
+#RBI
+
+📍 India · 📰 NDTV Profit
+https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU192WHdPZlVsc2cwZDk1aTV2Z1FZa21lOTVuMVA5WlBGWmFzVXBHcnc5NV9rWURsamFTT0tNb21WOUVCN1BUYnNYNVY1TEVlWnc0b0d4Z2RQSXJGZXc3YzAzampCOHhKcGZzaUZRYW53aFp6VVRJUGZkVmNvYi1UNTY4SzJLM3MxNWt6MzYwakhSemJlUGlCUzJna1ZlcTd3WGtXa3dFV1JmSU9oelQ1UTltbXdUUjU1NTdBNkpGTFBlUkHSAcsBQVVfeXFMT0VJdjlaQnFoaldxcnEteFZFVGx3X2VaSnQ2SjA0X2JYZGxkRFFJby1ES2JyNUt1Tk5IWDVDTldvQ1Q1UjROOEhobklic1ZwTkhEc0lOWGQ1M2ZoTklROU9UVHhFeVpGRFB2clVJY2FQUG5Ud2NhdElqWFoxMVlGZWxFXzhZMFB5WlFEVFdYZVJueE82UlVCckNVRVJ3N05PY2tJWHdZZGR1M1pSS2E2T3NqTEVCZEdoTENnMGtXZE5FTU5PU3hQam1XVWM?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the NDTV Profit source.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
+  Groq Qwen: PASS - All factual claims regarding the inflation forecast (6.4%), the expectation of one more RBI rate hike, and the source attribution are directly supported by the provided source headlines.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-f64b11f81da8
+done: 2 post(s) this run
 === run 2026-12-24T09:25:04Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1441,60 +1498,3 @@ https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R
 📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 3 sources
 https://www.thehindubusinessline.com/markets/amazon-backed-insurer-acko-seeks-1250-crore-in-ipo-issue/article71843662.ece
   written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about Acko's ₹1,250 crore IPO target and filing are directly confirmed by the cited BusinessLine article.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the entity, amount, and source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-1d35a10c90b8
-done: 1 post(s) this run
-=== run 2026-12-22T00:27:12Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-85/171 sources returned news, 779 recent items
-165 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-21T23:14:00Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-84/171 sources returned news, 862 recent items
-178 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-21T22:57:56Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 3
-85/171 sources returned news, 882 recent items
-193 new trusted stories, posting up to 1 this run
----
-🇺🇸 US PUTS 100% TARIFF ON ANTHRACITE COAL IMPORTS
-
-📌 The US set a 100% tax on anthracite coal imports, capping Korea's rate at 15%.
-📊 Coal import tariff: 100%
-
-📍 US · 📰 U.S. News & World Report · ✅ 7 sources
-https://news.google.com/rss/articles/CBMisAFBVV95cUxNTThYckVzMDdvY2tYVWhKazQxcmd6QkJ3NUNGM3dXb2Q4aVBuTjlnSmxpRng0eDJBSXNYV3BUb1JtQ2lFUHN2YzFUVmFjV24xYVhhYWljdHFsQUJwNG1VZWpCQ2dnOElYdVZOZ3lMeTVuTUZrdGVzc1F5cHh6VElHZjdWeU9IUWhWUV9Vc3BBc0pVRk9HM18tRTFlY05QUzBYSzZfajdkc1hPSU1aaUwyUg?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim that the tariff caps Korea's rate at 15% is not substantiated by the listed sources
-  -> blocked by fact-check
----
-🇺🇸 FED FREEZES BIG BANK CAPITAL RULES THROUGH 2027
-
-📌 The Fed will keep extra capital rules for the biggest banks at 2026 levels through 2027.
-
-📍 US · 📰 FRB: Press Release · 🏛️ Official
-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about the Fed maintaining extra capital rules at 2026 levels through 2027 are directly supported by the cited press release.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Federal Reserve press release.
-  Groq Qwen: PASS - All factual claims regarding the entity, action, duration, and levels are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-004bf70fb685
-done: 1 post(s) this run
-=== run 2026-12-21T20:56:47Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
