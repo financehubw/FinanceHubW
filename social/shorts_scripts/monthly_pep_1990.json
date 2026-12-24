@@ -1,0 +1,49 @@
+{
+ "id": "monthly_pep_1990",
+ "title": "$100 a month into PepsiCo since 1990 is now worth this",
+ "thumb": "$100/month in PepsiCo since 1990 = *{dca:PEP:1990-01-02}*",
+ "thumb_photo": "snacks",
+ "thumb_tag": "MONTHLY HABIT",
+ "caption": "$100 every month into PepsiCo since 1990.\nToday that would be worth about {dca:PEP:1990-01-02} (price growth only, no dividends).",
+ "comment": "Could you put away $100 a month? 👇",
+ "tags": [
+  "#investing",
+  "#sip",
+  "#money",
+  "#stocks",
+  "#finance",
+  "#habits"
+ ],
+ "sources": [
+  "PepsiCo price history, Yahoo Finance (split-adjusted), at render time"
+ ],
+ "scenes": [
+  {
+   "say": "One hundred dollars a month, into PepsiCo, starting in 1990.",
+   "photo": "snacks",
+   "big": "$100",
+   "sub": "every month since 1990"
+  },
+  {
+   "say": "Back then, PepsiCo was selling soda and snacks.",
+   "photo": "snacks",
+   "clip": {
+    "kicker": "Purchase, NY",
+    "year": "1990",
+    "text": "PepsiCo: selling soda and snacks"
+   }
+  },
+  {
+   "say": "Today, those monthly payments would be worth about {dca:PEP:1990-01-02}.",
+   "photo": "piggy bank coins",
+   "big": "{dca:PEP:1990-01-02}",
+   "sub": "$100 a month, every month"
+  },
+  {
+   "say": "Small, boring, every month. That's how wealth is built.",
+   "photo": "calendar",
+   "big": "Every month",
+   "sub": "the habit that compounds"
+  }
+ ]
+}

@@ -6686,6 +6686,75 @@
    "series": "Money in Congress",
    "ig_trial": true,
    "polish": false
+  },
+  {
+   "file": "monthly_pep_1990.mp4",
+   "title": "$100 a month into PepsiCo since 1990 is now worth this",
+   "caption": "$100 every month into PepsiCo since 1990.\nToday that would be worth about $139,289 (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in PepsiCo since 1990 = *$139,289*",
+   "thumb_photo": "snacks",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-24",
+   "sources": [
+    "PepsiCo price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_uber_2019.mp4",
+   "title": "$1,000 in Uber in 2019 is now worth this",
+   "caption": "In 2019, Uber was a ride app, just listed.\n$1,000 in it then would be worth about $1,473 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Uber in 2019? 👇",
+   "thumb": "$1,000 in Uber 2019 = *$1,473*",
+   "thumb_photo": "taxi city night",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-24",
+   "sources": [
+    "Uber price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_xom_2020.mp4",
+   "title": "$1,000 in ExxonMobil in 2020 is now worth this",
+   "caption": "In 2020, ExxonMobil was an oil giant during the 2020 crash.\n$1,000 in it then would be worth about $4,241 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with ExxonMobil in 2020? 👇",
+   "thumb": "$1,000 in ExxonMobil 2020 = *$4,241*",
+   "thumb_photo": "oil rig",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-24",
+   "sources": [
+    "ExxonMobil price history, Yahoo Finance (split-adjusted), at render time"
+   ]
   }
  ]
 }
