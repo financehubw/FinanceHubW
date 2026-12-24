@@ -1,3 +1,30 @@
+=== run 2026-12-24T19:44:09Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 4e064c0233
+held post expired: 9e3ee31203
+held post expired: d5376f65c6
+held post expired: 845621383f
+daily cap: 12, room left in the last 24h: 2
+81/171 sources returned news, 656 recent items
+162 new trusted stories, posting up to 1 this run
+---
+🇺🇸 US DOLLAR HEADS FOR BEST YEAR SINCE 2022
+
+📌 The US dollar is on track for its strongest annual gain since 2022.
+💡 A stronger dollar usually makes imported goods cheaper for US buyers.
+#Dollar
+
+📍 US · 📰 Mint · ✅ 5 sources
+https://www.livemint.com/market/dollar-heads-for-best-year-since-2022-on-fed-rate-outlook-yuan-gains-11798138609750.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims are directly supported by the Mint article and the general explanation is correct.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited LiveMint article and the explanation is a widely accepted general fact.
+  Groq Qwen: PASS - The claim that the US dollar is on track for its best year since 2022 is directly supported by the headlines in all provided sources, and the general explanation regarding imported goods is accurate.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-e20ee5fd269d
+done: 1 post(s) this run
 === run 2026-12-24T17:42:36Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1471,30 +1498,3 @@ https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQ2RGNWR6U0pVT0xJR3hPY2thbV9
   written by Gemini
   Groq GPT-OSS: PASS - All claims about Sensex/Nifty falling, early trade, financial stocks leading, and crude oil above $90 are directly supported by the cited NDTV Profit and other listed sources.
   Groq GPT-OSS 20B: PASS - All claims are supported by the listed sources.
-  Groq Qwen: PASS - All factual claims regarding the decline of Sensex and Nifty, the leadership of financial stocks, and crude oil topping $90 are directly supported by the provided sources, and the location and source 
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-a5816fced9f8
----
-🇮🇳 GOLD AND SILVER RATES UPDATED ACROSS INDIAN CITIES
-
-📌 Retail prices for 24K, 22K, and 18K gold and silver were issued across Indian cities.
-
-📍 India · 📰 Mint · ✅ 8 sources
-https://www.livemint.com/money/gold-24k-22k-18k-999-fine-silver-prices-today-22-dec-retail-rates-city-chennai-delhi-mumbai-bangalore-coimbatore-kolkata-11797901963225.html
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim of "✅ 8 sources" is not supported by the cited Livemint article
-  -> blocked by fact-check
----
-🇮🇳 RUPEE FALLS AGAINST US DOLLAR
-
-📌 The Indian rupee dropped to 92.54 against the US dollar.
-📊 Rupee: 92.54 per dollar
-💡 Weaker currency can make imported goods and travel costlier.
-#Rupee
-
-📍 India · 📰 Moneycontrol.com · ✅ 5 sources
-https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSFVRd2tPaHNfOVFGU096ZThJMkxNZFhlUTloNWVEUXQxdlB1Zlc3S2lCSEpNRnBibkZNTWtLVTFZTGZvYU40MGw5Qi1DcGdmZ2VMMF9xTHk4MEktY0NjSWVrNFhSTlZnREcteHJHQzgyR3RPUl9vNXlqVUVUbHoxVXdBQnpHeVBqRi1JUWZsS3RTSVIwb0pjdXNFZFp1MFo3M1B1Vm1NNnUzRU1lOU10dVlLMGF2VFpNQldMWFdjQVU5eUFKR1ZHZ3BjWWZuQ0Q1NWRuSNIB2gFBVV95cUxNdFF1bW1PMmVDNW44aUxOOUFQRWlIZk5kLWJRTnlmcTQ5dlJQUVJhcTQxY0YwLWJMODBrSEhNcEY2enB5NEszVEVQeGJVdFlYTjBEWjhtSTA2Wkp6X0EyTWpQLXFtWXRlbG5tVGUyYnNnSG12QUh3Mm1fNE9ZV2l0bDFwNUpMZDNYNkRSZTNsRzFqR3YtMEJhVWVFdHN5TUNZS1ZZY2M2Yk1rVi1NSU1oaG5NeEJteGNDVlhrRy0zQzJnRzJ1c0UwT2VxVnBLbHlIU2N0aENvUGJNdw?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post attributes the 92.54 rupee rate to Moneycontrol, but Moneycontrol reports 92.43, not 92.54
-  -> blocked by fact-check
----
