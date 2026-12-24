@@ -1,3 +1,80 @@
+=== run 2026-12-24T06:12:05Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+93/171 sources returned news, 978 recent items
+re-check of earlier post: 1 fail / 2 pass
+231 new trusted stories, posting up to 1 this run
+---
+🇮🇳 INDIAN RUPEE RISES 8 PAISE TO 92.71 AGAINST US DOLLAR
+
+📌 The Indian rupee gained 8 paise to 92.71 against the US dollar as oil prices dropped.
+📊 USD/INR: 92.71
+
+📍 India · 📰 Economic Times · ✅ 7 sources
+https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-8-paise-to-92-71-against-us-dollar-in-early-trade/articleshow/137003841.cms
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims "✅ 7 sources" but only six source entries are provided
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN STOCKS FALL AS SENSEX DROPS 248 POINTS
+
+📌 India's Sensex fell 248 points to 82,718 and Nifty dropped below 25,450.
+📊 Sensex: 82,717.77 (-0.30%)
+
+📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 8 sources
+https://www.thehindubusinessline.com/markets/sensex-falls-248-points-nifty-slips-below-25450-ahead-of-christmas/article71851460.ece
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post says the Sensex fell 248 points, but the source reports a decline of 247.56 points
+  -> blocked by fact-check
+---
+🇺🇸 US FED RAISES INTEREST RATES TWICE
+
+📌 The US Fed (central bank) raised interest rates twice after an oil shock.
+📊 Fed rate hikes: 2
+💡 Higher rates usually make loans and mortgages more expensive.
+#Fed
+
+📍 US · 📰 TradingView · ✅ 2 sources
+https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeUlkby1TVERXYy0wa0VsN3c4WGVmOUd2SWwtdHlMN2w2ZXo0b01QNThoRmtHME9XN3o3RVFIcEZ3X1I3ZWVTdERkTldUYUo2aHJwT3Y0aFZHZDM4cGxCdGtVQTlGRmcxMDVjTWVSaXdPQUEtSzBjcUQwLU1XaEVVTFR2MnZXeGRqMzFmeFRzYTFXQTZNdlVleXlnLVk3VmRlcUNIeGJiWG1RbWV6UnB2OHd4VG9Lc0dnRmcwaml1OHpLOXd5NzFqb08zbmtFV1FQcHpFNExQTUIwZWtSd01GQ01nYw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about two Fed rate hikes after an oil shock are supported by the cited sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the two rate hikes, the oil shock context, and the source attribution are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🌏 ASIAN CURRENCIES GAIN AS US DOLLAR FALLS
+
+📌 Asian currencies rose as the US dollar fell after US inflation data.
+#Asia
+
+📍 Asia · 📰 All News · ✅ 4 sources
+https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about Asian currencies rising as the dollar fell after US inflation data are directly supported by the cited article.
+  Groq GPT-OSS 20B: FAIL - Source name and count do not match the listed sources.
+  -> blocked by fact-check
+---
+🇺🇸 TRUMP CALLS FED A BIGGER PROBLEM THAN CHINA
+
+📌 Trump said the Fed is a bigger problem than China and demanded lower rates.
+💡 Lower interest rates usually make borrowing money cheaper for people.
+#Fed
+
+📍 US · 📰 Moneycontrol.com · ✅ 4 sources
+https://news.google.com/rss/articles/CBMizAFBVV95cUxObEJ2Z2JMclRvaVBHU2NKVG5McWg3alRfOGpZTVo4U1IxUEpNQjViNGRHUTNzNXJsOGhfZXI4NDJ4TFg1am9KbmZQSjdRbnJqVG9hTUV4ZHRQcUZMUl9YbnZBTndsQVp6V0tWQURIYVR2cnpEdGYtRnJZOWUySnNkbm9HbzRxR2RzWTlaREhRR2Zhc3dUUXJ6cjk3RE05RnN2cm0tdVFyM1dpUGR6MnBLWFpCNndxZXE0MzZpS0lpSGpRWGN2YkQ3MUdXSDQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the listed sources.
+  Groq Qwen: PASS - The post accurately reflects the sources' reporting that Trump called the Fed a bigger problem than China and demanded lower rates, with the general explanation of interest rates being correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-0470558a6802
+done: 1 post(s) this run
 === run 2026-12-24T04:49:21Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1421,80 +1498,3 @@ daily cap: 12, room left in the last 24h: 1
 https://news.google.com/rss/articles/CBMicEFVX3lxTE5uYXFOV2w2QkphczZPemdSeFI0VnRKQVpxUTZ6UExyZmg3V2NKNkZiemMyY1RTUlZUYkhGMTJjcTg1V2tsMjZNZFMwWEdNdE85blJDalg0d01SV3JPRzBQUGo2amRKV0JQVFNzX2xrRVg?oc=5
   written by Gemini
   Groq GPT-OSS: PASS - All factual claims are directly supported by the cited sources
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - The factual claims regarding the Nasdaq facing pressure due to rising interest rate expectations are directly supported by the provided sources, and the location and source attribution are correct.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: FAIL - The post says ✅ 3 sources, but the source list contains 4.
-  -> blocked by fact-check
----
-🇺🇸 US STOCKS OPEN HIGHER
-
-📌 Major US stock indexes rose up to 0.44% at the opening bell.
-📊 $QQQ: +0.44%
-📊 $SPY: +0.44%
-💡 Broader market gains usually reflect positive investor sentiment.
-#StockMarket
-
-📍 US · 📰 Upstox · ✅ 2 sources
-https://news.google.com/rss/articles/CBMijAJBVV95cUxOTUNqUl9aMTJXWTlnQXJxbU53YkxuSGc2T1l2MjNVSkUyazJCbHJJZzhwWE1tc2tjWjBIWEIyLTVjR1l2Sm4xSk1QeFpVMVFIQnptc2c5SlU3OHBLeDVVUUtfVFA5TjB6Nk1VRGIxQkE4SWJrUFVwdHVpejhLQldHRVlSdklPWjRHSVRJSjZpMDhKeHV3TEduUExoM3ZuN2hrZk1tajBBeUtjbThWN1piM3lUQWVPSlUzNUZsZUpLR2MzN3Zhbk80NnpNTHF0TDlVSVkwaWxxaVE4YlNrZ2ZvZlNTaUJnMExzeWd6TVgwcV9uMVBnLXRyOG16MjctcjA4dEpRd19DWTJVZTRB?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The source mentions index gains up to 0.44% but does not specifically state $QQQ and $SPY rose 0.44%.
-  -> blocked by fact-check
----
-🌐 BITMINE OWNS 5 PERCENT OF ALL ETHEREUM
-
-📌 Tom Lee's company reached its goal of buying 5 percent of all circulating Ethereum after 17 months.
-📊 $ETH: 6.1M coins
-#Crypto
-
-📍 Global · 📰 The Block · ✅ 10 sources
-https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post says Bitmine owns 5% of all Ethereum, but sources specify 5% of circulating Ethereum supply
-  -> blocked by fact-check
-skip (off-topic or nothing new): Gold Price Forecast: US PCE Inflation and Fed Rates
----
-🇮🇳 SENSEX FALLS 377 POINTS
-
-📌 Indian stock markets dropped as oil prices crossed $90.
-📊 Sensex: -377 pts
-💡 Higher oil prices can make energy and goods costlier.
-#Nifty
-
-📍 India · 📰 International Business Times Australia · ✅ 2 sources
-https://news.google.com/rss/articles/CBMijwFBVV95cUxNMm5PSG5ncUt6cGtQZUVsM1RLQ0pIT182Z3JGWGJ6blViaWVYNFM3eWpZMDlzaTFjQU5yLVVNLVNQeC1xWldVaXctRnB6NXg1SE5MXzhvUG9JMGtTNDUyMExvTkh1T0ttelBVQmJSckpPMC1yVEh6enhrX19lRDYxWVExZk5penNVVUxyRmtPdw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the two cited sources.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
-  Groq Qwen: PASS - All factual claims regarding the Sensex drop, oil prices, and source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-4c3486b64fe5
-done: 1 post(s) this run
-=== run 2026-12-21T14:58:53Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-21T13:24:21Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-100/171 sources returned news, 1159 recent items
-re-check of earlier post: 0 fail / 4 pass
-268 new trusted stories, posting up to 1 this run
----
-🇮🇳 INDIAN STOCKS FALL
-
-📌 Sensex dropped 377 points and Nifty closed below 25,600.
-📊 Sensex: -377 pts
-📊 Nifty: Below 25,600
-💡 Lower stock values reduce the worth of investments and retirement funds.
-#Nifty
-
-📍 India · 📰 Reuters · ✅ 7 sources
-https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBheUEwVkRKQS1zQUJZSUYyNjV4eGlUeHBCczBPMllLYVU1cGV1Q18yTmViZWRLUGJBVE8yUDBFS0lxekxXZzBEcnVZcXlGSmRNNHlpLWFtYUVfR2VOSFlzQ3c2dkhfcEE?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post attributes the stock drop to Reuters, but the Reuters source cited is about oil prices, not the Sensex/Nifty decline
-  -> blocked by fact-check
