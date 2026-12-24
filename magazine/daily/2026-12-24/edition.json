@@ -1,0 +1,132 @@
+{
+ "writer": "Gemini",
+ "regions": [
+  {
+   "name": "EUROPE",
+   "text": "Tokenisation could add up to £33 billion a year to UK GDP by 2035."
+  },
+  {
+   "name": "ASIA",
+   "text": "Nissan shares jumped nearly 15% following reports of potential cooperation with Toyota."
+  },
+  {
+   "name": "THE AMERICAS",
+   "text": "The US dollar is heading for its best year since 2022 on the Fed rate outlook."
+  }
+ ],
+ "story_ids": [
+  21,
+  23,
+  7,
+  1,
+  11,
+  32,
+  2
+ ],
+ "review": [
+  {
+   "slot": "big",
+   "story": 21,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "pol",
+   "story": 23,
+   "free_checkers": "Groq Qwen: FAIL - The slide claims the government sought 12,000 crore rupees in total, but the sources show the total notified amount was 33,000 crore (9,000 + 12,000 + 9,000 + 3,000), with 12,000 crore being only one "
+  },
+  {
+   "slot": "biz",
+   "story": 7,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "up",
+   "story": 1,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r1",
+   "story": 11,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r2",
+   "story": 32,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r3",
+   "story": 36,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r3",
+   "story": 2,
+   "free_checkers": "passed"
+  }
+ ],
+ "cover_title": "U.S. diesel drops",
+ "cover_dek": "The U.S. retail price for diesel fell below $5 a gallon.",
+ "big_headline": "U.S. diesel prices fell below $5 a gallon as fuel stockpiles increased.",
+ "big_body": "Lower diesel prices eased inflation fears, which are worries about rising prices. Stockpiles for gasoline and diesel increased.",
+ "big_stat": "$5",
+ "big_stat_l1": "The U.S. price for diesel",
+ "big_stat_l2": "fell below this per gallon",
+ "pol_headline": "Government stock auctions",
+ "pol_body": "The government sought 12,000 crore rupees through an auction of stocks, which are debt securities issued to borrow money, and accepted the full amount.",
+ "pol_stat": "12,000",
+ "pol_stat_l1": "crore rupees",
+ "pol_stat_l2": "amount accepted in the auction",
+ "biz_headline": "Imperial Brands faces takeover",
+ "biz_body": "The tobacco company is set to be bought by Altria and Japan Tobacco. This deal would remove the firm from the UK stock market.",
+ "biz_stats": [
+  {
+   "value": "$38.5bn",
+   "name": "Takeover bid",
+   "note": "final offer price"
+  },
+  {
+   "value": "£30bn",
+   "name": "Deal value",
+   "note": "in British pounds"
+  }
+ ],
+ "up_headline": "Wall Street ends higher",
+ "up_body": "The Dow Jones Industrial Average rose 432.69 points to 50,539.15 during a shortened trading session on Christmas Eve.",
+ "cover_photo": "containership",
+ "big_photo": "port",
+ "pol_photo": "atm",
+ "biz_photo": "dollars",
+ "up_photo": "nyse",
+ "sources_used": [
+  "AOL.co.uk",
+  "All News",
+  "BBC News",
+  "Economic Times",
+  "FCA",
+  "Investing.com",
+  "MarketWatch.com",
+  "Mint"
+ ],
+ "market": {
+  "title": "Shares, gold, bitcoin",
+  "rows": [
+   {
+    "chg": "+0.7%",
+    "color": "#0B6B3A",
+    "text": "<strong>US shares</strong> (the S&amp;P 500) closed at 7,431."
+   },
+   {
+    "chg": "+0.8%",
+    "color": "#0B6B3A",
+    "text": "<strong>Gold</strong> rose to about $3,647 an ounce."
+   },
+   {
+    "chg": "+2.9%",
+    "color": "#0B6B3A",
+    "text": "<strong>Bitcoin</strong> trades at about $48,379."
+   }
+  ]
+ },
+ "status": "draft"
+}
