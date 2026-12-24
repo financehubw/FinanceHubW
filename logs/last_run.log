@@ -1,3 +1,25 @@
+=== run 2026-12-24T21:41:37Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+77/171 sources returned news, 610 recent items
+138 new trusted stories, posting up to 1 this run
+---
+🇺🇸 US STOCKS CLOSE HIGHER ON CHRISTMAS EVE
+
+📌 US shares rose in a shortened session after a US-China trade truce was extended.
+📊 Dow Jones: 50,539.15 (+0.86%)
+
+📍 US · 📰 Economic Times · ✅ 3 sources
+https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (trade truce extension, shortened session, Dow Jones level and gain) are directly confirmed by the cited sources.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the market movement, specific index values, percentage change, and the reason for the rise are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-7f313a7eb1e3
+done: 1 post(s) this run
 === run 2026-12-24T19:44:09Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1476,25 +1498,3 @@ https://news.google.com/rss/articles/CBMidkFVX3lxTFBQTG5aQXZnbVNMRUtkX1JfR2U4cEp
   Groq GPT-OSS 20B: FAIL - The post incorrectly states it has 3 sources, while 5 are listed.
   -> blocked by fact-check
 ---
-🌐 GOLD PRICES DROP TO NEAR THREE-WEEK LOW
-
-📌 Gold fell 0.1% to $3,613.85 an ounce as traders expect more US rate hikes.
-📊 Spot gold: $3,613.85 (-0.1%)
-
-📍 Global · 📰 Economic Times · ✅ 5 sources
-https://economictimes.indiatimes.com/markets/commodities/news/gold-hits-near-three-week-low-us-inflation-data-in-focus/articleshow/136936763.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (price, percentage change, three‑week low, and trader expectations of more US rate hikes) are directly confirmed by the Economic Times source.
-  Groq GPT-OSS 20B: FAIL - The post claims 5 sources, but 6 are listed.
-  -> blocked by fact-check
----
-🇮🇳 INDIAN STOCKS SLIP AS SENSEX AND NIFTY FALL
-
-📌 Indian benchmark share indices fell in early trade, led down by financial stocks.
-📊 Crude oil: Tops $90
-
-📍 India · 📰 NDTV Profit · ✅ 4 sources
-https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQ2RGNWR6U0pVT0xJR3hPY2thbV9EbURHQnRpbXN5aEt4NHlRMWhoTlR3bUIxeDZFZ2J2Ml84UFlsdHhMV1ZJMEpLcmF0ekdFakxNekQ0OEdGNTVuVnRGcF81MF8xQk9XX21RMkZ3TV94T2E3V1NXNUlLR1h3ZmZIZHNzSUJra0pSWWUyNGlfWjBlNHp6WVNYYXc0ZVFuZ1g5c1RsazJYSFNXZVgzQkRWcGJkLVM1SnpxV01PUHlPWkxYMnNkSVp6ZG9JTThQRUJ6dzAySExYTFBPaXFxRGRCY0Vlb213bW00SXdaNnBRdjF6aWxoclZz0gH_AUFVX3lxTE5LMzAyUGFLNG9XWXRCMXE4TmZKZ21sQlF4T0JhUGpmRW1yR25DUTlZaVBSVjlMSUp4QS1SNmZNRm1jaFZESEhCYUtnd2NWOFNpNm16UmJzX0pWWXZYcnpxWFJsaWdsYld4ME12RWNWalVsSDBtbElRTlRXVmc0ZGNhQzIybmJkYlZsaThEZUY1dEZVM0NHSTF4OVRoTUhOdm13NjdvaDNRVFo4ZWVHaTdId0htXzRwVDY3WnlTeDR1Qzg5ZkliMVJmYTA2ZXNlWFVmLUJLa3hVSkMtZTRFbGlJcUVTY0RQcUxjcm9RYkNKOEg4NTZTQ3c3RFBxS0tpTQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about Sensex/Nifty falling, early trade, financial stocks leading, and crude oil above $90 are directly supported by the cited NDTV Profit and other listed sources.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the listed sources.
