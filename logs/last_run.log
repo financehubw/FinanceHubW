@@ -1,3 +1,9 @@
+=== run 2026-12-24T17:25:44Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-24T15:42:51Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSFVRd2tPaHNfOVFGU096ZThJMkx
 📊 Sensex: Fall
 💡 Lower market values can reduce the worth of retirement and investment funds.
 #Nifty
-
-📍 India · 📰 Outlook Money · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa0pHRENULV9ySEQ1dmx0aEZPQ0FucHVlYTBwSzhwem1KbjRUcUhLbjdnY05saTdRYzFFZmNNd09LRXFibDJDVDJmc3JvdFB2VDh0TjN1QXIwdVg3SDljNGI2RUYxU1FjNUIwd1NmNllETVkzWTNJbDhPY0pWamxuMy1QTUZKUU9TZWV4OHlMZnliZ084cjZlZnljVmtoLXNjUjdHbk1DMzdVRi1BZTRELVV4OGRzSk5qcFdtSUloTzBRN1XSAdABQVVfeXFMTlJlbGNDUUtCdGloLWROdVVHNnc5ZFlvd0tnUzh2Mk9uQkRIZ3kwSWhSeTBxYWRWdGx0dThHNTkyR2tuMG9xZnhCakJKOEhoaW1fQzVmOEVuSGJZYlV4WFNIeVVlRkN5WW9Zb0JHV01wOVZuY1ZmUy1kQTVfdkp4Q2l4TklucEM3QzdwUDAxTE5mclZOdXBKZjBiaGNtNGJ6S1RhVFB4YmU2Wlc0N1pvVlBXVmFVMlRaZTBHTGU0TjBGcmZieERGaEdqalRMMVZwUw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly backed by the Outlook Money and Times Now articles.
-  Groq GPT-OSS 20B: FAIL - The post lists only Outlook Money as the source, but the provided sources also include Times Now, so the source attribution does not match the sources.
