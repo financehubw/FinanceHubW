@@ -1,3 +1,93 @@
+=== run 2026-12-24T01:03:33Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 2ff803c190
+daily cap: 12, room left in the last 24h: 1
+94/171 sources returned news, 794 recent items
+171 new trusted stories, posting up to 1 this run
+---
+🇺🇸 GOLD MOVES AS MARKETS WEIGH US INFLATION DATA
+
+📌 Gold shifted as new US inflation data gave signals on future central bank interest rates.
+
+📍 US · 📰 Bloomberg.com · ✅ 4 sources
+https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about gold moving in response to US inflation data are corroborated by the listed sources.
+  Groq GPT-OSS 20B: FAIL - The post incorrectly states there are 4 sources while listing 5, which is unsupported by the provided sources.
+  -> blocked by fact-check
+---
+🇪🇺 ZELENSKYY SIGNS UKRAINE CRYPTO LAW
+
+📌 Ukraine signed a law to regulate crypto, setting a 10% transitional tax on past holdings.
+📊 Transitional tax: 10%
+
+📍 Europe · 📰 Briefs Finance · ✅ 4 sources
+https://news.google.com/rss/articles/CBMikAFBVV95cUxObHlRMkphVDc2VGF4QlZoakg2Ti1HbkNqVEU4MHZoX1B0VGEzNnZ2bDhqM2ljUkdoeXZraG1jMlZUS0p5SHZsSjZIaVZhSWtuMGZzTTBzSXhINU1ZcFgzZUh1bHluN21tcFZMb1Q3ZTBmMk9NQmVHZXFpc044WXJnMldSUkp0eGJCbXJ0TmdFdEg?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about the law, 10% transitional tax, Zelenskyy's signing, location, and source attribution are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the signing of the law, the 10% transitional tax, and the attribution to Ukraine and Zelenskyy are directly supported by the provided sources.
+  -> HOLD by risk gate: crypto: CRYPTO
+---
+🇺🇸 HOT US INFLATION KEEPS FED RATE HIKE BETS FIRM
+
+📌 High PCE inflation data kept expectations of US interest rate hikes alive, impacting gold.
+
+📍 US · 📰 cwibc.co.id · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWVzl1SF9XQ05lOEpmb044MDZnWnlPQThzcllzZnpsdEJpQWlCdk9JRDBUel9kQjBraGNGakJZdV9BVHAyeS1BZ01nRHZGbEVnRWRack9PWkIyaDU0YkExZnZKWQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about hot US PCE inflation keeping Fed rate‑hike bets firm and affecting gold are directly supported by the cited cwibc.co.id and FXEmpire articles.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - The post accurately reflects the source headlines regarding hot PCE inflation keeping Fed rate hike bets firm and impacting gold, with correct location and source attribution.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇺🇸 US STOCKS END HIGHER LED BY NVIDIA
+
+📌 US shares rose as tech stocks rebounded, with the Dow gaining 314 points.
+📊 Dow Jones: 50,095.79 (+0.63%)
+
+📍 US · 📰 Economic Times · ✅ 3 sources
+https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited sources.
+  Groq GPT-OSS 20B: FAIL - The post claims there are 3 sources, but only one source is listed.
+  -> blocked by fact-check
+---
+🇺🇸 US STOCKS HEAD FOR EARLY SANTA CLAUS RALLY
+
+📌 US indexes S&P 500, Dow, and Nasdaq point to an early Santa Claus rally (year-end gain).
+💡 Rising stock markets generally boost the value of investment and pension funds.
+
+📍 US · 📰 Economic Times
+https://news.google.com/rss/articles/CBMikgJBVV95cUxNNk9ILXNjclMwLVo5X1FTUmhrb0FPRmNQcmRpZDZMbVFBOWFXQURTdU1HbHZld1ZWdU5hb0x5SFdzc0lkXzNNUW5hY1BXbmdiY00wMXRQZTJOYS13N2V1TDg1cGEySTJQZGV6UFZscTZCbDVwVzlLZVhjbkJ0d3R0TzBvMW5iWWdIenlDR014YU1wdU05amFNZzdGOVNuOTVpSW52RFVNdDRVTWRxeDMyUXRXUDVMSndZaEFiVUFhcE9nb19TQmwtYjJuazhrQXNZZzFoSDRKdXVIa203bGF0QmJwdHdEMkVRT2FfbEo5NzM1YkxPLS1lWlBNRWRLaXpQellmZUVEYVlkWFFrT0pwMFZB0gGXAkFVX3lxTFBYYjVQMkdwc2xrQ29fY0ktT3pBaGdRUjh4dUVVVU1nZ2FiMkJmdlF4cll6cnlKUzdYcXBZM3lJZWpTam9lbDNzNERMaWpSUTdILVhTaXIya0V6VHlaN291UGJMbVJvekxOSzRKanprd3Q5Q1hvLXg5NGFyaG96bE5NaXFoSFFvM3B2MlRpRGFqTEJkVjUyZmpZbVpNekxiMXQxNVBBVU1GM0Rkdi1wLXJqVmxlOWVHbGxia0JKaW82U0hYOFJmMjdrbVI2ZHdwX29ZU3RicWpuWWs5X1lZYmtib1RjVDJKdUtLWk1wbXlHeVJNZkN0SEZWcU5LeC15UlRtSGE2SGlURzZSRExKZUM4b296R2NiNA?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about the US indexes and the early Santa Claus rally are directly supported by the Economic Times article, and the explanatory note is a correct general statement.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - The post accurately reflects the source's claim that US stock indexes are heading for an early Santa Claus rally, and the general explanation provided is factually correct.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🌐 US AND CHINA EXTEND TRADE TRUCE BY 6 MONTHS
+
+📌 The US and China agreed to extend their trade truce by 6 months.
+📊 Truce extension: 6 months
+
+📍 Global · 📰 The Globe and Mail · ✅ 20 sources
+https://www.theglobeandmail.com/business/article-us-china-extend-busan-trade-deal-december-23/
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about the six‑month trade truce extension are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the listed sources.
+  Groq Qwen: PASS - All factual claims regarding the 6-month extension of the US-China trade truce are directly supported by the provided sources, and the location and source attribution match.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-6c0086b557fd
+done: 1 post(s) this run
 === run 2026-12-23T22:52:02Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1408,93 +1498,3 @@ daily cap: 12, room left in the last 24h: 1
 skip (off-topic or nothing new): Bank of Japan to likely raise rates to 2% in 2027 then pause, ex-central bank policymaker says
 ---
 🇮🇳 INDIA INFLATION STAYS HIGH
-
-📌 November retail inflation rose to 6.17%, staying above the target band.
-📊 Inflation: 6.17%
-💡 Higher inflation reduces the purchasing power of money over time.
-#Bonds
-
-📍 India · 📰 Economic Times · ✅ 3 sources
-https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the Economic Times article.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited source.
-  Groq Qwen: PASS - All factual claims regarding the inflation rate (6.17%), its direction (rose), its status relative to the target band, the location (India), and the source (Economic Times) are directly supported by t
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-1d127810b15a
-done: 1 post(s) this run
-=== run 2026-12-21T07:39:56Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: dfe27b3ff7
-held post expired: 3bb499163d
-daily cap: 12, room left in the last 24h: 2
-100/171 sources returned news, 1020 recent items
-re-check of earlier post: 3 fail / 1 pass
-196 new trusted stories, posting up to 2 this run
----
-🇨🇳 CHINA KEEPS LENDING RATES UNCHANGED
-
-📌 China kept lending rates (loan interest rates) steady as gold stayed flat.
-💡 Steady rates usually keep borrowing costs unchanged.
-#China
-
-📍 China · 📰 The Straits Times World News · ✅ 5 sources
-https://www.straitstimes.com/business/gold-muted-as-markets-await-inflation-data-for-fed-rate-clues
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about China holding lending rates steady and gold staying flat are confirmed by the cited sources.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources.
-  Groq Qwen: FAIL - The claim that gold stayed flat is not supported by the provided sources, which focus on US inflation data and China's lending rates without mentioning gold prices.
-  -> blocked by fact-check
----
-🌐 GOLD PRICES HOLD STEADY AS US DOLLAR WEAKENS
-
-📌 Gold held steady at $3,662 an ounce as the US dollar eased.
-📊 Gold: $3,662/oz (+0.1%)
-
-📍 Global · 📰 Mint · ✅ 6 sources
-https://www.livemint.com/market/gold-steadies-as-dollar-weakens-ahead-of-us-inflation-data-11797827109137.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All price, percentage, and dollar‑weakening claims are directly backed by the cited Mint and Moneyweb sources.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited Mint article and other listed sources.
-  Groq Qwen: FAIL - The source states the US dollar 'steadied' or its rally 'moderated', whereas the post claims the dollar 'weakens' or 'eased', which is a directional contradiction.
-  -> blocked by fact-check
----
-🇮🇳 INDIAN RUPEE RISES TO 92.24 AGAINST US DOLLAR
-
-📌 The Indian rupee gained 14 paise to reach 92.24 against the US dollar.
-📊 USD/INR: 92.24
-💡 A stronger local currency can make buying foreign goods cheaper.
-
-📍 India · 📰 Economic Times · ✅ 5 sources
-https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-14-paise-to-92-24-against-us-dollar-in-early-trade/articleshow/136910574.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All numeric and descriptive claims are directly supported by the Economic Times article.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the currency movement, specific values, and source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-e519a22be3b7
-skip (off-topic or nothing new): Pernod Ricard India Files Draft IPO Papers
----
-🇯🇵 JAPANESE YEN DROPS NEAR MULTI-MONTH LOW VS US DOLLAR
-
-📌 The Japanese yen fell close to its lowest level in months against the US dollar.
-
-📍 Japan · 📰 FXStreet · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiywFBVV95cUxPNXhaNkVhRGt0VkEyNlhEX1c2TEJvTHY5b05faHYwOXZWdTQ3YW1LRDNMQzB1d0x4RTFON0laTEFBVnB6NXJIMVZPb01maVoweDYwbWF3NXVvQ0R1QXZBdjFhQWxhYlNYSDBYMWxBVGlPSjlXbXM2eTFGXzAxajVpN0E3UGZ1dVEydlU3eEZVRkZmTXZrVThBMXJoMTM3ZHphWGJEbURpaHZHdVFGSG1mb01CTlZUNVN0M1NuU2lMbXhUNnVyZE9mTDZmQQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about the yen nearing a multi‑month low versus the dollar are directly supported by the FXStreet source.
-  Groq GPT-OSS 20B: PASS - The post accurately reflects the FXStreet article stating the yen fell close to a multi‑month low against the dollar.
-  Groq Qwen: FAIL - The post claims the yen 'fell' (past tense) to a low, whereas the sources state it 'eyes' or is 'in sight' of a multi-month low, indicating the event has not yet fully occurred or is a current outlook
-  -> blocked by fact-check
----
-🇮🇳 BATTERY SMART FILES FOR ₹1,650 CRORE IPO
-
-📌 Battery Smart filed papers to raise ₹1,650 crore in an IPO (first stock sale).
-📊 IPO size: ₹1,650 crore
-
-📍 India · 📰 Mint · ✅ 5 sources
-https://www.livemint.com/market/battery-smart-ipo-ev-battery-swapping-network-files-drhp-with-sebi-for-1-650-crore-public-offering-11797835031390.html
