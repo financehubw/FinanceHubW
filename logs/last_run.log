@@ -1,3 +1,57 @@
+=== run 2026-12-24T09:25:04Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 3aff6c83c8
+daily cap: 12, room left in the last 24h: 1
+94/171 sources returned news, 1079 recent items
+233 new trusted stories, posting up to 1 this run
+---
+🇮🇳 SENSEX FALLS OVER 600 POINTS AS TECH STOCKS DROP
+
+📌 India's main stock index Sensex fell over 600 points, led by drops in tech shares.
+📊 Hindustan Unilever: ₹2,124.20 (-2.96%)
+
+📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 8 sources
+https://www.thehindubusinessline.com/markets/sensex-slumps-over-600-points-as-it-fmcg-stocks-drag-nifty-near-25300/article71851997.ece
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly confirmed by the cited sources
+  Groq GPT-OSS 20B: FAIL - Source name does not match the actual source (The Hindu BusinessLine).
+  -> blocked by fact-check
+---
+🇷🇺 RUSSIA'S LARGEST BANK LAUNCHES CRYPTO TRADING
+
+📌 Russia's Sberbank added Bitcoin and Ethereum trading to its mobile app.
+💡 Bank users can now buy and sell digital coins directly in their app.
+#Crypto
+
+📍 Russia · 📰 Crypto Briefing · ✅ 5 sources
+https://news.google.com/rss/articles/CBMickFVX3lxTE1RTk9PenRmLWhCWV9BSmVMQ2VoOUxMVjQ0d19LV1RZeTBIZEdUODcyc3FlS0lFWVJuNk90LS1vYUlteWtwMG5JWkp1VGpkVlVPam5JaE9KMnhmUlVVZlJKMzl6dEJSc3daYkx0c2JuN0Y5dw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about Sberbank adding Bitcoin and Ethereum trading are directly confirmed by the cited Crypto Briefing source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the listed sources.
+  Groq Qwen: PASS - All factual claims regarding Sberbank launching Bitcoin and Ethereum trading in its app are supported by the provided sources, and the location and source attribution are correct.
+  -> HOLD by risk gate: crypto: CRYPTO
+---
+🇺🇸 DOW JONES FUTURES RISE AS CHIP STOCKS GAIN
+
+📌 Dow Jones futures (contracts on future stock prices) rose as chipmaker stocks rallied.
+💡 Rising stock futures point to a strong market open.
+#DowJones
+
+📍 US · 📰 FXStreet · ✅ 2 sources
+https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ2VfeDVPNUlWU0tCX2xzUnRPaWhJRFdGc2gxSTdYYmI2endjREZHSjBKa0pwcTNBVk12Mk1QenV2T1k3MkFvVHhZSXpuN0JHRDB5V3FmeWh1NnVHdEFiX0owRTRKb2FGVnZiTklvR0h0R1I3dFNwZ1VNQk9PWnF1QVg4RkZnUTZPbTI3YkFLU0JxMnNXSkJqU3hubEd4dFNRMG1xaFJiaDBuTjZNWTRkRllfREJqdw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - The article confirms Dow Jones futures rose and chip stocks rallied, matching all claims.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - The post accurately reflects the source headlines regarding Dow Jones futures rising due to chipmaker rallies, and the general explanation is correct.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: PASS - All factual claims and sources are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-081fa707bb80
+done: 1 post(s) this run
 === run 2026-12-24T07:56:14Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1444,57 +1498,3 @@ done: 1 post(s) this run
 === run 2026-12-21T20:56:47Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 3
-86/171 sources returned news, 809 recent items
-158 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-21T18:59:06Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 0707d87d62
-daily cap: 12, room left in the last 24h: 2
-93/171 sources returned news, 921 recent items
-190 new trusted stories, posting up to 1 this run
----
-🌍 OIL PRICES SHAKEN BY MIDDLE EAST ATTACKS
-
-📌 Attacks on tankers in the Middle East are impacting global oil and fuel markets.
-💡 Shifts in crude oil costs often affect what drivers pay at the pump.
-#Oil
-
-📍 Middle East · 📰 Marine Link · ✅ 6 sources
-https://news.google.com/rss/articles/CBMihAFBVV95cUxPZVZTMGVCYjRCalVrTHluMEt6TDlwY1pUQ2RPSWxuUVp0QUV4cjBtak81VHhReEJQOFlKYWE3RUcwZm45UUZYbFBxa2QzUVhiMU5HZkU5c3VDa0U1ZWNFeWp4d0RDZHJJcEZLX1NfVjd0RXZaUjI0TS1ZelNqZXFXWFhsamE?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements are corroborated by the cited Marine Link and related sources, with no unsupported specifics.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the location, source, and general market impact are supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-d59d0e7090f1
-done: 1 post(s) this run
-=== run 2026-12-21T17:02:08Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 03102ffcca
-daily cap: 12, room left in the last 24h: 1
-101/171 sources returned news, 1033 recent items
-re-check of earlier post: 0 fail / 4 pass
-217 new trusted stories, posting up to 1 this run
----
-🇺🇸 WALL STREET RISES FOR 4TH DAY
-
-📌 US stock markets went up, heading for their fourth straight daily gain.
-#Stocks
-
-📍 US · 📰 The Globe and Mail · ✅ 10 sources
-https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMzVRS3M0MHFsRm45VEdXMHpKWUVNampsc0xOZnZEcXdVLUZyYTl2Q0daZG5JR1puZXFMOUEwTTBiTHRGRFlGOWdRT3IxWjYzSlNzYXhjQmhnR1Vic2hRUHE1RXYwQW82LTFvdVRVZFZmMy1sYXZBaWY1djFScWdMQnFOVVNNak9RNWI4RUczTFFpemFLb2ZSWDRWUnBLSjJpaG1YZU16b0dINzFaSERGajlkMEdJVmFiTTFEUG5MdktBcmczTXRTVU1PWHB2SUtNZ1Z3Tm01QUJUSk1PTUJ4VkZWYnRZY0k?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about a fourth straight gain are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - The post accurately reflects the source headlines regarding US stocks rising toward a fourth straight gain, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-185db5d7d51c
-done: 1 post(s) this run
-=== run 2026-12-21T16:08:02Z

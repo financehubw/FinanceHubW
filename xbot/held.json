@@ -1,15 +1,5 @@
 [
  {
-  "id": "3aff6c83c8",
-  "text": "🇹🇭 BANK OF THAILAND KEEPS KEY RATE AT 1%\n\n📌 Thailand's central bank kept its main interest rate unchanged at 1%.\n📊 Rate: 1%\n\n📍 Thailand · 📰 kaohoon international · ✅ 3 sources\nhttps://news.google.com/rss/articles/CBMiY0FVX3lxTFA2QlQ1Q1ZQb1hCM2VYN1hqX2FYdmY4VjlZTWhSai1iRDR4ckFEalB4cF9UbDREM2w0ZXlSakNpaGszSGxWcDBtcDBkQnRWRjR1Y1gxMElMTk14LW1nSXNyTTJWMA?oc=5",
-  "why": [
-   "fact-check only just passed (2 checkers)"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-23T07:58:43Z",
-  "approved": false
- },
- {
   "id": "565f9873d5",
   "text": "🇺🇸 STOCK FUTURES RISE AHEAD OF INFLATION DATA\n\n📌 US stock futures ticked up before key inflation and growth reports.\n📊 Dow Futures: +0.33%\n💡 Inflation reports show price trends and help shape interest rates.\n\n📍 US · 📰 CoinGape · ✅ 4 sources\nhttps://news.google.com/rss/articles/CBMikwFBVV95cUxOVHJDSXJ4RHpzN1JDdWJYZmgyNUNzcy1YMy1VUVdtNlV6b3lqX3NWUG1kYVR2Rmw4cnJqZWlvVEZTYVp0ZVQ5MGZPQjNYQ1BUZ1M3bnBWT3lvb0xiT0U5N0lQMXBWSDVmUmVUeUtvVjZJaWgzS3EzYjA3RTdIRmkxMDhYUUhCeHBndjJkVl9ZRHB6WTg?oc=5",
   "why": [
@@ -140,6 +130,16 @@
   ],
   "quote_tweet_id": null,
   "held_at": "2026-12-24T06:10:41Z",
+  "approved": false
+ },
+ {
+  "id": "9f19ff018e",
+  "text": "🇷🇺 RUSSIA'S LARGEST BANK LAUNCHES CRYPTO TRADING\n\n📌 Russia's Sberbank added Bitcoin and Ethereum trading to its mobile app.\n💡 Bank users can now buy and sell digital coins directly in their app.\n#Crypto\n\n📍 Russia · 📰 Crypto Briefing · ✅ 5 sources\nhttps://news.google.com/rss/articles/CBMickFVX3lxTE1RTk9PenRmLWhCWV9BSmVMQ2VoOUxMVjQ0d19LV1RZeTBIZEdUODcyc3FlS0lFWVJuNk90LS1vYUlteWtwMG5JWkp1VGpkVlVPam5JaE9KMnhmUlVVZlJKMzl6dEJSc3daYkx0c2JuN0Y5dw?oc=5",
+  "why": [
+   "crypto: CRYPTO"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-24T09:20:44Z",
   "approved": false
  }
 ]
