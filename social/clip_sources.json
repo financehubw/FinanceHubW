@@ -570,5 +570,29 @@
   "speaker": "Fed Chair Vice",
   "tag": "FED WATCH",
   "series": "Fed Watch"
+ },
+ "auto_oversight_of_u_s_export_controls_united_states_senate_commit": {
+  "kind": "commons",
+  "title": "Oversight of U.S. Export Controls - United States Senate Committee on Banking, Housing, and Urban Affairs.webm",
+  "date": "2026-12-17",
+  "credit": "Public domain, via Wikimedia Commons",
+  "speaker": "a senator or witness",
+  "tag": "IN CONGRESS",
+  "series": "Money in Congress",
+  "moments": 2,
+  "discovered": "Senate Banking Committee hearing",
+  "pick_hint": "Prefer short, surprising, self-contained statements about money, prices, banks, debt or markets. Name the real speaker in the title."
+ },
+ "auto_state_of_the_union_address_january_27_2010_barack_obama_whit": {
+  "kind": "commons",
+  "title": "State of the Union Address (January 27, 2010) Barack Obama (WhiteHouse.gov-reedit).webm",
+  "date": "Taken on 27 January ",
+  "credit": "Public domain, via Wikimedia Commons",
+  "speaker": "the FDIC",
+  "tag": "BANKS",
+  "series": "Fed Watch",
+  "moments": 2,
+  "discovered": "Federal Deposit Insurance Corporation",
+  "pick_hint": "Prefer short, surprising, self-contained statements about money, prices, banks, debt or markets. Name the real speaker in the title."
  }
 }
