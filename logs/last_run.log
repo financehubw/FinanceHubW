@@ -1,3 +1,125 @@
+=== run 2026-12-25T10:03:51Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 9f19ff018e
+daily cap: 12, room left in the last 24h: 2
+78/171 sources returned news, 688 recent items
+174 new trusted stories, posting up to 2 this run
+---
+🌐 GOVERNMENT DEBT SEEN AS KEY DRIVER FOR GOLD PRICES
+
+📌 High debt and weaker currencies could drive gold and silver demand, reports show.
+💡 Precious metals are often seen as a hedge when paper money loses value.
+#Gold
+
+📍 Global · 📰 Mint · ✅ 3 sources
+https://www.livemint.com/money/personal-finance/gold-silver-forecast-2027-government-debt-not-us-fed-rate-moves-could-become-bigger-price-driver-for-yellow-metal-11798182540134.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the Mint article and contain no unsupported specifics.
+  Groq GPT-OSS 20B: FAIL - Source attribution and source count do not match the listed references.
+  -> blocked by fact-check
+---
+🇮🇳 STRAIVE FILES PAPERS FOR RS 3,000 CRORE INDIA IPO
+
+📌 EQT-backed Straive filed papers with Sebi for a ₹3,000 crore IPO in India.
+📊 IPO size: ₹3,000 crore
+
+📍 India · 📰 Cnbc Tv18 · ✅ 5 sources
+https://news.google.com/rss/articles/CBMirAFBVV95cUxNYlYzdExmM0I1clJhbGEzbWQ5MkxkTW5MdnlBSEREMGRDcklhR25iMkVJQkdUZmJUZkJEbWRuMDF5ckF4akJ6MmEyX0llVUdpX3R1WjlzYk1SVWtzOGJnRGZKQWhuMU9sb0haTlpNRkc3NjA4QXp0bXRyODdmejluUnBUcVYwQl9ZeXRFamJBZjczaXBuTWwxS2p1X3hOMGc3aWJBVEFaSDJ0Z3o20gGyAUFVX3lxTFBiNlNnMVptTXA2T2pKbVRPSkhRM00zSTVVM01Rd1VGSVRRWmstMnUtSHRMRDM5TWk4R0RXWThjQVh3cjgxczA4TXlwUmIteFlIWU55cVBSaWNEdnpLSGxSMS16Q1dWY0Z2X1BMU1g0eTUzRW1LWk4tZzREd0lpWkMwc05fSGVQUGVnd2liR2hnbzVxYUxvWVVoSC1YV3lRaVRzMWZEeGd2T0docUdjS0tOdEE?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about Straive filing a ₹3,000 crore IPO with SEBI are directly supported by the CNBC TV18 source.
+  Groq GPT-OSS 20B: FAIL - The claim that there are 5 sources does not match the 6 sources listed.
+  -> blocked by fact-check
+---
+🇯🇵 🔄 UPDATE: JAPAN'S DEFENSE BUDGET HITS RECORD 13.39T YEN
+
+📌 Japan's draft defense budget for fiscal 2027 reached a record 13.39 trillion yen.
+📊 Defense budget: 13.39 trillion yen
+#Japan
+
+📍 Japan · 📰 سانا · ✅ 3 sources
+https://news.google.com/rss/articles/CBMiTEFVX3lxTE1qNnc1V3NiZ1NkZTBmQ0lXYVZGbnJRTnkyS004ZnZFN0x1WVBfYllxTnF5bHBUOUxnejZNTnlqZEFlX1g2YUtVejlFc1A?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The defense budget figure is sourced to dotdotnews, not the cited سانا source, and the سانا article refers to the total budget, not a 13.39 trillion‑yen defense budget
+  -> blocked by fact-check
+---
+🇮🇳 STRAIVE FILES FOR RS 3,000 CRORE IPO
+
+📌 Straive filed papers to raise ₹3,000 crore via an initial share sale.
+📊 Issue size: ₹3,000 crore
+
+📍 India · 📰 The Financial Express · ✅ 3 sources
+https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZE9GcXpuV2pEc0F6azM1bENBSm1sUnplTGdHaFhSQ05ZUlZidFd5SVVUa1NuY01leHZPbDg0NWMzQXJVOXFyd0t0b1FkcmNDUGNZYV9jb2c1akVIU0NoOEQ1eGRIYkNYbV9mcEJBMDFDeUV6S2FJdmE3TlRyMjRvRUFjYjFURUNwU3ZvRmY0bTZJSXAxd2xGajE5SWlYNjRESzBnRVE1M3NmWS1YMDJ4SjlPVklmazVBMEJDVDl3dkpmZWE1OEx5Y09HaGNyTjZoR3o3MTB0Yi1jbkXSAeIBQVVfeXFMT3U4OWxFd19WUDNuaUptQnVQV0kxMWItRTF0bk1PUzZ2cXNVWk1nZUQxaGktU2NwUUN1TnJlb1pXSDFVU2NxVVplR2VtZWtQeV84cTU0aVpyd2UwSzJDaWhpRFl0bW1ncGlhcWh0M0ZLSTZsQ3RFV05qTmVyRkZELWFTbHVuakVyR2NzaXFsN3Q1NkhkalBYZl9nT2syMEVpOXJuVk40djhIc0wzem9XYm5PdkNOTkxYem13WHJqT0NfaXZrZVNvUUY2VXFyZEYzd2VVcWpaWElCcmlKUTZ5ZEJUUQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The Financial Express source is about Vertis InvIT, not Straive, and the IPO is an OFS with no fresh issue, so the claim of raising ₹3,000 cr via a share sale is unsupported
+  -> blocked by fact-check
+---
+🇯🇵 JAPAN APPROVES RECORD DEFENCE BUDGET
+
+📌 Japan approved a record budget, including a 50% rise in defence spending.
+#Japan
+
+📍 Japan · 📰 Economic Times · ✅ 3 sources
+https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX0IwRmhOc0JnTXowME5POTRQTXNpb0dEcFRKZGNVZmZ3QXg1VlNxVnA0NEtxT2hjVXZWeDZkMVBBeTZsS1FRT29TRUlmREFFSHhVdWlkbjBadVpZbG9aNlkyTFJnd1c5bkN4cVhaa3ZDaXQ3SXB3eTd3Q1RLcFIyNGF1OFRqR3VuRUVqMkJISG02M1FCMVhtMXl3YlM2WlJWZlhPeVVpZTNOSEtsVndiUlJPTFZzYktuWTBqUkNvV2Q2UjZqQUdtdXRMSy1BbmxUdGszaXJlRV8wU3l6X2xz0gHfAUFVX3lxTE9fQjBGaE5zQmdNejAwTk85NFBNc2lvR0RwVEpkY1VmZndBeDVWU3FWcDQ0S3FPaGNVdlZ4NmQxUEF5NmxLUVFPb1NFSWZEQUVIeFV1aWRuMFp1Wllsb1o2WTJMUmd3VzluQ3hxWFprdkNpdDdJcHd5N3dDVEtwUjI0YXU4VGpHdW5FRWoyQkhIbTYzUUIxWG0xeXdiUzZaUlZmWE95VWllM05IS2xWd2JSUk9MVnNiS25ZMGpSQ29XZDZSNmpBR211dExLLUFubFR0azNpcmVFXzBTeXpfbHM?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim of a "50% rise" is not exactly supported; sources say "nearly 50%" and the primary cited source (Economic Times) does not mention any rise.
+  -> blocked by fact-check
+---
+🌐 BRENT FUTURES MARKET CLOSED TODAY
+
+📌 Trading in Brent oil futures (contracts for future oil) was closed today.
+💡 When markets close, benchmark oil prices do not change.
+#Oil
+
+📍 Global · 📰 Cointelegraph.com News · ✅ 2 sources
+https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  written by Gemini
+  Groq GPT-OSS: FAIL - Sources do not confirm Brent futures were closed today and the claim that benchmark prices never change when markets close is inaccurate
+  -> blocked by fact-check
+---
+🌏 JAPAN AND CHINA STOCKS DROP AFTER US GAINS
+
+📌 Shares in Japan and China fell after US stocks ended a second winning week.
+💡 Falling stock prices can reduce the value of investment portfolios.
+#Asia
+
+📍 Asia · 📰 ASHARQ AL-AWSAT English · ✅ 6 sources
+https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNlgxbUkxcno3OV9MNlluSldNTGJpY0ctdVRCNFA2RkxPVk9uNXl5aXZQak9yVFR2dHAzUTJQSnBXbDlxbDROVXk5anNtbHFYeExOenRxRnNDOTJiMVpQZzFiT2VMRlI0YllMbG5jV0w1QUE5c0haRUZNMUptSlRYVU9yYUhMaDRpM1lUZ2JlQzNGa0pVdlNPY3NGcFI4SjZ3TkNUbkZzd284dmxUUXFhNGoxckpNdTM3bVFiWWU2N3M?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about Japan and China shares falling after a second US winning week are directly supported by the sources.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the stock market movements in Japan and China following US gains are directly supported by the provided sources, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-e5495d75a6b7
+skip (off-topic or nothing new): Donald Trump Just Told the Fed, "There Is No Inflation," but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President
+---
+🇮🇳 RBI: RS 100 DAILY PAYOUT FOR DELAYED PAYMENT REFUNDS
+
+📌 RBI mandates Rs 100 per day compensation if failed payment refunds are delayed.
+📊 Compensation: Rs 100 per day
+
+📍 India · 📰 Zee Business · ✅ 4 sources
+https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLWdqTF9yX0gtbTRMY0tleGM0TDJfWGFUNlRRNlhudXAwODQ5VnpHUFRTNDVUTnRxaGdndnY4VUZPazhWQ0hVUEdlTmp3M1JEYmlPck5EVXdldFBMa3lIWjQwd3hEQk5nMlFtcnc0U2NkdFpqV3BfeEFhS19oVGU4SWVfOXhOVS1FLUNuTU9wblhhNUlWTkJEeTcyamZHUmVBQjQtMjVYRkh3NXVHbk9IbEVVNW45Q04zVHc1bFdFb3MwczN4N2t2bEYybzdOZlRtN2c?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about RBI's Rs 100 per day compensation for delayed payment refunds are directly supported by the cited Zee Business source.
+  Groq GPT-OSS 20B: FAIL - The post incorrectly states there are 4 sources while five are listed.
+  -> blocked by fact-check
+---
+🇯🇵 JAPAN TO PAY RECORD 1.66 TRILLION YEN FOR U.S. FORCES
+
+📌 Japan agreed to pay a record 1.66 trillion yen under a 5-year deal to host U.S. troops.
+📊 Support spending: 1.66 trillion yen
+
+📍 Japan · 📰 Nippon.com · ✅ 3 sources
+https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoUXkybTJHVFFBZWNVSWdvTXRHZnFuTnVOSjREODJMYjlVbTNRd0J2ZUUzWXF5RDV4M0hXUm52NUhPUmdMLTRVYW50eFJCa1FHWkx5aA?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about the 1.66 trillion yen 5‑year host‑nation support deal are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the amount (1.66 trillion yen), the duration (5-year deal), the nature of the payment (host-nation support), and the record status are directly supported by the provided s
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-eec63fd000af
+done: 2 post(s) this run
 === run 2026-12-25T07:49:26Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1376,125 +1498,3 @@ https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPeVdia0JqN29EUlBtWG5LaVVEVWx
   written by Gemini
   Groq GPT-OSS: FAIL - The post attributes the claim to 재경일보, but the overtaking and $6 gap are reported by 파이낸셜뉴스, causing a source mismatch
   -> blocked by fact-check
-skip (off-topic or nothing new): Inflation Is Expected to Cool, but Another Fed Rate Hike Looks Likely
----
-🇺🇸 TECH STOCKS FALL ON WALL STREET
-
-📌 Technology shares dropped, ending Wall Street's four-day winning streak.
-#Stocks
-
-📍 US · 📰 Idaho State Journal · ✅ 13 sources
-https://news.google.com/rss/articles/CBMi6AFBVV95cUxORHhtdFN6OEx6NjJXYk1zb3AtR2M4STA1RzRKWEszS1NrZjZLN1gwNllVVW5XQjlEcFgxLUVTTkw1ZUl1Q25RRjlLOGdPdGp0aE9XOWlJcGJBLWhJbUZDc3QzSGZBM3lDOVBtNlV4enZHZWlCZEM2ajZUYTZ3UllmbnMtYVJfcWJOa0hWVjBFYlVWSXA4aXVLRVRpLTNqVXdMbjNJOEF0RTdLUFJHMjVrMjJnV2lxZFFWeEllNzF4eHBUc0hSaU9XV05lMVNoS0V5NlRZZ2xzMmczcHM5dW9tQ3BsSzNZcF9D?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims are directly supported by the cited Idaho State Journal source
-  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
-  Groq Qwen: PASS - The post accurately reflects the source headlines regarding tech stocks falling and breaking a four-day winning streak, with matching location and source attribution.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-c02cbc1c8cba
-done: 1 post(s) this run
-=== run 2026-12-22T21:50:56Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-86/171 sources returned news, 872 recent items
-173 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-22T21:40:02Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-86/171 sources returned news, 872 recent items
-175 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-22T19:51:30Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-81/171 sources returned news, 841 recent items
-162 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-22T17:56:45Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-105/171 sources returned news, 991 recent items
-212 new trusted stories, posting up to 2 this run
----
-🇺🇸 BROKERAGES FORECAST FED RATE HIKES IN 2027
-
-📌 Wall Street firms expect the US Fed to hike interest rates in 2027 as inflation persists.
-
-📍 US · 📰 Limapagi · ✅ 4 sources
-https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBY05mX2R5Qk1xY3BpZ3I0TkxDaFo1ck5UeWc0VGFHUmFrejZsd0RxeDFTZnZwUmR6WDlZUC0xVFBiSHNzZ3RPMk1VUXJTdzhhSkNYb0s4OXotYTBOc2hrZTZxSllrZHM?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about brokerages forecasting 2027 Fed hikes and persistent inflation are directly supported by the cited sources
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - The post accurately reflects the source headlines regarding brokerages forecasting Fed rate hikes in 2027 due to persistent inflation, and the location and source attribution are correct.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: PASS - All factual claims, including the entity, date, and reason, are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-3466d990a2af
----
-🇺🇸 US CHIP STOCKS DROP AFTER EXPORT CONTROL BILL PASSES
-
-📌 Tech shares slid and the Nasdaq fell 1.4% after US lawmakers tightened chip export rules.
-📊 Nasdaq: -1.4%
-
-📍 US · 📰 Economic Times · ✅ 12 sources
-https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-open-lower-as-chip-export-control-bill-hits-ai-trade/articleshow/136955047.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about the Nasdaq drop, tech shares sliding, and the export control bill are directly supported by the Economic Times source.
-  Groq GPT-OSS 20B: FAIL - Unsupported claim about number of sources
-  -> blocked by fact-check
----
-🇺🇸 US CHIP STOCKS TUMBLE ON CHINA EXPORT LIMITS
-
-📌 Nvidia fell 5.3% after US lawmakers voted to tighten chip export rules to China.
-📊 $NVDA: -5.3%
-
-📍 US · 📰 Mint · ✅ 3 sources
-https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-falls-5-amd-drops-8-as-chip-export-curbs-trigger-ai-stock-selloff-nasdaq-100-sinks-2-11797954495485.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding Nvidia's 5.3% drop, the cause (US House vote on chip export curbs), and the source attribution are directly supported by the provided Mint source.
-  -> HOLD by risk gate: single stock: $NVDA
----
-🇨🇦 CANADIAN DOLLAR HITS 11-DAY HIGH AS OIL RISES
-
-📌 The Canadian dollar reached an 11-day high as oil prices rose 3%.
-📊 Oil: +3%
-💡 Higher oil prices often strengthen currencies of oil-exporting countries.
-#Oil
-
-📍 Canada · 📰 Reuters · ✅ 8 sources
-https://news.google.com/rss/articles/CBMitwFBVV95cUxPbGxZN0xkNHdKVGNjNlQ0cWE1MThsYXB2OUxrWm8tckZTVVRMUUZjRFF4Q2w1NmtxUlF0MGFMZFJwLXJpcmhZNTVhTk9oYkNpbmdPNEh4MDV5d0NCMnU2TVY0UDR1QkF2YllQaF8zNkt0WE9TWnNMbzlSX0JwMUU1WTBTTFZxNHRsbXV5YmtocS1PWTBvbmdKZGs0Q2FmY01xZENaN013VG1CRzViY2dmd25wYW83SEU?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited Reuters and related sources.
-  Groq GPT-OSS 20B: FAIL - The post claims there are 8 sources, but only six are listed, which is unsupported.
-  -> blocked by fact-check
----
-🇮🇳 INDIAN STOCKS DROP AS CRUDE OIL SURGES
-
-📌 The Sensex fell 446 points as crude oil prices moved closer to $90.
-📊 Sensex: -446 pts
-💡 Higher oil prices usually lead to higher fuel and transport costs.
-
-📍 India · 📰 Financial Express · ✅ 4 sources
-https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU2xtNlkxaUVMUzdFaVVhMFBNaEJHMUk3XzQ4N3pkN3c5Z3BMSTdPRTFLODRhdDEzQXg3M25BcEVkWWROVkprMTNqRS1ORmJXbWVxZG8xWmtPUVlwcEtYdk80eFd3N2Eyb3lQc0I1Z3hGQ2dHYURtV0I4UFJqQmxWbER0R013WC1UcnM3RE9RcHB6RWlLd0NqOFZLQU1GQmFWQ1dLdkNiWDFoOVE?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly confirmed by the cited Financial Express article
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the Sensex drop of 446 points, crude oil approaching $90, and the source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-91ec29755ef1
-done: 2 post(s) this run
-=== run 2026-12-22T16:05:40Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
