@@ -1,0 +1,127 @@
+{
+ "writer": "Gemini",
+ "regions": [
+  {
+   "name": "ASIA",
+   "text": "Japan greenlighted a draft budget featuring record spending hikes."
+  },
+  {
+   "name": "EUROPE",
+   "text": "Authorities designated 19 digital technology service providers as critical for financial entities."
+  },
+  {
+   "name": "THE AMERICAS",
+   "text": "Kevin O'Leary, a star of the television show Shark Tank, issued a warning to bitcoin bulls."
+  }
+ ],
+ "story_ids": [
+  13,
+  6,
+  14,
+  11,
+  17,
+  40,
+  21
+ ],
+ "review": [
+  {
+   "slot": "big",
+   "story": 13,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "pol",
+   "story": 6,
+   "free_checkers": "Groq GPT-OSS: FAIL - The source does not state that tokenisation uses digital records, only that it can make markets more efficient and effective."
+  },
+  {
+   "slot": "biz",
+   "story": 14,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "up",
+   "story": 11,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r1",
+   "story": 17,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r2",
+   "story": 40,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r3",
+   "story": 21,
+   "free_checkers": "passed"
+  }
+ ],
+ "cover_title": "Gold price outlook",
+ "cover_dek": "Wall Street banks expect gold to recover after a year-end sell-off.",
+ "big_headline": "Wall Street banks see gold rising more than 20% next year.",
+ "big_body": "Wall Street banks say easing US monetary policy and central bank demand are likely to drive gold prices higher in 2027 after a sell-off.",
+ "big_stat": "20%",
+ "big_stat_l1": "Banks see gold prices",
+ "big_stat_l2": "rising more than this",
+ "pol_headline": "Path set for tokenisation",
+ "pol_body": "UK authorities set out a plan to transform wholesale markets. Tokenisation uses digital records to make capital markets more efficient and effective.",
+ "pol_stat": "£33bn",
+ "pol_stat_l1": "added a year to UK GDP",
+ "pol_stat_l2": "by 2035 in one estimate",
+ "biz_headline": "Government stock auction results",
+ "biz_body": "The government held an auction for bonds, which are loans to the state. The results show the amounts accepted and the yields.",
+ "biz_stats": [
+  {
+   "value": "6.9419%",
+   "name": "6.20% GS 2029",
+   "note": "yield at cut-off"
+  },
+  {
+   "value": "7.2236%",
+   "name": "6.57% GS 2033",
+   "note": "yield at cut-off"
+  }
+ ],
+ "up_headline": "US regulator rethinks stablecoin rule",
+ "up_body": "The OCC is reconsidering a rule that could make it more expensive to issue stablecoins, digital money linked to traditional currencies.",
+ "cover_photo": "gold",
+ "big_photo": "dollars",
+ "pol_photo": "shanghai",
+ "biz_photo": "bitcoin",
+ "up_photo": "fed",
+ "sources_used": [
+  "CryptoSlate",
+  "Cryptonews.net",
+  "ESMA",
+  "FCA",
+  "Markets",
+  "Nikkei Asia",
+  "RBI",
+  "The Globe and Mail"
+ ],
+ "market": {
+  "title": "Shares, gold, bitcoin",
+  "rows": [
+   {
+    "chg": "+0.7%",
+    "color": "#0B6B3A",
+    "text": "<strong>US shares</strong> (the S&amp;P 500) last closed at 7,431."
+   },
+   {
+    "chg": "+0.8%",
+    "color": "#0B6B3A",
+    "text": "<strong>Gold</strong> trades at about $3,647 an ounce."
+   },
+   {
+    "chg": "+0.5%",
+    "color": "#0B6B3A",
+    "text": "<strong>Bitcoin</strong> trades at about $49,449."
+   }
+  ]
+ },
+ "status": "draft"
+}

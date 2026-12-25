@@ -1,38 +1,33 @@
 /home/runner/work/FinanceHubW/FinanceHubW/magazine/daily_free.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   d = dt.datetime.utcnow().date()          # today's edition (published the same evening, Mon-Fri)
-97/171 sources returned news, 978 recent items
+87/171 sources returned news, 628 recent items
   big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  big: story #6 failed in 167s
-  big #21 draft 1: Groq GPT-OSS: PASS - All factual claims about U.S. diesel falling below $5, rising fuel stockpiles, and easing inflation fears are confirmed by the cited sources. | Groq GPT-OSS 20B: PASS - All factual claims are supported by the cited sources. | Groq Qwen: PASS - All factual claims regarding the price drop below $5, the increase in stockpiles, and the easing of inflation fears are supported by the provided sources.
-  big: story #21 ok in 50s
+  big #13 draft 2: Groq GPT-OSS: PASS - All numeric and factual statements about a >20% gold rise, 2027 recovery, and drivers (US policy easing, central‑bank demand) are reflected in the cited sources. | Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources. | Groq Qwen: PASS - All factual claims regarding the 20% price rise, the drivers (monetary policy and central bank demand), and the 2027 recovery timeline are supported by the provided sources.
+  big: story #13 ok in 63s
+  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count); this repeats the big story (bank, central, policy); it must be a different story
+  pol: rejected: this repeats the big story (bank, central, policy); it must be a different story; these numbers are not in the source: 0
+  pol: rejected: this repeats the big story (bank, central, policy); it must be a different story; these numbers are not in the source: 0
+  pol: story #4 failed in 194s
+  pol: rejected: pol_stat must be 1-7 characters (it is 9); pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
   pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  pol: rejected: these numbers are not in the source: 100
   pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  pol: story #20 failed in 253s
-  pol #23 draft 1: Groq GPT-OSS: PASS - Sources show a notified amount of 12,000 crore and an accepted amount of 12,000 crore, confirming the claim. | Groq GPT-OSS 20B: PASS - All claims are supported by the RBI auction results. | Groq Qwen: FAIL - The slide claims the government sought 12,000 crore rupees in total, but the sources show the total notified amount was 33,000 crore (9,000 + 12,000 + 9,000 + 3,000), with 12,000 crore being only one 
-  pol: rejected: these numbers are not in the source: 33000
-  pol: rejected: these numbers are not in the source: 2619.9
-  pol: story #23 ok in 88s
-  biz: rejected: biz_stats value must be 1-7 characters; biz_stats note must be 1-18 characters; each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
-  biz: rejected: biz_stats value must be 1-7 characters; each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
-  biz: rejected: biz_stats value must be 1-7 characters; each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
-  biz: story #33 failed in 91s
-  biz #7 draft 1: Groq GPT-OSS: FAIL - The claim that the deal would remove Imperial Brands from the UK market is not directly supported; sources only mention leaving the UK stock market.
-  biz #7 draft 2: Groq GPT-OSS: PASS - All factual claims are directly supported by the provided sources. | Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources. | Groq Qwen: PASS - All factual claims regarding the parties involved, the bid amount ($38.5bn), the deal value (£30bn), and the delisting from the UK stock market are supported by the provided sources.
-  biz: story #7 ok in 4s
-  up #1 draft 1: Groq GPT-OSS: PASS - All numeric and descriptive claims about the Dow's rise and the shortened session are directly supported by the cited sources. | Groq GPT-OSS 20B: PASS - All numerical and factual statements are corroborated by the cited sources. | Groq Qwen: FAIL - The slide claims the Dow rose 0.86%, but the Economic Times source states the Dow gained between 0.53% and 0.70%, contradicting the specific percentage provided in the Straits Times source.
-  up #1 draft 2: Groq GPT-OSS: PASS - All numbers, market direction, and session length are directly confirmed by the cited sources. | Groq GPT-OSS 20B: FAIL - The Dow’s 0.86% gain contradicts the 0.53%–0.70% range reported by the Economic Times sources.
-  up #1 draft 3: Groq GPT-OSS: PASS - All numeric and contextual claims are directly supported by the cited sources. | Groq GPT-OSS 20B: PASS - All numerical and contextual claims are directly supported by the cited sources. | Groq Qwen: PASS - The specific point rise, closing value, and trading session details in the slide are directly supported by The Straits Times source.
-  up: story #1 ok in 228s
-  r1 #11 draft 1: Groq GPT-OSS: PASS - The slide's claim about tokenisation adding up to £33 billion a year to UK GDP by 2035 is directly supported by the FCA/Bank of England source. | Groq GPT-OSS 20B: PASS - The slide’s claim that tokenisation could add up to £33 billion a year to UK GDP by 2035 is directly supported by the FCA source. | Groq Qwen: PASS - The slide's claim that tokenisation could add up to £33 billion a year to UK GDP by 2035 is directly supported by the source text.
-  r1: story #11 ok in 2s
-  r2 #32 draft 1: Groq GPT-OSS: PASS - All claims about Nissan shares rising ~15% due to reported cooperation with Toyota are confirmed by both sources. | Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources. | Groq Qwen: PASS - The slide's claim that Nissan shares jumped nearly 15% following reports of potential cooperation with Toyota is supported by the sources, which report a surge of nearly 15% (Economic Times) and a jum
-  r2: story #32 ok in 6s
-  r3: rejected: region text must be 1-100 characters
-  r3 #36 draft 2: Groq GPT-OSS: PASS - All factual statements are directly confirmed by the cited news sources. | Groq GPT-OSS 20B: PASS - The statement that a Dutch court banned the sale of Meta smart glasses over personal privacy concerns is directly supported by all three cited sources. | Groq Qwen: PASS - The slide accurately summarizes the court's ban on Meta smart glasses in the Netherlands due to privacy concerns, which is supported by all three sources.
-  r3: story #36 ok in 3s
-  r3 #2 draft 1: Groq GPT-OSS: PASS - All factual statements about the dollar heading for its best year since 2022 due to the Fed rate outlook are supported by the cited sources. | Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources. | Groq Qwen: PASS - The slide text accurately reflects the headline and core claim of the provided sources regarding the US dollar's performance and the Fed rate outlook.
-  r3: story #2 ok in 124s
-Draft ready for review: magazine/daily/2026-12-24/edition.json (not published)
+  pol: story #14 failed in 2s
+  pol: rejected: pol_stat_l1 must be 1-26 characters (it is 27); pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  pol #6 draft 2: Groq GPT-OSS: FAIL - The slide omits that the £33 bn estimate is per year by 2035, not a total addition to GDP
+  pol #6 draft 3: Groq GPT-OSS: FAIL - The source does not state that tokenisation uses digital records, only that it can make markets more efficient and effective.
+  pol: story #6 ok in 3s
+  biz: rejected: biz_stats needs exactly two figures
+  biz: rejected: these numbers are not in the source: .0, 100
+  biz: rejected: biz_stats needs exactly two figures
+  biz: story #19 failed in 2s
+  biz #14 draft 1: Groq GPT-OSS: PASS - The yields and bond identifiers match the RBI auction results. | Groq GPT-OSS 20B: PASS - All claims are directly supported by the RBI source. | Groq Qwen: PASS - The bond names, coupon rates, and cut-off yields (6.9419% and 7.2236%) in the slide match the RBI source data exactly.
+  biz: story #14 ok in 2s
+  up #11 draft 1: Groq GPT-OSS: PASS - The sources confirm the OCC is reconsidering a rule that could increase costs for issuing stablecoins, matching the slide's claim. | Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources. | Groq Qwen: PASS - The slide's claims that the OCC is reconsidering a rule that could make it more expensive to issue stablecoins are directly supported by the source text, which states the rule could make it 'considera
+  up: story #11 ok in 2s
+  r1 #17 draft 1: Groq GPT-OSS: PASS - The slide's claim matches the source article's statement about Japan greenlighting a draft budget with record spending hikes. | Groq GPT-OSS 20B: PASS - The slide accurately reflects the source headline that Japan greenlights a draft budget with record spending hikes. | Groq Qwen: PASS - The slide text accurately reflects the headline and factual claim in the provided sources.
+  r1: story #17 ok in 2s
+  r2 #40 draft 1: Groq GPT-OSS: PASS - The source confirms that the three European Supervisory Authorities designated 19 ICT service providers as critical for EU financial entities. | Groq GPT-OSS 20B: PASS - The slide accurately reflects the source’s statement that 19 ICT third‑party providers were designated as critical for financial entities by the European Supervisory Authorities. | Groq Qwen: PASS - The slide accurately reflects the source's claim that 19 ICT third-party providers were designated as critical to financial entities by the European Supervisory Authorities.
+  r2: story #40 ok in 2s
+  r3 #21 draft 1: Groq GPT-OSS: PASS - The source confirms Kevin O'Leary, a Shark Tank star, warned bitcoin bulls. | Groq GPT-OSS 20B: PASS - The slide accurately reflects Kevin O'Leary’s status as a Shark Tank star and his warning to bitcoin bulls as reported in the Globe and Mail article. | Groq Qwen: PASS - The slide accurately reflects the source headline regarding Kevin O'Leary's identity and his warning to bitcoin bulls.
+  r3: story #21 ok in 1s
+Draft ready for review: magazine/daily/2026-12-25/edition.json (not published)
