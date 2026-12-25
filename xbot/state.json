@@ -6004,17 +6004,6 @@
  "last_region": "india",
  "last_category": "markets",
  "seen": [
-  "b4f8a78321",
-  "b61e6a6523",
-  "b69001a1fc",
-  "b6f65c35b8",
-  "b770cd336c",
-  "b8027c0865",
-  "b852157a09",
-  "b85271e2e8",
-  "b89f1d2d48",
-  "b8bbf92fd5",
-  "b8fe36780a",
   "b90e75a14a",
   "b9574c4686",
   "ba35549a64",
@@ -14003,7 +13992,18 @@
   "2bc054a37d3f893c",
   "bedad85fe5acb041",
   "60055cfb0a1d78e1",
-  "567261e0dae1e8fb"
+  "567261e0dae1e8fb",
+  "3117761df5",
+  "5da9773c36",
+  "66c01dd7f2",
+  "6ccd3c34a1",
+  "6ff2d37670",
+  "a27a633249",
+  "aeace3c01e",
+  "b10f345720",
+  "cc45d84c04",
+  "d22b2bea5a",
+  "e634bde81c"
  ],
  "stats": {
   "2026-46": {
@@ -14040,7 +14040,7 @@
    "risk_hold": 32
   },
   "2026-51": {
-   "scanned": 26858,
+   "scanned": 26869,
    "trusted": 5208,
    "blocked": 82,
    "posted": 50,
