@@ -7,10 +7,10 @@
  },
  "analytics": "ok",
  "traffic_sources": {
-  "SHORTS": 74210,
-  "YT_SEARCH": 2409,
-  "YT_OTHER_PAGE": 1445,
-  "YT_CHANNEL": 279,
+  "SHORTS": 75039,
+  "YT_SEARCH": 2426,
+  "YT_OTHER_PAGE": 1479,
+  "YT_CHANNEL": 280,
   "SUBSCRIBER": 31,
   "EXT_URL": 30,
   "NO_LINK_OTHER": 7,
@@ -21,8 +21,8 @@
   "PLAYLIST": 2
  },
  "countries": {
-  "US": 56178,
-  "CA": 3435,
+  "US": 56857,
+  "CA": 3507,
   "GB": 2475,
   "AU": 1316,
   "DE": 948,
@@ -2609,7 +2609,7 @@
    "views": 1110,
    "likes": 9,
    "comments": 1,
-   "avg_view_pct": 61.5,
+   "avg_view_pct": 61.4,
    "avg_view_sec": 12,
    "subs_gained": 0,
    "shares": 0
@@ -2620,7 +2620,7 @@
    "posted": "2026-12-21T16:18:02Z",
    "title": "Fed Chair Powell: Is a rate increase off the table? #Shorts",
    "duration": "PT24S",
-   "views": 1049,
+   "views": 1050,
    "likes": 3,
    "comments": 1,
    "avg_view_pct": 52.9,
@@ -2637,7 +2637,7 @@
    "views": 1018,
    "likes": 2,
    "comments": 1,
-   "avg_view_pct": 60.6,
+   "avg_view_pct": 60.1,
    "avg_view_sec": 14,
    "subs_gained": 1,
    "shares": 0
@@ -2648,9 +2648,13 @@
    "posted": "2026-12-23T15:41:30Z",
    "title": "SEC Chair Gensler: Predictive data analytics proposal is technology neutral #Shorts",
    "duration": "PT17S",
-   "views": 1004,
+   "views": 1002,
    "likes": 1,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 82.8,
+   "avg_view_sec": 14,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "07RSM6GPjB0",
@@ -2668,8 +2672,8 @@
    "posted": "2026-12-25T15:02:51Z",
    "title": "FDIC Chair Gruenberg: FDIC offers to engage further with Senate staff #Shorts",
    "duration": "PT30S",
-   "views": 800,
-   "likes": 11,
+   "views": 1110,
+   "likes": 10,
    "comments": 2
   }
  ]
