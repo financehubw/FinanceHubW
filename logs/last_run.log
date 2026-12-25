@@ -1,3 +1,99 @@
+=== run 2026-12-25T15:50:02Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+77/171 sources returned news, 599 recent items
+139 new trusted stories, posting up to 2 this run
+---
+🌐 BITCOIN CROSSES $50,000 IN CHRISTMAS RALLY
+
+📌 Bitcoin climbed back above $50,000 during a holiday price surge.
+📊 $BTC: $50,000
+📊 Spot ETFs: $280 million
+#Crypto
+
+📍 Global · 📰 Latest news from Azerbaijan · ✅ 2 sources
+https://news.google.com/rss/articles/CBMihgFBVV95cUxPVVlKWkdHeTczNS1JdFJCbTMtMVA4NlJZbWRVZFAzb2JlVy1UUHFqRW9iaklBMHU0Y0gwOTYwempzSVBLN2lGdXdXcVFnMFV4ZHU4OGhJN0JzUTZYdVFEMUxxT3JYbENHU0dHTi1yNDFTQy1LaTlEbnpXbmJ0LXdocWVtR0cwdw?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The location tag 📍 says Global, but the source is from Azerbaijan, violating the required match
+  -> blocked by fact-check
+---
+🇰🇷 SOUTH KOREA PLANS STABLECOIN RULES BY 2027
+
+📌 South Korea plans rules for stablecoins (crypto tied to cash) by late 2027.
+💡 New rules can help make international money transfers safer.
+#Crypto
+
+📍 South Korea · 📰 TOKENPOST · ✅ 4 sources
+https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Gd1lBaWxNTE9HdEt2eDVsOTMtUW1aeEZRZGNTd0MxT0dnOUhrQkNVUHFrTzVxTUZYOE5wVFdxd2hDanFDeGZSa3Z3cFFNTk5nYVZPbHdWQ2FrRUk?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims are directly supported by the listed sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the timeline (late/second half of 2027), the subject (stablecoin rules), and the source attribution are directly supported by the provided sources.
+  -> HOLD by risk gate: crypto: STABLECOIN
+---
+🇮🇳 INDIA OVERHAULS SMALL COMPANY IPO RULES
+
+📌 Small business share sales fell 13% as the total number of listings dropped to 210.
+📊 SME Fundraising: -13%
+
+📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 2 sources
+https://www.thehindubusinessline.com/markets/stock-markets/sebis-sme-ipo-overhaul-to-ease-fundraising-but-liquidity-concerns-remain/article71856590.ece
+  written by Gemini
+  Groq GPT-OSS: PASS - All numbers and details are directly supported by the cited source.
+  Groq GPT-OSS 20B: FAIL - Source name does not match the actual source
+  -> blocked by fact-check
+---
+🇮🇳 STRAIVE FILES FOR 30 BILLION RUPEE INDIA IPO
+
+📌 AI firm Straive filed for a 30 billion rupee IPO (public share sale) in India.
+📊 IPO size: 30 billion rupees
+
+📍 India · 📰 BigGo Finance · ✅ 3 sources
+https://news.google.com/rss/articles/CBMidkFVX3lxTE9qTE1TaGtvRk9SazBSQ0ZSN0NLZDBaSTZCMXlyWjZTUElkU2g3YzRUYXV0NFYtUW5POXNhUmhhbjNJSGJLTFRxVEZpR2NPOUlRaU1pcDQ4ODkxMmh1Qm5xRnZmbXk3YVdwS0lBVlZyZ0hTQ2kwakE?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about Straive filing a 30 billion‑rupee IPO in India are directly supported by the cited sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the company name, IPO size (30 billion rupees), location, and source attribution are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+skip (off-topic or nothing new): Silver Rate Today in Chhattisgarh (25 Dec 2026)
+---
+🇬🇧 UK MORTGAGE RATES NEAR 6% AS BASE RATE HITS 4%
+
+📌 Average UK mortgage rates rose from 4.9% in January to almost 6%.
+📊 Base rate: 4%
+💡 Higher mortgage rates usually make home loans more expensive.
+#Housing
+
+📍 UK · 📰 The Guardian
+https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about mortgage rates and base rate are directly supported by the Guardian article.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
+  Groq Qwen: PASS - All factual claims regarding mortgage rates, base rate, and source attribution are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-1a59483fc0a8
+---
+🇮🇳 SEBI FLAGS RULE VIOLATIONS AT SUNDARAM-CLAYTON
+
+📌 India's market regulator SEBI found listing rule lapses at Sundaram-Clayton.
+💡 Following market rules helps protect investors and keep trading fair.
+#SEBI
+
+📍 India · 📰 Moneylife · ✅ 3 sources
+https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbFlwNXVzSUZ1NDR0LTV5clBlQ29FdDlmc0lpdUItNFZaQUQxNkJldVJLMi1CMm5tM2xfREwtX2RrUlBjTkpBdzRiTGhReVBEbnVFbHBCU0RhaGtEU3JYRlgwd2VDbmZ4OFFCRGt5Q0ZQTlhIUlhrd2VoSjRITTFmTnVVVjVTVmpSR0tsUWFJeWhqUTdQUGp4ejZ1THRJaDMwRXpmcXV3NTNmQUZtX01BUlFnZkZJS0YtN2VJa2lRODVjN0lUYWc1bGVwOVlwaUJ5MHR3WXU1MEtrY01lQklZ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about SEBI flagging listing rule lapses at Sundaram-Clayton are confirmed by the cited sources.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - The post accurately reflects the sources' reports that SEBI found listing rule violations/lapses at Sundaram-Clayton, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-251b6a6d9bb5
+done: 2 post(s) this run
 === run 2026-12-25T13:41:17Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1402,99 +1498,3 @@ skip (off-topic or nothing new): Yuan edges higher against dollar ahead of US in
 ---
 🇮🇳 GOLD PRICES EDGE HIGHER
 
-📌 Prices for 22-carat gold went up across major brands like Malabar Gold and Kalyan Jewellers.
-#Gold
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/money/gold-rate-on-december-23-check-how-much-22k-gold-prices-cost-at-malabar-gold-kalyan-jewellers-tanishq-across-cities-11798005591785.html
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims "✅ 2 sources" but only one distinct source (Livemint) is provided
-  -> blocked by fact-check
----
-🇮🇳 SEBI TIGHTENS RULES FOR GOLD AND SILVER ETFS
-
-📌 Physical metal backing funds must now be stored with SEBI-registered vault managers.
-#Gold
-
-📍 India · 📰 Mint · ✅ 3 sources
-https://www.livemint.com/money/personal-finance/gold-silver-etfs-where-is-physical-metal-backing-your-investment-stored-sebi-changes-vaulting-rules-11797996797418.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about SEBI requiring physical metal to be stored with SEBI-registered vault managers are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - The claim that SEBI now requires custodians to store physical metals backing gold and silver ETFs only with SEBI‑registered vault managers is directly supported by the Mint article cited.
-  Groq Qwen: PASS - The post accurately reflects the source information regarding SEBI's new requirement for gold and silver ETFs to store physical metal with SEBI-registered vault managers, and the location and source a
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-e5cf08c2bfab
-done: 2 post(s) this run
-=== run 2026-12-23T05:52:20Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-23T04:58:28Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 07907c1e47
-daily cap: 12, room left in the last 24h: 1
-91/171 sources returned news, 860 recent items
-169 new trusted stories, posting up to 1 this run
----
-🇺🇸 GOLD HOLDS STEADY NEAR $3,600
-
-📌 Gold prices stayed flat near $3,600 as markets await US inflation data.
-📊 Gold: $3,600
-💡 Inflation data helps central banks decide whether to raise or cut interest rates.
-#Gold
-
-📍 US · 📰 FXStreet · ✅ 3 sources
-https://news.google.com/rss/articles/CBMixwFBVV95cUxOVzA0c3ZqWENTdFhmc0dTWVRYa3F5THl4X25xV3JXS1NqQ2RNaHBLbGowelhQbXJpYmtLQXBmNnE0NzRqWXZWbnM1OENCYmZ4eGFXbUtLNGxMdW4ybmVoanlfdVVZblA2LXl0eHhWREZ3bDVYTklYQUZVOFVuVEdMWGxWVXM3NDlGSzY4WElOampKNXE5NlJxYWlITU1SMkNtOGcxNk5SeEJzUXFRdC1JcEFraTA2VlFndHNDMVNkazk4d3R3RkZr?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about gold price, flatness, and US inflation data are directly supported by the FXStreet source.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the FXStreet source.
-  Groq Qwen: PASS - All factual claims regarding gold price, market sentiment, and source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-f0b9dba463af
-done: 1 post(s) this run
-=== run 2026-12-23T02:57:44Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-23T02:53:22Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 6b82627abd
-daily cap: 12, room left in the last 24h: 1
-87/171 sources returned news, 877 recent items
-184 new trusted stories, posting up to 1 this run
----
-🌏 ASIAN STOCKS RISE AS TRUMP QUESTIONS CHIP RULES
-
-📌 Asian stocks rose after Donald Trump questioned chip export rules. Kospi gained 1.9%.
-📊 Kospi: +1.9%
-📊 US Treasury Yields: >5%
-#Stocks
-
-📍 Asia · 📰 Economic Times · ✅ 8 sources
-https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-trump-cautious-on-chip-curbs/articleshow/136966119.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the Economic Times source.
-  Groq GPT-OSS 20B: FAIL - The claim that there are 8 sources is unsupported; the list contains only 6.
-  -> blocked by fact-check
----
-🇮🇳 INDIAN STOCKS SET TO OPEN FLAT AS OIL RISES
-
-📌 Indian shares pointed to a flat start as crude oil hit $94.
-📊 Crude oil: $94
-💡 Higher oil prices usually make fuel and transport more costly.
-#Nifty
-
-📍 India · 📰 Mint · ✅ 5 sources
-https://www.livemint.com/market/indian-shares-seen-opening-flat-oil-surge-dents-sentiment-11797992646409.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited Mint article and related sources.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
-  Groq Qwen: PASS - All factual claims regarding the flat market open, the $94 oil price, and the source attribution are directly supported by the provided sources.
