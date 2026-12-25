@@ -1,3 +1,80 @@
+=== run 2026-12-25T13:41:17Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+76/171 sources returned news, 599 recent items
+150 new trusted stories, posting up to 2 this run
+---
+🇮🇳 VERTIS INVIT FILES PAPERS FOR RS 2,000 CRORE IPO
+
+📌 KKR-backed Vertis InvIT filed papers for an IPO of over ₹2,000 crore.
+📊 IPO size: ₹2,000+ crore
+
+📍 India · 📰 Mint · ✅ 4 sources
+https://www.livemint.com/market/ipo/kkrbacked-vertis-invit-files-draft-papers-for-public-offer-11798191125122.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about the ₹2,000 crore KKR‑backed Vertis InvIT IPO are directly supported by the Mint article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint source.
+  Groq Qwen: PASS - All factual claims regarding the entity, IPO size, backing, and source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-e839a48b9c2c
+---
+🇮🇳 INDIA FOREX RESERVES AT $700.87 BILLION
+
+📌 India's forex reserves (foreign money saved) stand at $700.87 billion.
+📊 Forex Reserves: $700.87B
+
+📍 India · 📰 Economic Times · ✅ 3 sources
+https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTVJ0VHNqSmRRNkdGNTVScXdZRjFQMXlGT0hEVFE3WWxFdHRxUXN6c1NuR0llQTc5S0FtUjNseVpFVzlPVDFNRnVjR0o2LTZDVm5PQ0ZYYWpMWUtpb2hDb202VFhDUENmc0RWbHBIMzY5NzhhN2pqOVFwMl9sRGtiVUNFdVFRWXpjSXpZMjFYaTBJSGIyRTZVRTFzQjBOSVZaQkxMNXROSFh5ZEo5aVR6bDliLWc3VnMxS3NCRWpyX2pzRnNkUXQ1VzdPZTBsU25uenlqUzVRcHNNeVpPNVpiQ0piaDIwaXNsMEwxYUpXUFhhUdIB9wFBVV95cUxPY1FCRVE2NW80aXdpczJUOV9XVS0yR1dzY1p6OU4tei1wR1dEMUQ2a3BhN29VYjdOX09hT3M3MG1SS0lfOU01SzFnQjVDUkRWbjBqNlpZLVdtSnR4a3h2OV9OdHpGZWFBQjNHNXVON2w4dDZHN045ZWFxTUxOTjlMRVU3S0tqRGtyOWhhOVRKYVZrUUJTY2dpZS1mVi16Y3VoYWl0U0dHOUVJOUd0TEs5SkpHcHdaWmgyc1pUSDZUYmx4d3RabkdVeUZTc3RRZTVoaXJzeFhNYlp2aEEwbVNSNWN0WVJwV2g4SGpSb0JYQXQ2bVBzS000?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - The amount, country, and source are all directly supported by the cited articles.
+  Groq GPT-OSS 20B: FAIL - The claim that the post cites 3 sources is unsupported; the list actually contains 5 sources.
+  -> blocked by fact-check
+---
+🇺🇸 COINBASE CONFIRMS $80M STOLEN
+
+📌 A software bug let hackers steal $80M in company cash from Coinbase.
+📊 $80M stolen
+#Crypto
+
+📍 US · 📰 CoinGape · ✅ 4 sources
+https://news.google.com/rss/articles/CBMirAFBVV95cUxPZzRuRUVhZ2EzMG9lZFMzZjBNVDZ5SDBLMm1kOHNqTmNWOUhONXJRYnhLT2s3U0M1N0FmTWtGQXV3Mi1MdzdzQ1pFdFloTnJPOTVYdXlPYnFhN3RoVmJpQ1V4UzluS25nSUhlUXhsLXZRTmFoNUU3cmRYS2xxd01iWGhWSFJ5d1VQSzBwTUQyc3Z0cnhNaVp0YU1EWTdlT0pBdWMwMEliMWdvbDE4?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (amount, bug cause, Coinbase confirmation, US location) are directly supported by the listed sources
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the $80M theft, the cause (software bug), the entity (Coinbase), and the location (US) are directly supported by the provided sources.
+  -> HOLD by risk gate: crypto: Crypto
+skip (off-topic or nothing new): SEBI Announces Recruitment Drive for 184 Grade A Assistant Manager Posts Across Seven Specialised Streams
+---
+🇬🇧 PERSIA INTERNATIONAL BANK TO ENTER ADMINISTRATION
+
+📌 A UK bank owned by two Iranian banks plans to enter administration [insolvency process].
+
+📍 UK · 📰 FCA · 🏛️ Official
+https://www.fca.org.uk/news/statements/persia-international-bank-plc-intention-enter-administration
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the FCA source.
+  Groq GPT-OSS 20B: FAIL - Sanctions date is incorrect.
+  -> blocked by fact-check
+---
+🇨🇳 CHINA STOCKS FALL
+
+📌 China stocks dropped, reversing their recent policy-driven gains.
+💡 Stock market drops can reduce the value of retirement and savings investments.
+#China
+
+📍 China · 📰 cwibc.co.id · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rQkpqNXBGdV9NektuMnFwTnBVbGtwVWdaanBsaHNNRzFmZ081Rk9UVHJTeEMxb3VjT19GTXZ3NmtxRnpIbkpLVWFfdmZYS1ZkX2g5M0xRRmRvdWJsRlloY2Jrcld3VUk?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about the market drop, reversal of policy‑driven gains, location, source, and general impact are directly supported by the cited articles.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - The post accurately reflects the source headlines regarding China stocks reversing their rally, and the general explanation in the 💡 line is factually correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-d81b21d85154
+done: 2 post(s) this run
 === run 2026-12-25T11:48:28Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1421,80 +1498,3 @@ https://www.livemint.com/market/indian-shares-seen-opening-flat-oil-surge-dents-
   Groq GPT-OSS: PASS - All factual statements are directly supported by the cited Mint article and related sources.
   Groq GPT-OSS 20B: PASS - All claims are supported by the source.
   Groq Qwen: PASS - All factual claims regarding the flat market open, the $94 oil price, and the source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-f3f2f3fe9fa9
-done: 1 post(s) this run
-=== run 2026-12-23T01:01:49Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-90/171 sources returned news, 837 recent items
-175 new trusted stories, posting up to 1 this run
----
-🇯🇵 JAPAN CENTRAL BANK AGREES TO KEEP RAISING RATES
-
-📌 Japan's central bank agreed to keep raising rates after hitting 1.5% in December.
-📊 BOJ Rate: 1.5%
-
-📍 Japan · 📰 The Straits Times World News · ✅ 5 sources
-https://www.straitstimes.com/business/bank-of-japan-board-agreed-to-keep-hiking-rates-october-minutes-show
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (rate level, December timing, agreement to keep raising) are directly supported by the cited Straits Times article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source.
-  Groq Qwen: PASS - All factual claims regarding the BOJ's decision to keep raising rates and the 1.5% rate level are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-d11c99001c41
-done: 1 post(s) this run
-=== run 2026-12-22T23:04:17Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-83/171 sources returned news, 849 recent items
-166 new trusted stories, posting up to 1 this run
----
-🌐 GOLD FALLS BELOW $3,600 AS OIL PRICES RISE
-
-📌 Gold dropped below $3,600 as higher oil costs stoked US interest rate hike fears.
-📊 Gold: Below $3,600
-
-📍 Global · 📰 Moneycontrol.com · ✅ 3 sources
-https://news.google.com/rss/articles/CBMi0AFBVV95cUxQanItbWExTm9DZXA1Ri1XS1AyOHU5dU9NcWttSGZ6VUo3Q2RKalJFd1RjNzBDUHRsVkdzTkZxY0s3WktvaENYdlI4M2tBZXJvcVNwODhib0NmSnRmYVRZNm45R2JzNlByVEhlWUp0OVRxcmVUUHRNMnVYZmJFRG5VWEpQTFRqWG56dVh1alFidkYxUTRoeXh2QjFFOEttRVY0RlV1OExseDBnajJPTXdqaTd0ZU9lOGg1dzBxcTFYSF9vNGM1UXlRZU5UZy1Ianl40gHWAUFVX3lxTE1faEgzRzRLdWZBenFYeThxeUM3SlRUWU1IS2JXdGlIcExxaUYyYVJIZlFrd0Y1em9LVTJNdk5tZmNsdkNZZFZhdEhOeUNuNEdBN21SWGhKQ0xLbUtaOGk3QWNzMkEtX0d1eXdvYjV5TFpfR0RXRHRuMWEyaXYteng2dHZLWGl2bDd5dTd5SzJJUEFIbTlMWFBna3hrZXlKRW1pWDhqQjh6cnZiNlc4eGVlaC11WXpDLWJHSDVhN2RVNHNycF9KUGdFVU5EYmlJT2Y2c1kyS3c?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited Moneycontrol article.
-  Groq GPT-OSS 20B: FAIL - The post claims 3 sources, but four distinct sources are listed.
-  -> blocked by fact-check
----
-🌐 BITCOIN RECOVERS TO $49,000
-
-📌 Bitcoin crossed the $49,000 level, while Ethereum and Solana also gained.
-📊 $BTC: $49,000
-#Bitcoin
-
-📍 Global · 📰 bloomingbit · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCMV8wNC14em8xc1g1N3l1bXdZNUV6cS1tSExBU2RZQnpSdnV2ZDdFR20xa0VKZGc3SzlZdVRUMWdZbHE0OXZGR3hrLUw1X3RmSE0zNA?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about Bitcoin, Ethereum, Solana prices and recovery are directly supported by the cited bloomingbit and Coinpaper articles.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding Bitcoin's price recovery to $49,000 and the gains in Ethereum and Solana are directly supported by the provided sources, and the metadata matches.
-  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
----
-🌐 ZCASH SURGES 25% AFTER QUANTUM RESEARCH
-
-📌 Zcash jumped 25% and bitcoin rose after a tech firm published research on quantum threats.
-📊 $BTC: $48,000
-#Crypto
-
-📍 Global · 📰 The Block · ✅ 10 sources
-https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611
-  written by Gemini
-  Groq GPT-OSS: PASS - All numbers, percentages, entities, and price details are directly backed by the listed sources.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources.
-  Groq Qwen: FAIL - (plain-text verdict)
-  -> blocked by fact-check
----
-🇰🇷 JAPAN OVERTAKES SOUTH KOREA IN GDP PER CAPITA
-
