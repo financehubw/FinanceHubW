@@ -1,3 +1,110 @@
+=== run 2026-12-25T02:57:29Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: b299502015
+held post expired: a42374acfd
+held post expired: fdf999b474
+held post expired: ebaeeb1f4a
+daily cap: 12, room left in the last 24h: 3
+75/171 sources returned news, 577 recent items
+150 new trusted stories, posting up to 3 this run
+---
+🇯🇵 TOKYO INFLATION HITS 3.1% IN DECEMBER
+
+📌 Prices in Tokyo rose 3.1% in December from a year ago, an 18-month high.
+📊 Tokyo CPI: 3.1%
+
+📍 Japan · 📰 The Straits Times World News · ✅ 9 sources
+https://www.straitstimes.com/business/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about Tokyo's 3.1% CPI in December and the 18‑month high are directly supported by the cited sources.
+  Groq GPT-OSS 20B: FAIL - Unsupported claim about number of sources
+  -> blocked by fact-check
+---
+🇯🇵 JAPAN APPROVES RECORD 151 TRILLION YEN BUDGET
+
+📌 Japan's government approved a record budget of 151 trillion yen ($937 billion).
+📊 Budget: 151 trillion yen
+
+📍 Japan · 📰 All News · ✅ 6 sources
+https://www.investing.com/news/economy-news/japans-cabinet-approves-record-budget-raising-sustainability-questions-5104052
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (budget amount, USD equivalent, record status, location, source) are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited source.
+  Groq Qwen: PASS - All factual claims regarding the budget amount (151 trillion yen / $937 billion), the record status, and the approval by the Japanese government are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-585344f4b45d
+---
+🇺🇸 TRUMP IMPOSES 100% TARIFF ON ANTHRACITE COAL IMPORTS
+
+📌 Trump announced a 100% tariff (import tax) on anthracite coal imports.
+📊 Anthracite tariff: 100%
+
+📍 US · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 6 sources
+https://www.thehindubusinessline.com/markets/commodities/trump-announces-100-tariff-on-anthracite-coal-imports/article71855434.ece
+  written by Gemini
+  Groq GPT-OSS: FAIL - No reliable source confirms Trump announced a 100% tariff on anthracite coal imports; the claim is unsupported.
+  -> blocked by fact-check
+skip (off-topic or nothing new): Gold Rate Today, December 25: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kochi
+---
+🌐 BITCOIN OPTIONS WORTH $9.5B SET TO EXPIRE
+
+📌 About $9.5 billion in Bitcoin options contracts are expiring on Christmas.
+📊 $BTC options expiry: $9.5 billion
+
+📍 Global · 📰 CryptoSlate · ✅ 3 sources
+https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about $9.5 billion of Bitcoin options expiring on Christmas are directly supported by the CryptoSlate article and the other cited sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the CryptoSlate source.
+  Groq Qwen: PASS - The post accurately reflects the $9.5 billion figure and Christmas expiry date found in the sources, and the location/source attribution matches the provided links.
+  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
+---
+🇮🇳 SENSEX DROPS 786 POINTS, NIFTY ENDS BELOW 25,300
+
+📌 Indian stock markets fell sharply, with the Sensex index shedding 786 points.
+📊 Sensex: -786 points
+
+📍 India · 📰 The Shillong Times · ✅ 2 sources
+https://news.google.com/rss/articles/CBMirAFBVV95cUxPUjNfbXZ2cWFOdURORnM5M3hkQV9NUjI5dlhBNjFnLVhsTjlBWGlHME95QWMtYkJ4S0EtdlJ5X0NhT3BQcWVhaHlKUlVtampsbWFITWNiTWg5NG1VNHJxYktDTEhqemZ1d0RxZG9pU1ptWEVXcEFZWGNTWDBROEhraGpqLUIwQ0NDa1pXT21XeU1yV1h0bDdtMGpxTjh2TXR1b1NyamVXVWtja24x?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims "✅ 2 sources" but three sources are listed, so the factual claim about source count is unsupported
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN STOCK MARKETS CLOSED FOR CHRISTMAS
+
+📌 India's BSE and NSE stock exchanges are shut today for the Christmas holiday.
+💡 Investors cannot buy or sell stocks on the exchanges today.
+#StockMarket
+
+📍 India · 📰 Business Standard · ✅ 7 sources
+https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ2g4MnZYelp4NmFQNmtlLUNHYm4zTTZkZ2RYRHpuM21xOTF4bEw3UjRKSTMwWFN1NGU2ME53NmZIcG1oMTJyelVhT2NmcWlRQ1V2LWpaSmtsS0daMzVsQzYzVzN3Wkd0ZHBDLUNwNW1tajZzdjRTQTZ6NWxGelhrZUFEalg4aEdKOGZYX2ZlaW5SSC15aXdPVDZDNXoxYVNSNEY0eml3Vkh1VVBNdkdkVUFNeUpleXhRRlJ1YUYyU0dORmhPQ0FQVUo4S190eld30gHWAUFVX3lxTE56TWJjNHZTT1Z1ZHZIZUs3NFhmNXJyYjQweTV5cHdTaWFLU04yZmhFRGd0UExkWlRsWEF2M0hmQl9talgtVmNveGpLVTE0MG9QM2Q4WWN0cnNsQlJGNXQxSjJYbnFNR0FoQmhOdWlPdER1bWhxQzJxNGk1a3ZjVnF2YjRlZUtDaDRYOW0xS2hFUXZaVmN4bGhwN1N2ZDhHaUlGc0x1LXI2Mmt3bkJOX1doTEx2V1lwYjY4ZHZ3VC1VYVNVai1RQXVhR0FOYU1BcjVFV3lYNFE?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about BSE and NSE being closed on Christmas in India are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the listed sources.
+  Groq Qwen: PASS - The post correctly identifies that BSE and NSE are closed for Christmas, which is directly supported by multiple sources including Business Standard and Moneycontrol.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-d5326e4b446b
+skip (off-topic or nothing new): US and China extend trade truce by 6 months to July 10
+---
+🇯🇵 JAPAN INFLATION RISES, TOKYO STOCKS FALL
+
+📌 Prices in Tokyo rose faster while Japan's Nikkei stock index slipped.
+💡 Higher inflation can lower the purchasing power of money.
+#Nikkei
+
+📍 Japan · 📰 kaohoon international · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZS25PSDg1YWZob0VwNnk0dWtzaWoyM20zc09rYXNUSXpxbTYxVVdNYlY1SERSaTZ6NXlIWU1QWGxEeGxIVmlNRzJzMFFsdi1QamE4QS1YZUFMNXVjWktQMw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about rising Tokyo inflation and falling Nikkei are supported by the source, and the explanatory note is generally correct.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited article and the explanation is a widely accepted economic principle.
+  Groq Qwen: PASS - The post accurately reflects the source headline regarding Tokyo inflation accelerating and the Nikkei slipping, with the general explanation being factually correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-81cc7ee6447d
+done: 3 post(s) this run
 === run 2026-12-25T00:47:16Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1391,110 +1498,3 @@ https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTV
 ---
 🇺🇸 TRUMP SETS 100% COAL TARIFF
 
-📌 US puts a 100% tariff (tax on imports) on foreign anthracite coal.
-📊 Tariff: 100%
-💡 Higher import taxes usually raise costs for local industries.
-#Trade
-
-📍 US · 📰 Business Standard · ✅ 5 sources
-https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdG9zSzJ6eEdsd2NmWDJVYWxDaWxyeTlna21SS08tb1RFRDBhTzBDbC1oYVFkbWdicVdxb0JYS1FtQVZ1cTNXRG9Ud01ocHA5NmdLbVBXaFVaanN2QzB4WjVRS1plemc5YXFmaFozUm03T1R0OFJnQ1pmQ3dlS0JDR2hXOFQ1WTg4WG9oSndSYWcwMlpHR1hlQjljWU5wWVZnRkI4bXhvWUQ4alAyMGxMdk5nTXRVbTRmYVYtZXViVGIxVWNrVE5sbWZKVTZoekF40gHWAUFVX3lxTE5DRzF2c2trVjhNbi0zdURRM2k4WEF1Sk5UZ3hMNXJ3ZXFtdXBqMDVac3BrOFVfX2txaHhkSmZ0UnpnNjZXcnpDdWo5NXpXMDN6aGROakFDQ2NISFI4VEpQeENMSDQwWUhCTGwzQkVmV3dWTTA3WFlPUHhSMW1hakYySHJPeDJaRGJHY1dpZU1GNGFmNG0xNjhJU20xWE5Oc2l1aWdYQktiUXoxaHpyZnN1LXloY3NnY09CcVhYQW9GXy13SmZKTUhVM2dXX1lVNDZZYWxxTmc?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly confirmed by the Business Standard article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the 100% tariff on anthracite coal, the entity (US/Trump), and the source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-297c509c0d30
-done: 2 post(s) this run
-=== run 2026-12-22T06:58:51Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-22T06:33:11Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-105/171 sources returned news, 1029 recent items
-re-check of earlier post: 1 fail / 3 pass
-224 new trusted stories, posting up to 2 this run
----
-🇮🇳 INDIAN SHARES EXTEND LOSSES
-
-📌 Indian stock markets fell as investors took profits and oil prices stayed high.
-📊 Crude oil: >$90
-💡 Higher oil prices can raise costs for businesses and everyday goods.
-#Nifty
-
-📍 India · 📰 Reuters · ✅ 4 sources
-https://news.google.com/rss/articles/CBMisAFBVV95cUxNU0FCcVBtUGZZQzYtMWFuOVE5aExKRjhjeG1ZMmFuZXRyeG1PRElLTjhLZldRQUR5bVFPTkpObjB0VV9zUUFXOEtXbFowUHdoVHJNT0U2OU9BREx6UGo3Y3lRbnh1QnpOMUVDVkVoZTdMNGFfWUItNDFxV3VfTkxJZEYzYk9TX3ljYVVZWDlVSHFiLWxGQjVydXBLWVlOaWNmQzdZQUdHYk1oSmFWZk5FZw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements are directly supported by the Reuters source and the general explanation is accurate.
-  Groq GPT-OSS 20B: FAIL - The post claims there are 4 sources, but five sources are listed.
-  -> blocked by fact-check
----
-🇮🇳 🔄 UPDATE: RUPEE FALLS 14 PAISE TO 92.54 VS US DOLLAR
-
-📌 The Indian rupee dropped 14 paise to reach 92.54 against the US dollar in early trade.
-📊 USD/INR: 92.54 (-14p)
-
-📍 India · 📰 Economic Times · ✅ 3 sources
-https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-92-54-against-us-dollar-in-early-trade/articleshow/136939276.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about the rupee falling 14 paise to 92.54 are directly supported by the cited Economic Times sources.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited Economic Times source.
-  Groq Qwen: PASS - All factual claims regarding the rupee's fall of 14 paise to 92.54 against the US dollar are directly supported by the provided sources, and the location and source attribution are correct.
----
-🇮🇳 SENSEX AND NIFTY FALL
-
-📌 Indian stock markets drop for a second day as foreign investors sell shares.
-📊 Sensex: -426 pts
-
-📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 5 sources
-https://www.thehindubusinessline.com/markets/sensex-falls-426-points-nifty-slips-below-25500/article71843812.ece
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims (second‑day decline, foreign investors selling, Sensex down 426 points) are directly supported by the cited Hindustan Businessline article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - The post's claims about the Sensex falling 426 points and foreign investors selling are directly supported by the first source, and the location and source name match the provided data.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-8e6120924cbe
-skip (off-topic or nothing new): Amazon-backed Indian insurer Acko seeks $135 million in IPO issue
-skip (off-topic or nothing new): Stock markets fall in early trade; Sensex drops nearly 400 points
----
-🌐 CENTRAL BANKERS FACE MAJOR TESTS IN 2027
-
-📌 Inflation, AI, and debt will test central bankers in 2027.
-#Inflation
-
-📍 Global · 📰 The Straits Times World News · ✅ 10 sources
-https://www.straitstimes.com/business/inflation-ai-and-debt-will-test-central-bankers-mettle-in-2027
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements match the article's headline and content; no unsupported claims.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - The post accurately reflects the headline and core themes (inflation, AI, debt, 2027) from the provided sources, and the location and source attribution match.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: FAIL - The post claims 📍 Global and ✅ 10 sources, but the sources do not state a global location or ten sources, and 'major tests' is unsupported.
-  -> blocked by fact-check
-skip (off-topic or nothing new): Trump Sets 10% Anthracite Tariff for UK, 15% for Other Partners
-skip (off-topic or nothing new): Tom Lee Flags A ‘Massive Disconnect’ Between Fed And Markets Ahead Of Key Inflation Report
-skip (off-topic or nothing new): Will the precious metals bull market return as gold looks to regain its shine?
----
-🇮🇳 RBI ISSUES NEW GOVT BOND RULES
-
-📌 The central bank updated rules for trading government bonds, affecting retail access and short selling.
-💡 New rules can change how easily people buy and sell government debt.
-#RBI
-
-📍 India · 📰 Mint · ✅ 4 sources
-https://www.livemint.com/money/personal-finance/rbi-updates-government-securities-rules-what-changes-for-retail-investors-and-bond-market-participants-6-key-points-11797905980547.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about RBI's updated bond rules, retail access, and short selling are directly supported by the cited Mint and other sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the RBI updating rules for government securities trading, including impacts on retail access and short selling, are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-cd6db96a02fc
-done: 2 post(s) this run
-=== run 2026-12-22T04:33:22Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
