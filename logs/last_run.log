@@ -1,3 +1,11 @@
+=== run 2026-12-25T22:47:58Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+66/171 sources returned news, 433 recent items
+109 new trusted stories, posting up to 0 this run
+done: 0 post(s) this run
 === run 2026-12-25T21:33:14Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1490,11 +1498,3 @@ https://www.livemint.com/market/oil-declines-after-trump-says-no-immediate-plan-
 ---
 🌐 GOLD AND SILVER HIT 15-MONTH LOWS
 
-📌 Gold and silver prices drop close to their lowest points in 15 months.
-💡 A stronger dollar makes metals costlier for buyers using other currencies.
-#Gold
-
-📍 Global · 📰 Business Today · ✅ 2 sources
-https://news.google.com/rss/articles/CBMi_wFBVV95cUxPYVllZExRV2tLcTRvSXU2VnRJdnZ4dFVuQmJfUHlRZWoteXV5bWhUcUFGLXRYWllWY1pkeGdXeTlReVN2WEhsWFl4RGZTcG9LcmQyMXBVWmFKSl9Wa28wX0o3dnJpMEl2S2dhZEJBVmVGeEdLeC0tLXZJbkZ1bk1vcHlFZFBjbE5WM3NWYlBWZl9rUjBuTk80ZjZvdFM1ek9jMGM0aElGNTVSMkFkNGpmSTZVTzc3YjM3OG1nRU40eUZiYTlIMnktbzQxZzVFcFZPV3B0RWJQajRVMnl4ai1DMmFGVVpsMHlwa3Vkam0zM21YOHZVT1cwMDNjYnlQNGvSAYQCQVVfeXFMUEt2SVlyNnFNbkxqRldJdlZ6VlExT3E5bFA4STIxUllsVDkzNUVlbHlXWlM0RmRFbjBKYU5TZ2lzRUk2Tm1nVTQtcTI4eXhrdElnV2xpLVFVRHZNeUtndEQxb0xxWlZwRkZBSzFqYjhVZmdLc01PV2c1TG55ZHZHbDZFSnBTVVJDdDZreXY2cDdpd0xZZ09QTy14UzBqZTR5T2w3XzFjbTdrRXByekY2ZGMtY0U0WWpNNkVxQTJRb0hNY1BlcF9IcmE2cWt3MUZ2RjZTLVZtZ1dIZ0hiQzEycGwxQ1dZcVd5T1I0emF1akc5elp1aVF5bXVjMHQ4cmtQUl9JTnk?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post says gold and silver "hit" 15‑month lows, but the source only says they are hovering near 15‑month lows.
