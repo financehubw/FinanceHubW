@@ -1,3 +1,130 @@
+=== run 2026-12-25T07:03:31Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 8bd6722541
+daily cap: 12, room left in the last 24h: 1
+82/171 sources returned news, 698 recent items
+185 new trusted stories, posting up to 1 this run
+skip (off-topic or nothing new): Stock Market Holiday Today: Are BSE, NSE Closed On Christmas? When Will Trading Resume?
+---
+🇯🇵 JAPAN APPROVES RECORD 151 TRILLION YEN BUDGET
+
+📌 Japan approved a record 151 trillion yen draft budget, with heavy defense spending.
+📊 Total Budget: ¥151 Trillion
+
+📍 Japan · 📰 巴士的報 · ✅ 6 sources
+https://news.google.com/rss/articles/CBMitAFBVV95cUxONFlHOHdvRTV1M2NpYzY5UDFDSFNFNVVpTkdEU1FVdkZJYkYwdTJYMHZJRk01dmlqX3V6anBQSmVraEpLMklDcnpUVDN3M3p4Vld1d0pjazJRUFI0QVJyT2daYi1rZDAzQ3AtTEVoOThpcV9adW9ETVRUNDB4MjB0b1pVSXRYcWxSLXRHckd2VTJkMDlucnp6UlduaEJDQkFzSmFSY0JhTW44dUctYTI0V05iVXc?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All numbers and claims about the 151 trillion yen budget and record defense spending are directly supported by the listed sources
+  Groq GPT-OSS 20B: FAIL - The claim about a 151 trillion‑yen draft budget is not directly supported by the listed source 巴士的報, which only reports the defense budget, not the total budget.
+  -> blocked by fact-check
+---
+🇨🇳 CHINA YUAN WEAKENS AS US THREATENS NEW CHIP CURBS
+
+📌 China's yuan fell on US chip curb threats, but is still up nearly 5% this year.
+📊 Yuan 2024 rise: Nearly 5%
+
+📍 China · 📰 Economic Times · ✅ 2 sources
+https://economictimes.indiatimes.com/markets/forex/chinas-yuan-weakens-as-us-chip-curbs-threaten-renewed-trade-tensions/articleshow/137032164.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about yuan weakening, ~5% YTD rise, and US chip curbs are directly supported by the Economic Times article.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the yuan's weakness, the cause (US chip curbs), and the 2024 performance (up nearly 5%) are directly supported by the source text, and the location and source attribution 
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇮🇳 BREAKING: RBI MANDATES ₹100 DAILY FOR DELAYED REFUNDS
+
+📌 RBI orders ₹100 daily compensation for delayed digital payment refunds.
+📊 Compensation: ₹100 per day
+
+📍 India · 📰 Mint · ✅ 9 sources
+https://www.livemint.com/money/failed-upi-transactions-to-earn-customers-100-per-day-rbi-makes-automatic-compensation-mandatory-11798177431204.html
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims "✅ 9 sources" but only six sources are listed, so the source count is unsupported.
+  -> blocked by fact-check
+skip (off-topic or nothing new): Japan Cabinet Approves Record Budget Of 151 Point 7 Trillion Yen For Next Fiscal Year
+skip (off-topic or nothing new): Silver Rate Today in Birbhum 25th December, 2026 : 1 KG, Todays Silver Price in Birbhum
+---
+🇮🇳 STRAIVE FILES FOR RS 3,000 CRORE IPO IN INDIA
+
+📌 Singapore AI company Straive filed papers for a Rs 3,000 crore IPO in India.
+📊 IPO size: Rs 3,000 crore
+
+📍 India · 📰 Moneycontrol.com · ✅ 4 sources
+https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb3NETU91SEFwQUktNGN6dEJKT3ZtUzYyX1hsU0NIQ2hKOHpIbTRwT3lTNkljTXg4Zmo0N1ZXSFRTSVJBbE14VXdONlJTdXh3WFRoa1k0bGZHN3A4eHFYNHZOcHlNelFWTEFReS1QczRkbUlOeHJBa0VKWjBuNndfVTc2QUJnd3NzX3M3amNFVTBCNUJEbjd2OVlqNnR3MG41cE1NbDItNGhQRXBXTElrTmR5Um44TTRDWGNwOXBoT1R3el84bXdrNFRHakpPcDFEQTFBYnZoUWhSQdIB3wFBVV95cUxNeWtaQ2I0WnBQMHFoWGRxOE9qSFV4THgxSmxMYkxOVk9DSEdleXRlNjhIcFl5WG84Q0NYRXNVOHZ0bnBMTGJOQk5VVzNGWlpTMzdwb3Jqd1hhbGxmcEJqWE9SOS1Ca0lvVk5CbzNZOGZYTEswZzhxNHVsOU8yYTE1Y3JPM1dJaXVIeVBrZGhieVdmWVEwdVgtQnVDMkM5Q2xqei1sb09BaEptZXNiWTlvLXRHT3JJaDU0MGRFdnJnbnB1cHhXa21zUkNmN1lTQkZ1ZGdZZXZEWF9fUzdqSUww?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about Straive's Singapore origin, Rs 3,000 crore IPO filing in India, and source attribution are directly supported by the cited sources.
+  Groq GPT-OSS 20B: FAIL - The claim that the post cites 4 sources is incorrect; the list actually contains 5 sources.
+  -> blocked by fact-check
+---
+🇮🇳 GOLD PRICES HOLD STEADY IN HYDERABAD
+
+📌 24K gold stayed above 1.29 lakh rupees per 10 grams as markets closed for Christmas.
+📊 24K Gold: ₹1,29,173 / 10g
+📊 22K Gold: ₹1,18,323 / 10g
+#Gold
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/money/personal-finance/gold-rate-in-hyderabad-today-december-25-24k-gold-remains-above-1-29-lakh-per-10-grams-check-22k-20k-and-18k-prices-11798177925770.html
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims "✅ 2 sources" but only one source (Livemint) is provided.
+  -> blocked by fact-check
+---
+🇯🇵 JAPAN FACES HIGHER DEBT BURDEN
+
+📌 Rising inflation leads to expectations of more interest rate hikes.
+💡 Higher rates usually make loans costlier.
+#Japan
+
+📍 Japan · 📰 ANI News · ✅ 2 sources
+https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdmlsT3ZKeGVVSk9UUmRLa3dhckF6VnVGcTVlc19XbjY0RVFCLXJVYXByd2E1V1llVjRiNUdGMUpRVElIM2lfUV9vN1Y2VUhHdmxOUUVYQ2VwWmE3ZjBLejlSWGdoOUNwT3gwLWtjREpGOFMyekh5c2k1NzdoQ3JoaWpoWHFEUnhnckczQWRtSG1xZzZ2NGRka214Rm9VdTItb3RfaHdrdkM2VTdFRldTNnZGWGN6WXZ1V3pQVWRMdWxZU20xdTZtNGtqbWJoMnktWFJNVTZqX1FRUVJoOVV3?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims are directly supported by the ANI News article.
+  Groq GPT-OSS 20B: FAIL - Source count mismatch
+  -> blocked by fact-check
+---
+🇺🇸 US TO LIMIT AI CHIP SALES TO CHINA
+
+📌 US plans a new law capping AI chip sales to China at 50 percent.
+💡 Trade rules can change how global tech companies do business.
+#China
+
+📍 US · 📰 Al Jazeera · ✅ 5 sources
+https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss
+  written by Gemini
+  Groq GPT-OSS: FAIL - The 50% cap claim is not supported by the cited Al Jazeera source
+  -> blocked by fact-check
+---
+🇮🇳 OIL INDUSTRY ASKS FOR END TO EXPORT TAX
+
+📌 Oil companies want the government to remove the windfall tax (extra tax on sudden high profits) on fuel exports.
+
+📍 India · 📰 Economic Times · ✅ 3 sources
+https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNnh3X2prWkV5UGpPUzhZeTV2SzdlUk5aTWNaZHp0VmhLcUU2VktMNVI4NkJqX0VrUEcxblJLUHRfa1VpN2RuUUlpOHFITjl0T3gzU3lxU3gyLXQwV2t4dk01X2tyUmQ0a0pHSkltM0hxX2FSZDNOX2lPTDhJMktjcTlZLU9OUUNWd2otY1hUYzNQVm9hYnQ0WmRpaDZCS01YdEt1bEN0V1Q5dHBqSkVncHljQmdGa3Vrb2Y1M2o3M2M5ZUNCemtGRUdmd0ktVHVaRGtESHVlM1h1ZjN2Sm84bVFycjd3VFFGZEtWUGtHQjlCeEtKLXB0R1JRNG1UZ9IBgwJBVV95cUxPWlozSFJXdFVmd0h6dUJpanptV1JHdGFibGJ4MDRLRDVZUnQ1MUdkbXlweV82WmMyc0hJQjJ0Nm4ySW11NkFHREdJeU1YUmFoR1pTZ0llcW81ajg0ZHpwUTNVX1I5dlpORXc1cEM5cVhSX0pFVDRmSWI2TWoyX3RCYVNVS2h5ZTBUQzNLYU5BUUNpX1VHV2FYci03V3k3djVyeHg1cUNPMWZhYUI2OTZibmFBZVpTcU5WdUFteXlyTU5oVXE1T1VHem1zNkZwM3RwSEFvbmQ1SUctZlpncEYtNmxQMW9TeDl2NXpVcUYzUVFHWjZyd3RtNUh2YUpDc182dkNr?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the Economic Times source
+  Groq GPT-OSS 20B: FAIL - The post claims there are 3 sources, but the source list contains six entries.
+  -> blocked by fact-check
+---
+🇬🇧 FCA INVESTIGATES OWN GOLD GLOBAL
+
+📌 Financial regulators are investigating Own Gold Global Limited over unauthorized loans.
+💡 Unauthorized investments can carry a higher risk of losing money.
+#FCA
+
+📍 UK · 📰 FCA · 🏛️ Official
+https://www.fca.org.uk/news/press-releases/fca-opens-investigation-own-gold-global-limited
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the FCA press release.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the FCA source and the explanatory line is a general, widely accepted statement.
+  Groq Qwen: FAIL - The post claims the investigation is over 'unauthorized loans,' whereas the source specifies the investigation covers carrying out regulated activities without authorization, inviting people to invest
+  -> blocked by fact-check
+done: 0 post(s) this run
 === run 2026-12-25T05:50:19Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1371,130 +1498,3 @@ daily cap: 12, room left in the last 24h: 1
 104/171 sources returned news, 1159 recent items
 255 new trusted stories, posting up to 1 this run
 ---
-🇮🇳 SENSEX FALLS 446 POINTS AS MARKETS SLIP
-
-📌 The Sensex dropped 446 points and the Nifty closed below 25,500.
-📊 Sensex: -446 points
-
-📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 5 sources
-https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-22nd-december-2026/article71842764.ece
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims (Sensex down 446 points, Nifty below 25,500, India location) are directly supported by the cited source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source.
-  Groq Qwen: PASS - All factual claims regarding the Sensex drop of 446 points and Nifty closing below 25,500 are directly supported by the provided sources, and the location and source attribution match.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-10c18b436fe3
-done: 1 post(s) this run
-=== run 2026-12-22T12:22:03Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-22T10:25:56Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-103/171 sources returned news, 1173 recent items
-re-check of earlier post: 0 fail / 4 pass
-238 new trusted stories, posting up to 1 this run
----
-🇺🇸 GALAXY DIGITAL TO PAY BITGO $100M
-
-📌 A court ordered Galaxy Digital to pay BitGo $100 million over a failed merger.
-📊 BitGo shares: +8%
-#Crypto
-
-📍 US · 📰 The Block · ✅ 6 sources
-https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly confirmed by the cited sources.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
-  Groq Qwen: PASS - All factual claims regarding the $100 million payment, the parties involved, the reason (failed merger), and the 8% stock increase are directly supported by the provided sources.
-  -> HOLD by risk gate: crypto: Crypto
----
-🇺🇸 US BOND YIELDS PASS 5 PERCENT
-
-📌 US Treasury yields (the return on government loans) hit 5% as rate hike bets grow.
-📊 US 10-Year Yield: >5.0%
-💡 Higher yields usually make borrowing costs higher for everyone.
-#Fed
-
-📍 US · 📰 FXStreet · ✅ 3 sources
-https://news.google.com/rss/articles/CBMitAFBVV95cUxQUHlJcEV1clF4b25teVpNeER3SnVIcHNHMWRwMzF6Uzk5LVplVTZzTUFnRkF2cVdTWXlQVUtHZG9XbDFsR3NDa1hTU0g5REN3N2p0SlltcFVPV1ByWFJNbTJkd1ZxMklfcHY2dWVqY182a0szc2c4dTVvRDl5aVR0c1M0N2UxaGY4c0cwaU9rNDA4WV90N2JpRWdGRnRWbzBjN0h2a2pPN1A4VDRrTFRQUDlXbzE?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about US yields crossing 5% are directly supported by the cited FXStreet and Serrari Group articles, and the general explanation is correct.
-  Groq GPT-OSS 20B: FAIL - The post claims US Treasury yields hit 5% and the 10‑year yield is above 5%, but the cited sources report yields around 4.5‑4.6%, so the numerical claim is unsupported.
-  -> blocked by fact-check
-skip (off-topic or nothing new): Gold delivered returns of 2% or less in 7 of 8 US Fed rate-hike cycles: What does history reveal? Here's what to do now
----
-🇺🇸 STOCK FUTURES FALL ON CHIP RULES
-
-📌 US stock futures dropped after a new chip export-control bill worried AI markets.
-💡 Lower stock values can reduce retirement and investment savings.
-#Markets
-
-📍 US · 📰 Yahoo Finance Singapore · ✅ 3 sources
-https://news.google.com/rss/articles/CBMif0FVX3lxTE1PVkpQZ0tvd0taWHVZaVZMdzBOeUNoNDYyRVFGQ2VFM0pzalNBcDVnUmRCU2tDZFpzaldnelhFWnFZcWUya0VxVU9rMThBb2RfSXBQNE1JUUlRNGtiRXFkS0xWWDRjVGFxb1hYcFRfZTFPTmRKZjJzY0RDZk1pSGs?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited sources
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the drop in US stock futures due to the chip export-control bill are supported by the sources, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-539ce00e7198
-done: 1 post(s) this run
-=== run 2026-12-22T08:26:36Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: e9441f569d
-daily cap: 12, room left in the last 24h: 2
-101/171 sources returned news, 1236 recent items
-re-check of earlier post: 2 fail / 3 pass
-260 new trusted stories, posting up to 2 this run
----
-🌏 ASIAN CURRENCIES STEADY
-
-📌 Asian money stayed mostly steady while waiting for U.S. price data.
-#Forex
-
-📍 Asia · 📰 Investing.com UK · ✅ 3 sources
-https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbEpSRDRPbTBOS1NjcUN6WVJ3YndVNUJhREdOdXM1dmYxVXZzSnVYaThzWUJ2UGhrbktJNzJ4NmR0MjZOYXQwd3I0OG9INGZyTDJILXp6R1Q2dFNNdWw3TzBYeVpqYnNCM0VOYllxR2YtRDNrNk9WcVVydHNkSlBvTXh0M2swZ2d2ZWdIamFmd1ZPUG1rR2l3MzZXRWxBMU95MXVpOWtzdlBuaW9Sa2RfcHhQbm9mQXpt?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims "✅ 3 sources" but the source list contains four entries
-  -> blocked by fact-check
----
-🇮🇳 SENSEX CRASHES OVER 1000 POINTS
-
-📌 Indian share markets dropped sharply, with the Sensex falling over 1,000 points.
-📊 Sensex: 82,256
-
-📍 India · 📰 Mint · ✅ 4 sources
-https://www.livemint.com/market/stock-market-news/why-market-is-down-today-sensex-crashes-1100-points-nifty-50-near-25-300-top-3-reasons-for-stock-market-crash-11797923028293.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All numeric and factual statements are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - The post's claims about the Sensex falling over 1,000 points and touching 82,256 are directly supported by the Mint source, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-5f80a809daee
----
-🌐 GOLD AND SILVER PRICES FALL
-
-📌 Gold and silver prices dropped across global markets along with stocks.
-📊 Gold fall: Rs 889
-💡 Lower metal prices can change the cost of jewelry and bullion investments.
-#Gold
-
-📍 Global · 📰 Mint · ✅ 6 sources
-https://www.livemint.com/money/personal-finance/what-is-gold-silver-ratio-how-it-impacts-prices-why-investors-must-check-it-for-buying-rates-formula-logic-explained-11797914640853.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (price drops, Rs 889 decline, global market impact) are confirmed by the cited sources
-  Groq GPT-OSS 20B: FAIL - The claim about the Rs 889 gold price drop is sourced from ETV Bharat, not Mint, so the source attribution is incorrect.
-  -> blocked by fact-check
-skip (off-topic or nothing new): Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today’s Trade
----
-🌐 OIL PRICES EDGE LOWER ON RISING MIDDLE EAST SUPPLY
-
