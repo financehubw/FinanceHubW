@@ -1,25 +1,5 @@
 [
  {
-  "id": "2f15ce9d42",
-  "text": "🇰🇷 SOUTH KOREA PLANS STABLECOIN RULES BY 2027\n\n📌 South Korea plans rules for stablecoins (crypto tied to cash) by late 2027.\n💡 New rules can help make international money transfers safer.\n#Crypto\n\n📍 South Korea · 📰 TOKENPOST · ✅ 4 sources\nhttps://news.google.com/rss/articles/CBMiW0FVX3lxTE1Gd1lBaWxNTE9HdEt2eDVsOTMtUW1aeEZRZGNTd0MxT0dnOUhrQkNVUHFrTzVxTUZYOE5wVFdxd2hDanFDeGZSa3Z3cFFNTk5nYVZPbHdWQ2FrRUk?oc=5",
-  "why": [
-   "crypto: STABLECOIN"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-25T15:38:17Z",
-  "approved": false
- },
- {
-  "id": "ae369badca",
-  "text": "🇮🇳 STRAIVE FILES FOR 30 BILLION RUPEE INDIA IPO\n\n📌 AI firm Straive filed for a 30 billion rupee IPO (public share sale) in India.\n📊 IPO size: 30 billion rupees\n\n📍 India · 📰 BigGo Finance · ✅ 3 sources\nhttps://news.google.com/rss/articles/CBMidkFVX3lxTE9qTE1TaGtvRk9SazBSQ0ZSN0NLZDBaSTZCMXlyWjZTUElkU2g3YzRUYXV0NFYtUW5POXNhUmhhbjNJSGJLTFRxVEZpR2NPOUlRaU1pcDQ4ODkxMmh1Qm5xRnZmbXk3YVdwS0lBVlZyZ0hTQ2kwakE?oc=5",
-  "why": [
-   "fact-check only just passed (2 checkers)"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-25T15:48:14Z",
-  "approved": false
- },
- {
   "id": "6dcd73fc7f",
   "text": "🌐 BITCOIN HITS $50,000\n\n📌 Bitcoin crossed $50,000 after funds that track its price got a large cash boost.\n📊 $BTC: $50,000\n#Crypto\n\n📍 Global · 📰 BigGo Finance · ✅ 2 sources\nhttps://news.google.com/rss/articles/CBMidkFVX3lxTE5NMHNMMHFELXkxMkR6aW12eGlYZnFlSGtaMmpKLU9GdjJrM3A1RzVGLU1xNDk2aHVFODhDZlBjbFhEc1dMdHpnbm9Xc2l6TDdDUlNFT3huSGNNQkp0MFZpR080V2NkOXFiOWRVc1htbDdWb1JrSWc?oc=5",
   "why": [
@@ -61,6 +41,18 @@
   ],
   "quote_tweet_id": null,
   "held_at": "2026-12-26T14:54:28Z",
+  "approved": false
+ },
+ {
+  "id": "337b27b6ce",
+  "text": "🇺🇸 CME FIRMS MUST FUND BITCOIN WEEKEND TRADES BY DEC 31\n\n📌 Firms clearing CME $BTC futures must fund weekend trades by Dec 31.\n#Crypto\n\n📍 US · 📰 CryptoSlate · ✅ 2 sources\nhttps://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/",
+  "why": [
+   "crypto: BITCOIN",
+   "single stock: $BTC",
+   "fact-check only just passed (2 checkers)"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-26T16:52:07Z",
   "approved": false
  }
 ]

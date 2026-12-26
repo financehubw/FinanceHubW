@@ -1,3 +1,119 @@
+=== run 2026-12-26T16:53:12Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 2f15ce9d42
+held post expired: ae369badca
+daily cap: 12, room left in the last 24h: 4
+73/171 sources returned news, 549 recent items
+140 new trusted stories, posting up to 3 this run
+---
+🇺🇸 US MARKET FACES CHIP TENSIONS AMID RALLY EXPECTATIONS
+
+📌 US stock outlook shows positive rally signs while US-China chip tensions remain.
+
+📍 US · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 3 sources
+https://www.thehindubusinessline.com/portfolio/technical-analysis/us-market-outlook-set-for-a-santa-claus-rally/article71858596.ece
+  written by Gemini
+  Groq GPT-OSS: FAIL - The source name 📍📰 does not match the actual source (BusinessLine) and the claim of three distinct sources is inaccurate.
+  -> blocked by fact-check
+---
+🌐 SIX OF TOP 10 CRYPTO BUYBACK TOKENS FELL IN 2026
+
+📌 Projects spent $1.17B on buybacks (buying back tokens), but 6 of 10 fell.
+📊 Total spent: $1.17 billion
+
+📍 Global · 📰 CryptoSlate · ✅ 2 sources
+https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim of “✅ 2 sources” is not supported by the provided references, which only cite a single source.
+  -> blocked by fact-check
+---
+🇺🇸 41% OF S&P 500 STOCKS TRAILED TREASURY BILLS THIS YEAR
+
+📌 41% of S&P 500 stocks made less than Treasury bills (safe government loans) this year.
+📊 S&P 500 stocks trailing T-bills: 41%
+
+📍 US · 📰 Yahoo Finance · ✅ 3 sources
+https://news.google.com/rss/articles/CBMikAFBVV95cUxQeDNkVmdhMkZWYjhJbVp5dUxfMlFMdlQ4MHdkYkJKV3FWTGFQSFRMUWlkUzZDalhva2s5bmJzMlFaSm1FdzBGTENaOFpjLWRlVTF0MURoQVFyRG5IaUVvck9fRGVMOXRReTRDbWcxU3hxd25MZmhhdnlOd19vWDBpY2RWQVZKNzQ2UThkblpYb2Y?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims “✅ 3 sources” but the listed sources include four items, so the factual count is unsupported
+  -> blocked by fact-check
+---
+🇮🇳 INDIA FOREX RESERVES FALL BY $1.17 BILLION
+
+📌 India's forex reserves fell to $700.87 billion as gold holdings dropped by $2.1 billion.
+📊 Forex reserves: $700.87B
+📊 Gold holdings drop: $2.1B
+#India
+
+📍 India · 📰 Mint
+https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All figures and details are directly confirmed by the Mint article.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited Mint article.
+  Groq Qwen: PASS - All factual claims regarding the reserve levels, the specific drop amount, and the cause (gold holdings) are directly supported by the source text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-2ab8047a0336
+---
+🇮🇳 LENDERS ASK RBI FOR 2 YEAR GOLD LOAN EXTENSION
+
+📌 Lenders asked the RBI for a 2-year extension on gold loan repayments.
+📊 Loan extension: 2 years
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/money/extra-time-to-repay-gold-loans-lenders-approach-rbi-for-2-year-extension-as-falling-prices-trigger-margin-calls-11798297007484.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (2‑year extension request by lenders to RBI) are directly supported by the Livemint article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint source.
+  Groq Qwen: PASS - All factual claims regarding the lenders' request for a 2-year extension to the RBI are directly supported by the source title and content.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-74a5e72eec4c
+---
+🇺🇸 CME FIRMS MUST FUND BITCOIN WEEKEND TRADES BY DEC 31
+
+📌 Firms clearing CME $BTC futures must fund weekend trades by Dec 31.
+#Crypto
+
+📍 US · 📰 CryptoSlate · ✅ 2 sources
+https://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about the Dec 31 deadline for CME Bitcoin futures clearing firms are directly supported by the CryptoSlate and PrimeXBT sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the entity (CME clearing firms), the requirement (funding weekend trades), the deadline (Dec 31), and the source attribution are directly supported by the provided sources
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC; fact-check only just passed (2 checkers)
+---
+🇺🇸 MARGIN DEBT FALLS FROM RECORD $1.5 TRILLION
+
+📌 Investors reduced margin debt (borrowed money for stocks) from a record $1.5 trillion.
+📊 Margin debt: $1.5 trillion record
+
+📍 US · 📰 BigGo Finance · ✅ 3 sources
+https://news.google.com/rss/articles/CBMidkFVX3lxTE1FdWd5aUFwU21xYVNmMkZEeVA3NzJDY2pyWmQ4NmlsZkNQN0d4RU9sWms1Sjgyb2pJU0Q5Tlc2ekpGdkZnUW9kQnpXNjlYNE5haVBQM3dyN0JIaUdocWJyNGtpcS1EaHZQRHNkSGp5dXRabUYwclE?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about margin debt falling from a $1.5 trillion record are directly supported by the cited BigGo Finance source.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: FAIL - The source title indicates margin debt 'retreats from' the record, but the draft claims it 'falls from record $1.5 trillion' and lists '$1.5 trillion record' as the current status, which is ambiguous 
+  -> blocked by fact-check
+skip (off-topic or nothing new): Index Outlook: Slip before a rally
+---
+🌐 OIL PRICES FAIL TO RECOVER AS PRESSURE CONTINUES
+
+📌 Crude oil prices failed to rebound as selling pressure stayed strong.
+
+📍 Global · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 2 sources
+https://www.thehindubusinessline.com/portfolio/commodity-analysis/crude-checkbears-thwart-recovery/article71858591.ece
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about oil prices failing to rebound due to strong selling pressure are directly supported by the cited BusinessLine article.
+  Groq GPT-OSS 20B: PASS - The post’s claim that crude oil prices failed to rebound due to sustained selling pressure is directly supported by the BusinessLine article cited.
+  Groq Qwen: PASS - The post accurately reflects the source headlines and content regarding crude oil prices failing to recover due to selling pressure, and the metadata matches the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-130380648966
+done: 3 post(s) this run
 === run 2026-12-26T14:54:46Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1382,119 +1498,3 @@ models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, Open
 daily cap: 12, room left in the last 24h: 0
 daily cap reached, nothing to do this run
 === run 2026-12-24T02:50:26Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-24T01:20:08Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 2ff803c190
-daily cap: 12, room left in the last 24h: 2
-96/171 sources returned news, 809 recent items
-180 new trusted stories, posting up to 2 this run
----
-🇺🇸 GOLD MOVES AS INVESTORS AWAIT US INFLATION DATA
-
-📌 Gold rose 0.3% as investors waited for US inflation data and Fed rate clues.
-📊 $GOLD: +0.3%
-
-📍 US · 📰 Bloomberg.com · ✅ 3 sources
-https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about gold rising 0.3% while investors await US inflation data are directly supported by the cited Bloomberg and Pluang sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: FAIL - The post claims gold rose 0.3%, but the Business Recorder sources explicitly state that gold dropped as US data bolstered the case for rate hikes, creating a direct contradiction in the direction of t
-  -> blocked by fact-check
----
-🌏 ASIAN STOCKS RISE AFTER US-CHINA TRADE TRUCE
-
-📌 Asian stocks rose after the US and China agreed to a six-month trade truce.
-📊 Oil: Near $81
-
-📍 Asia · 📰 Economic Times · ✅ 4 sources
-https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-gain-on-tech-rebound-trade-truce/articleshow/137000012.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about the trade truce, stock rise, and oil price are directly supported by the Economic Times source.
-  Groq GPT-OSS 20B: FAIL - Number of sources claim unsupported
-  -> blocked by fact-check
----
-🇪🇺 UKRAINE SIGNS NEW CRYPTO TAX AND REGULATION LAW
-
-📌 President Zelenskyy signed a law to tax and license crypto starting July 2027.
-📊 Pre-law tax: 10%
-
-📍 Europe · 📰 Briefs Finance · ✅ 6 sources
-https://news.google.com/rss/articles/CBMikAFBVV95cUxObHlRMkphVDc2VGF4QlZoakg2Ti1HbkNqVEU4MHZoX1B0VGEzNnZ2bDhqM2ljUkdoeXZraG1jMlZUS0p5SHZsSjZIaVZhSWtuMGZzTTBzSXhINU1ZcFgzZUh1bHluN21tcFZMb1Q3ZTBmMk9NQmVHZXFpc044WXJnMldSUkp0eGJCbXJ0TmdFdEg?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (law signing, July 2027 start, 10% pre‑law tax, location and source) are directly confirmed by the cited articles.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the listed sources.
-  Groq Qwen: PASS - All factual claims regarding the signing of the law, the 10% transitional tax, the July 2027 start date, and the attribution to Ukraine and President Zelenskyy are directly supported by the provided s
-  -> HOLD by risk gate: crypto: CRYPTO
----
-🇺🇸 STICKY US INFLATION KEEPS FED ON TRACK FOR RATE HIKES
-
-📌 US inflation remains high, keeping the Fed on track for interest rate hikes.
-💡 Higher interest rates usually make loans and borrowing more expensive.
-#Fed
-
-📍 US · 📰 Forex.com · ✅ 3 sources
-https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcV9udlhWZF9BZ0RKcnF5QU1BS1poWm5zYTYycXlxbXNPQ29ab281a1Vqb3JqSHlZQm5OUWN2cm1leFhsbFFXZkwwVEdHMVhXMXFWajNITGNmTmNyVURUTmcwUkRjVkt3TTJ2eWNQc1JzUFhHR1FZZExrZkZYOTlaMWZCS25yQ0NjV0otZkYtcEx4cHpiVVJMem5hZG1FZGVMbmRFaWtOSmdfSnZfX2I3TEp3THFBTzJRU0YxdVAxUGdvVUJxZWhPdkxoRHZ1ZG03Smd3?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly backed by the listed sources.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: FAIL - The post claims the Fed is on track for rate hikes, but the sources are 2027 outlooks or specific PCE reports that do not support the current general claim of 'sticky inflation keeping the Fed on trac
-  -> blocked by fact-check
----
-🇺🇸 US INFLATION STAYS HIGH, BOOSTING FED RATE HIKE BETS
-
-📌 Hot US inflation data raised expectations for more central bank rate hikes.
-💡 Higher interest rates usually make loans and borrowing more expensive.
-#Fed
-
-📍 US · 📰 cwibc.co.id · ✅ 3 sources
-https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWVzl1SF9XQ05lOEpmb044MDZnWnlPQThzcllzZnpsdEJpQWlCdk9JRDBUel9kQjBraGNGakJZdV9BVHAyeS1BZ01nRHZGbEVnRWRack9PWkIyaDU0YkExZnZKWQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about high US inflation boosting Fed rate‑hike expectations are directly supported by the cited cwibc.co.id article, and the general explanation about higher rates is correct.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - The post accurately reflects the sources' reports that hot US inflation data (specifically PCE) has fueled or kept firm bets for Fed rate hikes, and the general explanation of interest rates is correc
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-efb0215bb605
----
-🇺🇸 US STOCKS CLOSE HIGHER LED BY CHIPMAKERS
-
-📌 US stock indexes ended higher on Wednesday, led by Nvidia and tech stocks.
-📊 Dow Jones: 50,095.79 (+0.63%)
-
-📍 US · 📰 Economic Times · ✅ 3 sources
-https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All numbers, percentages, and attributions are directly supported by the cited sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
-  Groq Qwen: PASS - All factual claims regarding the market direction, specific index values, percentage change, leading sectors, and source attribution are directly supported by the provided sources.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🇯🇵 JAPAN SERVICES INFLATION STAYS HIGH IN NOVEMBER
-
-📌 Japan's services inflation (rate of price growth) stayed high in November.
-💡 High inflation often pushes central banks to raise interest rates.
-#Inflation
-
-📍 Japan · 📰 Reuters · ✅ 8 sources
-https://news.google.com/rss/articles/CBMinwFBVV95cUxPSWNBdjdCMXg4QldoTFJZdUFYeWpGNnVJUzZmWXVsVG45TEtIaHk2bmlveERKOFBsbTN4Um84ZGp3bW1zdlViOVMxSURxUDd3VFRDdTZPZXA5eUtNWTNENFQwdUhpbHFmTTl5WEJEaU1Ta18zd0Vjd2g3T0dKOExJbGhVSThGQjFROUticjVMb0xJX2FQak5zSEhMTmlUaW8?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the Reuters article.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited Reuters article and other sources; no unsupported or predictive statements are present.
-  Groq Qwen: PASS - All factual claims regarding Japan's services inflation staying high in November are directly supported by the provided sources, and the general explanation in the 💡 line is accurate.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-ba30c0ebc7ea
-done: 2 post(s) this run
-=== run 2026-12-23T22:52:02Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
