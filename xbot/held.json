@@ -49,5 +49,28 @@
   "quote_tweet_id": null,
   "held_at": "2026-12-25T15:48:14Z",
   "approved": false
+ },
+ {
+  "id": "6dcd73fc7f",
+  "text": "🌐 BITCOIN HITS $50,000\n\n📌 Bitcoin crossed $50,000 after funds that track its price got a large cash boost.\n📊 $BTC: $50,000\n#Crypto\n\n📍 Global · 📰 BigGo Finance · ✅ 2 sources\nhttps://news.google.com/rss/articles/CBMidkFVX3lxTE5NMHNMMHFELXkxMkR6aW12eGlYZnFlSGtaMmpKLU9GdjJrM3A1RzVGLU1xNDk2aHVFODhDZlBjbFhEc1dMdHpnbm9Xc2l6TDdDUlNFT3huSGNNQkp0MFZpR080V2NkOXFiOWRVc1htbDdWb1JrSWc?oc=5",
+  "why": [
+   "crypto: BITCOIN",
+   "single stock: $BTC",
+   "fact-check only just passed (2 checkers)"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-26T00:57:11Z",
+  "approved": false
+ },
+ {
+  "id": "4d29ddcdb2",
+  "text": "🇯🇵 JPYC RAISES $40.8M IN FUNDING\n\n📌 The company behind a Japanese yen stablecoin (a digital coin tied to a currency) raised money from a US venture capital firm.\n📊 Funding: $40.8M (6.6 Billion Yen)\n\n📍 Japan · 📰 www.tokenpost.com · ✅ 2 sources\nhttps://news.google.com/rss/articles/CBMiWEFVX3lxTFBPbHN0aEphYlhNMjB4VlVkWHRIbWV5OUVBWE96eGhBZEJ2WEFvaElWN1FZeVVQcExKZXgzSTBjQVlMSURSY0Y2U1FwUEJmMWhnbDBYRHVRSVA?oc=5",
+  "why": [
+   "crypto: stablecoin",
+   "fact-check only just passed (2 checkers)"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-26T01:07:38Z",
+  "approved": false
  }
 ]
