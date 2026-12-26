@@ -1,15 +1,5 @@
 [
  {
-  "id": "d48f936e42",
-  "text": "🇺🇸 COINBASE CONFIRMS $80M STOLEN\n\n📌 A software bug let hackers steal $80M in company cash from Coinbase.\n📊 $80M stolen\n#Crypto\n\n📍 US · 📰 CoinGape · ✅ 4 sources\nhttps://news.google.com/rss/articles/CBMirAFBVV95cUxPZzRuRUVhZ2EzMG9lZFMzZjBNVDZ5SDBLMm1kOHNqTmNWOUhONXJRYnhLT2s3U0M1N0FmTWtGQXV3Mi1MdzdzQ1pFdFloTnJPOTVYdXlPYnFhN3RoVmJpQ1V4UzluS25nSUhlUXhsLXZRTmFoNUU3cmRYS2xxd01iWGhWSFJ5d1VQSzBwTUQyc3Z0cnhNaVp0YU1EWTdlT0pBdWMwMEliMWdvbDE4?oc=5",
-  "why": [
-   "crypto: Crypto"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-25T13:41:11Z",
-  "approved": false
- },
- {
   "id": "2f15ce9d42",
   "text": "🇰🇷 SOUTH KOREA PLANS STABLECOIN RULES BY 2027\n\n📌 South Korea plans rules for stablecoins (crypto tied to cash) by late 2027.\n💡 New rules can help make international money transfers safer.\n#Crypto\n\n📍 South Korea · 📰 TOKENPOST · ✅ 4 sources\nhttps://news.google.com/rss/articles/CBMiW0FVX3lxTE1Gd1lBaWxNTE9HdEt2eDVsOTMtUW1aeEZRZGNTd0MxT0dnOUhrQkNVUHFrTzVxTUZYOE5wVFdxd2hDanFDeGZSa3Z3cFFNTk5nYVZPbHdWQ2FrRUk?oc=5",
   "why": [
@@ -60,6 +50,17 @@
   ],
   "quote_tweet_id": null,
   "held_at": "2026-12-26T05:53:46Z",
+  "approved": false
+ },
+ {
+  "id": "8f3a341714",
+  "text": "🌐 BITCOIN ETFS STOP WEEKLY OUTFLOWS\n\n📌 Bitcoin funds added money on Thursday, led by BlackRock and Fidelity.\n📊 $IBIT\n#Crypto\n\n📍 Global · 📰 CryptoSlate · ✅ 2 sources\nhttps://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/",
+  "why": [
+   "crypto: BITCOIN",
+   "single stock: $IBIT"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-26T14:54:28Z",
   "approved": false
  }
 ]
