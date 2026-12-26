@@ -1,3 +1,70 @@
+=== run 2026-12-26T05:55:21Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+73/171 sources returned news, 548 recent items
+re-check of earlier post: 1 fail / 2 pass
+132 new trusted stories, posting up to 1 this run
+---
+🇪🇺 EURO DROPS 9.1% AGAINST DOLLAR IN WORST YEAR SINCE 2015
+
+📌 The euro lost 9.1% against the US dollar in 2026, its biggest drop since 2015.
+📊 Euro vs Dollar in 2026: -9.1%
+
+📍 Europe · 📰 Business · ✅ 4 sources
+https://www.euronews.com/2026/12/26/the-ai-dollar-is-crushing-the-euro-could-parity-be-next-in-2027
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (9.1% drop, worst year since 2015, 2026 figure) are directly confirmed by the Euronews article.
+  Groq GPT-OSS 20B: FAIL - Source name 'Business' does not match the actual Euronews source, and the post lists five sources while claiming four.
+  -> blocked by fact-check
+skip (off-topic or nothing new): Vertis Infrastructure Trust files draft papers with Sebi for public InvIT IPO
+---
+🇵🇰 REAL ESTATE TOPS PAKISTAN INVESTMENTS IN 2026
+
+📌 Real estate gave higher returns than gold, stocks, and Bitcoin in Pakistan in 2026.
+#Pakistan
+
+📍 Pakistan · 📰 Profit by Pakistan Today · ✅ 2 sources
+https://news.google.com/rss/articles/CBMitgFBVV95cUxORVVndTViRWZMQmZiSGl4UDZRMmJhQXVQSnRwcHBJNXphQzM3cFIyYlZVdWxNSTF6YTl3TS1ESVE5SkowSjM4MlFRYmRTQVlDbVVfUTdMdWJRREc2UXJLUFJaU3VKbmNfakVaSEdobzBlNU5JWnY2MEQ3eWs2eDRJQTBYdFRmWkhDUWdrc0w5RGJCTjFLc3ExblJLaVV5NWtSYmtJNG9iVnFQQ0hXRVMzQUhZdW9ndw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about real estate outperforming gold, stocks, and Bitcoin in Pakistan in 2026 are directly supported by the cited sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the asset class performance and the source attribution are directly supported by the provided headlines.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: PASS - Both source headlines directly state that real estate led Pakistan's asset class returns in 2026, beating gold, stocks, and Bitcoin, matching the post's claim, location (Pakistan), source name (Profit
+  -> HOLD by risk gate: crypto: Bitcoin
+---
+🇮🇳 INDIA AND US AGREE TO INTERIM TRADE DEAL
+
+📌 India reached a trade deal with the US, targeting $500 billion in purchases.
+📊 US purchase target: $500 billion
+
+📍 India · 📰 Economic Times · ✅ 2 sources
+https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-what-india-held-on-to/articleshow/137053854.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about the interim India‑US trade deal and the $500 billion purchase intention are directly confirmed by the Economic Times article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Economic Times article.
+  Groq Qwen: FAIL - The source explicitly states that the $500 billion figure is an intention rather than a binding commitment, so presenting it as a definitive 'target' in the deal is an exaggeration/unsupported claim.
+  -> blocked by fact-check
+---
+🇮🇳 JAKSON POWERGEN FILES CONFIDENTIAL IPO PAPERS
+
+📌 Jakson Powergen filed papers for an IPO (first share sale) in India.
+💡 An IPO allows a private company to raise money from the public.
+#IPO
+
+📍 India · 📰 Economic Times · ✅ 2 sources
+https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYkU5OUotVTRwWTA1UGRlZ1JoNjU2bmRvWXY2SmNFc3FZNkpQYXNfUjJjYnZfc3BzYm5nZzNFWVFoY3o1SGtvU0VIQWlGLWpBR0lONjFodUVEV2pSV3VQUW9hak9nQUVXZlJPdFh3cXREU1p4THZnajdiOU9FYmFYQTRsSUU5ZjdpaUlUNmFUUHd2dnViSXhCX1M3RnNRNThxQnhMRkpPVFItT1V0bHhZaTdsdFJmbHNkRFp5V0xnbjY3NVhuNExUdTZDdG5lZDFUZUNyLUZsQ1k5UHd3TE8tQl9GNk1OVkxUNXFTQmlTUUfSAfYBQVVfeXFMTU5NSlZFQzQxZVhuOGVjWUxxQmVncWo2UUtJRTlYekJDcDFSWGczWmdfQnJCN2F3el9PX2VGWW5MeVZrcmZWQ2tFZ1pxVF9GOTdqcks5NlB2VlB3ZjBlNy1EMl9YZXhZaHota2R4UVVNNDhKcEdHRkZ4dFNOdDAxMUp0b3JrSkJkTjhQbzJCdDVoSlh6NkZ3Qlk2ek54bFJienNPUFEyUjVLLXNpNHhQQ1ozTXN1cEFkemR4SFAwaGcxVUwtRE93SnNMLWlqdlJtVlNtOVFQR3c4dk5VOFNuOXIzX3N2bURJODZPU19OYW1QYzFOa3JR?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about Jakson Powergen filing IPO papers, the IPO definition, location, and source attribution are confirmed by the Economic Times and ETLegalWorld articles.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the sources.
+  Groq Qwen: PASS - All factual claims regarding the company name, action (confidential IPO filing), location (India), and source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-f3fb21253efe
+done: 1 post(s) this run
 === run 2026-12-26T04:45:11Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1431,70 +1498,3 @@ daily cap: 12, room left in the last 24h: 1
 
 📌 US government bond yields were little changed before new inflation data is released.
 💡 Bond yields influence interest rates on mortgages and personal loans.
-
-📍 US · 📰 CNBC · ✅ 10 sources
-https://news.google.com/rss/articles/CBMib0FVX3lxTFBTZmRkWnkydXhJSGlzVzMydEpueU9KZ0E5NUtVcnNvb3FpLTdkbG1yRU8xVE5QNXRKSzhoZThCY2hicUFvNGZnaTBERmV6LUx1Ty1MUmhZVkJPYWRTOGRtRUJCMGF3N19hSnZleGU4UdIBdEFVX3lxTE5KZ2xXSVhfaXhNV05UOWtUSE5lVGJUVzhiZVFkLVBqYXMxeDZwNmlScjZaZ2dFNVNmUDh4Z0tlYU1fM0EzTFFuY3dGX1ZFTW5LR3hDWGdlSlN6bFdDWXJUWEhaZy1TU1k4TmlZNGJrRHNYRFdz?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims "✅ 10 sources" but only six distinct sources are listed, so the source count is unsupported.
-  -> blocked by fact-check
----
-🇺🇸 STOCK FUTURES RISE AHEAD OF INFLATION DATA
-
-📌 U.S. stock futures and crypto prices rose as markets awaited key inflation and economic reports.
-📊 Dow Futures: +0.33%
-
-📍 US · 📰 CoinGape · ✅ 5 sources
-https://news.google.com/rss/articles/CBMikwFBVV95cUxOVHJDSXJ4RHpzN1JDdWJYZmgyNUNzcy1YMy1VUVdtNlV6b3lqX3NWUG1kYVR2Rmw4cnJqZWlvVEZTYVp0ZVQ5MGZPQjNYQ1BUZ1M3bnBWT3lvb0xiT0U5N0lQMXBWSDVmUmVUeUtvVjZJaWgzS3EzYjA3RTdIRmkxMDhYUUhCeHBndjJkVl9ZRHB6WTg?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All numbers, market moves, and context are directly confirmed by the cited sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the rise in U.S. stock futures, the specific 0.33% increase in Dow futures, the context of upcoming inflation data, and the attribution to CoinGape are directly supported 
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: PASS - All factual claims, including the Dow Futures percentage and the reason for the rise, are directly supported by the provided sources.
-  -> HOLD by risk gate: crypto: crypto
----
-🇺🇸 GOLD HOVERS NEAR LOWS BEFORE US INFLATION DATA
-
-📌 Gold prices hold steady near $3,600 as traders wait for US inflation figures.
-📊 Gold: $3,600
-
-📍 US · 📰 Bloomberg.com · ✅ 6 sources
-https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzlNMGxoOU9qWVFlWWR1NU5LYTVBaXNRcnpLNnc5YmdZci0xM3hKWWNlMU84UXhPa0lEX05lTnRrUE5FS3c3S2RBVHV3dGZqVWxhOFI4dGJIVlQyTlc1UFhHV1JwQWhwNGp4b0RsTUZidlNMQTNPQmN3T0FVUFZkYldaMTZYRVh1T2RORmk3bFVvVmNNUE15amZTcDJuSzV2YktlOHUyNExabE9XY1dSeWk3MWtDdw?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post states gold is at $3,600, but sources only say it is near $3,600, not the exact price.
-  -> blocked by fact-check
----
-🇯🇵 JAPAN PLANS RECORD 2027 BUDGET
-
-📌 Japan plans a record spending budget of 151.7 trillion yen ($938 billion) for 2027.
-📊 151.7 trillion yen
-
-📍 Japan · 📰 Nikkei Asia · ✅ 3 sources
-https://asia.nikkei.com/economy/japan-s-fiscal-2027-budget-to-jump-a-quarter-to-record-938bn
-  written by Gemini
-  Groq GPT-OSS: PASS - All numbers, currency conversion, fiscal year, and record status are confirmed by the Nikkei Asia source.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the budget amount, currency, fiscal year, and record status are directly supported by the provided sources.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
-skip (off-topic or nothing new): Mint Explainer: Will gold regain its shine in 2027?
----
-🇮🇳 RUPEE FALLS FOR 6TH DAY
-
-📌 The Indian rupee closed slightly lower at 92.83 against the US dollar.
-📊 Rupee: 92.83 per dollar
-
-📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 6 sources
-https://www.thehindubusinessline.com/markets/forex/rupee-ends-1-paisa-lower-at-9283-against-us-dollar/article71848498.ece
-  written by Gemini
-  Groq GPT-OSS: PASS - All numbers, dates, and statements are directly supported by the cited sources.
-  Groq GPT-OSS 20B: FAIL - Source name in the post does not match the actual source (The Hindu BusinessLine)
-  -> blocked by fact-check
----
-🇮🇳 SENSEX AND NIFTY RECOVER LATE
-
-📌 Indian stock indexes wiped out their losses in the last hour of trading.
-📊 Sensex: +134 points
-💡 Market swings can change stock values quickly during the day.
-#Nifty
