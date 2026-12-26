@@ -7,9 +7,9 @@
  },
  "analytics": "ok",
  "traffic_sources": {
-  "SHORTS": 75038,
-  "YT_SEARCH": 2426,
-  "YT_OTHER_PAGE": 1478,
+  "SHORTS": 76259,
+  "YT_SEARCH": 2449,
+  "YT_OTHER_PAGE": 1499,
   "YT_CHANNEL": 280,
   "SUBSCRIBER": 31,
   "EXT_URL": 30,
@@ -21,9 +21,9 @@
   "PLAYLIST": 2
  },
  "countries": {
-  "US": 56857,
-  "CA": 3507,
-  "GB": 2475,
+  "US": 57976,
+  "CA": 3540,
+  "GB": 2497,
   "AU": 1316,
   "DE": 948,
   "IN": 908,
@@ -464,7 +464,7 @@
    "posted": "2026-11-03T18:38:45Z",
    "title": "Reagan shows what inflation did to the dollar (1981) #Shorts",
    "duration": "PT29S",
-   "views": 4288,
+   "views": 4289,
    "likes": 61,
    "comments": 2,
    "avg_view_pct": 100.7,
@@ -534,7 +534,7 @@
    "posted": "2026-11-05T11:33:04Z",
    "title": "Fed Chair Warsh: Why not raise interest rates today? #Shorts",
    "duration": "PT24S",
-   "views": 1249,
+   "views": 1250,
    "likes": 5,
    "comments": 1,
    "avg_view_pct": 49.3,
@@ -663,7 +663,7 @@
    "views": 9753,
    "likes": 63,
    "comments": 20,
-   "avg_view_pct": 110.4,
+   "avg_view_pct": 110.5,
    "avg_view_sec": 18,
    "subs_gained": 3,
    "shares": 20
@@ -2651,8 +2651,8 @@
    "views": 1002,
    "likes": 1,
    "comments": 1,
-   "avg_view_pct": 82.8,
-   "avg_view_sec": 14,
+   "avg_view_pct": 79.6,
+   "avg_view_sec": 13,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2662,9 +2662,13 @@
    "posted": "2026-12-24T15:03:19Z",
    "title": "FDIC Chair Gruenberg: Evaluating First Republic bank loss estimates #Shorts",
    "duration": "PT26S",
-   "views": 1102,
+   "views": 1103,
    "likes": 6,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 71.0,
+   "avg_view_sec": 18,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "h5tpkIQjH-8",
@@ -2672,7 +2676,7 @@
    "posted": "2026-12-25T15:02:51Z",
    "title": "FDIC Chair Gruenberg: FDIC offers to engage further with Senate staff #Shorts",
    "duration": "PT30S",
-   "views": 1136,
+   "views": 1131,
    "likes": 10,
    "comments": 2
   },
@@ -2682,7 +2686,7 @@
    "posted": "2026-12-26T05:49:10Z",
    "title": "CFPB Director Chopra: Bank regulator inconsistency carries real costs #Shorts",
    "duration": "PT35S",
-   "views": 1007,
+   "views": 1001,
    "likes": 1,
    "comments": 1
   },
@@ -2692,8 +2696,8 @@
    "posted": "2026-12-26T16:16:57Z",
    "title": "CFPB Director Chopra: Big bank advantages threaten local banking #Shorts",
    "duration": "PT22S",
-   "views": 216,
-   "likes": 1,
+   "views": 985,
+   "likes": 10,
    "comments": 1
   }
  ]
