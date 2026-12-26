@@ -1,4 +1,4 @@
-=== run 2026-12-26T16:53:12Z
+=== run 2026-12-26T17:14:18Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
@@ -7,113 +7,85 @@ models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, Open
 held post expired: 2f15ce9d42
 held post expired: ae369badca
 daily cap: 12, room left in the last 24h: 4
-73/171 sources returned news, 549 recent items
-140 new trusted stories, posting up to 3 this run
+71/171 sources returned news, 530 recent items
+135 new trusted stories, posting up to 2 this run
 ---
-🇺🇸 US MARKET FACES CHIP TENSIONS AMID RALLY EXPECTATIONS
+🌐 XRP AND SOLANA ETFS ATTRACT $1.22 BILLION IN 2026
 
-📌 US stock outlook shows positive rally signs while US-China chip tensions remain.
+📌 XRP and Solana ETFs (crypto funds) pulled in $1.22 billion in 2026.
+📊 $XRP & $SOL ETF Inflows: $1.22 billion
 
-📍 US · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 3 sources
-https://www.thehindubusinessline.com/portfolio/technical-analysis/us-market-outlook-set-for-a-santa-claus-rally/article71858596.ece
+📍 Global · 📰 Coinpaper · ✅ 3 sources
+https://news.google.com/rss/articles/CBMikgFBVV95cUxPMlJfay1IVVItSFg2N0I0OVZ4S2J5SS1vTTBWc1JxX1otajh4a3pOdlRacWZJSkp3NEZtLUF1QldMQ1pETnpmeVBjeFRVUTA2MWQ5VmhnUFlJTkZZbFBla2lGMEJWUnozODMxWjIzdmZ4YTZzQjdGT0NmZWc3aFdldWJFWlBmS1loZjVkMUREOGR1QQ?oc=5
   written by Gemini
-  Groq GPT-OSS: FAIL - The source name 📍📰 does not match the actual source (BusinessLine) and the claim of three distinct sources is inaccurate.
-  -> blocked by fact-check
+  Groq GPT-OSS: PASS - All factual claims about $1.22 billion inflows for XRP and Solana ETFs in 2026 are directly supported by the cited sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - The post accurately reflects the source headlines and figures regarding the $1.22 billion inflow for XRP and Solana ETFs in 2026.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: crypto: XRP; single stock: $XRP; fact-check only just passed (2 checkers)
 ---
-🌐 SIX OF TOP 10 CRYPTO BUYBACK TOKENS FELL IN 2026
+🇺🇸 WALL STREET TARGETS 24% S&P 500 GAIN BY 2027
 
-📌 Projects spent $1.17B on buybacks (buying back tokens), but 6 of 10 fell.
-📊 Total spent: $1.17 billion
+📌 Wall Street banks forecast the S&P 500 index could rise 24% by 2027.
+📊 S&P 500 target: +24% by 2027
+
+📍 US · 📰 All News · ✅ 4 sources
+https://www.investing.com/news/economy-news/is-wall-street-too-bullish-for-2027-5104157
+  written by Gemini
+  Groq GPT-OSS: FAIL - The source cites only Truist's 24% S&P 500 target, not a forecast from multiple Wall Street banks.
+  -> blocked by fact-check
+skip (off-topic or nothing new): US Market Outlook: Set for a Santa Claus rally
+skip (off-topic or nothing new): Gold Rate Today in Goa and Mumbai: Gold Is Not the Only Wor…
+---
+🌐 CRYPTO BUYBACK TOKENS FELL IN 2026
+
+📌 Ten crypto buyback programs spent $1.17 billion in 2026, but six of their tokens dropped in value.
+📊 Hyperliquid: $643M
+📊 Pump.fun: $296M
+#Crypto
 
 📍 Global · 📰 CryptoSlate · ✅ 2 sources
 https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/
   written by Gemini
-  Groq GPT-OSS: FAIL - The claim of “✅ 2 sources” is not supported by the provided references, which only cite a single source.
-  -> blocked by fact-check
+  Groq GPT-OSS: PASS - All numerical and factual statements are directly supported by the CryptoSlate source
+  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
+  Groq Qwen: PASS - All factual claims regarding the total spend, specific token amounts, number of declining tokens, and source attribution are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: crypto: CRYPTO; fact-check only just passed (2 checkers)
+skip (off-topic or nothing new): BB cuts policy rate to spur lending, but will businesses borrow?
+skip (off-topic or nothing new): Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight
 ---
-🇺🇸 41% OF S&P 500 STOCKS TRAILED TREASURY BILLS THIS YEAR
+🇮🇳 INDIA FOREX RESERVES FALL
 
-📌 41% of S&P 500 stocks made less than Treasury bills (safe government loans) this year.
-📊 S&P 500 stocks trailing T-bills: 41%
-
-📍 US · 📰 Yahoo Finance · ✅ 3 sources
-https://news.google.com/rss/articles/CBMikAFBVV95cUxQeDNkVmdhMkZWYjhJbVp5dUxfMlFMdlQ4MHdkYkJKV3FWTGFQSFRMUWlkUzZDalhva2s5bmJzMlFaSm1FdzBGTENaOFpjLWRlVTF0MURoQVFyRG5IaUVvck9fRGVMOXRReTRDbWcxU3hxd25MZmhhdnlOd19vWDBpY2RWQVZKNzQ2UThkblpYb2Y?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims “✅ 3 sources” but the listed sources include four items, so the factual count is unsupported
-  -> blocked by fact-check
----
-🇮🇳 INDIA FOREX RESERVES FALL BY $1.17 BILLION
-
-📌 India's forex reserves fell to $700.87 billion as gold holdings dropped by $2.1 billion.
-📊 Forex reserves: $700.87B
-📊 Gold holdings drop: $2.1B
-#India
+📌 India's total money reserves dropped by $1.17 billion down to $700.87 billion.
+📊 Reserves: $700.87B
+📊 Gold drop: $2.1B
+#RBI
 
 📍 India · 📰 Mint
 https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html
   written by Gemini
-  Groq GPT-OSS: PASS - All figures and details are directly confirmed by the Mint article.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited Mint article.
-  Groq Qwen: PASS - All factual claims regarding the reserve levels, the specific drop amount, and the cause (gold holdings) are directly supported by the source text.
+  Groq GPT-OSS: PASS - All figures and source attribution are directly supported by the Mint article.
+  Groq GPT-OSS 20B: PASS - All numerical and factual statements are directly supported by the Mint source.
+  Groq Qwen: PASS - All factual claims regarding the reserve drop amount, total reserves, and gold decline are directly supported by the source text.
 published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-2ab8047a0336
+  -> posted https://x.com/FinanceHubW/status/web-5b0087edbe09
 ---
-🇮🇳 LENDERS ASK RBI FOR 2 YEAR GOLD LOAN EXTENSION
+🇮🇳 LENDERS ASK RBI FOR 2-YEAR GOLD LOAN EXTENSION
 
-📌 Lenders asked the RBI for a 2-year extension on gold loan repayments.
-📊 Loan extension: 2 years
+📌 Banks asked the RBI for a 2-year extension on gold loans as falling prices trigger margin calls (demands for extra money).
 
 📍 India · 📰 Mint · ✅ 2 sources
 https://www.livemint.com/money/extra-time-to-repay-gold-loans-lenders-approach-rbi-for-2-year-extension-as-falling-prices-trigger-margin-calls-11798297007484.html
   written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (2‑year extension request by lenders to RBI) are directly supported by the Livemint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint source.
-  Groq Qwen: PASS - All factual claims regarding the lenders' request for a 2-year extension to the RBI are directly supported by the source title and content.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-74a5e72eec4c
----
-🇺🇸 CME FIRMS MUST FUND BITCOIN WEEKEND TRADES BY DEC 31
-
-📌 Firms clearing CME $BTC futures must fund weekend trades by Dec 31.
-#Crypto
-
-📍 US · 📰 CryptoSlate · ✅ 2 sources
-https://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about the Dec 31 deadline for CME Bitcoin futures clearing firms are directly supported by the CryptoSlate and PrimeXBT sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the entity (CME clearing firms), the requirement (funding weekend trades), the deadline (Dec 31), and the source attribution are directly supported by the provided sources
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC; fact-check only just passed (2 checkers)
----
-🇺🇸 MARGIN DEBT FALLS FROM RECORD $1.5 TRILLION
-
-📌 Investors reduced margin debt (borrowed money for stocks) from a record $1.5 trillion.
-📊 Margin debt: $1.5 trillion record
-
-📍 US · 📰 BigGo Finance · ✅ 3 sources
-https://news.google.com/rss/articles/CBMidkFVX3lxTE1FdWd5aUFwU21xYVNmMkZEeVA3NzJDY2pyWmQ4NmlsZkNQN0d4RU9sWms1Sjgyb2pJU0Q5Tlc2ekpGdkZnUW9kQnpXNjlYNE5haVBQM3dyN0JIaUdocWJyNGtpcS1EaHZQRHNkSGp5dXRabUYwclE?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about margin debt falling from a $1.5 trillion record are directly supported by the cited BigGo Finance source.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: FAIL - The source title indicates margin debt 'retreats from' the record, but the draft claims it 'falls from record $1.5 trillion' and lists '$1.5 trillion record' as the current status, which is ambiguous 
+  Groq GPT-OSS: FAIL - The source mentions lenders approaching RBI, not specifically banks, so the claim that banks asked RBI is unsupported
   -> blocked by fact-check
-skip (off-topic or nothing new): Index Outlook: Slip before a rally
----
-🌐 OIL PRICES FAIL TO RECOVER AS PRESSURE CONTINUES
-
-📌 Crude oil prices failed to rebound as selling pressure stayed strong.
-
-📍 Global · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 2 sources
-https://www.thehindubusinessline.com/portfolio/commodity-analysis/crude-checkbears-thwart-recovery/article71858591.ece
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about oil prices failing to rebound due to strong selling pressure are directly supported by the cited BusinessLine article.
-  Groq GPT-OSS 20B: PASS - The post’s claim that crude oil prices failed to rebound due to sustained selling pressure is directly supported by the BusinessLine article cited.
-  Groq Qwen: PASS - The post accurately reflects the source headlines and content regarding crude oil prices failing to recover due to selling pressure, and the metadata matches the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-130380648966
-done: 3 post(s) this run
+skip (off-topic or nothing new): Gold Price May Rebound in 2027, Say Goldman Sachs, BoFA, UBS, and Deutsche Bank
+skip (off-topic or nothing new): Firms clearing CME Bitcoin futures must fund weekend trades by New Year’s Eve
+skip (off-topic or nothing new): Brazil Delays Its New Tax on Distilled Spirits Until March 1, 2027
+done: 1 post(s) this run
 === run 2026-12-26T14:54:46Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1498,3 +1470,31 @@ models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, Open
 daily cap: 12, room left in the last 24h: 0
 daily cap reached, nothing to do this run
 === run 2026-12-24T02:50:26Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
+=== run 2026-12-24T01:20:08Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 2ff803c190
+daily cap: 12, room left in the last 24h: 2
+96/171 sources returned news, 809 recent items
+180 new trusted stories, posting up to 2 this run
+---
+🇺🇸 GOLD MOVES AS INVESTORS AWAIT US INFLATION DATA
+
+📌 Gold rose 0.3% as investors waited for US inflation data and Fed rate clues.
+📊 $GOLD: +0.3%
+
+📍 US · 📰 Bloomberg.com · ✅ 3 sources
+https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about gold rising 0.3% while investors await US inflation data are directly supported by the cited Bloomberg and Pluang sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: FAIL - The post claims gold rose 0.3%, but the Business Recorder sources explicitly state that gold dropped as US data bolstered the case for rate hikes, creating a direct contradiction in the direction of t
+  -> blocked by fact-check
