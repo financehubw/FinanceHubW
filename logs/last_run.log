@@ -1,3 +1,40 @@
+=== run 2026-12-26T04:45:11Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: d3385d4a09
+daily cap: 12, room left in the last 24h: 3
+72/171 sources returned news, 506 recent items
+123 new trusted stories, posting up to 2 this run
+---
+🇯🇵 JAPAN APPROVES RECORD DEFENSE BUDGET
+
+📌 Japan approved a record defense budget to boost drones and stealth strike capabilities.
+#Japan
+
+📍 Japan · 📰 www.dukagjini.com · ✅ 3 sources
+https://news.google.com/rss/articles/CBMikAFBVV95cUxOVzA1ZVlGOFNMQUU5TVZkRzNuV0dIOW81dlBLMmJkeTl6SGVZSzlrTHYzQWVhYVVsUFAwalpxUEtDSjV6RElOVTZmb21hV3puYU42UF9jOERacHctRXhDY2NpckNZSkZZdXpMZUlybENZWDBqcWYzVEVWNlVmcEdOeEh1U1ZRV0ZoQjBHTHl0dWk?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (record defense budget, focus on drones and stealth strike, location Japan) are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the listed sources.
+  Groq Qwen: PASS - The post's claims about Japan approving a record defense budget to boost drones and stealth strike capabilities are directly supported by the provided sources, and the location and source name match.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-1d2ee8bf88c9
+---
+🌐 WALL STREET SEES GOLD REBOUNDING TO $5,000 BY 2027
+
+📌 Analysts expect gold to rebound 20% in 2027, with targets reaching $5,000.
+📊 Median 2027 forecast: ~$4,500/oz
+
+📍 Global · 📰 Mint · ✅ 4 sources
+https://www.livemint.com/market/commodities/gold-outlook-2027-wall-street-sees-20-rebound-why-goldman-sachs-ubs-bofa-expect-prices-to-hit-5000-11798254824669.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All numerical forecasts, percentages, median estimate, and source attribution are directly supported by the Livemint article.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited source.
+  Groq Qwen: PASS - All factual claims regarding the 20% rebound, $5,000 targets, and $4,500 median forecast are directly supported by the source title and snippet, and the location/source attribution matches.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-01d6b24d7b3f
+done: 2 post(s) this run
 === run 2026-12-26T02:46:09Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1461,40 +1498,3 @@ https://www.thehindubusinessline.com/markets/forex/rupee-ends-1-paisa-lower-at-9
 📊 Sensex: +134 points
 💡 Market swings can change stock values quickly during the day.
 #Nifty
-
-📍 India · 📰 Cnbc Tv18 · ✅ 4 sources
-https://news.google.com/rss/articles/CBMihgJBVV95cUxORnZXX2lRSDZITWItaFF3OXkxUjgxVmZLZ1RQcHlLSjRLWk1ENkxMZTdEeGtBcVRucDNFWEdxSG9Bd1BSZXZsem1wdHlRVlRWZjl5cV9QbzVPbUQwY2ltRFhhMS1mQVNCOE9vMlJEVmpEXzFCTzFteHVseWc4YVlhbGVMaVlKaC0wRkV1amlzRG9EcTRscS1pT0w1NGVpQ1VYeFBRODg4bWZkTmU5VWlMRmdORDhrLTBEVkhfZTZoX1N4akFjZkFtdnN6eWxQSEpkYmNJQ0l4aEppYVBPQVRQNXVJdWxKcGpXdUdNZFQxZVhBUlp5TjRWU280Z0c4ZE1Gc185VV930gGLAkFVX3lxTE44Q0ZPZmFOVTJnZnROUzZvcDRMZW9XUm1OMmN6cGR6RzRZUjg4NXcxX3A1ZUpnVTBZR21JQmpnSGFCc3U3OXFRY2JlcVVzQTMyQzRYbmUxbm1OZUI3cVpRZkxTeldCYlJHSVdJT05PM1VMUXhSSUxRU08tZXJXOGdsUzhqNG5uNkNCOWdaSGh2bnBDZktvRHZHdVU0TnJmR1ZFZi02UVB1b3ZVMjlBWVQ3Ny1oZnlEbjI2bk82bkFWZHRvV2k1MEViVllTX0cxZGNqSWxlY2o4V2xuOUdYWVBTTlkwQ2NjVU5LajlWUlhhYXk1WS1yUG5DTDJfek0xNU43SzNmX01KQncyaw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims (Sensex up 134 points, indexes erasing losses in final hour) are directly supported by the CNBC TV18 source.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited CNBC TV18 source.
-  Groq Qwen: PASS - All factual claims regarding the market recovery, specific Sensex gain of 134 points, and source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-3fa064a0497a
-done: 1 post(s) this run
-=== run 2026-12-23T09:54:46Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-98/171 sources returned news, 1095 recent items
-228 new trusted stories, posting up to 2 this run
----
-🇺🇸 US STOCK FUTURES RISE AHEAD OF INFLATION DATA
-
-📌 Stock futures climb as markets await the November US PCE inflation data release.
-💡 Inflation data shapes expectations for future interest rates.
-#USMarkets
-
-📍 US · 📰 Goodreturns · ✅ 6 sources
-https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaWdJZ0RlbWN5OFNxU3RCOURWczlySmdvaFJBOFBhNFJLc2NXMGVfQkRDNV8zbnhLYmFtN3BhOGZaVW9xeFB5ZVhjR1hUeTFDRHVQSkhFVXR3dUlSbWxuZUZ5dXF0UEdleE1Cblo3TEZpOHo2YkQ5RXFOeEpzWmF4Ym14ZDNfZTg4REZBSGtEcWNoZEppLVFyd2tEZTUzX0doVWktaE40blZyRElVUUhPYkFaZDNtVXB2U2hnaW9QQ1BsUWJ1Z1FaYVNsRGxpYWIyeHNkeUlMdHVmd2Zl?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - Limapagi source reports futures falling, contradicting the claim that futures rose ahead of the data.
-  -> blocked by fact-check
----
-🇮🇳 SENSEX AND NIFTY FALL AS IT STOCKS DROP
-
-📌 The share market fell because technology company shares dropped in value.
-📊 Sensex: 82,711.59 (-0.14%)
-
-📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 5 sources
-https://www.thehindubusinessline.com/markets/it-stocks-weigh-on-sensex-nifty-rupee-nears-93/article71848233.ece
