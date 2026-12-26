@@ -6807,6 +6807,58 @@
    "series": "Fed Watch",
    "ig_trial": true,
    "polish": true
+  },
+  {
+   "file": "clip_auto_2016_07_23_president_obama_s_weekly_address_1.mp4",
+   "title": "Obama says 27 million consumers got refunds from financial firms (2016)",
+   "caption": "President Obama highlights relief provided by the Consumer Financial Protection Bureau created after the 2008 crisis. Over 27 million consumers received refunds and financial relief from financial institutions.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#Obama",
+    "#CFPB",
+    "#ConsumerProtection",
+    "#Banking",
+    "#Finance"
+   ],
+   "comment": "Should consumer protection agencies have more power over financial companies?",
+   "thumb": "27 million *refunds*",
+   "thumb_photo": "",
+   "thumb_tag": "YOUR MONEY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-26",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true,
+   "polish": false
+  },
+  {
+   "file": "clip_auto_2016_07_23_president_obama_s_weekly_address_2.mp4",
+   "title": "Obama notes US added 15 million jobs after financial reforms (2016)",
+   "caption": "President Obama defends post-crisis financial regulations against claims that reform hurt the economy. He notes US businesses added nearly 15 million jobs while stock markets hit record highs.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#Obama",
+    "#Economy",
+    "#Jobs",
+    "#StockMarket",
+    "#USNews"
+   ],
+   "comment": "Do financial regulations help or hurt broader economic growth?",
+   "thumb": "15 million *jobs*",
+   "thumb_photo": "",
+   "thumb_tag": "YOUR MONEY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-26",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true,
+   "polish": true
   }
  ]
 }
