@@ -1,3 +1,87 @@
+=== run 2026-12-27T06:28:23Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 63b8c75d31
+daily cap: 12, room left in the last 24h: 3
+77/171 sources returned news, 544 recent items
+116 new trusted stories, posting up to 3 this run
+---
+🌐 BITTENSOR TOKEN RISES AFTER SUPPLY CUTS AND MUSK AI POST
+
+📌 Crypto token $TAO rose after its supply was cut and Elon Musk mentioned AI.
+💡 Cutting supply can make a digital token more scarce and valuable.
+#Crypto
+
+📍 Global · 📰 Yahoo Finance
+https://news.google.com/rss/articles/CBMinwFBVV95cUxQTmlyZ0U4clpCNTVEcjhNTVpyeHE3QWVXR3dpRlBQMlA0bGJoQTFUWEtIeUhYU2ZUTWR3NWRJTExDNzhxQlhvcmZSZnNzbHhGRmx6U0J2Ykl4dmZmSU1uN3U5eExqaVJlSks0ZWJqNXdWVjE5V3k4YUFoTjdiSDI4MDdBODhsR1pnRGFBUDg4bVhVSW1lTnZvVHNKb0JOeTg?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims are directly supported by the Yahoo Finance article.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the Yahoo Finance article.
+  Groq Qwen: PASS - The post accurately reflects the source headline regarding the TAO token's rise due to supply cuts and Elon Musk's AI mention, with the location and source correctly identified.
+  -> HOLD by risk gate: crypto: TOKEN; single stock: $TAO
+---
+🇮🇳 INDIAN INDUSTRY ASKS FOR FASTER TAX REFUNDS IN BUDGET
+
+📌 Industry group CII asked the government for simpler tax rules and faster refunds.
+
+📍 India · 📰 Economic Times · ✅ 3 sources
+https://news.google.com/rss/articles/CBMiigJBVV95cUxNc0cyUERJdXhRakhaT2FLbWN0T0dqU3M2VXhHd0VDR1JaOTUxakMxYzlSNVk1UVpwcGZzRFVySS04RThQSEhMXzBranREM21TcDFsTU84S2gwdmhvaUUyM3gtMzFqbk5HZmQ4TERzN05HSzBVN2dGOTVPNzhWR1hCUjRvdzJiQjNFUWhTSFRVS2pxNHlGaXlYY3RmR2NTNjRlLTBuUXNaa3NUX3N5RnlxMzhtd045dGVVRWduQXVNZG9XMVFHM29HTkNDZW1BcXliV2FjU1IxanI5OFUtZEpLamVJaDZLcWVwbzlWQVdSTEtqWXFsRVdqVVp0TFZJWkFNOXNBQ0pwWUxQd9IBjwJBVV95cUxOWEFqeTJrbEFRVXpVNnNtVWdiaDNxcFFrMTB0cG5aR0M1ZzZxaWpBNWRweGpudVE0dmd3Q1c1WG02dXAwczFkbU9iRjBkVG1sNlZXZ183RDVSOFZQVGVWWkg2UFA2cTNpX1R4Nl9lUHloSl8zN2E0M3hBU0JQTnE3Z2NJUy1KVHZKX2pkNDZGTmNjLU9CaWFEVHM5V2hNMk1lbW5NTndmQkhRTlllbW50ckI4bnJ2SUhpdkxpN2J2a1pRS2lGYkRKUDFVRGRhVEkyTkJHd0xiOUstQmY3MFhUdkFpWnNQbWV5aEJKUGdHUnQyT1IwOHppUTRBaWU5SGZhX1dVcFZYazFFaFd0M1lJ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about CII seeking simpler tax rules and faster refunds are confirmed by the three cited sources
+  Groq GPT-OSS 20B: FAIL - Claim about simpler tax rules is not supported by the cited sources.
+  -> blocked by fact-check
+---
+🇨🇳 AI HACKERS HIT CHINESE PAYMENT FIRMS
+
+📌 Hackers used AI to target over 50 payment firms in China and stole millions.
+#CyberSecurity
+
+📍 China · 📰 Moneycontrol.com · ✅ 5 sources
+https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRWhFYk1qTXp5TE5hV3NvX3RFUi1KNTA3dHJyMzhfdjBvdEZYX3FBSmlHcHBjaXFsNkJ6eEttamtkTnozelVPaTFXS2owNHh6RVZJM21mM3R4aGgzcG03N2dyNUFBbFgyOUYzd2ExYUpNcEZRUlFqWVdodlR1QXFFenlPd21OazZKN1E5Q1VzSEJZalJaSU1yTHdSQVI4dVF6SlVBaW5iVktaNUlhYktCUGVrQnhBdzYzZ3VTWTRWVEg0ZE1OUEpvX0t5cXRyaTg4OVhGZk9OV0NSdFXSAdsBQVVfeXFMUEVoRWJNak16eUxOYVdzb190RVItSjUwN3RycjM4X3Ywb3RGWF9xQUppR3BwY2lxbDZCenhLbWprZE56M3pVT2kxV0tqMDR4ekVWSTNtZjN0eGhoM3BtNzdncjVBQWxYMjlGM3dhMWFKTXBGUVJRallXaHZUdUFxRXp5T3dtTms2SjdROUNVc0hCWWpSWklNckx3UkFSOHVRekpVQWluYlZLWjVJYWJLQlBla0J4QXc2M2d1U1k0VlRINGRNTlBKb19LeXF0cmk4ODlYRmZPTldDUnRV?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about AI‑used attacks on over 50 Chinese payment firms and millions stolen are directly supported by the cited sources.
+  Groq GPT-OSS 20B: FAIL - The post claims 5 sources but lists 6, and states hackers stole millions, while the Moneycontrol article only reports one firm losing millions, not a total theft.
+  -> blocked by fact-check
+skip (off-topic or nothing new): Oil prices, foreign investors' trading activity may drive markets this week
+skip (off-topic or nothing new): Gold may rebound 40% to $5,000 in 2027 after sharp correction in 2026, say experts
+skip (off-topic or nothing new): Sensex, Nifty enter final trading week of 2026 after sharp losses: 7 key triggers to watch
+skip (off-topic or nothing new): Tax reforms gather pace; investors look to Budget 2027 for LTCG, STT relief
+---
+🌐 LARGE HOLDER SWAPS BITCOIN FOR ETHER
+
+📌 A big crypto investor traded 5,951 Bitcoin for Ether and locked up most of it.
+📊 $BTC
+📊 $ETH
+#Crypto
+
+📍 Global · 📰 www.tokenpost.com · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiWkFVX3lxTE11RlZaeXhzYjB3dTAyRUU3RmJkSmVYLUQ3WkZlYnhkb0lPa2s0S2FvT3loeEFKeU00QXVFdUpWeG1Sck95V2t6WXBZY1p6UmVxLW54cUpXN3Ewdw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (5,951 BTC swap, Ether stake, global scope) are directly supported by the cited sources
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the tokenpost.com source.
+  Groq Qwen: PASS - The post accurately reflects the source details regarding the 5,951 BTC swap and staking, and the location/source attribution matches the provided data.
+  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
+skip (off-topic or nothing new): 10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch | List
+skip (off-topic or nothing new): India's oil and gas sector: 2027 outlook - from crisis management to strategic resilience
+---
+🇺🇸 COINBASE HIT BY HACK
+
+📌 Hackers stole $86 million in crypto from Coinbase on Christmas Day.
+📊 $86 million in crypto withdrawals
+#Crypto
+
+📍 US · 📰 Economic Times · ✅ 2 sources
+https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeHF2UVVSQjd4M3BQWHJ5TklFcGdlVEdUaWVsWm1RdGJhazlVaXdJTGI4cTRYTkp4dU1XZGZrUWlrLS0xN2R0aDNVYUoyZWNIbFNNbXhMT3NFd2ZoQlA0ZUZ4cjNOVWVsYUNpUlVkblNwTEVKOEZOOE5kM2t4emN3ZEFVMk9yTlhfNk43SFNKdjBYcC1ndmRhQ2dCckxNUEo3RVpCU25qTkNOTmUzNjV6cVZTMC1LTlJXNDNrM1lnbTBkVU9vR05BUnJpc1FVbERXckpzb0Vzb0dESWswNnlPOGdWdVQ3eXB5QnpGWWxqNDkxZ0Js0gH6AUFVX3lxTFBZLUY0UjJGUG1SZVpZRVdGSFdfbXJJV1BmbXh4OUw0YkZneVBVSXR3NU94RjNfUGV0azhWYm1xWEJLTUpEWS1PVGZubEVZb0pKY3FHVUtNdUdieW1FS0IyMlpPdWtNcDFpTkJIZkg2Wk5vbjRiYzlTWVlKdUVGR3NwZk5CWjBQTXBieW5ma2JocG5sbzBnSTlfdDBDLU9fdHQtU0MzXzVWMk9ENzVHQkdYTmZQMDVJSWtYMmxmLWtOODQzWVpVTkl4b05pZXd1cGFkeXd5bUZaT01qUG9ZWVRpMkxnTzNKV3ljUjEzQm84SWJhLVY1a2tGelE?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about the $86 million Christmas Day hack on Coinbase are directly supported by the Economic Times source.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: FAIL - The source states that blockchain trackers flagged 'more than $86 million' in withdrawals, whereas the post claims exactly '$86 million' were stolen, which is an unsupported exaggeration/inaccuracy.
+  -> blocked by fact-check
+skip (off-topic or nothing new): China's lookalike cars are forcing Western automakers into a fight on two fronts
+done: 0 post(s) this run
 === run 2026-12-27T05:36:20Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1414,87 +1498,3 @@ daily cap reached, nothing to do this run
   "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
 daily cap: 12, room left in the last 24h: 2
-100/171 sources returned news, 1042 recent items
-re-check of earlier post: 3 fail / 2 pass
-220 new trusted stories, posting up to 2 this run
----
-🇪🇺 ECB LIKELY TO PAUSE INTEREST RATE HIKES
-
-📌 An ECB official says the bank may stop raising interest rates at its next meeting.
-
-📍 Europe · 📰 Global Banking & Finance Review · ✅ 4 sources
-https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXpyUmQxT3pKWlJnOWxXZDJ3b2U3ekFtWnNwSldKQTJfTi1RMEdzU19TamZqelE3ZE9zLVU3cGxwMTdiX3lkb0hmY3pZdnNtczYwb2pBbGFlbGNSTWVIYkRMZUpha0c5OVFzZ3ItUGJzM190YjFmTUNOem9aTnAyOGhhc2lxQzFmMzhQOXVscG9zR3JPRTVZ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims are directly supported by the cited source.
-  Groq GPT-OSS 20B: PASS - The post accurately reflects the statement from the cited source that an ECB official said the bank may pause rate hikes at its next meeting.
-  Groq Qwen: PASS - The post accurately reflects the source headlines stating that ECB official Stournaras said the bank is likely to pause rate hikes, with correct location and source attribution.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-5a770a041236
----
-🌐 GOLD PRICE RISES AS US DOLLAR FALLS
-
-📌 Gold rose to $3,655.61 as the US dollar fell.
-📊 Gold: $3,655.61
-💡 A weaker US dollar often makes gold cheaper for foreign buyers.
-#Gold
-
-📍 Global · 📰 Reuters · ✅ 2 sources
-https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims (price $3,655.61, dollar weakening) are supported by the cited Reuters and PrimeXBT sources, and the general explanation is correct.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the gold price, dollar movement, and source attribution are directly supported by the provided sources.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: ~recursive/flint-latest:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🇮🇳 FITCH RAISES INDIA INFLATION FORECAST
-
-📌 Fitch raised India's inflation forecast to 6.4% and expects one more RBI rate hike.
-📊 Inflation: 6.4%
-💡 Higher rates usually make loans costlier.
-#RBI
-
-📍 India · 📰 NDTV Profit
-https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU192WHdPZlVsc2cwZDk1aTV2Z1FZa21lOTVuMVA5WlBGWmFzVXBHcnc5NV9rWURsamFTT0tNb21WOUVCN1BUYnNYNVY1TEVlWnc0b0d4Z2RQSXJGZXc3YzAzampCOHhKcGZzaUZRYW53aFp6VVRJUGZkVmNvYi1UNTY4SzJLM3MxNWt6MzYwakhSemJlUGlCUzJna1ZlcTd3WGtXa3dFV1JmSU9oelQ1UTltbXdUUjU1NTdBNkpGTFBlUkHSAcsBQVVfeXFMT0VJdjlaQnFoaldxcnEteFZFVGx3X2VaSnQ2SjA0X2JYZGxkRFFJby1ES2JyNUt1Tk5IWDVDTldvQ1Q1UjROOEhobklic1ZwTkhEc0lOWGQ1M2ZoTklROU9UVHhFeVpGRFB2clVJY2FQUG5Ud2NhdElqWFoxMVlGZWxFXzhZMFB5WlFEVFdYZVJueE82UlVCckNVRVJ3N05PY2tJWHdZZGR1M1pSS2E2T3NqTEVCZEdoTENnMGtXZE5FTU5PU3hQam1XVWM?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the NDTV Profit source.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
-  Groq Qwen: PASS - All factual claims regarding the inflation forecast (6.4%), the expectation of one more RBI rate hike, and the source attribution are directly supported by the provided source headlines.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-f64b11f81da8
-done: 2 post(s) this run
-=== run 2026-12-24T09:25:04Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 3aff6c83c8
-daily cap: 12, room left in the last 24h: 1
-94/171 sources returned news, 1079 recent items
-233 new trusted stories, posting up to 1 this run
----
-🇮🇳 SENSEX FALLS OVER 600 POINTS AS TECH STOCKS DROP
-
-📌 India's main stock index Sensex fell over 600 points, led by drops in tech shares.
-📊 Hindustan Unilever: ₹2,124.20 (-2.96%)
-
-📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 8 sources
-https://www.thehindubusinessline.com/markets/sensex-slumps-over-600-points-as-it-fmcg-stocks-drag-nifty-near-25300/article71851997.ece
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly confirmed by the cited sources
-  Groq GPT-OSS 20B: FAIL - Source name does not match the actual source (The Hindu BusinessLine).
-  -> blocked by fact-check
----
-🇷🇺 RUSSIA'S LARGEST BANK LAUNCHES CRYPTO TRADING
-
-📌 Russia's Sberbank added Bitcoin and Ethereum trading to its mobile app.
-💡 Bank users can now buy and sell digital coins directly in their app.
-#Crypto
-
-📍 Russia · 📰 Crypto Briefing · ✅ 5 sources
-https://news.google.com/rss/articles/CBMickFVX3lxTE1RTk9PenRmLWhCWV9BSmVMQ2VoOUxMVjQ0d19LV1RZeTBIZEdUODcyc3FlS0lFWVJuNk90LS1vYUlteWtwMG5JWkp1VGpkVlVPam5JaE9KMnhmUlVVZlJKMzl6dEJSc3daYkx0c2JuN0Y5dw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about Sberbank adding Bitcoin and Ethereum trading are directly confirmed by the cited Crypto Briefing source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the listed sources.
