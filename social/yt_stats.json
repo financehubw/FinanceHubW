@@ -1,28 +1,28 @@
 {
  "channel": {
   "viewCount": "83742",
-  "subscriberCount": "40",
+  "subscriberCount": "41",
   "hiddenSubscriberCount": false,
-  "videoCount": "202"
+  "videoCount": "203"
  },
  "analytics": "ok",
  "traffic_sources": {
-  "SHORTS": 76257,
-  "YT_SEARCH": 2453,
-  "YT_OTHER_PAGE": 1498,
-  "YT_CHANNEL": 280,
+  "SHORTS": 78351,
+  "YT_SEARCH": 2476,
+  "YT_OTHER_PAGE": 1521,
+  "YT_CHANNEL": 282,
   "SUBSCRIBER": 31,
   "EXT_URL": 30,
+  "HASHTAGS": 8,
   "NO_LINK_OTHER": 7,
-  "HASHTAGS": 7,
   "SOUND_PAGE": 4,
   "RELATED_VIDEO": 3,
   "NOTIFICATION": 3,
   "PLAYLIST": 2
  },
  "countries": {
-  "US": 57976,
-  "CA": 3540,
+  "US": 59983,
+  "CA": 3561,
   "GB": 2497,
   "AU": 1316,
   "DE": 948,
@@ -1318,7 +1318,7 @@
    "posted": "2026-11-19T14:02:44Z",
    "title": "President Ronald Reagan: 1987 warning on tariffs and trade wars #Shorts",
    "duration": "PT21S",
-   "views": 350,
+   "views": 351,
    "likes": 4,
    "comments": 5,
    "avg_view_pct": 81.4,
@@ -1346,7 +1346,7 @@
    "posted": "2026-11-19T18:33:15Z",
    "title": "President Ronald Reagan: 1987 speech on how tariffs hurt markets #Shorts",
    "duration": "PT19S",
-   "views": 769,
+   "views": 770,
    "likes": 12,
    "comments": 6,
    "avg_view_pct": 100.0,
@@ -2623,7 +2623,7 @@
    "views": 1049,
    "likes": 3,
    "comments": 1,
-   "avg_view_pct": 52.7,
+   "avg_view_pct": 52.6,
    "avg_view_sec": 12,
    "subs_gained": 0,
    "shares": 0
@@ -2665,7 +2665,7 @@
    "views": 1104,
    "likes": 6,
    "comments": 1,
-   "avg_view_pct": 71.0,
+   "avg_view_pct": 70.9,
    "avg_view_sec": 18,
    "subs_gained": 0,
    "shares": 0
@@ -2678,7 +2678,11 @@
    "duration": "PT30S",
    "views": 1131,
    "likes": 10,
-   "comments": 2
+   "comments": 2,
+   "avg_view_pct": 70.8,
+   "avg_view_sec": 21,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "Q1ebB2hVJbY",
@@ -2688,7 +2692,11 @@
    "duration": "PT35S",
    "views": 1004,
    "likes": 1,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 53.1,
+   "avg_view_sec": 18,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "PTAzRi6QPaU",
@@ -2696,7 +2704,7 @@
    "posted": "2026-12-26T16:16:57Z",
    "title": "CFPB Director Chopra: Big bank advantages threaten local banking #Shorts",
    "duration": "PT22S",
-   "views": 1002,
+   "views": 1012,
    "likes": 10,
    "comments": 1
   },
@@ -2706,7 +2714,7 @@
    "posted": "2026-12-27T05:32:22Z",
    "title": "Sen. JD Vance: Silicon Valley Bank rescue was effectively a bailout #Shorts",
    "duration": "PT39S",
-   "views": 1086,
+   "views": 1100,
    "likes": 9,
    "comments": 2
   },
@@ -2716,9 +2724,9 @@
    "posted": "2026-12-27T16:18:00Z",
    "title": "Sen. JD Vance: Rescuing big banks creates unfair uncertainty #Shorts",
    "duration": "PT40S",
-   "views": 273,
-   "likes": 5,
-   "comments": 1
+   "views": 1050,
+   "likes": 10,
+   "comments": 2
   }
  ]
 }
