@@ -1,3 +1,95 @@
+=== run 2026-12-27T07:35:59Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 3
+--- special
+📚 FINANCE WORD OF THE DAY
+
+🔤 Dividend
+💬 A share of profits a company pays to its shareholders.
+🧠 A ₹5 dividend pays you ₹5 for every share you own.
+
+#LearnFinance #FinanceHubW
+published to: website, Instagram Story
+82/171 sources returned news, 588 recent items
+121 new trusted stories, posting up to 2 this run
+skip (off-topic or nothing new): Gold rate today (December 27, 2026): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJA, Malabar
+---
+🇧🇩 GOLD PRICES FALL IN BANGLADESH
+
+📌 Gold prices dropped by Tk 1,575 per bhori at the end of the year.
+📊 Gold: -Tk 1,575 per bhori
+#Gold
+
+📍 Bangladesh · 📰 Laodong.vn · ✅ 4 sources
+https://news.google.com/rss/articles/CBMiswFBVV95cUxORnBaRzI1cTZieG5HaVlpMEFiNy03Ynl1TFZRNUJZS2lxMDhINy1NQjhESERmeDBRN2VoWjFnMEN0YmF4QXlmd3U5UU9ZUnhLTEdteklfRVVVOUJnREd2S09kcUFmSnU1QUQ4WkhEYmVFc21zbFlYdEYwSW1ySWxweEpacHY1SUhQbmVrWTZPYS11OUhlb1RqZm5aTlVMMmFhMXo3SkJCQlliUnNXb0czOEFxSQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All numeric and contextual claims are directly confirmed by the listed sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: FAIL - The source name 'Laodong.vn' is a Vietnamese news outlet, which contradicts the claim that the report is about Bangladesh and does not match the other sources which are Bangladeshi outlets.
+  -> blocked by fact-check
+---
+🇮🇳 FOREIGN INVESTORS PULL OVER 1 LAKH CRORE
+
+📌 Foreign investors pulled over 1 trillion rupees out of Indian stocks in 2026.
+📊 Outflow: ₹1.06 lakh crore
+#Nifty
+
+📍 India · 📰 Business Standard · ✅ 5 sources
+https://news.google.com/rss/articles/CBMi1gFBVV95cUxONnk0Zm1MYVlwWGl6NWlSeFFVWnk1Xzh0dHNRWUhLYkdvZXNuTTFSN3lSUjI0RnkwUGJ0Vm1Wb25PeEdrcHA5T016UkxGaFZGN0laRnJSTEpYLXd0Tk1EMzNTd1E0Q0NIcGh0bmNGcGVRbmx0d2hKSktjN3VKSmRyaWtGUzlpWUw1bWlyb0MwYTlfRGlsODRESVlsQXlTZFBRMktWTUFYc3NuMWJnc2dKRDVpWkR6R0NMWEZ6RVBuQUN3MEFCMGVVWEJGT0FyQjVYSkg0XzZR0gHbAUFVX3lxTFBJWmhKQm1HM19uOFYzZTJaRDhSU0RtVmJ5WmV1SjV2V2hGOGFyNHoxZDk4TTkyYzYxMTZZeHp5NFJ5RkE1U2wzYmp1Q3dfcnIxYk9kVUhqMXduQXF2VGEwT01FVFFRV0pUQWhsVkZ6dk9RVnlJUEkyS3RmYVNhaVdWMDhqLXg4cFYwalZ0aVpuS1dvT2R2aWwzYW42c1JqUW8xa1lXSzNoeFBVekNrZUZFQXZ2YnRSVWpJdTVFX1EzR0V6b2RfQzl1eXZkcmptdlhyNzFIZ0M1MEwyTQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All numeric and factual claims about the 2026 foreign investor outflow are directly supported by the cited Business Standard and Moneycontrol sources.
+  Groq GPT-OSS 20B: FAIL - The claim that there are 5 sources is unsupported; the list actually contains 6 distinct sources.
+  -> blocked by fact-check
+skip (off-topic or nothing new): Gold Rate Today in Jind 27th December, 2026 : 22 & 24 Carat, Todays Gold Price in Jind
+skip (off-topic or nothing new): Inside the year the SEC and CFTC moved without the CLARITY Act
+skip (off-topic or nothing new): 2026's tax reset puts Budget 2027 focus on LTCG, STT relief
+---
+🌐 BITCOIN MINING DIFFICULTY FALLS
+
+📌 The difficulty of mining Bitcoin fell by 5.94 percent in the second drop in a row.
+📊 $BTC difficulty: -5.94%
+
+📍 Global · 📰 NewsBTC · ✅ 2 sources
+https://news.google.com/rss/articles/CBMif0FVX3lxTFBLbHdmamp1NHBqVFdGbEhxd2h0WUtKbGdBazF1RGoteVk0RHBCczd0cS1VSWVGTDV2ZUt6Zm9LcFdPMmh3TEl5OGdFbkhRNF9JdmxqbkwxNUN1VTBOV3dCdm9aV1I5bTQtb0ltT09NdFdseV9jUWdiTWFYblhrWlHSAYQBQVVfeXFMUHFOb2NtX2ZOb25lSGxXbXctSjlXQmNseUFibmdNZXZmeWtKeWduRV9fNGE2NzNJdXUwY1QxYThVR2hidlFwNThHRlpWM0hjLWE0aWk4bzdmaUN1WGpTd2VPYmZsMy05ZU9vRDR5ZUg3Nlo1cHAwVXlITXpMZkw3WDBJdUlT?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (5.94% drop, second consecutive decline) are directly confirmed by the NewsBTC and PrimeXBT sources.
+  Groq GPT-OSS 20B: FAIL - The post cites only NewsBTC while the facts come from both NewsBTC and PrimeXBT, violating the source matching requirement.
+  -> blocked by fact-check
+---
+🇮🇳 GOLD FUNDS SEE RECORD CASH
+
+📌 Gold exchange-traded funds (funds tracking gold prices) drew a record Rs 58,476 crore.
+📊 Gold ETFs: Rs 58,476 crore
+#Gold
+
+📍 India · 📰 NDTV Profit
+https://news.google.com/rss/articles/CBMizAFBVV95cUxQN1EwT3JuMlNobFhLYVBtdktYcXltN3Fma2syMHd3UE43Sk9BUGdTaHRrUUZBNnpuQ2RpRHBodXB5ZFd1aUk1M3o5RGlMaHJ1ajA4N0JUNVBndzVEVWFPc0tPdmwxYW5CYzc4RlU2REhUS1hSN3BoUVdGNlAxXzdvbnZzTXNtV0ZIU1FyYWI2Z0w2WGt0X0lPQnYyUVE3UnFlOEhBT0FCUnROUk9uR2tKc2czaDJXV2Y4alJsVlQ2UE5ncll0UlJPNlZYZTPSAdQBQVVfeXFMTXQ1Y2IxQkd6MFU4emJrQzM5TUNmTkxFYlhXNWRBTzJDS19TU0VNOEZQSDlra3A2c1l5WUVMWWxka2l0bnhVVUlWdk9NSWlac1o3Y0dpa3NtWXh0eTdnMkVrdDctZDRaTllQd1pWV0R5UXBvelZla1pabGZlTzBTUzlQMWk3aWZMZGZiQzZmb2FxWkZiMG5CQmFyNUdha0Y0cUlpOFZFVG9MdnNJdGkxRU1fc2tjWlk1Q2RuZXdaTUV6TGhyT1VKYVZldklvc2ZTRURmWnA?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (record Rs 58,476 crore inflow into gold ETFs) are directly supported by the NDTV Profit source.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the NDTV Profit source.
+  Groq Qwen: PASS - The factual claims regarding the record inflow of Rs 58,476 crore into Gold ETFs in India are directly supported by the source title, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-472bc3eb0737
+skip (off-topic or nothing new): Nifty's January curse: Anand James on why bulls should be cautious and 2 stocks to bet on
+---
+🇵🇰 PETROL HITS RS458 IN PAKISTAN
+
+📌 Oil shock pushes petrol to Rs458 and diesel to Rs520 per litre.
+📊 Petrol: Rs458/litre
+💡 Higher fuel costs usually raise prices of everyday goods.
+#Pakistan
+
+📍 Pakistan · 📰 samaa tv · ✅ 2 sources
+https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGdabF9NN1RELXlwdmxUZXBmZkVVUVd5dUE5UE1OTGJPbWVFbG1fdXp6dmxLVlJCX3FEVTVSQlFObmpKY1Fsb2dYMUJYa18xZnRHWG9DcWs5UjlEUXBqOUthOHNoRWVTVlpzS0ZVd1NST3NGWTY0dlhrb2J5dWpwVkZKbVJVdkFJckNtaVdtc3gwazNNRy11dDBxa0U1ekhsWGVWbUtR?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All numbers, locations, and source attributions are directly supported by the cited articles.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding petrol and diesel prices, the location, and the sources are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-594b7cd6e575
+done: 3 post(s) this run
 === run 2026-12-27T06:28:23Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1406,95 +1498,3 @@ re-check of earlier post: 5 fail / 0 pass
 🇺🇸 US STOCK FUTURES RISE ON US-CHINA TRADE TRUCE
 
 📌 US stock futures rose after the US and China reached a trade truce.
-💡 Better trade ties between major economies often boost market confidence.
-#Stocks
-
-📍 US · 📰 Reuters · ✅ 3 sources
-https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the Reuters source.
-  Groq GPT-OSS 20B: FAIL - The post claims there are 3 sources, but 5 are listed.
-  -> blocked by fact-check
----
-🇷🇺 RUSSIA'S LARGEST BANK LAUNCHES CRYPTO TRADING
-
-📌 Sberbank added $BTC and $ETH trading to its app after 40,000+ wallet requests.
-📊 $BTC: +3%
-
-📍 Russia · 📰 Cointelegraph.com News · ✅ 5 sources
-https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the cited sources.
-  Groq GPT-OSS 20B: FAIL - The claim that there are 5 sources is incorrect; the post lists 6 sources.
-  -> blocked by fact-check
-skip (off-topic or nothing new): India’s Inflation May Surge To 6.4% In FY27, Fitch Signals Another RBI Rate Hike To 6.25%
----
-🇮🇳 INDIAN MARKETS FALL AS NIFTY DROPS BELOW 25,300
-
-📌 India's Nifty index fell below 25,300 as stock markets extended losses.
-📊 $NIFTY: Below 25,300
-
-📍 India · 📰 prameyanews.com · ✅ 3 sources
-https://news.google.com/rss/articles/CBMipAFBVV95cUxNdkZ4Qll4QnRwWTJiR00weFhwaW5Mc05Ha2xDSHNrSHpxUzdyUnlLOVRZNWNYWkNNN1Zfek5RRGhzNl9LdGZva1A1ZHNJMEYwTXBfdmRfRUdCM2lEOUVVZWdDbC05am9yTVRjbkxCZG9ZT05nNnp5M2R6WnZ6ZUM4ZzdvNXFOaXJla0FZNkduNm1oYVg5VkFlamxpbVp3Z29ucE5vXw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about Nifty dropping below 25,300 and market losses are directly supported by the cited sources
-  Groq GPT-OSS 20B: FAIL - The post claims there are 3 sources, but four distinct sources are listed.
-  -> blocked by fact-check
----
-🇮🇳 INDIAN BONDS FALL AS OIL PRICES SPIKE
-
-📌 Indian bonds saw their first weekly loss in three weeks as yields rose to 7.27%.
-📊 2036 bond yield: 7.2706%
-
-📍 India · 📰 Economic Times
-https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the Economic Times article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source.
-  Groq Qwen: PASS - All factual claims regarding the bond yield, weekly loss duration, and source attribution are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-a5703f72a0e2
----
-🌐 GLOBAL STOCKS RISE ON US-CHINA TRADE TRUCE
-
-📌 Shares and Bitcoin rose following an easing in US-China trade tensions.
-💡 Lower trade tensions usually help cross-border business.
-#Stocks
-
-📍 Global · 📰 Cryptonews.net · ✅ 4 sources
-https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pdmF6c1ZOZG5QM0xEbHU4N2NZOFhqQkRzb25BcmJOZktaQlYxVkNXR3k3T0FrNlIxMW5hTFhDWDBpV1BnZE9jMHNQNTdEaElDdkJfcmxnUGg?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - Sources mention Asian stocks and Bitcoin, not a worldwide rise in global stocks
-  -> blocked by fact-check
-skip (off-topic or nothing new): Donald Trump Calls Fed, Not China, the 'Biggest Problem' Facing America After December Interest Rate Hike
----
-🇺🇸 US STOCKS POINT TO A HIGHER OPEN
-
-📌 Futures for the Dow, S&P 500, and Nasdaq show a positive start today.
-💡 Higher futures (bets on market prices) show positive trader mood before opening.
-#WallStreet
-
-📍 US · 📰 Upstox · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiggJBVV95cUxQLWEyY3o5V2Z6R2o1LW91bDBtRi1qaU1iY3Y2cUR0QzhrWm8wVEZidlpjUHlzcnNSemhCaTZUT1pqY0dlSWlMYjlwa1BxRHBuNHcwaXJJQVM1U3p6RHc2S3hneDhqQWJObGpwZno3UjFESm5vVTA4Xy1lUGNxcnUxQkFjeTFPVlExcXY3dy1VdzhVVmZ3NndINm5fSEtvblJHTjZKNDB3ejk4MkI2NEE3N3IxQThpRDhDRjlha1lfcjJYcE1IblNLM0Q4aEFNREhjMFZGZXdtay1XeE9Db2R2MDRwRW9IQ3l4bkp2a016b3BhVldXb202R2tRRWlSdFZhRkE?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about positive Dow, S&P 500, and Nasdaq futures are directly confirmed by the Upstox source.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - The post accurately reflects the source headlines indicating positive futures for the Dow, S&P 500, and Nasdaq, and the source attribution matches.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: PASS - All factual claims and sources are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-f711e4983d8f
-done: 2 post(s) this run
-=== run 2026-12-24T11:54:12Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-24T10:09:31Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
