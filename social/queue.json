@@ -6859,6 +6859,58 @@
    "series": "Fed Watch",
    "ig_trial": true,
    "polish": true
+  },
+  {
+   "file": "clip_auto_senator_elizabeth_warren_banking_hearing_with_fed_chair_jane_1.mp4",
+   "title": "Yellen says US commercial loans grew over 75% since 2010 (2017)",
+   "caption": "Fed Chair Janet Yellen reviewed business lending data since the passage of Dodd-Frank during a Senate hearing. She noted substantial loan growth across both commercial and small business categories.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#JanetYellen",
+    "#FederalReserve",
+    "#Banking",
+    "#Economy",
+    "#Finance"
+   ],
+   "comment": "Do post-crisis banking regulations restrict or encourage lending?",
+   "thumb": "Commercial loans *up 75%*",
+   "thumb_photo": "",
+   "thumb_tag": "IN CONGRESS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-27",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Money in Congress",
+   "ig_trial": true,
+   "polish": false
+  },
+  {
+   "file": "clip_auto_senator_elizabeth_warren_banking_hearing_with_fed_chair_jane_2.mp4",
+   "title": "Yellen on why US banks take market share from Europe (2017)",
+   "caption": "Fed Chair Janet Yellen testified on how post-crisis regulatory standards impacted American financial institutions. She argued that strong capital requirements conferred a competitive advantage over foreign rivals.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#JanetYellen",
+    "#Banking",
+    "#Economy",
+    "#Finance",
+    "#FederalReserve"
+   ],
+   "comment": "Does stricter regulation make banks more or less competitive globally?",
+   "thumb": "Banks' *competitive edge*",
+   "thumb_photo": "",
+   "thumb_tag": "IN CONGRESS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-27",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Money in Congress",
+   "ig_trial": true,
+   "polish": true
   }
  ]
 }
