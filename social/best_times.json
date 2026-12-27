@@ -2,16 +2,16 @@
  "times": {
   "short": "15:00",
   "briefing_morning": "04:30",
-  "briefing_evening": "11:30",
+  "briefing_evening": "12:30",
   "short_midday": "05:30"
  },
  "notes": {
   "status": "ok",
-  "short": "56 posts over 8 hours",
-  "briefing_morning": "24 posts over 8 hours",
-  "briefing_evening": "testing 11:30 UTC this week (0 posts so far)",
+  "short": "55 posts over 8 hours",
+  "briefing_morning": "27 posts over 8 hours",
+  "briefing_evening": "testing 12:30 UTC this week (0 posts so far)",
   "media_seen": 100,
-  "short_midday": "16 posts over 3 hours; moved to 05h UTC (median reach 114)"
+  "short_midday": "15 posts over 3 hours"
  },
- "updated": "2026-12-20T11:58Z"
+ "updated": "2026-12-27T13:00Z"
 }
