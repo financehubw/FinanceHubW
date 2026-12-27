@@ -1,3 +1,61 @@
+=== run 2026-12-27T15:14:55Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 8f3a341714
+daily cap: 12, room left in the last 24h: 1
+66/171 sources returned news, 509 recent items
+140 new trusted stories, posting up to 1 this run
+---
+🇮🇳 JAPAN'S SMFG PLANS TO BUY INDIA'S YES BANK
+
+📌 Japan's SMFG plans to buy a 51% stake in India's Yes Bank.
+📊 Stake planned: 51%
+💡 Foreign investment can bring new capital to a local bank.
+#YesBank
+
+📍 India · 📰 Nikkei Asia · ✅ 7 sources
+https://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank
+  written by Gemini
+  Groq GPT-OSS: PASS - All specific claims about SMFG acquiring a 51% stake in Yes Bank are supported by the cited sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the entity (SMFG), target (Yes Bank), stake (51%), and location are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (ReadTimeout: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60))
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇮🇱 ISRAEL BANK CHIEF RESIGNS
+
+📌 Central bank governor Amir Yaron is stepping down and will leave in March 2027.
+#Israel
+
+📍 Israel · 📰 The Straits Times · ✅ 7 sources
+https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ1VYOFhCcnhMUHZwUndXa244bENmeW4yMzhvRXVsRGo2dWVGUjBjRFZUZTNCVE11bnNYY3UwallLeXBvODdsX3cwY2daNWJNc3RsTWxTMHZWVDB6OE5HRWhna0J4TjB6Ym5IMVJONEF2NUZ5ZHJEV3otcGhPOEZTZUlUbndjeVhVZ0RoZ29IcE1MRlVpSTlsUEo0NmtpTWpCck1MbDlQTWtMMEk1UjNPUXREVQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about Amir Yaron's resignation and March 2027 departure are supported by the cited sources.
+  Groq GPT-OSS 20B: FAIL - The resignation date is incorrect.
+  -> blocked by fact-check
+skip (off-topic or nothing new): Research warns oil and gold industries may face crash risk
+---
+🇺🇸 WALL STREET GAINS FOR SECOND WEEK
+
+📌 US stock markets finished the week higher for the second straight time.
+📊 Dow: +1.95%
+📊 S&P 500: +1.78%
+💡 Broader market growth often boosts retirement and savings accounts.
+#WallStreet
+
+📍 US · 📰 Mint
+https://www.livemint.com/market/stock-market-news/us-stock-markets-this-week-wall-street-ends-2nd-straight-week-in-green-will-santa-rally-extend-another-week-11798376249416.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All percentages, weekly gain claim, and source attribution are directly supported by the Mint article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source and the explanatory note is a general, widely accepted observation.
+  Groq Qwen: PASS - All factual claims regarding the market performance, specific index gains, and source attribution are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-e2960bf693bd
+done: 1 post(s) this run
 === run 2026-12-27T13:52:00Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1440,61 +1498,3 @@ skip (off-topic or nothing new): Gold Rate Today, December 25: Check 24K, 18K, 2
 🌐 BITCOIN OPTIONS WORTH $9.5B SET TO EXPIRE
 
 📌 About $9.5 billion in Bitcoin options contracts are expiring on Christmas.
-📊 $BTC options expiry: $9.5 billion
-
-📍 Global · 📰 CryptoSlate · ✅ 3 sources
-https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about $9.5 billion of Bitcoin options expiring on Christmas are directly supported by the CryptoSlate article and the other cited sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the CryptoSlate source.
-  Groq Qwen: PASS - The post accurately reflects the $9.5 billion figure and Christmas expiry date found in the sources, and the location/source attribution matches the provided links.
-  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
----
-🇮🇳 SENSEX DROPS 786 POINTS, NIFTY ENDS BELOW 25,300
-
-📌 Indian stock markets fell sharply, with the Sensex index shedding 786 points.
-📊 Sensex: -786 points
-
-📍 India · 📰 The Shillong Times · ✅ 2 sources
-https://news.google.com/rss/articles/CBMirAFBVV95cUxPUjNfbXZ2cWFOdURORnM5M3hkQV9NUjI5dlhBNjFnLVhsTjlBWGlHME95QWMtYkJ4S0EtdlJ5X0NhT3BQcWVhaHlKUlVtampsbWFITWNiTWg5NG1VNHJxYktDTEhqemZ1d0RxZG9pU1ptWEVXcEFZWGNTWDBROEhraGpqLUIwQ0NDa1pXT21XeU1yV1h0bDdtMGpxTjh2TXR1b1NyamVXVWtja24x?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims "✅ 2 sources" but three sources are listed, so the factual claim about source count is unsupported
-  -> blocked by fact-check
----
-🇮🇳 INDIAN STOCK MARKETS CLOSED FOR CHRISTMAS
-
-📌 India's BSE and NSE stock exchanges are shut today for the Christmas holiday.
-💡 Investors cannot buy or sell stocks on the exchanges today.
-#StockMarket
-
-📍 India · 📰 Business Standard · ✅ 7 sources
-https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ2g4MnZYelp4NmFQNmtlLUNHYm4zTTZkZ2RYRHpuM21xOTF4bEw3UjRKSTMwWFN1NGU2ME53NmZIcG1oMTJyelVhT2NmcWlRQ1V2LWpaSmtsS0daMzVsQzYzVzN3Wkd0ZHBDLUNwNW1tajZzdjRTQTZ6NWxGelhrZUFEalg4aEdKOGZYX2ZlaW5SSC15aXdPVDZDNXoxYVNSNEY0eml3Vkh1VVBNdkdkVUFNeUpleXhRRlJ1YUYyU0dORmhPQ0FQVUo4S190eld30gHWAUFVX3lxTE56TWJjNHZTT1Z1ZHZIZUs3NFhmNXJyYjQweTV5cHdTaWFLU04yZmhFRGd0UExkWlRsWEF2M0hmQl9talgtVmNveGpLVTE0MG9QM2Q4WWN0cnNsQlJGNXQxSjJYbnFNR0FoQmhOdWlPdER1bWhxQzJxNGk1a3ZjVnF2YjRlZUtDaDRYOW0xS2hFUXZaVmN4bGhwN1N2ZDhHaUlGc0x1LXI2Mmt3bkJOX1doTEx2V1lwYjY4ZHZ3VC1VYVNVai1RQXVhR0FOYU1BcjVFV3lYNFE?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about BSE and NSE being closed on Christmas in India are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the listed sources.
-  Groq Qwen: PASS - The post correctly identifies that BSE and NSE are closed for Christmas, which is directly supported by multiple sources including Business Standard and Moneycontrol.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-d5326e4b446b
-skip (off-topic or nothing new): US and China extend trade truce by 6 months to July 10
----
-🇯🇵 JAPAN INFLATION RISES, TOKYO STOCKS FALL
-
-📌 Prices in Tokyo rose faster while Japan's Nikkei stock index slipped.
-💡 Higher inflation can lower the purchasing power of money.
-#Nikkei
-
-📍 Japan · 📰 kaohoon international · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZS25PSDg1YWZob0VwNnk0dWtzaWoyM20zc09rYXNUSXpxbTYxVVdNYlY1SERSaTZ6NXlIWU1QWGxEeGxIVmlNRzJzMFFsdi1QamE4QS1YZUFMNXVjWktQMw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about rising Tokyo inflation and falling Nikkei are supported by the source, and the explanatory note is generally correct.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited article and the explanation is a widely accepted economic principle.
-  Groq Qwen: PASS - The post accurately reflects the source headline regarding Tokyo inflation accelerating and the Nikkei slipping, with the general explanation being factually correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-81cc7ee6447d
-done: 3 post(s) this run
-=== run 2026-12-25T00:47:16Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 23187c3907
-daily cap: 12, room left in the last 24h: 0

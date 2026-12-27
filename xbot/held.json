@@ -1,16 +1,5 @@
 [
  {
-  "id": "8f3a341714",
-  "text": "🌐 BITCOIN ETFS STOP WEEKLY OUTFLOWS\n\n📌 Bitcoin funds added money on Thursday, led by BlackRock and Fidelity.\n📊 $IBIT\n#Crypto\n\n📍 Global · 📰 CryptoSlate · ✅ 2 sources\nhttps://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/",
-  "why": [
-   "crypto: BITCOIN",
-   "single stock: $IBIT"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-26T14:54:28Z",
-  "approved": false
- },
- {
   "id": "337b27b6ce",
   "text": "🇺🇸 CME FIRMS MUST FUND BITCOIN WEEKEND TRADES BY DEC 31\n\n📌 Firms clearing CME $BTC futures must fund weekend trades by Dec 31.\n#Crypto\n\n📍 US · 📰 CryptoSlate · ✅ 2 sources\nhttps://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/",
   "why": [
@@ -75,6 +64,16 @@
   ],
   "quote_tweet_id": null,
   "held_at": "2026-12-27T09:41:53Z",
+  "approved": false
+ },
+ {
+  "id": "071ece22f8",
+  "text": "🇮🇳 JAPAN'S SMFG PLANS TO BUY INDIA'S YES BANK\n\n📌 Japan's SMFG plans to buy a 51% stake in India's Yes Bank.\n📊 Stake planned: 51%\n💡 Foreign investment can bring new capital to a local bank.\n#YesBank\n\n📍 India · 📰 Nikkei Asia · ✅ 7 sources\nhttps://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank",
+  "why": [
+   "fact-check only just passed (2 checkers)"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-27T15:10:41Z",
   "approved": false
  }
 ]
