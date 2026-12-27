@@ -1,3 +1,27 @@
+=== run 2026-12-27T01:41:54Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 6dcd73fc7f
+held post expired: 4d29ddcdb2
+daily cap: 12, room left in the last 24h: 1
+--- special
+🌐 GLOBAL MARKETS OVERNIGHT
+
+🟢 S&P 500: 7,431 (+0.71%)
+🟢 Nasdaq: 25,187 (+0.63%)
+🟢 Dow: 50,539 (+0.86%)
+🟢 FTSE 100: 10,938 (+0.28%)
+🔴 Nikkei: 60,245 (-0.61%)
+🟢 Brent oil: $90.80 (+0.17%)
+🔴 Bitcoin: $49,247 (-1.22%)
+
+🟢 up · 🔴 down · vs previous close
+#Markets #StockMarket
+published to: website, Instagram Story
+66/171 sources returned news, 441 recent items
+97 new trusted stories, posting up to 0 this run
+done: 1 post(s) this run
 === run 2026-12-26T23:57:07Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1474,27 +1498,3 @@ https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeUlkby1TVERXYy0wa0VsN3c4WGV
 ---
 🌏 ASIAN CURRENCIES GAIN AS US DOLLAR FALLS
 
-📌 Asian currencies rose as the US dollar fell after US inflation data.
-#Asia
-
-📍 Asia · 📰 All News · ✅ 4 sources
-https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about Asian currencies rising as the dollar fell after US inflation data are directly supported by the cited article.
-  Groq GPT-OSS 20B: FAIL - Source name and count do not match the listed sources.
-  -> blocked by fact-check
----
-🇺🇸 TRUMP CALLS FED A BIGGER PROBLEM THAN CHINA
-
-📌 Trump said the Fed is a bigger problem than China and demanded lower rates.
-💡 Lower interest rates usually make borrowing money cheaper for people.
-#Fed
-
-📍 US · 📰 Moneycontrol.com · ✅ 4 sources
-https://news.google.com/rss/articles/CBMizAFBVV95cUxObEJ2Z2JMclRvaVBHU2NKVG5McWg3alRfOGpZTVo4U1IxUEpNQjViNGRHUTNzNXJsOGhfZXI4NDJ4TFg1am9KbmZQSjdRbnJqVG9hTUV4ZHRQcUZMUl9YbnZBTndsQVp6V0tWQURIYVR2cnpEdGYtRnJZOWUySnNkbm9HbzRxR2RzWTlaREhRR2Zhc3dUUXJ6cjk3RE05RnN2cm0tdVFyM1dpUGR6MnBLWFpCNndxZXE0MzZpS0lpSGpRWGN2YkQ3MUdXSDQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the listed sources.
-  Groq Qwen: PASS - The post accurately reflects the sources' reporting that Trump called the Fed a bigger problem than China and demanded lower rates, with the general explanation of interest rates being correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-0470558a6802
