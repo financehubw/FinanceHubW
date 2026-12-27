@@ -594,5 +594,17 @@
   "moments": 2,
   "discovered": "Federal Deposit Insurance Corporation",
   "pick_hint": "Prefer short, surprising, self-contained statements about money, prices, banks, debt or markets. Name the real speaker in the title."
+ },
+ "auto_banking_committee_hearing_illegal_foreclosures": {
+  "kind": "commons",
+  "title": "Banking Committee Hearing - Illegal Foreclosures.webm",
+  "date": "2013-04-11",
+  "credit": "Public domain, via Wikimedia Commons",
+  "speaker": "a senator or witness",
+  "tag": "IN CONGRESS",
+  "series": "Money in Congress",
+  "moments": 2,
+  "discovered": "Senate Banking Committee hearing",
+  "pick_hint": "Prefer short, surprising, self-contained statements about money, prices, banks, debt or markets. Name the real speaker in the title."
  }
 }
