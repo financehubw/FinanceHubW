@@ -1,3 +1,78 @@
+=== run 2026-12-27T05:36:20Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+--- poll
+🗳️ SUNDAY POLL
+
+Which will matter most for markets this week?
+
+Vote below 👇
+68/171 sources returned news, 471 recent items
+114 new trusted stories, posting up to 2 this run
+---
+🌐 BITCOIN HOLDS NEAR $49,000
+
+📌 Bitcoin stayed close to $49,000 amid worries about interest rates and cash flow.
+📊 $BTC: $49,000
+#Crypto
+
+📍 Global · 📰 All News · ✅ 4 sources
+https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179
+  written by Gemini
+  Groq GPT-OSS: FAIL - The source mentions liquidity concerns, not cash flow, so the claim about cash flow is unsupported
+  -> blocked by fact-check
+skip (off-topic or nothing new): Gold rate in Bengaluru today, 27 December: Check 24K, 22K and 18K prices per 10 grams, plus weekly trend for gold buyers
+skip (off-topic or nothing new): BOK to weigh inflation, growth, stability in 2027 rate decisions
+---
+🇮🇳 7 LARGE-CAP STOCKS SURGE UP TO 286%
+
+📌 Seven big company stocks doubled or more in one year despite a weak market.
+📊 Sensex: -3.0%
+📊 Nifty: -3.0%
+💡 Stock prices can rise even when the overall market drops.
+#Sensex
+
+📍 India · 📰 Economic Times
+https://economictimes.indiatimes.com/markets/stocks/news/multibaggers-of-2026-7-largecap-stocks-rally-up-to-286-in-1-year-despite-overall-market-weakness/slideshow/137074829.cms
+  written by Gemini
+  Groq GPT-OSS: FAIL - Exact -3.0% figures for Sensex and Nifty are not directly stated in the source, which only says they are down over 3%.
+  -> blocked by fact-check
+skip (off-topic or nothing new): Flat market, wild year: The lesson 2026 offers for 2027
+skip (off-topic or nothing new): Budget 2027: CII wants 37 TDS rates cut to just two, faster income tax refunds
+---
+🇨🇳 BREAKING: AI CYBERATTACKS HIT CHINA PAYMENT ACCOUNTS
+
+📌 Smart computer attacks hit over 50 payment accounts in China on Christmas Eve.
+📊 Accounts hit: 50+
+#China
+
+📍 China · 📰 The Business Times · ✅ 5 sources
+https://news.google.com/rss/articles/CBMixgFBVV95cUxOMExmWUNZNC1PUUd2MVE0NGtFQkc2Q18yTGQwY0FlRXNxRnNSS1ZxeHRyMFFtYWZrdjYzMnJMR0FaTndnblB2Q0pKazBnalBUZ0dyTEFGZ19jcXk4bm0tSW1Pelp3cGQtRXdZTmxIVm9mTFZNT3A3SjNkNGdwejA5alBNS29INkd6V0lycVJkT3ZoV3ZyY2U1cEg0Y1VCM2tLbWVpMG5SNm9YUkhEVXdPcU84bVN1VzZOZURvVXFYUW5aZGpEZ2c?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All numbers, dates, AI attribution, and location are directly supported by the cited sources.
+  Groq GPT-OSS 20B: FAIL - Claim 'Smart computer attacks' is not directly supported by the cited sources, which refer to 'AI‑assisted cyberattacks'.
+  -> blocked by fact-check
+skip (off-topic or nothing new): New ECB president faces ‘baptism of fire’ over public debt and inflation
+skip (off-topic or nothing new): Bank of Korea sees inflation above target, weighs growth and stability
+skip (off-topic or nothing new): Still waiting for Santa! Will Sensex, Nifty enter 2027 in the green? 5 factors to drive market action this
+skip (off-topic or nothing new): Nifty's 25,000 battle: Why the last week of 2026 could be crucial for stock market bulls
+---
+🌐 ETHEREUM STAKING BREACH HITS 259,596 ETH
+
+📌 A security breach affected 259,596 coins linked to Ethereum staking (locking up coins to earn rewards).
+📊 $ETH: 259,596 coins affected
+#Crypto
+
+📍 Global · 📰 CryptoRank · ✅ 2 sources
+https://news.google.com/rss/articles/CBMipAFBVV95cUxQM1pBSmk4R1AyQ0o4bDNmNlRqem5qajlfeFVQTURYeGxQWDdERGUtMTVoek5MWi1rMnNTRnU0LWNleG9PMVRFWmVOUFMxWENKNkZzNmlwb1F5QmN2cTFhMUpIZzE5NjBzYnltNXh4RHJIeWlJR0ZSU29Sd1pVc0hSTXNObElYQVFHV2RoTEg3enU0eG1DeVdRTjktY0lSWGNDckg3Tw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about the breach amount and staking definition are directly supported by the cited CryptoRank article.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited CryptoRank source.
+  Groq Qwen: FAIL - The post claims '2 sources' but the provided source list contains three distinct entries (two from CryptoRank and one from Cryptonews.net).
+  -> blocked by fact-check
+done: 0 post(s) this run
 === run 2026-12-27T03:41:26Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1423,78 +1498,3 @@ https://news.google.com/rss/articles/CBMickFVX3lxTE1RTk9PenRmLWhCWV9BSmVMQ2VoOUx
   written by Gemini
   Groq GPT-OSS: PASS - All statements about Sberbank adding Bitcoin and Ethereum trading are directly confirmed by the cited Crypto Briefing source.
   Groq GPT-OSS 20B: PASS - All claims are directly supported by the listed sources.
-  Groq Qwen: PASS - All factual claims regarding Sberbank launching Bitcoin and Ethereum trading in its app are supported by the provided sources, and the location and source attribution are correct.
-  -> HOLD by risk gate: crypto: CRYPTO
----
-🇺🇸 DOW JONES FUTURES RISE AS CHIP STOCKS GAIN
-
-📌 Dow Jones futures (contracts on future stock prices) rose as chipmaker stocks rallied.
-💡 Rising stock futures point to a strong market open.
-#DowJones
-
-📍 US · 📰 FXStreet · ✅ 2 sources
-https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ2VfeDVPNUlWU0tCX2xzUnRPaWhJRFdGc2gxSTdYYmI2endjREZHSjBKa0pwcTNBVk12Mk1QenV2T1k3MkFvVHhZSXpuN0JHRDB5V3FmeWh1NnVHdEFiX0owRTRKb2FGVnZiTklvR0h0R1I3dFNwZ1VNQk9PWnF1QVg4RkZnUTZPbTI3YkFLU0JxMnNXSkJqU3hubEd4dFNRMG1xaFJiaDBuTjZNWTRkRllfREJqdw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - The article confirms Dow Jones futures rose and chip stocks rallied, matching all claims.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - The post accurately reflects the source headlines regarding Dow Jones futures rising due to chipmaker rallies, and the general explanation is correct.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: PASS - All factual claims and sources are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-081fa707bb80
-done: 1 post(s) this run
-=== run 2026-12-24T07:56:14Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
---- special
-📚 FINANCE WORD OF THE DAY
-
-🔤 Bear Market
-💬 A period when share prices fall 20% or more from their peak.
-🧠 Think of a bear swiping its paws downward.
-
-#LearnFinance #FinanceHubW
-published to: website, Instagram Story
-82/171 sources returned news, 907 recent items
-198 new trusted stories, posting up to 0 this run
-done: 1 post(s) this run
-=== run 2026-12-24T06:12:05Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-93/171 sources returned news, 978 recent items
-re-check of earlier post: 1 fail / 2 pass
-231 new trusted stories, posting up to 1 this run
----
-🇮🇳 INDIAN RUPEE RISES 8 PAISE TO 92.71 AGAINST US DOLLAR
-
-📌 The Indian rupee gained 8 paise to 92.71 against the US dollar as oil prices dropped.
-📊 USD/INR: 92.71
-
-📍 India · 📰 Economic Times · ✅ 7 sources
-https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-8-paise-to-92-71-against-us-dollar-in-early-trade/articleshow/137003841.cms
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims "✅ 7 sources" but only six source entries are provided
-  -> blocked by fact-check
----
-🇮🇳 INDIAN STOCKS FALL AS SENSEX DROPS 248 POINTS
-
-📌 India's Sensex fell 248 points to 82,718 and Nifty dropped below 25,450.
-📊 Sensex: 82,717.77 (-0.30%)
-
-📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 8 sources
-https://www.thehindubusinessline.com/markets/sensex-falls-248-points-nifty-slips-below-25450-ahead-of-christmas/article71851460.ece
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post says the Sensex fell 248 points, but the source reports a decline of 247.56 points
-  -> blocked by fact-check
----
-🇺🇸 US FED RAISES INTEREST RATES TWICE
-
-📌 The US Fed (central bank) raised interest rates twice after an oil shock.
-📊 Fed rate hikes: 2
-💡 Higher rates usually make loans and mortgages more expensive.
