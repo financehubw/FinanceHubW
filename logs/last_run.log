@@ -1,3 +1,67 @@
+=== run 2026-12-27T09:43:12Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+76/171 sources returned news, 577 recent items
+re-check of earlier post: 5 fail / 0 pass
+136 new trusted stories, posting up to 1 this run
+---
+🇮🇳 FOREIGN INVESTORS TURN CAUTIOUS IN DECEMBER
+
+📌 Foreign investors grew cautious in Dec as Nifty fell 3.2% in 2026.
+📊 $NIFTY: -3.2% in 2026
+💡 Foreign investments often influence local stock markets.
+#Nifty
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/market/stock-market-news/fpis-turn-cautious-after-record-november-buying-what-will-drive-2027-flows-as-nifty-falls-3-2-in-2026-11798352460156.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (cautious FPIs in December, Nifty down 3.2% in 2026, source and location) are directly confirmed by the Mint article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint article.
+  Groq Qwen: PASS - All factual claims regarding the Nifty's 3.2% fall in 2026, the cautious stance of foreign investors in December, and the source attribution are directly supported by the provided text.
+  -> HOLD by risk gate: single stock: $NIFTY
+---
+🇮🇳 INDIAN STOCKS FOCUS ON OIL, RUPEE AND BOND YIELDS
+
+📌 Traders are watching crude oil, bond yields, rupee values, and foreign fund flows.
+#Nifty
+
+📍 India · 📰 Social News XYZ · ✅ 4 sources
+https://news.google.com/rss/articles/CBMi0wJBVV95cUxNWjFPR1dfQTEtME1VLVIxdHBwQVdWZVUzWmlJc1IzMm1ZNTVZNEhRNkZFNFo3aUZxZjJxWDhJWjdGU19kWHFZUElqcFgzWlF5RDF2cTRHeS00emdCTXRhVVdid2hWaVhpNHhlTGR0NFRvSjZ6cHJLYjF1bmRrdlNtU3dVNmdleW15bndVVW4xVEMxTGNGR3hMMDVFMUFqWDA1dzEwQXJGYUFNRXNmZjZURXNhNURBVEdUazRhRmo2MXpLTDM3UFJONWZ3UTVXLWRDRkd3M0RUUEF4MHBPeU14RFNlWUI1RU5oV2hDRE02clRDT1dSQkF0cy1HbGNxMm1WbDAybS1PaTdMSmt0RzF5TzFCWTJoT0hfanZIMzE3bjhZcVl0Qkc4TFRBNVZXZTY1NzZnWkFYQWlIZ3hsMVN3ZGJXTEd1a0pnd3E4c1lCNzV3b2vSAdMCQVVfeXFMTVoxT0dXX0ExLTBNVS1SMXRwcEFXVmVVM1ppSXNSMzJtWTU1WTRIUTZGRTRaN2lGcWYycVg4SVo3RlNfZFhxWVBJanBYM1pReUQxdnE0R3ktNHpnQk10YVVXYndoVmlYaTR4ZUxkdDRUb0o2enByS2IxdW5ka3ZTbVN3VTZnZXlteW53VVVuMVRDMUxjRkd4TDA1RTFBalgwNXcxMEFyRmFBTUVzZmY2VEVzYTVEQVRHVGs0YUZqNjF6S0wzN1BSTjVmd1E1Vy1kQ0ZHdzNEVFBBeDBwT3lNeERTZVlCNUVOaFdoQ0RNNnJUQ09XUkJBdHMtR2xjcTJtVmwwMm0tT2k3TEprdEcxeU8xQlkyaE9IX2p2SDMxN244WXFZdEJHOExUQTVWV2U2NTc2Z1pBWEFpSGd4bDFTd2RiV0xHdWtKZ3dxOHNZQjc1d29r?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All mentioned factors (crude oil, bond yields, rupee, foreign fund flows) are explicitly cited in the listed sources.
+  Groq GPT-OSS 20B: FAIL - The post incorrectly states it has 4 sources, while the listed sources amount to only 3 unique ones.
+  -> blocked by fact-check
+---
+🇮🇳 GOLD PRICES REMAIN STEADY ACROSS INDIA
+
+📌 Gold prices stayed flat across major cities in India on December 27.
+💡 Steady prices mean buying gold costs about the same as yesterday.
+
+📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 4 sources
+https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-27-2026/article71861541.ece
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about steady gold prices on Dec 27 in Indian cities are directly supported by the cited sources.
+  Groq GPT-OSS 20B: FAIL - The source name listed (Latest Share Market News, Sensex, Nifty) does not match the actual source (BusinessLine) cited in the link.
+  -> blocked by fact-check
+---
+🇮🇳 KEY MARKET TRIGGERS TO WATCH THIS WEEK
+
+📌 Triggers include $NIFTY50 expiry, auto sales, US Fed minutes, and foreign fund trades.
+#Nifty
+
+📍 India · 📰 Upstox · ✅ 2 sources
+https://news.google.com/rss/articles/CBMihAJBVV95cUxNQXhCSThEM1VYRUpVNTBHQkh6YmpYRU1XMUg3Rzd2TG5FRkNKeU9BR0V1VG9ucWlLVXZZdUhPTmk2Zkh5M3VMaTVFbG9remJSdzF6RTBNZEZJcU5qRDFSWE10Sm9aZWJjY1N3dUstQ3k2aVRmNU5MSlFlelZmNkd5TlhQZlhJVUpHVTBNXy13S0xiVVNVX3FpclVZN0xQU0VUSzdJdzl3SXhJMVVvM2FUNkY2RDQ1N2lFQkxlYl83dU1ZZTUyQUZEcGZpZVY0SkhfMUxYOV84Mnh4RWl2c05JeFNhbkl2WGVHQURmTkVlUzFVWFUyM191aTZBYTJ2SHpFWll0eQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All listed triggers are directly mentioned in the Upstox and Dailyhunt articles and no unsupported claims are made.
+  Groq GPT-OSS 20B: PASS - All listed triggers are directly mentioned in the Upstox source.
+  Groq Qwen: PASS - All factual claims regarding the market triggers (NIFTY50 expiry, auto sales, US Fed minutes, FIIs activity) and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-515b034d8ec4
+done: 1 post(s) this run
 === run 2026-12-27T07:35:59Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1434,67 +1498,3 @@ https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher
   written by Gemini
   Groq GPT-OSS: PASS - All factual statements (trade truce extension, shortened session, Dow Jones level and gain) are directly confirmed by the cited sources.
   Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the market movement, specific index values, percentage change, and the reason for the rise are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-7f313a7eb1e3
-done: 1 post(s) this run
-=== run 2026-12-24T19:44:09Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 4e064c0233
-held post expired: 9e3ee31203
-held post expired: d5376f65c6
-held post expired: 845621383f
-daily cap: 12, room left in the last 24h: 2
-81/171 sources returned news, 656 recent items
-162 new trusted stories, posting up to 1 this run
----
-🇺🇸 US DOLLAR HEADS FOR BEST YEAR SINCE 2022
-
-📌 The US dollar is on track for its strongest annual gain since 2022.
-💡 A stronger dollar usually makes imported goods cheaper for US buyers.
-#Dollar
-
-📍 US · 📰 Mint · ✅ 5 sources
-https://www.livemint.com/market/dollar-heads-for-best-year-since-2022-on-fed-rate-outlook-yuan-gains-11798138609750.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims are directly supported by the Mint article and the general explanation is correct.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited LiveMint article and the explanation is a widely accepted general fact.
-  Groq Qwen: PASS - The claim that the US dollar is on track for its best year since 2022 is directly supported by the headlines in all provided sources, and the general explanation regarding imported goods is accurate.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-e20ee5fd269d
-done: 1 post(s) this run
-=== run 2026-12-24T17:42:36Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-24T17:25:44Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-24T15:42:51Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-24T13:59:04Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 565f9873d5
-held post expired: c3f57a948e
-held post expired: 356072b5c2
-daily cap: 12, room left in the last 24h: 2
-92/171 sources returned news, 1028 recent items
-re-check of earlier post: 5 fail / 0 pass
-259 new trusted stories, posting up to 2 this run
----
-🇺🇸 US STOCK FUTURES RISE ON US-CHINA TRADE TRUCE
-
-📌 US stock futures rose after the US and China reached a trade truce.
