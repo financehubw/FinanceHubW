@@ -1,3 +1,49 @@
+=== run 2026-12-27T19:33:44Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: acd4fa6e95
+held post expired: d5eb05a33c
+daily cap: 12, room left in the last 24h: 3
+76/171 sources returned news, 515 recent items
+138 new trusted stories, posting up to 1 this run
+skip (off-topic or nothing new): The Economic Times Briefing: Business News, Personal Finance, Financial News, India Stock Market Investing, Economy News, SENSEX, NIFTY, NSE, BSE Live, IPO News
+---
+🌐 BITCOIN ETFS REBOUND
+
+📌 Bitcoin exchange-traded funds (funds tracking asset prices) gained 282 million dollars.
+📊 $BTC ETF: +$282M
+💡 Inflows show changing interest in crypto assets.
+#Crypto
+
+📍 Global · 📰 The Block
+https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about $282 M inflow into Bitcoin ETFs are directly supported by the cited Block article.
+  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
+  Groq Qwen: PASS - The post accurately reflects the $282 million inflow for Bitcoin ETFs reported by The Block, and the general explanation in the 💡 line is factually correct without making specific predictions.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC; fact-check only just passed (2 checkers)
+skip (off-topic or nothing new): Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday
+---
+🇮🇷 IRAN WORKERS FACE RUNAWAY INFLATION
+
+📌 Salaries grow in the new wartime budget, but fail to keep up with surging prices.
+💡 High inflation (rapidly rising prices) reduces the real value of earnings.
+#Inflation
+
+📍 Iran · 📰 Al Jazeera · ✅ 2 sources
+https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the Al Jazeera article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Al Jazeera article and the explanation is a generally accepted fact.
+  Groq Qwen: PASS - All factual claims regarding the wartime budget, salary increases, and inflation are directly supported by the provided Al Jazeera sources, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-203fbacdd0e3
+done: 1 post(s) this run
 === run 2026-12-27T17:07:29Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1452,49 +1498,3 @@ https://www.livemint.com/money/personal-finance/gold-rate-in-hyderabad-today-dec
 #Japan
 
 📍 Japan · 📰 ANI News · ✅ 2 sources
-https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdmlsT3ZKeGVVSk9UUmRLa3dhckF6VnVGcTVlc19XbjY0RVFCLXJVYXByd2E1V1llVjRiNUdGMUpRVElIM2lfUV9vN1Y2VUhHdmxOUUVYQ2VwWmE3ZjBLejlSWGdoOUNwT3gwLWtjREpGOFMyekh5c2k1NzdoQ3JoaWpoWHFEUnhnckczQWRtSG1xZzZ2NGRka214Rm9VdTItb3RfaHdrdkM2VTdFRldTNnZGWGN6WXZ1V3pQVWRMdWxZU20xdTZtNGtqbWJoMnktWFJNVTZqX1FRUVJoOVV3?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the ANI News article.
-  Groq GPT-OSS 20B: FAIL - Source count mismatch
-  -> blocked by fact-check
----
-🇺🇸 US TO LIMIT AI CHIP SALES TO CHINA
-
-📌 US plans a new law capping AI chip sales to China at 50 percent.
-💡 Trade rules can change how global tech companies do business.
-#China
-
-📍 US · 📰 Al Jazeera · ✅ 5 sources
-https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss
-  written by Gemini
-  Groq GPT-OSS: FAIL - The 50% cap claim is not supported by the cited Al Jazeera source
-  -> blocked by fact-check
----
-🇮🇳 OIL INDUSTRY ASKS FOR END TO EXPORT TAX
-
-📌 Oil companies want the government to remove the windfall tax (extra tax on sudden high profits) on fuel exports.
-
-📍 India · 📰 Economic Times · ✅ 3 sources
-https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNnh3X2prWkV5UGpPUzhZeTV2SzdlUk5aTWNaZHp0VmhLcUU2VktMNVI4NkJqX0VrUEcxblJLUHRfa1VpN2RuUUlpOHFITjl0T3gzU3lxU3gyLXQwV2t4dk01X2tyUmQ0a0pHSkltM0hxX2FSZDNOX2lPTDhJMktjcTlZLU9OUUNWd2otY1hUYzNQVm9hYnQ0WmRpaDZCS01YdEt1bEN0V1Q5dHBqSkVncHljQmdGa3Vrb2Y1M2o3M2M5ZUNCemtGRUdmd0ktVHVaRGtESHVlM1h1ZjN2Sm84bVFycjd3VFFGZEtWUGtHQjlCeEtKLXB0R1JRNG1UZ9IBgwJBVV95cUxPWlozSFJXdFVmd0h6dUJpanptV1JHdGFibGJ4MDRLRDVZUnQ1MUdkbXlweV82WmMyc0hJQjJ0Nm4ySW11NkFHREdJeU1YUmFoR1pTZ0llcW81ajg0ZHpwUTNVX1I5dlpORXc1cEM5cVhSX0pFVDRmSWI2TWoyX3RCYVNVS2h5ZTBUQzNLYU5BUUNpX1VHV2FYci03V3k3djVyeHg1cUNPMWZhYUI2OTZibmFBZVpTcU5WdUFteXlyTU5oVXE1T1VHem1zNkZwM3RwSEFvbmQ1SUctZlpncEYtNmxQMW9TeDl2NXpVcUYzUVFHWjZyd3RtNUh2YUpDc182dkNr?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the Economic Times source
-  Groq GPT-OSS 20B: FAIL - The post claims there are 3 sources, but the source list contains six entries.
-  -> blocked by fact-check
----
-🇬🇧 FCA INVESTIGATES OWN GOLD GLOBAL
-
-📌 Financial regulators are investigating Own Gold Global Limited over unauthorized loans.
-💡 Unauthorized investments can carry a higher risk of losing money.
-#FCA
-
-📍 UK · 📰 FCA · 🏛️ Official
-https://www.fca.org.uk/news/press-releases/fca-opens-investigation-own-gold-global-limited
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements are directly supported by the FCA press release.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the FCA source and the explanatory line is a general, widely accepted statement.
-  Groq Qwen: FAIL - The post claims the investigation is over 'unauthorized loans,' whereas the source specifies the investigation covers carrying out regulated activities without authorization, inviting people to invest
-  -> blocked by fact-check
-done: 0 post(s) this run
-=== run 2026-12-25T05:50:19Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
