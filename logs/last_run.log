@@ -1,3 +1,67 @@
+=== run 2026-12-27T17:07:29Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 337b27b6ce
+daily cap: 12, room left in the last 24h: 3
+60/171 sources returned news, 430 recent items
+135 new trusted stories, posting up to 2 this run
+---
+🌐 GOLD FALLS 16% AND SILVER DROPS 41% IN 2026
+
+📌 Metal prices fell in 2026, with gold dropping 16% and silver falling 41%.
+📊 Gold: -16%
+💡 Lower metal prices can make buying gold and silver cheaper for buyers.
+#Gold
+
+📍 Global · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/money/personal-finance/gold-falls-16-silver-drops-41-in-2026-what-drove-the-sharp-correction-in-metal-prices-and-what-investors-should-know-11798390084235.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All percentages, year, and context are directly confirmed by the Livemint article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source.
+  Groq Qwen: PASS - All factual claims regarding the percentage drops in gold and silver in 2026 are directly supported by the source title and summary, and the source attribution matches.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-08a0302791a0
+skip (off-topic or nothing new): U.S. Stock Market: S&P 500, Nasdaq, Dow Jones set to be driven by key factors on last Monday of 2026, chec
+---
+🌐 CRYPTO FUNDS LOSE BILLIONS
+
+📌 Bitcoin and Ethereum funds lost $9.27 billion in withdrawals.
+📊 $BTC outflows: $9.27B
+📊 $XRP inflows: $1.22B
+💡 Lower demand can push asset prices down.
+#Crypto
+
+📍 Global · 📰 Cointribune · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSE42QlRuYlBZd0JObFcxWWtIYXJOQ0VadVpuTWZaRmtTTzFQLTVPTlVycGJkaDFhZjkxdWhqYW5fVkQ5V1B6REZBeHFqNW9mb19iSTF3SFBWUk90Nlo4RkVwSlNwYldfV0RZTHNfWDBtVlhNdFUtak1xRXhOdDN2WDdYc0VKMzNxM2ZabHJxcnZIMno1ODBsNkc1a1V6bEtiQW54OUZuaW1aUQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim that XRP had $1.22 B inflows is not directly supported; sources report $1.22 B for XRP + Solana combined.
+  -> blocked by fact-check
+skip (off-topic or nothing new): Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve
+skip (off-topic or nothing new): US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect?
+---
+🌐 79 PLACES AGREE TO SHARE CRYPTO TAX DATA
+
+📌 Seventy-nine places will share crypto tax data globally starting in 2027.
+📊 79 jurisdictions
+💡 Governments can track crypto profits better to collect taxes.
+
+📍 Global · 📰 Cryptonews.net · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjamVlWkltNnhybGFJR2Y4N1FlMHdHNXU3OHFrQkh6U1dBVWpzbFd6QXdDYWwzekNvaVdQTk1JMFBiTXljOTBSUUc0bW9rQ0pvTlgwODBB?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited sources
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source.
+  Groq Qwen: PASS - All factual claims regarding the number of jurisdictions (79), the start date (2027), and the nature of the agreement (sharing crypto tax data) are directly supported by the sources, and the source at
+  -> HOLD by risk gate: crypto: CRYPTO
+skip (off-topic or nothing new): Gold vs copper in 2027: How should investors navigate commodities as US interest rates threaten precious metal prices?
+skip (off-topic or nothing new): Budget Expectation 2027: CII seeks faster tax dispute resolution and simpler TDS rates
+skip (off-topic or nothing new): Tokenized gold kept trading over Christmas as the price gap between Tether and Paxos widened 61%
+skip (off-topic or nothing new): Worried About a Stock Market Crash? These 2 Dividend Kings Have Raised Their Payouts Through Every Downturn Since the 1970s.
+skip (off-topic or nothing new): Why Piper Sandler thinks a surprise housing rebound could play out in 2027
+skip (off-topic or nothing new): RBI draft rules: Should a founder's Will be subject to its approval?
+done: 1 post(s) this run
 === run 2026-12-27T15:14:55Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1434,67 +1498,3 @@ done: 0 post(s) this run
 === run 2026-12-25T05:50:19Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-25T04:45:15Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-25T02:57:29Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: b299502015
-held post expired: a42374acfd
-held post expired: fdf999b474
-held post expired: ebaeeb1f4a
-daily cap: 12, room left in the last 24h: 3
-75/171 sources returned news, 577 recent items
-150 new trusted stories, posting up to 3 this run
----
-🇯🇵 TOKYO INFLATION HITS 3.1% IN DECEMBER
-
-📌 Prices in Tokyo rose 3.1% in December from a year ago, an 18-month high.
-📊 Tokyo CPI: 3.1%
-
-📍 Japan · 📰 The Straits Times World News · ✅ 9 sources
-https://www.straitstimes.com/business/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about Tokyo's 3.1% CPI in December and the 18‑month high are directly supported by the cited sources.
-  Groq GPT-OSS 20B: FAIL - Unsupported claim about number of sources
-  -> blocked by fact-check
----
-🇯🇵 JAPAN APPROVES RECORD 151 TRILLION YEN BUDGET
-
-📌 Japan's government approved a record budget of 151 trillion yen ($937 billion).
-📊 Budget: 151 trillion yen
-
-📍 Japan · 📰 All News · ✅ 6 sources
-https://www.investing.com/news/economy-news/japans-cabinet-approves-record-budget-raising-sustainability-questions-5104052
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (budget amount, USD equivalent, record status, location, source) are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited source.
-  Groq Qwen: PASS - All factual claims regarding the budget amount (151 trillion yen / $937 billion), the record status, and the approval by the Japanese government are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-585344f4b45d
----
-🇺🇸 TRUMP IMPOSES 100% TARIFF ON ANTHRACITE COAL IMPORTS
-
-📌 Trump announced a 100% tariff (import tax) on anthracite coal imports.
-📊 Anthracite tariff: 100%
-
-📍 US · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 6 sources
-https://www.thehindubusinessline.com/markets/commodities/trump-announces-100-tariff-on-anthracite-coal-imports/article71855434.ece
-  written by Gemini
-  Groq GPT-OSS: FAIL - No reliable source confirms Trump announced a 100% tariff on anthracite coal imports; the claim is unsupported.
-  -> blocked by fact-check
-skip (off-topic or nothing new): Gold Rate Today, December 25: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kochi
----
-🌐 BITCOIN OPTIONS WORTH $9.5B SET TO EXPIRE
-
-📌 About $9.5 billion in Bitcoin options contracts are expiring on Christmas.
