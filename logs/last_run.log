@@ -1,3 +1,27 @@
+=== run 2026-12-28T08:18:11Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 3
+87/171 sources returned news, 948 recent items
+re-check of earlier post: 1 fail / 3 pass
+211 new trusted stories, posting up to 1 this run
+skip (off-topic or nothing new): Trump says US launched strike against Cuba
+---
+🇮🇳 GOLD AND SILVER PRICES FALL IN INDIA
+
+📌 MCX gold fell 1% to ₹1.24 lakh per 10g, and silver dropped 1.3% to ₹1.48 lakh/kg.
+📊 MCX Gold: ₹1.24 lakh/10g (-1%)
+
+📍 India · 📰 Mint · ✅ 7 sources
+https://www.livemint.com/market/commodities/mcx-gold-rate-today-falls-1-to-rs-1-24-lakh-10-grams-silver-price-at-rs-1-48-lakh-kg-check-support-resistance-levels-11798430169358.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All numerical and factual claims are directly supported by the Mint source.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the Mint source.
+  Groq Qwen: PASS - All factual claims regarding price movements, specific values, and source attribution are directly supported by the provided Mint source.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-0ed5250ee1a5
+done: 1 post(s) this run
 === run 2026-12-28T07:17:05Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1474,27 +1498,3 @@ daily cap: 12, room left in the last 24h: 2
 📍 Global · 📰 Mint · ✅ 3 sources
 https://www.livemint.com/money/personal-finance/gold-silver-forecast-2027-government-debt-not-us-fed-rate-moves-could-become-bigger-price-driver-for-yellow-metal-11798182540134.html
   written by Gemini
-  Groq GPT-OSS: PASS - All statements are directly supported by the Mint article and contain no unsupported specifics.
-  Groq GPT-OSS 20B: FAIL - Source attribution and source count do not match the listed references.
-  -> blocked by fact-check
----
-🇮🇳 STRAIVE FILES PAPERS FOR RS 3,000 CRORE INDIA IPO
-
-📌 EQT-backed Straive filed papers with Sebi for a ₹3,000 crore IPO in India.
-📊 IPO size: ₹3,000 crore
-
-📍 India · 📰 Cnbc Tv18 · ✅ 5 sources
-https://news.google.com/rss/articles/CBMirAFBVV95cUxNYlYzdExmM0I1clJhbGEzbWQ5MkxkTW5MdnlBSEREMGRDcklhR25iMkVJQkdUZmJUZkJEbWRuMDF5ckF4akJ6MmEyX0llVUdpX3R1WjlzYk1SVWtzOGJnRGZKQWhuMU9sb0haTlpNRkc3NjA4QXp0bXRyODdmejluUnBUcVYwQl9ZeXRFamJBZjczaXBuTWwxS2p1X3hOMGc3aWJBVEFaSDJ0Z3o20gGyAUFVX3lxTFBiNlNnMVptTXA2T2pKbVRPSkhRM00zSTVVM01Rd1VGSVRRWmstMnUtSHRMRDM5TWk4R0RXWThjQVh3cjgxczA4TXlwUmIteFlIWU55cVBSaWNEdnpLSGxSMS16Q1dWY0Z2X1BMU1g0eTUzRW1LWk4tZzREd0lpWkMwc05fSGVQUGVnd2liR2hnbzVxYUxvWVVoSC1YV3lRaVRzMWZEeGd2T0docUdjS0tOdEE?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about Straive filing a ₹3,000 crore IPO with SEBI are directly supported by the CNBC TV18 source.
-  Groq GPT-OSS 20B: FAIL - The claim that there are 5 sources does not match the 6 sources listed.
-  -> blocked by fact-check
----
-🇯🇵 🔄 UPDATE: JAPAN'S DEFENSE BUDGET HITS RECORD 13.39T YEN
-
-📌 Japan's draft defense budget for fiscal 2027 reached a record 13.39 trillion yen.
-📊 Defense budget: 13.39 trillion yen
-#Japan
-
-📍 Japan · 📰 سانا · ✅ 3 sources
-https://news.google.com/rss/articles/CBMiTEFVX3lxTE1qNnc1V3NiZ1NkZTBmQ0lXYVZGbnJRTnkyS004ZnZFN0x1WVBfYllxTnF5bHBUOUxnejZNTnlqZEFlX1g2YUtVejlFc1A?oc=5
