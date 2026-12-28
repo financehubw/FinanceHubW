@@ -1,3 +1,42 @@
+=== run 2026-12-28T10:09:06Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 8539077105
+daily cap: 12, room left in the last 24h: 3
+104/171 sources returned news, 1028 recent items
+211 new trusted stories, posting up to 2 this run
+---
+🇺🇸 TRUMP CALLS FED THE BIGGEST ENEMY OF US
+
+📌 Trump called the Fed (US central bank) America's biggest enemy while demanding rate cuts.
+💡 Lower interest rates usually make loans cheaper for people and businesses.
+
+📍 US · 📰 Business · ✅ 6 sources
+https://www.euronews.com/2026/12/28/trump-calls-federal-reserve-the-biggest-enemy-of-the-us-ahead-of-china-and-russia-as-he-de
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the cited Euronews source and the general explanation is correct.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding Trump's statement about the Fed and his demand for rate cuts are directly supported by the sources, and the metadata matches.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-a1abcacab8b0
+---
+🇮🇳 INDIA GDP GROWTH SEEN AT 7.5% IN FY27
+
+📌 A survey forecasts India's economic growth at 7.5% for FY27.
+📊 India GDP growth: 7.5%
+💡 Faster growth usually leads to more jobs and business activity.
+#India
+
+📍 India · 📰 Economic Times · ✅ 6 sources
+https://economictimes.indiatimes.com/news/economy/finance/indias-fy27-gdp-growth-seen-at-75-inflation-at-53-ficci-survey/articleshow/137105324.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about 7.5% FY27 growth are directly supported by the cited Economic Times survey.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Economic Times article and the general statement is widely accepted.
+  Groq Qwen: PASS - All factual claims regarding the 7.5% GDP growth forecast for FY27, the source (FICCI survey reported by Economic Times), and the location are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-efcd4fd45581
+done: 2 post(s) this run
 === run 2026-12-28T08:18:11Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1459,42 +1498,3 @@ https://www.fca.org.uk/news/statements/persia-international-bank-plc-intention-e
 🇨🇳 CHINA STOCKS FALL
 
 📌 China stocks dropped, reversing their recent policy-driven gains.
-💡 Stock market drops can reduce the value of retirement and savings investments.
-#China
-
-📍 China · 📰 cwibc.co.id · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rQkpqNXBGdV9NektuMnFwTnBVbGtwVWdaanBsaHNNRzFmZ081Rk9UVHJTeEMxb3VjT19GTXZ3NmtxRnpIbkpLVWFfdmZYS1ZkX2g5M0xRRmRvdWJsRlloY2Jrcld3VUk?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about the market drop, reversal of policy‑driven gains, location, source, and general impact are directly supported by the cited articles.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - The post accurately reflects the source headlines regarding China stocks reversing their rally, and the general explanation in the 💡 line is factually correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-d81b21d85154
-done: 2 post(s) this run
-=== run 2026-12-25T11:48:28Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: d452de736b
-daily cap: 12, room left in the last 24h: 2
-83/171 sources returned news, 732 recent items
-158 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-25T10:03:51Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 9f19ff018e
-daily cap: 12, room left in the last 24h: 2
-78/171 sources returned news, 688 recent items
-174 new trusted stories, posting up to 2 this run
----
-🌐 GOVERNMENT DEBT SEEN AS KEY DRIVER FOR GOLD PRICES
-
-📌 High debt and weaker currencies could drive gold and silver demand, reports show.
-💡 Precious metals are often seen as a hedge when paper money loses value.
-#Gold
-
-📍 Global · 📰 Mint · ✅ 3 sources
-https://www.livemint.com/money/personal-finance/gold-silver-forecast-2027-government-debt-not-us-fed-rate-moves-could-become-bigger-price-driver-for-yellow-metal-11798182540134.html
-  written by Gemini
