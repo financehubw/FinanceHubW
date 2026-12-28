@@ -1,0 +1,127 @@
+{
+ "writer": "Gemini",
+ "regions": [
+  {
+   "name": "ASIA",
+   "text": "Maybank restricted Singapore web banking after unauthorised transfers totaling S$227,000."
+  },
+  {
+   "name": "EUROPE",
+   "text": "Tokenisation could add up to £33 billion a year to UK GDP by 2035."
+  },
+  {
+   "name": "THE AMERICAS",
+   "text": "Oil futures stabilized after a brief surge following a US military strike on Cuba."
+  }
+ ],
+ "story_ids": [
+  5,
+  7,
+  2,
+  4,
+  38,
+  11,
+  15
+ ],
+ "review": [
+  {
+   "slot": "big",
+   "story": 5,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "pol",
+   "story": 7,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "biz",
+   "story": 2,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "up",
+   "story": 4,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r1",
+   "story": 38,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r2",
+   "story": 11,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r3",
+   "story": 15,
+   "free_checkers": "passed"
+  }
+ ],
+ "cover_title": "Record US trade gap",
+ "cover_dek": "The gap between goods the US imports and exports reached an all-time high.",
+ "big_headline": "The US goods trade deficit, the gap between imports and exports, hit an all-time high.",
+ "big_body": "In November, the gap widened by $13 billion. Goods imports rose 5.2% to US$373.6 billion, while exports fell 3% to US$210.9 billion.",
+ "big_stat": "8.7%",
+ "big_stat_l1": "The trade gap widened by",
+ "big_stat_l2": "this percentage in November",
+ "pol_headline": "Strategy pauses bitcoin buys",
+ "pol_body": "Strategy spent $242.6 million buying back its STRC preferred stock, which are shares with priority claims on company assets. Its total bitcoin holdings stayed at 855,000.",
+ "pol_stat": "855,000",
+ "pol_stat_l1": "total number of bitcoin",
+ "pol_stat_l2": "held by the company",
+ "biz_headline": "US stocks fall after Cuba strikes",
+ "biz_body": "The S&P 500, a stock market index tracking large companies, lost 11.96 points, and the Nasdaq Composite dropped as well.",
+ "biz_stats": [
+  {
+   "value": "-0.16%",
+   "name": "S&P 500",
+   "note": "lost 11.96 points"
+  },
+  {
+   "value": "-0.38%",
+   "name": "Nasdaq Composite",
+   "note": "lost 96.52 points"
+  }
+ ],
+ "up_headline": "Tax rule may delay Bitcoin deduction",
+ "up_body": "A December 30 dividend reinvestment by a broker could trigger a wash-sale rule delaying a tax deduction on the replaced shares.",
+ "cover_photo": "port",
+ "big_photo": "tanker",
+ "pol_photo": "fed",
+ "biz_photo": "bitcoin",
+ "up_photo": "nyse",
+ "sources_used": [
+  "Abc7 Wwsb",
+  "Bitcoin Magazine",
+  "Cointelegraph.com News",
+  "CryptoSlate",
+  "Cryptonews.net",
+  "Economic Times",
+  "FCA",
+  "JournalArta"
+ ],
+ "market": {
+  "title": "Shares, gold, bitcoin",
+  "rows": [
+   {
+    "chg": "−0.2%",
+    "color": "#B4280E",
+    "text": "<strong>US shares</strong> (the S&amp;P 500) closed at 7,419."
+   },
+   {
+    "chg": "−1.1%",
+    "color": "#B4280E",
+    "text": "<strong>Gold</strong> fell to about $3,607 an ounce."
+   },
+   {
+    "chg": "−1.2%",
+    "color": "#B4280E",
+    "text": "<strong>Bitcoin</strong> trades at about $48,658."
+   }
+  ]
+ },
+ "status": "published"
+}
