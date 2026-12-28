@@ -1,17 +1,5 @@
 [
  {
-  "id": "799be36894",
-  "text": "🌐 BITCOIN ETFS REBOUND\n\n📌 Bitcoin exchange-traded funds (funds tracking asset prices) gained 282 million dollars.\n📊 $BTC ETF: +$282M\n💡 Inflows show changing interest in crypto assets.\n#Crypto\n\n📍 Global · 📰 The Block\nhttps://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
-  "why": [
-   "crypto: BITCOIN",
-   "single stock: $BTC",
-   "fact-check only just passed (2 checkers)"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-27T19:33:41Z",
-  "approved": false
- },
- {
   "id": "f735d189b8",
   "text": "🇯🇵 YEN HITS 5-MONTH LOW\n\n📌 Japan's currency drops to a 5-month low after the central bank notes inflation risks.\n💡 Weaker currency can make imported goods and energy costlier for citizens.\n#Forex\n\n📍 Japan · 📰 Investing.com · ✅ 6 sources\nhttps://news.google.com/rss/articles/CBMipAFBVV95cUxPM2UtRkMzcVRjRlppUEl2ZjdxbkstcVJ5X2tYNmUwU1haWUZsVUpOOTQ0SjNjWWNYX2lialp3VTJfQndGZGRWMi0tUnRGMEhEamQteWFxN1hpVlRERWYtRWVoVW5INmtpSzcyVXFqVWJvNDdSRVpRMEhmZHNpTVFfMDVoUXZ2Q29kblJ5ZnNnY0pYY0p3b2w4R0tnRGJpeDFWcnN1Mw?oc=5",
   "why": [
@@ -30,6 +18,17 @@
   ],
   "quote_tweet_id": null,
   "held_at": "2026-12-28T16:04:08Z",
+  "approved": false
+ },
+ {
+  "id": "940d947dfa",
+  "text": "🇺🇸 STRATEGY PAUSES BITCOIN BUYING\n\n📌 Strategy stopped buying Bitcoin for the first time in eight weeks and bought back stock.\n📊 $BTC: 855,000 held\n📊 $243M: stock bought back\n#Crypto\n\n📍 US · 📰 CryptoSlate · ✅ 2 sources\nhttps://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/",
+  "why": [
+   "crypto: BITCOIN",
+   "single stock: $BTC"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-28T20:26:20Z",
   "approved": false
  }
 ]

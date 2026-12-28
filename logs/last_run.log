@@ -1,3 +1,78 @@
+=== run 2026-12-28T20:26:23Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 799be36894
+daily cap: 12, room left in the last 24h: 1
+88/171 sources returned news, 736 recent items
+156 new trusted stories, posting up to 1 this run
+---
+🇺🇸 TRUMP CALLS THE FED AMERICA'S MOST DANGEROUS ENEMY
+
+📌 Trump called the Fed (US central bank) America's top enemy, demanding lower rates.
+
+📍 US · 📰 The Globe and Mail · ✅ 6 sources
+https://news.google.com/rss/articles/CBMi2AJBVV95cUxNVlBDWm56ZmFFemNJLXhnNWxhSVZtZDFfd2J3OUtWLWg1d1VfZHVQcXBDLXZhM3dvcnJTRm1JcEVaMFZKYmRyVnR4dUhoSFg2b1JSR3g4a3hMT3IxbWJsVWc0cEllRnlHc183QzljVWRmRjBBV1NBa1h1NEJqb2FIUExLbmVQOXRaUWN6OTRVRk43YU50MWFpTDlLMDlCZDR3SGRKclNFeE1wNXpKTFJYZnprMXpzcnhHVEhoaXFWNWRkTWdjMWEtcmIxOUpVekxsQ292V2lQQWN6cW1qZTl2cS02dWFQLVVXRHBlTU5JLU1IWEktVFdZUXVLLXpfVXdVYmEyQ1RERl9GS0ZsQUxZSFB0eVhfRnJmc3BKQjd5NEVHVlRqWEpDbHozVFRxc1NfUjJHZzBpQWZxTy01MmdBaHo5Y2JfUlI0X084MU1PTGlhNG92M25CTQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements (Trump calling the Fed America's most dangerous enemy and demanding lower rates) are directly confirmed by the listed sources.
+  Groq GPT-OSS 20B: FAIL - Location does not match source
+  -> blocked by fact-check
+---
+🌐 GOLD HEADS FOR ITS WORST YEAR SINCE 2013
+
+📌 Gold and Bitcoin are both heading toward annual losses after tough market trading.
+📊 $BTC
+#Crypto
+
+📍 Global · 📰 Cointelegraph.com News · ✅ 4 sources
+https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim of "✅ 4 sources" is not supported by the listed sources, which show more than four entries
+  -> blocked by fact-check
+---
+🌐 HPP TO SHUT DOWN MAINNET IN FEB 2027
+
+📌 Crypto project HPP will close its network and move to Base in February 2027.
+#Crypto
+
+📍 Global · 📰 Cointelegraph.com News · ✅ 5 sources
+https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  written by Gemini
+  Groq GPT-OSS: FAIL - The source mentions shutdown in February but does not specify the year 2027
+  -> blocked by fact-check
+---
+🇺🇸 STRATEGY PAUSES BITCOIN BUYING
+
+📌 Strategy stopped buying Bitcoin for the first time in eight weeks and bought back stock.
+📊 $BTC: 855,000 held
+📊 $243M: stock bought back
+#Crypto
+
+📍 US · 📰 CryptoSlate · ✅ 2 sources
+https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about Strategy pausing Bitcoin purchases, 855,000 BTC held, and $243M stock buyback are directly supported by the CryptoSlate source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the listed sources.
+  Groq Qwen: PASS - All factual claims regarding the pause duration, BTC holdings, buyback amount, and source attribution are directly supported by the provided sources.
+  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
+---
+🇺🇸 U.S. TRADE DEFICIT HITS RECORD
+
+📌 The U.S. goods trade gap reached $162.7 billion in November as imports rose.
+📊 Deficit: $162.7 billion
+💡 A wider trade deficit means a country buys more abroad than it sells.
+
+📍 US · 📰 Nikkei Asia · ✅ 4 sources
+https://asia.nikkei.com/economy/us-goods-trade-deficit-hits-record-on-ai-led-imports-surge
+  written by Gemini
+  Groq GPT-OSS: PASS - All numeric, directional, and source claims are directly supported by the cited articles.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the deficit amount, month, direction of change, and source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-817fe6052225
+done: 1 post(s) this run
 === run 2026-12-28T19:23:08Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1423,78 +1498,3 @@ daily cap: 12, room left in the last 24h: 2
 #Crypto
 
 📍 Global · 📰 BigGo Finance · ✅ 2 sources
-https://news.google.com/rss/articles/CBMidkFVX3lxTE5NMHNMMHFELXkxMkR6aW12eGlYZnFlSGtaMmpKLU9GdjJrM3A1RzVGLU1xNDk2aHVFODhDZlBjbFhEc1dMdHpnbm9Xc2l6TDdDUlNFT3huSGNNQkp0MFZpR080V2NkOXFiOWRVc1htbDdWb1JrSWc?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about Bitcoin reaching $50,000 and ETF inflows are directly supported by the cited sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - The post accurately reflects the source headlines regarding Bitcoin reclaiming $50,000 due to ETF inflows, and the metadata matches the provided sources.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC; fact-check only just passed (2 checkers)
-skip (off-topic or nothing new): Japan greenlights draft budget with record spending hikes
-skip (off-topic or nothing new): Gold Rate Today in Andhra Pradesh, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices
----
-🇮🇳 INDIA MARKET REGULATOR ISSUES MULTIPLE RELEASE ORDERS
-
-📌 India's market regulator issued release orders in three separate recovery cases.
-#SEBI
-
-📍 India · 📰 SEBI · 🏛️ Official
-https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106444.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about three SEBI release orders are directly supported by the provided sources.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the provided SEBI sources.
-  Groq Qwen: PASS - The post accurately summarizes that SEBI issued release orders in three separate recovery cases (Rushabh Shroff, Shankeshwar Metals, and Sandeep Tiwari) as supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-e4ad7a8b5188
-skip (off-topic or nothing new): SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.
-skip (off-topic or nothing new): Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026
-skip (off-topic or nothing new): Judgment dated 18.12.2026 passed by the Hon’ble SEBI Special Court, Mumbai in SEBI Special Case No. 35 of 2015 – SEBI v Prakash Fotran Softech Ltd and Anr.
-skip (off-topic or nothing new): MMF stress test parameters now available
-skip (off-topic or nothing new): ESMA publishes updated guidance on MiFIR transparency requirements
-skip (off-topic or nothing new): Japan's SBI to Launch Yen-Based Tokenized MMF
----
-🇯🇵 JPYC RAISES $40.8M IN FUNDING
-
-📌 The company behind a Japanese yen stablecoin (a digital coin tied to a currency) raised money from a US venture capital firm.
-📊 Funding: $40.8M (6.6 Billion Yen)
-
-📍 Japan · 📰 www.tokenpost.com · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPbHN0aEphYlhNMjB4VlVkWHRIbWV5OUVBWE96eGhBZEJ2WEFvaElWN1FZeVVQcExKZXgzSTBjQVlMSURSY0Y2U1FwUEJmMWhnbDBYRHVRSVA?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All numbers, US VC involvement, yen stablecoin description, and source details are directly supported by the cited articles.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the funding amount, currency conversion, investor origin, and source attribution are directly supported by the provided sources.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: crypto: stablecoin; fact-check only just passed (2 checkers)
-skip (off-topic or nothing new): ECB registrations double to $40 bn in Apr-Oct
-done: 1 post(s) this run
-=== run 2026-12-25T22:47:58Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-66/171 sources returned news, 433 recent items
-109 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-25T21:33:14Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-62/171 sources returned news, 439 recent items
-103 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-25T21:30:49Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-61/171 sources returned news, 434 recent items
-103 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-25T19:33:17Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
