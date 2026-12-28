@@ -1,3 +1,11 @@
+=== run 2026-12-28T00:08:35Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+75/171 sources returned news, 518 recent items
+110 new trusted stories, posting up to 0 this run
+done: 0 post(s) this run
 === run 2026-12-27T22:09:08Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1490,11 +1498,3 @@ https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb3NETU91SEFwQUktNGN6dEJKT3Z
 
 📌 24K gold stayed above 1.29 lakh rupees per 10 grams as markets closed for Christmas.
 📊 24K Gold: ₹1,29,173 / 10g
-📊 22K Gold: ₹1,18,323 / 10g
-#Gold
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/money/personal-finance/gold-rate-in-hyderabad-today-december-25-24k-gold-remains-above-1-29-lakh-per-10-grams-check-22k-20k-and-18k-prices-11798177925770.html
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims "✅ 2 sources" but only one source (Livemint) is provided.
-  -> blocked by fact-check
