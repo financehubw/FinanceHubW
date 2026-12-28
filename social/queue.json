@@ -6911,6 +6911,58 @@
    "series": "Money in Congress",
    "ig_trial": true,
    "polish": true
+  },
+  {
+   "file": "clip_auto_exchange_between_rep_alexandria_ocasio_cortez_and_wells_farg_1.mp4",
+   "title": "Timothy Sloan on Wells Fargo exiting private prisons (2019)",
+   "caption": "Wells Fargo CEO Timothy Sloan testifies before Congress regarding the bank's past investments in private prison companies.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#WellsFargo",
+    "#Banking",
+    "#Finance",
+    "#Congress",
+    "#News"
+   ],
+   "comment": "Should banks finance private detention centers?",
+   "thumb": "*Sloan* on *private prisons*",
+   "thumb_photo": "",
+   "thumb_tag": "IN CONGRESS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-28",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Money in Congress",
+   "ig_trial": true,
+   "polish": true
+  },
+  {
+   "file": "clip_auto_exchange_between_rep_alexandria_ocasio_cortez_and_wells_farg_2.mp4",
+   "title": "Timothy Sloan on Wells Fargo financing the Dakota Access Pipeline (2019)",
+   "caption": "Timothy Sloan explains the bank's role in providing loans for infrastructure projects like the Dakota Access Pipeline.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#WellsFargo",
+    "#Pipelines",
+    "#Energy",
+    "#Finance",
+    "#Congress"
+   ],
+   "comment": "Are banks responsible for environmental damage?",
+   "thumb": "*Sloan* on *pipeline loans*",
+   "thumb_photo": "",
+   "thumb_tag": "IN CONGRESS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-28",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Money in Congress",
+   "ig_trial": true,
+   "polish": false
   }
  ]
 }
