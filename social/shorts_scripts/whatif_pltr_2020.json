@@ -1,0 +1,51 @@
+{
+ "id": "whatif_pltr_2020",
+ "title": "$1,000 in Palantir in 2020 is now worth this",
+ "thumb": "$1,000 in Palantir 2020 = *{growth:PLTR:2020-09-30}*",
+ "thumb_photo": "data analytics",
+ "thumb_tag": "WHAT IF",
+ "caption": "In 2020, Palantir was a data company, just listed.\n$1,000 in it then would be worth about {growth:PLTR:2020-09-30} today (price growth only, no dividends).",
+ "comment": "What would you have done with Palantir in 2020? 👇",
+ "tags": [
+  "#investing",
+  "#stocks",
+  "#money",
+  "#whatif",
+  "#finance",
+  "#compounding"
+ ],
+ "sources": [
+  "Palantir price history, Yahoo Finance (split-adjusted), at render time"
+ ],
+ "scenes": [
+  {
+   "say": "In 2020, Palantir was a data company, just listed.",
+   "photo": "data analytics",
+   "clip": {
+    "kicker": "Denver",
+    "year": "2020",
+    "text": "Palantir: a data company, just listed"
+   }
+  },
+  {
+   "say": "Say you put in one thousand dollars.",
+   "photo": "dollar bills",
+   "big": "$1,000",
+   "sub": "2020"
+  },
+  {
+   "say": "Watch what it turns into. Today, it would be worth about {growth:PLTR:2020-09-30}.",
+   "growth": {
+    "tick": "PLTR",
+    "name": "Palantir",
+    "start": "2020-09-30"
+   }
+  },
+  {
+   "say": "Time in the market does the heavy lifting.",
+   "photo": "hourglass",
+   "big": "Time",
+   "sub": "the real ingredient"
+  }
+ ]
+}

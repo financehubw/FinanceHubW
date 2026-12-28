@@ -6963,6 +6963,75 @@
    "series": "Money in Congress",
    "ig_trial": true,
    "polish": false
+  },
+  {
+   "file": "monthly_uber_2019.mp4",
+   "title": "$100 a month into Uber since 2019 is now worth this",
+   "caption": "$100 every month into Uber since 2019.\nToday that would be worth about $12,670 (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#sip",
+    "#money",
+    "#stocks",
+    "#finance",
+    "#habits"
+   ],
+   "comment": "Could you put away $100 a month? 👇",
+   "thumb": "$100/month in Uber since 2019 = *$12,670*",
+   "thumb_photo": "taxi city night",
+   "thumb_tag": "MONTHLY HABIT",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-28",
+   "sources": [
+    "Uber price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_pltr_2020.mp4",
+   "title": "$1,000 in Palantir in 2020 is now worth this",
+   "caption": "In 2020, Palantir was a data company, just listed.\n$1,000 in it then would be worth about $21,912 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Palantir in 2020? 👇",
+   "thumb": "$1,000 in Palantir 2020 = *$21,912*",
+   "thumb_photo": "data analytics",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-28",
+   "sources": [
+    "Palantir price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_solusd_2021.mp4",
+   "title": "$1,000 in Solana in 2021 is now worth this",
+   "caption": "In 2021, Solana was a young crypto network.\n$1,000 in it then would be worth about $31,948 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with Solana in 2021? 👇",
+   "thumb": "$1,000 in Solana 2021 = *$31,948*",
+   "thumb_photo": "crypto coins",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-28",
+   "sources": [
+    "Solana price history, Yahoo Finance (split-adjusted), at render time"
+   ]
   }
  ]
 }

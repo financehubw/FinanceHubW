@@ -1,0 +1,49 @@
+{
+ "id": "monthly_uber_2019",
+ "title": "$100 a month into Uber since 2019 is now worth this",
+ "thumb": "$100/month in Uber since 2019 = *{dca:UBER:2019-05-10}*",
+ "thumb_photo": "taxi city night",
+ "thumb_tag": "MONTHLY HABIT",
+ "caption": "$100 every month into Uber since 2019.\nToday that would be worth about {dca:UBER:2019-05-10} (price growth only, no dividends).",
+ "comment": "Could you put away $100 a month? 👇",
+ "tags": [
+  "#investing",
+  "#sip",
+  "#money",
+  "#stocks",
+  "#finance",
+  "#habits"
+ ],
+ "sources": [
+  "Uber price history, Yahoo Finance (split-adjusted), at render time"
+ ],
+ "scenes": [
+  {
+   "say": "One hundred dollars a month, into Uber, starting in 2019.",
+   "photo": "taxi city night",
+   "big": "$100",
+   "sub": "every month since 2019"
+  },
+  {
+   "say": "Back then, Uber was a ride app, just listed.",
+   "photo": "taxi city night",
+   "clip": {
+    "kicker": "San Francisco",
+    "year": "2019",
+    "text": "Uber: a ride app, just listed"
+   }
+  },
+  {
+   "say": "Today, those monthly payments would be worth about {dca:UBER:2019-05-10}.",
+   "photo": "piggy bank coins",
+   "big": "{dca:UBER:2019-05-10}",
+   "sub": "$100 a month, every month"
+  },
+  {
+   "say": "Small, boring, every month. That's how wealth is built.",
+   "photo": "calendar",
+   "big": "Every month",
+   "sub": "the habit that compounds"
+  }
+ ]
+}
