@@ -1,3 +1,40 @@
+=== run 2026-12-28T14:07:11Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+92/171 sources returned news, 994 recent items
+re-check of earlier post: 2 fail / 2 pass
+210 new trusted stories, posting up to 1 this run
+---
+🇺🇸 BREAKING: US STRIKES CUBA AS STOCK FUTURES FALL
+
+📌 US strikes on Cuba pushed down US stock market futures and tech shares.
+💡 Global conflict news often makes investors cautious and lowers stock prices.
+
+📍 US · 📰 MarketWatch.com · ✅ 4 sources
+https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about US strikes on Cuba and the resulting drop in futures and tech shares are backed by the cited sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: FAIL - The source headline explicitly states that tech stocks were 'already falling' before the strikes, contradicting the post's claim that the strikes 'pushed down' them.
+  -> blocked by fact-check
+---
+🇺🇸 US STOCK FUTURES FALL AS TECH STOCKS DROP
+
+📌 US stock futures fell today, with Nasdaq futures down over 1%.
+📊 Nasdaq Futures: 27,973 (-1%)
+💡 Lower futures usually signal a weaker start for the stock market.
+
+📍 US · 📰 Mint · ✅ 3 sources
+https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-futures-down-1-nvidia-anthropic-micron-fall-up-to-4-can-cuba-tensions-spoil-santa-rally-11798453202283.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All numbers, percentages, and descriptions are directly confirmed by the Mint source
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint source.
+  Groq Qwen: PASS - The post accurately reflects the source data regarding the 1% drop in Nasdaq futures to 27,973 and the general market weakness, with the 💡 line providing a standard, non-predictive explanation.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-a1f47cc9d8a3
+done: 1 post(s) this run
 === run 2026-12-28T12:08:10Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1461,40 +1498,3 @@ done: 2 post(s) this run
   now, keep, n = dt.datetime.utcnow(), [], 0
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-76/171 sources returned news, 599 recent items
-150 new trusted stories, posting up to 2 this run
----
-🇮🇳 VERTIS INVIT FILES PAPERS FOR RS 2,000 CRORE IPO
-
-📌 KKR-backed Vertis InvIT filed papers for an IPO of over ₹2,000 crore.
-📊 IPO size: ₹2,000+ crore
-
-📍 India · 📰 Mint · ✅ 4 sources
-https://www.livemint.com/market/ipo/kkrbacked-vertis-invit-files-draft-papers-for-public-offer-11798191125122.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about the ₹2,000 crore KKR‑backed Vertis InvIT IPO are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint source.
-  Groq Qwen: PASS - All factual claims regarding the entity, IPO size, backing, and source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-e839a48b9c2c
----
-🇮🇳 INDIA FOREX RESERVES AT $700.87 BILLION
-
-📌 India's forex reserves (foreign money saved) stand at $700.87 billion.
-📊 Forex Reserves: $700.87B
-
-📍 India · 📰 Economic Times · ✅ 3 sources
-https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTVJ0VHNqSmRRNkdGNTVScXdZRjFQMXlGT0hEVFE3WWxFdHRxUXN6c1NuR0llQTc5S0FtUjNseVpFVzlPVDFNRnVjR0o2LTZDVm5PQ0ZYYWpMWUtpb2hDb202VFhDUENmc0RWbHBIMzY5NzhhN2pqOVFwMl9sRGtiVUNFdVFRWXpjSXpZMjFYaTBJSGIyRTZVRTFzQjBOSVZaQkxMNXROSFh5ZEo5aVR6bDliLWc3VnMxS3NCRWpyX2pzRnNkUXQ1VzdPZTBsU25uenlqUzVRcHNNeVpPNVpiQ0piaDIwaXNsMEwxYUpXUFhhUdIB9wFBVV95cUxPY1FCRVE2NW80aXdpczJUOV9XVS0yR1dzY1p6OU4tei1wR1dEMUQ2a3BhN29VYjdOX09hT3M3MG1SS0lfOU01SzFnQjVDUkRWbjBqNlpZLVdtSnR4a3h2OV9OdHpGZWFBQjNHNXVON2w4dDZHN045ZWFxTUxOTjlMRVU3S0tqRGtyOWhhOVRKYVZrUUJTY2dpZS1mVi16Y3VoYWl0U0dHOUVJOUd0TEs5SkpHcHdaWmgyc1pUSDZUYmx4d3RabkdVeUZTc3RRZTVoaXJzeFhNYlp2aEEwbVNSNWN0WVJwV2g4SGpSb0JYQXQ2bVBzS000?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - The amount, country, and source are all directly supported by the cited articles.
-  Groq GPT-OSS 20B: FAIL - The claim that the post cites 3 sources is unsupported; the list actually contains 5 sources.
-  -> blocked by fact-check
----
-🇺🇸 COINBASE CONFIRMS $80M STOLEN
-
-📌 A software bug let hackers steal $80M in company cash from Coinbase.
-📊 $80M stolen
-#Crypto
-
