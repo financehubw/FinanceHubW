@@ -1,3 +1,94 @@
+=== run 2026-12-28T04:20:16Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+91/171 sources returned news, 826 recent items
+re-check of earlier post: 5 fail / 0 pass
+191 new trusted stories, posting up to 1 this run
+---
+🇪🇺 EURO HEADS FOR WORST YEAR AGAINST DOLLAR SINCE 2015
+
+📌 The euro is set for its biggest yearly drop against the dollar since 2015.
+📊 Dollar index: 106.13
+
+📍 Europe · 📰 Economic Times · ✅ 6 sources
+https://economictimes.indiatimes.com/markets/forex/euro-set-for-worst-year-since-2015-yen-on-intervention-watch/articleshow/137094842.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the Economic Times article.
+  Groq GPT-OSS 20B: FAIL - Contains a prediction about the euro’s future performance
+  -> blocked by fact-check
+---
+🇯🇵 YEN HITS 5-MONTH LOW
+
+📌 Japan's currency drops to a 5-month low after the central bank notes inflation risks.
+💡 Weaker currency can make imported goods and energy costlier for citizens.
+#Forex
+
+📍 Japan · 📰 Investing.com · ✅ 6 sources
+https://news.google.com/rss/articles/CBMipAFBVV95cUxPM2UtRkMzcVRjRlppUEl2ZjdxbkstcVJ5X2tYNmUwU1haWUZsVUpOOTQ0SjNjWWNYX2lialp3VTJfQndGZGRWMi0tUnRGMEhEamQteWFxN1hpVlRERWYtRWVoVW5INmtpSzcyVXFqVWJvNDdSRVpRMEhmZHNpTVFfMDVoUXZ2Q29kblJ5ZnNnY0pYY0p3b2w4R0tnRGJpeDFWcnN1Mw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about the yen's 5‑month low and BOJ inflation risk notes are supported, and the general impact explanation is accurate.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the yen hitting a 5-month low, the BOJ's inflation risk signals, and the source attribution are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇮🇳 GOLD AND SILVER PRICES FALL
+
+📌 Gold and silver prices dropped across India due to global market trends.
+💡 Lower metal prices can reduce costs for jewelry buyers.
+#Gold
+
+📍 India · 📰 Mint · ✅ 3 sources
+https://www.livemint.com/money/personal-finance/gold-silver-prices-today-28-december-monday-check-24k-22k-gold-rates-999-silver-in-delhi-mumbai-chennai-11798430063537.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about price declines and their global cause are directly supported by the Mint article.
+  Groq GPT-OSS 20B: FAIL - The claim that the post is supported by exactly 3 sources is incorrect; the listed sources exceed that number.
+  -> blocked by fact-check
+---
+🇮🇳 INDIA STOCKS RISK LOSING 10-YEAR WINNING STREAK
+
+📌 Indian stock markets fell in December, threatening a ten-year yearly winning streak.
+📊 Foreign inflows: $17 billion
+#Nifty
+
+📍 India · 📰 Mint · ✅ 5 sources
+https://www.livemint.com/market/indias-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades-11798422615070.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (December decline, 10‑year streak, $17 bn foreign inflows) are directly supported by the Mint article.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources.
+  Groq Qwen: FAIL - The claim that foreign inflows were $17 billion is unsupported by the sources, which state that foreign investors brought in $17 billion since October (a period spanning two months), not specifically 
+  -> blocked by fact-check
+---
+🌐 GLOBAL STOCKS FALL OVER US CHINA CHIP BILL
+
+📌 Global stocks fell as a US bill aims to limit China's access to computer chips.
+📊 US Dollar: On pace for 8% gain
+
+📍 Global · 📰 Economic Times · ✅ 12 sources
+https://economictimes.indiatimes.com/markets/us-stocks/news/global-stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow/articleshow/137094114.cms
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim that global stocks fell and that there are 12 sources is not directly supported by the Economic Times article
+  -> blocked by fact-check
+---
+🇮🇳 INDIA RETAIL INFLATION RISES TO 6.17% IN NOVEMBER
+
+📌 Retail inflation rose to 6.17% in November, and the central bank raised rates to 6%.
+📊 Retail Inflation: 6.17%
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/money/gold-silver-small-caps-reits-which-investments-beat-inflation-in-2026-only-2-made-the-cut-11798368559731.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (6.17% inflation, RBI rate to 6%) are directly supported by the Mint article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint source.
+  Groq Qwen: PASS - All factual claims regarding inflation rates, central bank actions, and source attribution are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-62ba06daf306
+done: 1 post(s) this run
 === run 2026-12-28T02:15:03Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1407,94 +1498,3 @@ https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZE9GcXpuV2pEc0F6azM1bENBSm1
   written by Gemini
   Groq GPT-OSS: FAIL - The Financial Express source is about Vertis InvIT, not Straive, and the IPO is an OFS with no fresh issue, so the claim of raising ₹3,000 cr via a share sale is unsupported
   -> blocked by fact-check
----
-🇯🇵 JAPAN APPROVES RECORD DEFENCE BUDGET
-
-📌 Japan approved a record budget, including a 50% rise in defence spending.
-#Japan
-
-📍 Japan · 📰 Economic Times · ✅ 3 sources
-https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX0IwRmhOc0JnTXowME5POTRQTXNpb0dEcFRKZGNVZmZ3QXg1VlNxVnA0NEtxT2hjVXZWeDZkMVBBeTZsS1FRT29TRUlmREFFSHhVdWlkbjBadVpZbG9aNlkyTFJnd1c5bkN4cVhaa3ZDaXQ3SXB3eTd3Q1RLcFIyNGF1OFRqR3VuRUVqMkJISG02M1FCMVhtMXl3YlM2WlJWZlhPeVVpZTNOSEtsVndiUlJPTFZzYktuWTBqUkNvV2Q2UjZqQUdtdXRMSy1BbmxUdGszaXJlRV8wU3l6X2xz0gHfAUFVX3lxTE9fQjBGaE5zQmdNejAwTk85NFBNc2lvR0RwVEpkY1VmZndBeDVWU3FWcDQ0S3FPaGNVdlZ4NmQxUEF5NmxLUVFPb1NFSWZEQUVIeFV1aWRuMFp1Wllsb1o2WTJMUmd3VzluQ3hxWFprdkNpdDdJcHd5N3dDVEtwUjI0YXU4VGpHdW5FRWoyQkhIbTYzUUIxWG0xeXdiUzZaUlZmWE95VWllM05IS2xWd2JSUk9MVnNiS25ZMGpSQ29XZDZSNmpBR211dExLLUFubFR0azNpcmVFXzBTeXpfbHM?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim of a "50% rise" is not exactly supported; sources say "nearly 50%" and the primary cited source (Economic Times) does not mention any rise.
-  -> blocked by fact-check
----
-🌐 BRENT FUTURES MARKET CLOSED TODAY
-
-📌 Trading in Brent oil futures (contracts for future oil) was closed today.
-💡 When markets close, benchmark oil prices do not change.
-#Oil
-
-📍 Global · 📰 Cointelegraph.com News · ✅ 2 sources
-https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
-  written by Gemini
-  Groq GPT-OSS: FAIL - Sources do not confirm Brent futures were closed today and the claim that benchmark prices never change when markets close is inaccurate
-  -> blocked by fact-check
----
-🌏 JAPAN AND CHINA STOCKS DROP AFTER US GAINS
-
-📌 Shares in Japan and China fell after US stocks ended a second winning week.
-💡 Falling stock prices can reduce the value of investment portfolios.
-#Asia
-
-📍 Asia · 📰 ASHARQ AL-AWSAT English · ✅ 6 sources
-https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNlgxbUkxcno3OV9MNlluSldNTGJpY0ctdVRCNFA2RkxPVk9uNXl5aXZQak9yVFR2dHAzUTJQSnBXbDlxbDROVXk5anNtbHFYeExOenRxRnNDOTJiMVpQZzFiT2VMRlI0YllMbG5jV0w1QUE5c0haRUZNMUptSlRYVU9yYUhMaDRpM1lUZ2JlQzNGa0pVdlNPY3NGcFI4SjZ3TkNUbkZzd284dmxUUXFhNGoxckpNdTM3bVFiWWU2N3M?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about Japan and China shares falling after a second US winning week are directly supported by the sources.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the stock market movements in Japan and China following US gains are directly supported by the provided sources, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-e5495d75a6b7
-skip (off-topic or nothing new): Donald Trump Just Told the Fed, "There Is No Inflation," but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President
----
-🇮🇳 RBI: RS 100 DAILY PAYOUT FOR DELAYED PAYMENT REFUNDS
-
-📌 RBI mandates Rs 100 per day compensation if failed payment refunds are delayed.
-📊 Compensation: Rs 100 per day
-
-📍 India · 📰 Zee Business · ✅ 4 sources
-https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLWdqTF9yX0gtbTRMY0tleGM0TDJfWGFUNlRRNlhudXAwODQ5VnpHUFRTNDVUTnRxaGdndnY4VUZPazhWQ0hVUEdlTmp3M1JEYmlPck5EVXdldFBMa3lIWjQwd3hEQk5nMlFtcnc0U2NkdFpqV3BfeEFhS19oVGU4SWVfOXhOVS1FLUNuTU9wblhhNUlWTkJEeTcyamZHUmVBQjQtMjVYRkh3NXVHbk9IbEVVNW45Q04zVHc1bFdFb3MwczN4N2t2bEYybzdOZlRtN2c?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about RBI's Rs 100 per day compensation for delayed payment refunds are directly supported by the cited Zee Business source.
-  Groq GPT-OSS 20B: FAIL - The post incorrectly states there are 4 sources while five are listed.
-  -> blocked by fact-check
----
-🇯🇵 JAPAN TO PAY RECORD 1.66 TRILLION YEN FOR U.S. FORCES
-
-📌 Japan agreed to pay a record 1.66 trillion yen under a 5-year deal to host U.S. troops.
-📊 Support spending: 1.66 trillion yen
-
-📍 Japan · 📰 Nippon.com · ✅ 3 sources
-https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoUXkybTJHVFFBZWNVSWdvTXRHZnFuTnVOSjREODJMYjlVbTNRd0J2ZUUzWXF5RDV4M0hXUm52NUhPUmdMLTRVYW50eFJCa1FHWkx5aA?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about the 1.66 trillion yen 5‑year host‑nation support deal are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the amount (1.66 trillion yen), the duration (5-year deal), the nature of the payment (host-nation support), and the record status are directly supported by the provided s
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-eec63fd000af
-done: 2 post(s) this run
-=== run 2026-12-25T07:49:26Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
---- special
-📚 FINANCE WORD OF THE DAY
-
-🔤 IPO
-💬 The first time a company sells its shares to the public.
-🧠 After its IPO, anyone can buy the company's shares.
-
-#LearnFinance #FinanceHubW
-published to: website, Instagram Story
-79/171 sources returned news, 671 recent items
-173 new trusted stories, posting up to 0 this run
-done: 1 post(s) this run
-=== run 2026-12-25T07:03:31Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 8bd6722541
-daily cap: 12, room left in the last 24h: 1
