@@ -1,14 +1,14 @@
 # Shorts catalog
 
-Every Short FinanceHubW has published, newest first: 194 so far, 86,232 YouTube views in total.
+Every Short FinanceHubW has published, newest first: 194 so far, 86,255 YouTube views in total.
 Views and watch-through (the average share of the Short that people watch) come from the YouTube Data and Analytics
 APIs and refresh daily. Each video file is kept in the [`shorts` release](../../releases/tag/shorts).
 
-_Updated 28 Dec 2026, 06:07 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
+_Updated 28 Dec 2026, 06:10 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
 
 | Cover | Short | Posted | Views | Watched | Links |
 |---|---|---|--:|--:|---|
-| <a href="https://youtube.com/shorts/TFeroGv-WTw"><img src="site/media/shorts/thumbs/clip_auto_assessing_the_madoff_ponzi_scheme_and_regulatory_failures_pa_1.jpg" height="112" alt=""></a> | **Rep. Hensarling: Stimulus bill costs $14,700 per American family**<br><sub>Real footage · Money in Congress</sub> | 28 Dec | 318 |  | [YouTube](https://youtube.com/shorts/TFeroGv-WTw) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_auto_assessing_the_madoff_ponzi_scheme_and_regulatory_failures_pa_1.mp4) |
+| <a href="https://youtube.com/shorts/TFeroGv-WTw"><img src="site/media/shorts/thumbs/clip_auto_assessing_the_madoff_ponzi_scheme_and_regulatory_failures_pa_1.jpg" height="112" alt=""></a> | **Rep. Hensarling: Stimulus bill costs $14,700 per American family**<br><sub>Real footage · Money in Congress</sub> | 28 Dec | 341 |  | [YouTube](https://youtube.com/shorts/TFeroGv-WTw) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_auto_assessing_the_madoff_ponzi_scheme_and_regulatory_failures_pa_1.mp4) |
 | <a href="https://youtube.com/shorts/ef3Wo4RY4rQ"><img src="site/media/shorts/thumbs/clip_auto_senator_vance_questions_banking_officials_at_committee_heari_2.jpg" height="112" alt=""></a> | **Sen. JD Vance: Rescuing big banks creates unfair uncertainty**<br><sub>Real footage · Money in Congress</sub> | 27 Dec | 1,065 |  | [YouTube](https://youtube.com/shorts/ef3Wo4RY4rQ) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_auto_senator_vance_questions_banking_officials_at_committee_heari_2.mp4) |
 | <a href="https://youtube.com/shorts/cNc603bP_y8"><img src="site/media/shorts/thumbs/clip_auto_senator_vance_questions_banking_officials_at_committee_heari_1.jpg" height="112" alt=""></a> | **Sen. JD Vance: Silicon Valley Bank rescue was effectively a bailout**<br><sub>Real footage · Money in Congress</sub> | 27 Dec | 1,100 |  | [YouTube](https://youtube.com/shorts/cNc603bP_y8) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_auto_senator_vance_questions_banking_officials_at_committee_heari_1.mp4) |
 | <a href="https://youtube.com/shorts/PTAzRi6QPaU"><img src="site/media/shorts/thumbs/clip_auto_senator_vance_questions_cfpb_director_on_regulatory_failures_2.jpg" height="112" alt=""></a> | **CFPB Director Chopra: Big bank advantages threaten local banking**<br><sub>Real footage · Fed Watch</sub> | 26 Dec | 1,014 |  | [YouTube](https://youtube.com/shorts/PTAzRi6QPaU) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_auto_senator_vance_questions_cfpb_director_on_regulatory_failures_2.mp4) |
