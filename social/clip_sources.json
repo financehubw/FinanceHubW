@@ -585,7 +585,7 @@
  },
  "auto_state_of_the_union_address_january_27_2010_barack_obama_whit": {
   "kind": "commons",
-  "title": "State of the Union Address (January 27, 2010) Barack Obama (WhiteHouse.gov-reedit).webm",
+  "title": "State of the Union Address (January 27, 2010) Barack Obama (WhiteHouse.gov).ogv",
   "date": "Taken on 27 January ",
   "credit": "Public domain, via Wikimedia Commons",
   "speaker": "the FDIC",
@@ -605,6 +605,18 @@
   "series": "Money in Congress",
   "moments": 2,
   "discovered": "Senate Banking Committee hearing",
+  "pick_hint": "Prefer short, surprising, self-contained statements about money, prices, banks, debt or markets. Name the real speaker in the title."
+ },
+ "auto_2015_07_25_president_obama_s_weekly_address": {
+  "kind": "commons",
+  "title": "2015-07-25 President Obama's Weekly Address.webm",
+  "date": "2015-07-25",
+  "credit": "Public domain, via Wikimedia Commons",
+  "speaker": "the CFPB",
+  "tag": "YOUR MONEY",
+  "series": "Fed Watch",
+  "moments": 2,
+  "discovered": "Consumer Financial Protection Bureau",
   "pick_hint": "Prefer short, surprising, self-contained statements about money, prices, banks, debt or markets. Name the real speaker in the title."
  }
 }
