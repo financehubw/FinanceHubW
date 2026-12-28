@@ -1,15 +1,5 @@
 [
  {
-  "id": "071ece22f8",
-  "text": "🇮🇳 JAPAN'S SMFG PLANS TO BUY INDIA'S YES BANK\n\n📌 Japan's SMFG plans to buy a 51% stake in India's Yes Bank.\n📊 Stake planned: 51%\n💡 Foreign investment can bring new capital to a local bank.\n#YesBank\n\n📍 India · 📰 Nikkei Asia · ✅ 7 sources\nhttps://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank",
-  "why": [
-   "fact-check only just passed (2 checkers)"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-27T15:10:41Z",
-  "approved": false
- },
- {
   "id": "8ac39ea78b",
   "text": "🌐 79 PLACES AGREE TO SHARE CRYPTO TAX DATA\n\n📌 Seventy-nine places will share crypto tax data globally starting in 2027.\n📊 79 jurisdictions\n💡 Governments can track crypto profits better to collect taxes.\n\n📍 Global · 📰 Cryptonews.net · ✅ 2 sources\nhttps://news.google.com/rss/articles/CBMiVkFVX3lxTFBjamVlWkltNnhybGFJR2Y4N1FlMHdHNXU3OHFrQkh6U1dBVWpzbFd6QXdDYWwzekNvaVdQTk1JMFBiTXljOTBSUUc0bW9rQ0pvTlgwODBB?oc=5",
   "why": [
@@ -39,6 +29,17 @@
   ],
   "quote_tweet_id": null,
   "held_at": "2026-12-28T04:17:31Z",
+  "approved": false
+ },
+ {
+  "id": "6adc4cb098",
+  "text": "🇺🇸 STRATEGY PAUSES BITCOIN PURCHASES\n\n📌 Strategy paused buying Bitcoin and spent $243M to buy back its own stock.\n📊 Share buyback: $243M\n📊 $MSTR total holdings: 855,000 $BTC\n#Crypto\n\n📍 US · 📰 The Block · ✅ 6 sources\nhttps://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
+  "why": [
+   "crypto: BITCOIN",
+   "single stock: $MSTR"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-28T16:04:08Z",
   "approved": false
  }
 ]

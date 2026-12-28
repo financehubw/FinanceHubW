@@ -1,3 +1,43 @@
+=== run 2026-12-28T16:07:44Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 071ece22f8
+daily cap: 12, room left in the last 24h: 1
+100/171 sources returned news, 960 recent items
+212 new trusted stories, posting up to 1 this run
+---
+🇺🇸 STRATEGY PAUSES BITCOIN PURCHASES
+
+📌 Strategy paused buying Bitcoin and spent $243M to buy back its own stock.
+📊 Share buyback: $243M
+📊 $MSTR total holdings: 855,000 $BTC
+#Crypto
+
+📍 US · 📰 The Block · ✅ 6 sources
+https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited sources
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the pause in Bitcoin purchases, the $243M buyback amount, and the 855,000 BTC holdings are directly supported by the provided sources.
+  -> HOLD by risk gate: crypto: BITCOIN; single stock: $MSTR
+---
+🇮🇳 FIVE FACTORS TO IMPACT HOUSEHOLD BUDGETS IN 2027
+
+📌 Oil prices, food inflation, monsoon, RBI policy and pay panel may affect 2027 expenses.
+💡 Changes in these areas usually affect daily spending and loan costs.
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/money/personal-finance/will-household-expenses-rise-in-2027-5-factors-to-watch-including-crude-oil-prices-food-inflation-and-rbi-policy-11798468722750.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about the five factors and their impact are directly supported by the Mint article.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited Mint article.
+  Groq Qwen: PASS - All factual claims regarding the five factors, the year 2027, the country, and the source attribution are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-39a9677a07c4
+done: 1 post(s) this run
 === run 2026-12-28T14:07:11Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1458,43 +1498,3 @@ https://news.google.com/rss/articles/CBMidkFVX3lxTE9qTE1TaGtvRk9SazBSQ0ZSN0NLZDB
   Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
   Groq Qwen: PASS - All factual claims regarding the company name, IPO size (30 billion rupees), location, and source attribution are directly supported by the provided sources.
   Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
-skip (off-topic or nothing new): Silver Rate Today in Chhattisgarh (25 Dec 2026)
----
-🇬🇧 UK MORTGAGE RATES NEAR 6% AS BASE RATE HITS 4%
-
-📌 Average UK mortgage rates rose from 4.9% in January to almost 6%.
-📊 Base rate: 4%
-💡 Higher mortgage rates usually make home loans more expensive.
-#Housing
-
-📍 UK · 📰 The Guardian
-https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about mortgage rates and base rate are directly supported by the Guardian article.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
-  Groq Qwen: PASS - All factual claims regarding mortgage rates, base rate, and source attribution are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-1a59483fc0a8
----
-🇮🇳 SEBI FLAGS RULE VIOLATIONS AT SUNDARAM-CLAYTON
-
-📌 India's market regulator SEBI found listing rule lapses at Sundaram-Clayton.
-💡 Following market rules helps protect investors and keep trading fair.
-#SEBI
-
-📍 India · 📰 Moneylife · ✅ 3 sources
-https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbFlwNXVzSUZ1NDR0LTV5clBlQ29FdDlmc0lpdUItNFZaQUQxNkJldVJLMi1CMm5tM2xfREwtX2RrUlBjTkpBdzRiTGhReVBEbnVFbHBCU0RhaGtEU3JYRlgwd2VDbmZ4OFFCRGt5Q0ZQTlhIUlhrd2VoSjRITTFmTnVVVjVTVmpSR0tsUWFJeWhqUTdQUGp4ejZ1THRJaDMwRXpmcXV3NTNmQUZtX01BUlFnZkZJS0YtN2VJa2lRODVjN0lUYWc1bGVwOVlwaUJ5MHR3WXU1MEtrY01lQklZ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about SEBI flagging listing rule lapses at Sundaram-Clayton are confirmed by the cited sources.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: PASS - The post accurately reflects the sources' reports that SEBI found listing rule violations/lapses at Sundaram-Clayton, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-251b6a6d9bb5
-done: 2 post(s) this run
-=== run 2026-12-25T13:41:17Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
