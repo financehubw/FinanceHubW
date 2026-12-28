@@ -1,15 +1,15 @@
 {
  "channel": {
-  "viewCount": "83755",
+  "viewCount": "85925",
   "subscriberCount": "41",
   "hiddenSubscriberCount": false,
-  "videoCount": "203"
+  "videoCount": "204"
  },
  "analytics": "ok",
  "traffic_sources": {
-  "SHORTS": 78351,
-  "YT_SEARCH": 2476,
-  "YT_OTHER_PAGE": 1521,
+  "SHORTS": 78349,
+  "YT_SEARCH": 2478,
+  "YT_OTHER_PAGE": 1520,
   "YT_CHANNEL": 282,
   "SUBSCRIBER": 31,
   "EXT_URL": 30,
@@ -2186,7 +2186,7 @@
    "posted": "2026-12-04T18:32:05Z",
    "title": "Truman ends price controls on meat and food (1946) #Shorts",
    "duration": "PT23S",
-   "views": 69,
+   "views": 71,
    "likes": 1,
    "comments": 1,
    "avg_view_pct": 68.2,
@@ -2662,7 +2662,7 @@
    "posted": "2026-12-24T15:03:19Z",
    "title": "FDIC Chair Gruenberg: Evaluating First Republic bank loss estimates #Shorts",
    "duration": "PT26S",
-   "views": 1104,
+   "views": 1105,
    "likes": 6,
    "comments": 1,
    "avg_view_pct": 70.9,
@@ -2724,8 +2724,18 @@
    "posted": "2026-12-27T16:18:00Z",
    "title": "Sen. JD Vance: Rescuing big banks creates unfair uncertainty #Shorts",
    "duration": "PT40S",
-   "views": 1063,
+   "views": 1065,
    "likes": 10,
+   "comments": 2
+  },
+  {
+   "id": "TFeroGv-WTw",
+   "file": "clip_auto_assessing_the_madoff_ponzi_scheme_and_regulatory_failures_pa_1.mp4",
+   "posted": "2026-12-28T05:32:57Z",
+   "title": "Rep. Hensarling: Stimulus bill costs $14,700 per American family #Shorts",
+   "duration": "PT28S",
+   "views": 318,
+   "likes": 6,
    "comments": 2
   }
  ]
