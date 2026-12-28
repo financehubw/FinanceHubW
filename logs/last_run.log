@@ -1,3 +1,9 @@
+=== run 2026-12-28T16:25:40Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-28T16:07:44Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://www.thehindubusinessline.com/markets/stock-markets/sebis-sme-ipo-overhau
 📊 IPO size: 30 billion rupees
 
 📍 India · 📰 BigGo Finance · ✅ 3 sources
-https://news.google.com/rss/articles/CBMidkFVX3lxTE9qTE1TaGtvRk9SazBSQ0ZSN0NLZDBaSTZCMXlyWjZTUElkU2g3YzRUYXV0NFYtUW5POXNhUmhhbjNJSGJLTFRxVEZpR2NPOUlRaU1pcDQ4ODkxMmh1Qm5xRnZmbXk3YVdwS0lBVlZyZ0hTQ2kwakE?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about Straive filing a 30 billion‑rupee IPO in India are directly supported by the cited sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the company name, IPO size (30 billion rupees), location, and source attribution are directly supported by the provided sources.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
