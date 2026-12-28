@@ -1,3 +1,9 @@
+=== run 2026-12-28T06:06:07Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-28T04:20:16Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://news.google.com/rss/articles/CBMiTEFVX3lxTE1qNnc1V3NiZ1NkZTBmQ0lXYVZGbnJ
 
 📌 Straive filed papers to raise ₹3,000 crore via an initial share sale.
 📊 Issue size: ₹3,000 crore
-
-📍 India · 📰 The Financial Express · ✅ 3 sources
-https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZE9GcXpuV2pEc0F6azM1bENBSm1sUnplTGdHaFhSQ05ZUlZidFd5SVVUa1NuY01leHZPbDg0NWMzQXJVOXFyd0t0b1FkcmNDUGNZYV9jb2c1akVIU0NoOEQ1eGRIYkNYbV9mcEJBMDFDeUV6S2FJdmE3TlRyMjRvRUFjYjFURUNwU3ZvRmY0bTZJSXAxd2xGajE5SWlYNjRESzBnRVE1M3NmWS1YMDJ4SjlPVklmazVBMEJDVDl3dkpmZWE1OEx5Y09HaGNyTjZoR3o3MTB0Yi1jbkXSAeIBQVVfeXFMT3U4OWxFd19WUDNuaUptQnVQV0kxMWItRTF0bk1PUzZ2cXNVWk1nZUQxaGktU2NwUUN1TnJlb1pXSDFVU2NxVVplR2VtZWtQeV84cTU0aVpyd2UwSzJDaWhpRFl0bW1ncGlhcWh0M0ZLSTZsQ3RFV05qTmVyRkZELWFTbHVuakVyR2NzaXFsN3Q1NkhkalBYZl9nT2syMEVpOXJuVk40djhIc0wzem9XYm5PdkNOTkxYem13WHJqT0NfaXZrZVNvUUY2VXFyZEYzd2VVcWpaWElCcmlKUTZ5ZEJUUQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The Financial Express source is about Vertis InvIT, not Straive, and the IPO is an OFS with no fresh issue, so the claim of raising ₹3,000 cr via a share sale is unsupported
-  -> blocked by fact-check
