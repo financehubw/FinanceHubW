@@ -1,6 +1,6 @@
 {
  "updated": "28 Dec 2026",
- "generated": "2026-12-28T01:39+00:00",
+ "generated": "2026-12-28T21:06+00:00",
  "items": [
   {
    "symbol": "^BSESN",
@@ -17,26 +17,26 @@
   {
    "symbol": "^GSPC",
    "label": "S&P 500",
-   "value": "7,431",
-   "change": "+0.71%"
+   "value": "7,419",
+   "change": "-0.16%"
   },
   {
    "symbol": "GC=F",
    "label": "GOLD $/oz",
-   "value": "$3,640",
-   "change": "-0.19%"
+   "value": "$3,607",
+   "change": "-1.09%"
   },
   {
    "symbol": "BTC-USD",
    "label": "BTC",
-   "value": "$48,955",
-   "change": "-0.69%"
+   "value": "$48,662",
+   "change": "-1.17%"
   },
   {
    "symbol": "^TNX",
    "label": "US 10Y",
-   "value": "5.03%",
-   "change": "+0bps"
+   "value": "5.04%",
+   "change": "+1bps"
   }
  ]
 }
