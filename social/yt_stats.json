@@ -1,18 +1,18 @@
 {
  "channel": {
-  "viewCount": "85925",
+  "viewCount": "86992",
   "subscriberCount": "41",
   "hiddenSubscriberCount": false,
   "videoCount": "204"
  },
  "analytics": "ok",
  "traffic_sources": {
-  "SHORTS": 78349,
-  "YT_SEARCH": 2478,
-  "YT_OTHER_PAGE": 1520,
-  "YT_CHANNEL": 282,
+  "SHORTS": 80371,
+  "YT_SEARCH": 2516,
+  "YT_OTHER_PAGE": 1566,
+  "YT_CHANNEL": 283,
+  "EXT_URL": 34,
   "SUBSCRIBER": 31,
-  "EXT_URL": 30,
   "HASHTAGS": 8,
   "NO_LINK_OTHER": 7,
   "SOUND_PAGE": 4,
@@ -21,11 +21,11 @@
   "PLAYLIST": 2
  },
  "countries": {
-  "US": 59983,
-  "CA": 3561,
-  "GB": 2497,
+  "US": 61855,
+  "CA": 3606,
+  "GB": 2513,
   "AU": 1316,
-  "DE": 948,
+  "DE": 963,
   "IN": 908,
   "NL": 438,
   "IE": 356,
@@ -470,7 +470,7 @@
    "avg_view_pct": 100.7,
    "avg_view_sec": 29,
    "subs_gained": 2,
-   "shares": 4
+   "shares": 7
   },
   {
    "id": "6i3033fF3B4",
@@ -537,7 +537,7 @@
    "views": 1250,
    "likes": 5,
    "comments": 1,
-   "avg_view_pct": 49.3,
+   "avg_view_pct": 49.4,
    "avg_view_sec": 11,
    "subs_gained": 0,
    "shares": 1
@@ -800,7 +800,7 @@
    "posted": "2026-11-10T16:17:34Z",
    "title": "JFK explains his tax cut plan (1962 footage) #Shorts",
    "duration": "PT28S",
-   "views": 1102,
+   "views": 1103,
    "likes": 14,
    "comments": 2,
    "avg_view_pct": 81.2,
@@ -831,7 +831,7 @@
    "views": 332,
    "likes": 1,
    "comments": 1,
-   "avg_view_pct": 67.0,
+   "avg_view_pct": 68.2,
    "avg_view_sec": 11,
    "subs_gained": 0,
    "shares": 0
@@ -2035,8 +2035,8 @@
    "views": 13,
    "likes": 0,
    "comments": 1,
-   "avg_view_pct": 57.5,
-   "avg_view_sec": 12,
+   "avg_view_pct": 52.1,
+   "avg_view_sec": 10,
    "subs_gained": 0,
    "shares": 0
   },
@@ -2186,7 +2186,7 @@
    "posted": "2026-12-04T18:32:05Z",
    "title": "Truman ends price controls on meat and food (1946) #Shorts",
    "duration": "PT23S",
-   "views": 73,
+   "views": 71,
    "likes": 1,
    "comments": 1,
    "avg_view_pct": 68.2,
@@ -2665,7 +2665,7 @@
    "views": 1107,
    "likes": 6,
    "comments": 1,
-   "avg_view_pct": 70.9,
+   "avg_view_pct": 70.8,
    "avg_view_sec": 18,
    "subs_gained": 0,
    "shares": 0
@@ -2679,7 +2679,7 @@
    "views": 1135,
    "likes": 10,
    "comments": 2,
-   "avg_view_pct": 70.8,
+   "avg_view_pct": 70.9,
    "avg_view_sec": 21,
    "subs_gained": 0,
    "shares": 0
@@ -2693,7 +2693,7 @@
    "views": 1005,
    "likes": 1,
    "comments": 1,
-   "avg_view_pct": 53.1,
+   "avg_view_pct": 53.6,
    "avg_view_sec": 18,
    "subs_gained": 0,
    "shares": 0
@@ -2706,7 +2706,11 @@
    "duration": "PT22S",
    "views": 1013,
    "likes": 10,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 73.1,
+   "avg_view_sec": 16,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "cNc603bP_y8",
@@ -2716,7 +2720,11 @@
    "duration": "PT39S",
    "views": 1103,
    "likes": 9,
-   "comments": 2
+   "comments": 2,
+   "avg_view_pct": 53.0,
+   "avg_view_sec": 20,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "ef3Wo4RY4rQ",
@@ -2724,7 +2732,7 @@
    "posted": "2026-12-27T16:18:00Z",
    "title": "Sen. JD Vance: Rescuing big banks creates unfair uncertainty #Shorts",
    "duration": "PT40S",
-   "views": 1076,
+   "views": 1072,
    "likes": 10,
    "comments": 2
   },
@@ -2734,7 +2742,7 @@
    "posted": "2026-12-28T05:32:57Z",
    "title": "Rep. Hensarling: Stimulus bill costs $14,700 per American family #Shorts",
    "duration": "PT28S",
-   "views": 1042,
+   "views": 1044,
    "likes": 9,
    "comments": 4
   }
