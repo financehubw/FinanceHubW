@@ -1,3 +1,66 @@
+=== run 2026-12-28T18:31:33Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 8ac39ea78b
+daily cap: 12, room left in the last 24h: 1
+92/171 sources returned news, 833 recent items
+203 new trusted stories, posting up to 1 this run
+---
+🇺🇸 US STOCKS FALL ON CUBA STRIKE AND CHIP CURBS
+
+📌 US stock market indexes fell, with the Dow dropping 157 points.
+📊 $DJI: -157 pts
+💡 Lower stock prices usually reduce the value of investment funds.
+#WallStreet
+
+📍 US · 📰 Coinpaper · ✅ 4 sources
+https://news.google.com/rss/articles/CBMimAFBVV95cUxPMjZ6QUcxUENSVGRpQlFiY0tHWklvU3lDQzRNakZacVhDNVFidzgzeWR2MV9wVnJGNmtnNjVjV1V3TVhpdlVPeTlycEpnLU5vSGFtNF9zc0NDWFBiNFV5cjVIWnFtQzNpc3REQ3oyc2p2c09KMUJ1bThnb1kzM3lEYWhLdHd6cldQNWwyN1oyTXVXYjAxZUZSOQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims are directly supported by the listed sources.
+  Groq GPT-OSS 20B: FAIL - The post claims there are 4 sources, but five sources are listed.
+  -> blocked by fact-check
+---
+🇺🇸 US DOLLAR INDEX RALLIES 8%
+
+📌 The US dollar gained 8% against major currencies, drawing focus to Bitcoin.
+📊 US Dollar Index: +8%
+💡 A stronger dollar often makes alternative assets like crypto less popular.
+#Crypto
+
+📍 US · 📰 Pluang · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiigFBVV95cUxOa0ctNlM4VE9TR1M5S3YtMmxJYjJkN3pBaVBoSlJyeERhZVgyejNldnU4M3N2cnpiQlV4a0k4M2kxT3JUQWJtaU5waXFFY0U1clU2WGhBLUtYMGdqNGRyX1Z1eWM5SVdCSTBhUDRxUzdBdGJNbHAyNHhxdW52SlpLQzJFckY0M1FMUlE?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post attributes the 8% DXY rally claim to Pluang, but the supporting source is Coinpaper, not Pluang.
+  -> blocked by fact-check
+---
+🇺🇸 TURBULENT 2026 SEES RECORD STOCK RALLY AND AI TRADE
+
+📌 Record stock rallies, AI trading, and oil shocks marked major market shifts in 2026.
+
+📍 US · 📰 US Top News and Analysis · ✅ 2 sources
+https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims are directly supported by the cited CNBC article.
+  Groq GPT-OSS 20B: FAIL - Source section and phrasing do not match the cited CNBC article.
+  -> blocked by fact-check
+---
+🇮🇳 GOLD HITS RS 1.25 LAKH PER 10G
+
+📌 Gold price reached Rs 1.25 Lakh for every 10 grams.
+📊 Gold: Rs 1.25 Lakh/10g
+💡 Higher metal prices increase the cost of jewelry.
+#Gold
+
+📍 India · 📰 APAC Media · ✅ 3 sources
+https://news.google.com/rss/articles/CBMipAFBVV95cUxNSEpKVGlvdC1TZ1Vka0d0dkwzMkVuMVM0UmJDdHg1dm1DdTRrb0pWaHNtd1BQdEpmNWxyUlNTNjhCemVJd09UWnNtNHdMbUtocXQzTHRPRGdKY20weldNdTZ0Y1NsbktfSkF4Qm9JaUk5em5qc2RrMnVmNy00SFdXMGxNVllqTEU1NDFfbkM1bW9RdVJTeGR2WVpyQ1otQXY2c0lGWA?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about the gold price and location are directly supported by the cited APAC Media source
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited APAC Media source and the explanation is a correct general statement.
+  Groq Qwen: PASS - The post's claim that gold hit Rs 1.25 Lakh per 10g is directly supported by the APAC Media sources, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-cc5ab0e26daf
+done: 1 post(s) this run
 === run 2026-12-28T16:25:40Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1435,66 +1498,3 @@ daily cap reached, nothing to do this run
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-25T15:56:40Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-25T15:50:02Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-77/171 sources returned news, 599 recent items
-139 new trusted stories, posting up to 2 this run
----
-🌐 BITCOIN CROSSES $50,000 IN CHRISTMAS RALLY
-
-📌 Bitcoin climbed back above $50,000 during a holiday price surge.
-📊 $BTC: $50,000
-📊 Spot ETFs: $280 million
-#Crypto
-
-📍 Global · 📰 Latest news from Azerbaijan · ✅ 2 sources
-https://news.google.com/rss/articles/CBMihgFBVV95cUxPVVlKWkdHeTczNS1JdFJCbTMtMVA4NlJZbWRVZFAzb2JlVy1UUHFqRW9iaklBMHU0Y0gwOTYwempzSVBLN2lGdXdXcVFnMFV4ZHU4OGhJN0JzUTZYdVFEMUxxT3JYbENHU0dHTi1yNDFTQy1LaTlEbnpXbmJ0LXdocWVtR0cwdw?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The location tag 📍 says Global, but the source is from Azerbaijan, violating the required match
-  -> blocked by fact-check
----
-🇰🇷 SOUTH KOREA PLANS STABLECOIN RULES BY 2027
-
-📌 South Korea plans rules for stablecoins (crypto tied to cash) by late 2027.
-💡 New rules can help make international money transfers safer.
-#Crypto
-
-📍 South Korea · 📰 TOKENPOST · ✅ 4 sources
-https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Gd1lBaWxNTE9HdEt2eDVsOTMtUW1aeEZRZGNTd0MxT0dnOUhrQkNVUHFrTzVxTUZYOE5wVFdxd2hDanFDeGZSa3Z3cFFNTk5nYVZPbHdWQ2FrRUk?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the listed sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the timeline (late/second half of 2027), the subject (stablecoin rules), and the source attribution are directly supported by the provided sources.
-  -> HOLD by risk gate: crypto: STABLECOIN
----
-🇮🇳 INDIA OVERHAULS SMALL COMPANY IPO RULES
-
-📌 Small business share sales fell 13% as the total number of listings dropped to 210.
-📊 SME Fundraising: -13%
-
-📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 2 sources
-https://www.thehindubusinessline.com/markets/stock-markets/sebis-sme-ipo-overhaul-to-ease-fundraising-but-liquidity-concerns-remain/article71856590.ece
-  written by Gemini
-  Groq GPT-OSS: PASS - All numbers and details are directly supported by the cited source.
-  Groq GPT-OSS 20B: FAIL - Source name does not match the actual source
-  -> blocked by fact-check
----
-🇮🇳 STRAIVE FILES FOR 30 BILLION RUPEE INDIA IPO
-
-📌 AI firm Straive filed for a 30 billion rupee IPO (public share sale) in India.
-📊 IPO size: 30 billion rupees
-
-📍 India · 📰 BigGo Finance · ✅ 3 sources
