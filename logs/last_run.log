@@ -1,3 +1,75 @@
+=== run 2026-12-29T09:57:53Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+97/171 sources returned news, 1102 recent items
+re-check of earlier post: 2 fail / 2 pass
+225 new trusted stories, posting up to 1 this run
+---
+🇮🇳 SENSEX FALLS 600 POINTS
+
+📌 Indian stock markets dropped today with the main index losing 600 points.
+📊 Sensex: -600 points
+
+📍 India · 📰 Economic Times · ✅ 8 sources
+https://news.google.com/rss/articles/CBMigwJBVV95cUxNMWVPeXZ4UkRLVVFMcnllU0dnMXlIUEZpRFRqTjkxY3A2UVBxNVJlYzFrNlgxQmZhMVRNaGsyQ1NvZDRRLVpWSmZmZ0xibGNlZ3A3T1BWSHZLNDkybkEybERueHhISUVqZjBDc0dLTFBiSzg3eGRod1VhUEw3Zld6VVowZGp6dl9uZ1dadll0Vk9adWVqS3lkTGpPTFR4SHlOeTVqbndfYy15TWI5dTd3SFV4X1pmTzcwR3NwSGpqZ0NlZkZBUGZxWVVKR0pfbzBmYVZBbDFFOHlyRDZEWG9wQ2M1YWJ6ZGprbjFhNjVkWEk3RzR5TkwtOXFieEJic1JHNmJN0gGIAkFVX3lxTE8yVExRaVJ0T0stMzYyTUpBcWdIRDBnbFlQbk9zdUFnT0FXV3dXVjR0UGlxYjBwbEVEZ3JuVS05bVd6dmN0TGZKR2dwNzFqRi1yMDAxQk1kYWxmRUtGcHhpeFdTSFNqaGdzOGhhQjhuTFJVSjZJODhIZDZCdVBrVlhsWWNzR1Z5cEtjUzlEN1Q2YU0wQXl5UHEwM1FsZlBMOFRjeDVwNUk3aUs5Qi1FTEJwSWwxb0dhNjB0ZjN5Y0h5TlZveWZWcWRCZTJjcHFiajYtSWN3cXE3RTdnaEVZY1ZSd0lQeWY5eGdnTnNHVDkxM25ZVHlKTTdCZGZJajJ6ME5IanhMc3hkZw?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims "✅ 8 sources" but only six source entries are provided
+  -> blocked by fact-check
+---
+🇮🇳 FAREYE FILES IPO PAPERS
+
+📌 Delivery software firm FarEye backed by Microsoft filed for an initial public offering (an initial public offering [selling shares to public]).
+📊 FarEye shares: 4.81 Crore
+
+📍 India · 📰 Economic Times · ✅ 8 sources
+https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVTQ0TjFna1NVWFZJRlZNTDRzeDFqUkhhdi1qQlBsdzdraloySURidHdOS01DTW1GQ1FtVXl4WkZoUURkQ1otWThqMzE0TDBhY0ROT1hnNGhGdHlVYmhGYlRENlliZ0JnRmh2NVUyS0gybEx5OTN0NVhqc241a2ZwaUFTakVhclFrQ3hiOVhnZXo2UzRlQkxCWnBuOEVBU1Y3VXRhNms2RlNBSEdMaUc4OWtxQWhmemhPTy15aFhQYjl5czhJWk1fLUJUSHpYSFVBNzFfaVp0WmVBQTJuWFFpa2pOS3lueTdSWFFLZktRVnU0SFV60gH6AUFVX3lxTE9Dem1ySG5xenY4QU0wMi1JNE1KaUN0YlF1dHctMlA2cDRtNFJmbmRwdTJpOS1JNlhWT1gxRThhQVVBaVlSZW5yVkw4dzFTdU5UNV9PbG50dUlzWFJXcXl5UXByWUZlOFpOaWJOc2J5Rk9OZk5LT3JBYVZsaWZhc3ZkbFpfLXdBd0FwajNCcXpTQ2RJQzJleFhWczM1dHlxSW9RSzZQTy1ZaUVUY2kyZmg2LXktTEQyNGFpN1h1T2MyR2hSdEs1QjdyN2pvVENqOGZ2QUxldm5Mck14ckd2VnYtV2xDTGRoUmd5cmV1NTVqTk5haHRSTllKcnc?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims “✅ 8 sources” but only five distinct sources are provided
+  -> blocked by fact-check
+skip (off-topic or nothing new): Fed Rate Hike Showdown: Trump Attacks Fed, Bitcoin Awaits Jan 27
+skip (off-topic or nothing new): Treasury yields rise as investors await Fed Minutes
+skip (off-topic or nothing new): RBI's rate reversal puts borrowers under pressure, offers better returns for depositors as 2027 approaches
+skip (off-topic or nothing new): Cuba tensions, higher oil prices and Fed rate bets - what’s moving markets
+---
+🌐 GOLD PASSES $3,600
+
+📌 Gold prices crossed $3,600 as the US dollar weakened.
+📊 Gold: $3,600
+💡 A weaker dollar often makes gold more expensive for buyers.
+#Gold
+
+📍 Global · 📰 www.tmgm.com · ✅ 2 sources
+https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOWNfYVdqZHhFM0xuR0RMWWxxOG1Vam1QaTl5NlRsbVhudGpRNVhlc1BKY21iaDlwLTdmNmxDaFdSQXl1VFVlVVJ3aUZSQ015bDZuTFVuak1XYmdueHdTUU1mbWZGVXJNM3M4VzZobl9reVlwNUxxZURxSTZTYTgyUzhfWGNzRXZSYnlyNVlYMzNkcUhLY0dPVTBaUlNjaGxOMWFHZjVCeHg3NVkzajdrRUlsVjhKYUJSNFBlbWxxUjRwblpIM1JLUDhrYmFzODBSb0x3?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about gold crossing $3,600 and a weaker dollar are directly supported by the cited tmgm.com articles.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the gold price crossing $3,600 and the weakening US dollar are directly supported by the provided sources, and the source attribution matches.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+skip (off-topic or nothing new): US Dollar Forecast: Are the US Strikes on Cuba a Non-Event?
+skip (off-topic or nothing new): Asia’s stock markets climb, shrugging off US strikes on Cuba
+---
+🇮🇳 NIFTY AND SENSEX EXTEND LOSSES
+
+📌 Indian stock indexes fell as late selling hit defense and bank shares.
+📊 Nifty 50: -209 points
+💡 Lower stock prices usually reduce the value of investments.
+#Nifty
+
+📍 India · 📰 Fortune India · ✅ 2 sources
+https://news.google.com/rss/articles/CBMixAFBVV95cUxQMEk4Y3lJeFd3RFZ1VG00R2FCWk5wb2c3dmxjdXdRaFBteGRPbFNJZXcyMXllajdZVmtBejdnMm9WWlFHZVVrR1Bxb1NJell4bkt6VlE0WDFBXzdoc1MycWpsTG9JVVVORTVBQkl5bFVfbDlYS2VLYjQ1UHl0NENjS21XWkNjeDlYR2hhVkFPSTNmblotRkoxTXYtZ0xFV0JWeG9fR1JtX3FEQU5rY0t6Rk03V0ZCb0dRWEJWTnE1MmNxWVAt0gHSAUFVX3lxTFBnM0FCaDZGa3lfU3Rlc0otNXNab0tSQ2RaSzFaS0IzeEJqTWt6dlZZWEVPVENaNmFPRHoyTFQwbFlpeVp5ZndrdXVucW8yWGhzU3JuWDlvd05lYlRhT2JEdTlOaG5hQ0htZmRCS083U25ud2RSNEpJb1VuSU1RZm5zM3BXMjlsN3FaNWo4N3lnN2Q0ZDJlNzZCR3pNa1BiNnN6aXF1amp1NnZNZWVrRXVrWE1vd1dpNW84OWNZQWtfd0lIa1Y5QUlpcGpWaUJnTjVaUQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (Nifty -209, late‑selling hit defence/bank stocks, loss extension) are confirmed by the cited Fortune India and Dalal Street sources.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the market direction, specific point loss for Nifty 50, affected sectors, and source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-6fc3288235bd
+done: 1 post(s) this run
 === run 2026-12-29T07:45:50Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1426,75 +1498,3 @@ done: 0 post(s) this run
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-26T09:03:47Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-75/171 sources returned news, 598 recent items
-135 new trusted stories, posting up to 1 this run
-skip (off-topic or nothing new): Global economy resilient in 2026 despite energy shock: QNB
----
-🇮🇳 INDIAN STOCKS POST BIGGEST WEEKLY LOSS IN 2 MONTHS
-
-📌 Indian stock indexes fell the most in two months due to foreign investor selling.
-📊 Sensex
-
-📍 India · 📰 Moneycontrol.com · ✅ 2 sources
-https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWmxBRWh0Q3pTUDIzRG9qX3EtaUNISk5UTGZ1YklXYjdWWE52cFVQSWNnTk44Q3lzRnN2UEJlMFFYZkhGNHY2dW9wcEdocnh2T3V3b1BIVEJoM19nVms0TGQ5WTVNdnBYaGRETjB4SXNXLUNfcTNvRlFoVXdrR2xXUnpYN2FqUWlXQXBidW5BajR0X2VzVHV4NzJXamxyekVEQ1dEeVJEcElYclUwNDlGZXFlSTYzV3V4WHNaM2FySFQ0bGpORkdldVF6SVVkYlcxSndLTTNMdjVkYV9CRmFfZ19wSk5NS1l5eTVSWElsd1pmVXVXLTRj0gH8AUFVX3lxTE95N1l6SXRmdk9TekM0ZmV3SGVneVJJSU1JTDNyalA4Ym5mQzNXdVlWRmZaN0N5dTJtTWhKQmN6eFVwcF9GeDdRSlFDSFR0VzNpMnBPTm95VF9pQVlsM0lud2pTUkdLcjNGWDg5bkpDZS1LSDcwUVYwOEpiZ2ZONFhDWE9vOC0xVDllNDhnS2p2SE12VWxlS09YRmlTQk55R25XTk5kZ1NwX3RIcGw5b1FLQm0yclhLSUtRNUVHY3d4cVd1R3dPREtUSC1maGZEVkx4WFgyckxJUGR5X2J5WWhJaEdfb0VnbnVENUhlb1BfUVNUVzlteHdvZzZKZw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about the biggest weekly loss in two months, foreign investor selling, and the Sensex are directly supported by the Moneycontrol source.
-  Groq GPT-OSS 20B: PASS - The post’s claim that Indian stock indexes fell the most in two months due to foreign investor selling is directly supported by the Moneycontrol.com source.
-  Groq Qwen: PASS - All factual claims regarding the magnitude of the loss, the timeframe, the cause (FII selling), and the entities involved are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-6527bc270824
-done: 1 post(s) this run
-=== run 2026-12-26T07:42:31Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 028035d4a6
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-26T05:55:21Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-73/171 sources returned news, 548 recent items
-re-check of earlier post: 1 fail / 2 pass
-132 new trusted stories, posting up to 1 this run
----
-🇪🇺 EURO DROPS 9.1% AGAINST DOLLAR IN WORST YEAR SINCE 2015
-
-📌 The euro lost 9.1% against the US dollar in 2026, its biggest drop since 2015.
-📊 Euro vs Dollar in 2026: -9.1%
-
-📍 Europe · 📰 Business · ✅ 4 sources
-https://www.euronews.com/2026/12/26/the-ai-dollar-is-crushing-the-euro-could-parity-be-next-in-2027
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (9.1% drop, worst year since 2015, 2026 figure) are directly confirmed by the Euronews article.
-  Groq GPT-OSS 20B: FAIL - Source name 'Business' does not match the actual Euronews source, and the post lists five sources while claiming four.
-  -> blocked by fact-check
-skip (off-topic or nothing new): Vertis Infrastructure Trust files draft papers with Sebi for public InvIT IPO
----
-🇵🇰 REAL ESTATE TOPS PAKISTAN INVESTMENTS IN 2026
-
-📌 Real estate gave higher returns than gold, stocks, and Bitcoin in Pakistan in 2026.
-#Pakistan
-
-📍 Pakistan · 📰 Profit by Pakistan Today · ✅ 2 sources
-https://news.google.com/rss/articles/CBMitgFBVV95cUxORVVndTViRWZMQmZiSGl4UDZRMmJhQXVQSnRwcHBJNXphQzM3cFIyYlZVdWxNSTF6YTl3TS1ESVE5SkowSjM4MlFRYmRTQVlDbVVfUTdMdWJRREc2UXJLUFJaU3VKbmNfakVaSEdobzBlNU5JWnY2MEQ3eWs2eDRJQTBYdFRmWkhDUWdrc0w5RGJCTjFLc3ExblJLaVV5NWtSYmtJNG9iVnFQQ0hXRVMzQUhZdW9ndw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about real estate outperforming gold, stocks, and Bitcoin in Pakistan in 2026 are directly supported by the cited sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the asset class performance and the source attribution are directly supported by the provided headlines.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: PASS - Both source headlines directly state that real estate led Pakistan's asset class returns in 2026, beating gold, stocks, and Bitcoin, matching the post's claim, location (Pakistan), source name (Profit
-  -> HOLD by risk gate: crypto: Bitcoin
----
-🇮🇳 INDIA AND US AGREE TO INTERIM TRADE DEAL
