@@ -1,31 +1,40 @@
 /home/runner/work/FinanceHubW/FinanceHubW/magazine/daily_free.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   d = dt.datetime.utcnow().date()          # today's edition (published the same evening, Mon-Fri)
-96/171 sources returned news, 978 recent items
-  big #5 draft 1: Groq GPT-OSS: PASS - All numerical and factual statements are directly supported by the cited sources. | Groq GPT-OSS 20B: PASS - All factual claims are supported by the provided sources. | Groq Qwen: PASS - All factual claims regarding the record deficit, specific import/export figures, percentage changes, and the $13 billion widening are supported by the provided sources.
-  big: story #5 ok in 98s
-  pol: rejected: pol_stat must be 1-7 characters (it is 0); pol_stat_l1 must be 1-26 characters (it is 0); pol_stat_l2 must be 1-30 characters (it is 0); pol_stat must be a meaningful figure with a unit, like $100+, 5
-  pol: rejected: these numbers are not in the source: 0
-  pol: rejected: pol_stat must be 1-7 characters (it is 0); pol_stat_l1 must be 1-26 characters (it is 0); pol_stat_l2 must be 1-30 characters (it is 0); pol_stat must be a meaningful figure with a unit, like $100+, 5
-  pol: story #3 failed in 244s
-  pol #7 draft 1: Groq GPT-OSS: PASS - All numeric and factual statements are directly supported by the cited sources | Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources. | Groq Qwen: PASS - All factual claims regarding the pause in bitcoin purchases, the $242.6 million STRC buyback, and the 855,000 bitcoin holdings are supported by the provided sources.
-  pol: story #7 ok in 128s
-  biz: rejected: these numbers are not in the source: 50681
-  biz: rejected: these numbers are not in the source: 50681
-  biz: rejected: these numbers are not in the source: 50681
-  biz: story #27 failed in 2s
-  biz #2 draft 1: Groq GPT-OSS: PASS - All numeric and descriptive claims about the S&P 500 and Nasdaq drops and the link to Cuba attacks are confirmed by the cited sources. | Groq GPT-OSS 20B: PASS - All numerical and factual claims are directly supported by the cited sources. | Groq Qwen: FAIL - The slide claims 'Cuba attacks' and 'Cuba strikes', but the sources explicitly state 'US strikes on Cuba' or 'US stocks close lower as Cuba attack dampens risk appetite' (implying the US attacked Cuba
-  biz #2 draft 2: Groq GPT-OSS: PASS - All numbers, directions, and context about the S&P 500 and Nasdaq drops are confirmed by the cited sources. | Groq GPT-OSS 20B: PASS - All numerical and factual claims are directly supported by the cited sources. | Groq Qwen: PASS - All numerical data (points and percentages for S&P 500 and Nasdaq) and the causal link to the Cuba strikes are directly supported by the provided sources.
-  biz: story #2 ok in 25s
-  up: rejected: up_headline must be 1-40 characters (it is 41)
-  up: rejected: up_headline must be 1-40 characters (it is 41)
-  up #4 draft 3: Groq GPT-OSS: PASS - All claims about a Dec 30 dividend reinvestment triggering the wash‑sale rule and delaying a tax deduction are directly supported by the cited articles. | Groq GPT-OSS 20B: PASS - The slide’s claim matches the source statements about a broker reinvesting BITO’s Dec. 30 dividend triggering a wash‑sale rule that could delay a tax deduction on the replaced shares. | Groq Qwen: PASS - The slide accurately reflects the source's claim that a December 30 dividend reinvestment by a broker could trigger the wash-sale rule, delaying a tax deduction on replaced shares.
-  up: story #4 ok in 3s
-  r1: rejected: region text must be 1-100 characters
-  r1: rejected: region text must be 1-100 characters
-  r1 #38 draft 3: Groq GPT-OSS: PASS - All claims about Maybank restricting Singapore web banking and the S$227,000 unauthorized transfers are directly supported by the cited sources. | Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources. | Groq Qwen: PASS - The slide accurately reflects the sources regarding Maybank restricting Singapore web banking following unauthorised transfers totaling S$227,000.
-  r1: story #38 ok in 3s
-  r2 #11 draft 1: Groq GPT-OSS: PASS - The source explicitly states an estimate of up to £33 billion per year added to UK GDP by 2035 from tokenisation. | Groq GPT-OSS 20B: PASS - The slide’s claim that tokenisation could add up to £33 billion a year to UK GDP by 2035 is directly supported by the FCA source. | Groq Qwen: PASS - The slide's claim that tokenisation could add up to £33 billion a year to UK GDP by 2035 is directly supported by the source text, which cites an estimate to that effect.
-  r2: story #11 ok in 2s
-  r3 #15 draft 1: Groq GPT-OSS: PASS - All factual statements in the slide are confirmed by the cited sources. | Groq GPT-OSS 20B: PASS - All factual claims are supported by the cited sources. | Groq Qwen: PASS - The slide's claim that oil futures stabilized after a brief surge following a US military strike on Cuba is directly supported by the headlines and subheads in all three provided sources.
-  r3: story #15 ok in 2s
-Draft ready for review: magazine/daily/2026-12-28/edition.json (not published)
+101/171 sources returned news, 1045 recent items
+  big: rejected: big_stat must be 1-7 characters (it is 0); big_stat_l1 must be 1-26 characters (it is 0); big_stat_l2 must be 1-28 characters (it is 0); big_stat must be a meaningful figure with a unit, like $100+, 5
+  big: rejected: these numbers are not in the source: 0
+  big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count); these numbers are not in the source: 0
+  big: story #21 failed in 465s
+  big: rejected: big_body must be 1-150 characters (it is 165); big_stat_l1 must be 1-26 characters (it is 28); big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a
+  big: rejected: these numbers are not in the source: 0
+  big: rejected: big_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  big: story #30 failed in 7s
+  big #23 draft 1: Groq GPT-OSS: PASS - All factual claims about gold falling below $3,600, the US dollar reaching a fresh 2026 high, and the dollar's strength pressuring gold are supported by the cited TalkMarkets article. | Groq GPT-OSS 20B: PASS - All numerical, date, and causal claims are directly supported by the cited TalkMarkets and Mitrade articles. | Groq Qwen: PASS - The slide accurately reflects the source headlines regarding gold falling below $3,600 and the US dollar hitting a fresh 2026 high, with no unsupported claims or contradictions.
+  big: story #23 ok in 8s
+  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  pol: rejected: pol_stat_l1 must be 1-26 characters (it is 28); these numbers are not in the source: .25
+  pol: rejected: these numbers are not in the source: .5
+  pol: story #18 failed in 3s
+  pol #3 draft 1: Groq GPT-OSS: PASS - All factual statements about Bitcoin falling below $48,000, bond yields rising, US stocks slipping, and a $45,000 downside risk are supported by the cited sources. | Groq GPT-OSS 20B: PASS - All factual claims are supported by the provided sources. | Groq Qwen: PASS - All factual claims regarding Bitcoin's price movement, the correlation with rising bond yields, US stock performance, and the specific $45,000 downside risk are directly supported by the provided sour
+  pol: story #3 ok in 3s
+  biz: rejected: biz_body must be 1-130 characters (it is 142); biz_stats value must be 1-7 characters; each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
+  biz: rejected: biz_stats value must be 1-7 characters; each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
+  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
+  biz: story #10 failed in 12s
+  biz: rejected: biz_stats needs exactly two figures; biz_stats value must be 1-7 characters
+  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
+  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
+  biz: story #5 failed in 8s
+  biz: rejected: biz_body must be 1-130 characters (it is 155); each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); each biz_stats value must be a figure with a unit, like -13.3%
+  biz: rejected: biz_body must be 1-130 characters (it is 138); biz_stats needs exactly two figures
+  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
+  biz: story #9 failed in 13s
+  biz: rejected: biz_stats needs exactly two figures; this repeats the big story (2026, falls, fell, gold); it must be a different story
+  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); this repeats the big story (fell, gold, price, year); it must be a different story
+  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); this repeats the big story (falls, fell, gold, price); it must be a different story
+  biz: story #12 failed in 14s
+  biz: rejected: biz_stats needs exactly two figures
+  biz: rejected: biz_stats name must be 1-16 characters; each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
+  biz: rejected: biz_stats name must be 1-16 characters; each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
+  biz: story #24 failed in 16s
+no story passed the checks for the biz slide; nothing published
