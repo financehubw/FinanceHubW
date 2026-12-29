@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "type": "daily",
+   "date": "2026-12-28",
+   "label": "Mon 28 Dec 2026",
+   "title": "Record US trade gap",
+   "summary": "The gap between goods the US imports and exports reached an all-time high.",
+   "base": "media/daily/2026-12-28/",
+   "first": 1,
+   "slides": 7
+  },
+  {
    "type": "briefing",
    "date": "2026-12-27",
    "label": "Sun 27 Dec 2026",
