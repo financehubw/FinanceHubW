@@ -7032,6 +7032,58 @@
    "sources": [
     "Solana price history, Yahoo Finance (split-adjusted), at render time"
    ]
+  },
+  {
+   "file": "clip_auto_senator_vance_grills_svb_ceo_on_multi_million_dollar_bonus_d_1.mp4",
+   "title": "SVB CEO defended $1.5M bonus as stock dropped 65% (2023)",
+   "caption": "Senator JD Vance questioned former Silicon Valley Bank CEO Greg Becker at a Senate hearing. Becker defended his executive payout by stating compensation decisions were made by the board.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#SVB",
+    "#Banking",
+    "#Senate",
+    "#Finance",
+    "#JDVance"
+   ],
+   "comment": "Do you think bank executives should forfeit bonuses when their bank's stock plummets?",
+   "thumb": "SVB CEO *$1.5M bonus*",
+   "thumb_photo": "",
+   "thumb_tag": "BANKS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-29",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true,
+   "polish": false
+  },
+  {
+   "file": "clip_auto_senator_vance_grills_svb_ceo_on_multi_million_dollar_bonus_d_2.mp4",
+   "title": "Former SVB CEO reveals where he went after bank collapse (2023)",
+   "caption": "Senator JD Vance questioned former Silicon Valley Bank CEO Greg Becker about his actions following the bank's collapse. Becker explained that he was terminated on Sunday and left to be with family.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#SVB",
+    "#Banking",
+    "#Senate",
+    "#Economy",
+    "#Finance"
+   ],
+   "comment": "Should bank executives be required to assist regulators right after a failure?",
+   "thumb": "SVB CEO after *collapse*",
+   "thumb_photo": "",
+   "thumb_tag": "BANKS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-29",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true,
+   "polish": false
   }
  ]
 }
