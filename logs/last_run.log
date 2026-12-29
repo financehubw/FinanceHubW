@@ -1,3 +1,107 @@
+=== run 2026-12-29T11:57:27Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+101/171 sources returned news, 1093 recent items
+re-check of earlier post: 5 fail / 0 pass
+266 new trusted stories, posting up to 1 this run
+skip (off-topic or nothing new): Why is IonQ stock surging today? By Investing.com
+---
+🇮🇳 INDIA STOCKS FALL AS OIL PRICES RISE
+
+📌 Indian stock markets dropped because oil prices rose and the local currency weakened.
+📊 Sensex: -337 pts
+
+📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 7 sources
+https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-29th-december-2026/article71865352.ece
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim that Sensex fell 337 points is contradicted by a listed source (Daily Jagran) reporting a 723‑point drop
+  -> blocked by fact-check
+skip (off-topic or nothing new): Gold price outlook 2027: Prices could hit fresh record highs as US Fed runs out of room to raise interest rates
+---
+🇮🇳 SENSEX AND NIFTY FALL
+
+📌 Indian stock markets dropped with Sensex falling 337 points and Nifty closing below 25,300.
+📊 Sensex: -337 points
+📊 Nifty: Below 25,300
+#Nifty
+
+📍 India · 📰 NDTV Profit · ✅ 7 sources
+https://news.google.com/rss/articles/CBMi8wFBVV95cUxORnk3VVA0bjY2Z18xVFdWb0RNS1labEhNb1l0Y0h3NnNsMURkb0Z6VXotSG0yX1dMYVBNbV91NGdySzNmT1FMbTQ5bVpsMzdlWjlMbUFOdmJfVkdyT3RxU1FMMkZyZkItX0p4S2I4cHVYVHFnazBhRE5ta2dzNVplRndUSTVOX1NFZEJSUHRzeV9hX2pTSlJiM2RqZUlWXzJTb1dlOFh2NmttT1ZBV3h0MV9iWVhVbkNudFpsNnhSakwydXJoN0xXR29VbXRKVEd0aFNGLVBIcUFqbXl6Z3hIVVhjS3doclAwMFRGN1N0VHMwV2_SAfsBQVVfeXFMTU9iU3dPOFYtcHFEU0dmU3ZtcHlIQ01XTGpmRC1mRzVLY3pneWN1RTZSQkxBYm9qQTdPS2FCcjl0Y2phc3dPeFNuSHRtRnVHOEx3MG5EZm9IcXZrNVJSVVJ6aFhuYlhLT2JjV0JpdVFnUm1zTmUzYklCbklLQTZSSlpTUXBGVDVIUUR1UUZGekZ3cUt3TUhjLTJoVE96U3BESmVQMWM2X2dhSC01TklTcHF0T0Z6azZkSTR0Rl9BMDJwTjZiX3F3Ni1Gc1ZBZzRZOE5NNXRZbjNYY2Z6emlVWXRkanZhVWZpZHRfcU5CVU5hRzE3ekdJVjdwMjg?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - NDTV Profit source reports a >450 point fall, not the 337‑point drop claimed
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN RUPEE HITS ONE-MONTH LOW
+
+📌 The Indian rupee fell to its lowest level in over a month against the US dollar.
+📊 Nifty 50: -0.67%
+
+📍 India · 📰 ET Now · ✅ 4 sources
+https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYjNKMUtDdUUtWHd4WjNVZjRpaFVULWFXMThNMXNoRnZlVHc3b21EQVdBY25tRXh1R21JY0Q0LVFHZG5QMzJlZTF2Wnl0ZEROUG5OU1g1NVBFdUNKZk56MWFqclBqWEFaX3ctbGoyZVdWOXhrd19xTi11VDAzaU1pTmFXbkI2ZnVmc0tMamxsQkhySVVYMnlKeW05ckIxWU04T1RVeHJOcGRLMmFXT2hWbHhBbkRyaGNRbkNpeEE5TDliMFdpV2R0SzMxUU1pM3NYQTFDU3V2MWdDU1Y2cVdUNHZoQjfSAeoBQVVfeXFMTU51djRuVzItbzRRSWYxdVdaM1MxVVQxQ19XMk1KQkRPSG5fRzB2WV9Db3FsYTFmRUtMTnpjc0pzOHYtTUluVDdUVDZYcEFvRS1wVE9Sc1YtV3NBUUNuRVJXNHhXclZyMHBPT2tReFVqZjhTTlYtaF9tZWxBcFFKY1JUSkY3bVdySHByZ1JObXJ2QXRhV3NFYXlMbG1kemtOQ2EtN2N1RFFKeVBFSVZ2X3hjMkhOQktBak8wN2ROZ1RnMUVhNWF2WEl6T1dZS2ZucHVhS0xNb1pVdHJ2ZTYwNEFEX3g4SHZsajZB?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about the rupee's one‑month low, Nifty 50 drop, and source attribution are directly supported by the cited sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the rupee's one-month low and the Nifty 50's 0.67% decline are directly supported by the provided sources, and the location and primary source attribution are correct.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇮🇳 FAREYE FILES FOR IPO IN INDIA
+
+📌 Logistics software firm FarEye filed draft papers for an IPO (initial public offering).
+💡 Existing investors like Microsoft and DHL plan to sell some of their shares.
+#India
+
+📍 India · 📰 Tech in Asia · ✅ 7 sources
+https://news.google.com/rss/articles/CBMilwFBVV95cUxPeW5TdTFFUG84aWFMMUc4MlZpcDVCb0lnTW5FXzJZQUtJTEhmajNxUERLXzYwWUNFVWN2M2xEUTBuSjVsUDlKSlZ0N19ub0gyMnBHMEtIM2VNY0x6WDZGTjdtWks5MnBlYWtKajBsYlRKME4xenQ3TUNrRjlBNldZaXFzNllFTE9ueXdJM3Y1WHREeFV3aVdZ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about FarEye filing IPO papers and investors Microsoft and DHL selling shares are supported by the cited Tech in Asia article and corroborating sources.
+  Groq GPT-OSS 20B: SKIP - unreadable reply: {"verdict
+  Groq Qwen: PASS - All factual claims regarding the company, its sector, the IPO filing, and the specific investors selling shares are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇮🇳 GOVT RULES OUT NEW CRYPTO REGULATORY FRAMEWORK
+
+📌 The government has no plans to create a new, comprehensive set of rules for crypto.
+
+📍 India · 📰 Economic Times · ✅ 7 sources
+https://news.google.com/rss/articles/CBMihgJBVV95cUxQRU5VZFZyeEVUQjBvTC14QlpaV25NSGZMS1BYMWN5eTBaZ1BzTVlWNXBfTkd4ZU0wUENfUW9LelhnVXZBdW5VS2F4UkNpbVpoenVPcDQzOUhEZ0NIS3VYVzlvOThiQ2hJalZ1aTlERmZrSkdxb05jN0ZSQS11MUR3MVc0UjdsV1N1bTB4SVpQVUpUYlFENjg2TzhGeUVCMlg0QlNkbExMTG1WbFpBb1hCbWtSMkxtbWltdDZ3RHlreGNKcjg3RTBqLXFiNU02VmhNRHNpNWs3eXE3bVlmLW1Samc4MlMyOEd6MHNuUU12ZzdjWENRODM3a29KSGgtV09uUnlvMnhR0gGLAkFVX3lxTE1yc3dYWWpYNW9GM2pwTjlIY0wzc2hjamlvMnMxaWdiVERHMkRTRWVXRXJnTW1JR0k5N2xFUkU5aDdaVXZvUlZPa3o5SXVNdHpBX0RkS19oTWh0QjBLRTBVamFGbUUyT1JXNUxXblNPTDNSVk5feVVNRFl1bGtfRVNzcERqbUNMSzBsa0tnUGE1RTdUa09oQ2F6aUU1OHdacFR3UmhEMzhmenVvQmdzX0lYMFVvRFhvejFmS1AzRURSSzF2YTdmU1dEVHdBSUd1ZzJoWGJFUUFRTFg4RWhZanQwSEQ2Q3NPWU10N3Rlb3d3TVhqNm12VDBJcU9kdks2NzVMd05qX3ljYUJGWQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims "✅ 7 sources" but only six sources are listed.
+  -> blocked by fact-check
+---
+🌏 KAZAKHSTAN STARTS STATE BITCOIN RESERVE
+
+📌 The country launched a mining project to add Bitcoin ($BTC) to its national reserves.
+
+📍 Asia · 📰 The Cryptonomist · ✅ 4 sources
+https://news.google.com/rss/articles/CBMickFVX3lxTE1ZTXJRc3RCY2hZazBLS1ZOSU1KRmk4R0s1cGs2dmo1UndacTU0UnBDZ2VBM2VzT0JfVlZKakNaZUd1OGZDMjZXMUItTDA3XzM1ZEd5YUh6NGlWYy1JanZqblpmX1BuNlFqT0pub3ktLTBLdw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the cited articles
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding Kazakhstan launching a mining project to add Bitcoin to its national reserves are directly supported by the provided sources, and the location and source attribution are c
+  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
+---
+🇮🇳 RUPEE SLIDES TO 93.60 AGAINST US DOLLAR
+
+📌 The Indian rupee fell to 93.60 against the US dollar due to higher oil prices.
+📊 Brent crude: USD 90.95
+
+📍 India · 📰 Economic Times · ✅ 3 sources
+https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slides-2-paise-to-settle-at-93-60-against-us-dollar/articleshow/137137186.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All numbers, reasons, and source details are directly supported by the cited Economic Times article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Economic Times article.
+  Groq Qwen: PASS - All factual claims regarding the rupee's value (93.60), the cause (higher oil prices), and the Brent crude price (USD 90.95) are directly supported by the primary source, and the location and source n
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-1e20cb347417
+done: 1 post(s) this run
 === run 2026-12-29T09:57:53Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1394,107 +1498,3 @@ https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-ha
   Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
   Groq Qwen: PASS - All factual claims regarding the entities (BlackRock, Fidelity), the direction of flows (inflows/added money), the specific day (Thursday), and the source attribution are directly supported by the pro
   -> HOLD by risk gate: crypto: BITCOIN; single stock: $IBIT
----
-🌐 BITCOIN RISES TOWARD $50,000
-
-📌 Long-term bitcoin holders booked $212 million in net losses as prices rose.
-📊 $BTC: $50,000
-#Crypto
-
-📍 Global · 📰 CryptoSlate · ✅ 3 sources
-https://cryptoslate.com/bitcoin-rose-toward-50000-yet-long-term-holders-recorded-212-million-in-net-losses/
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post states Bitcoin is $50,000, but sources only say it rose toward $50,000, not that it reached that level.
-  -> blocked by fact-check
-skip (off-topic or nothing new): The S&P 500’s earnings growth runs through Nvidia and Micron — for now
-skip (off-topic or nothing new): Gold vs Silver in 2027: Which precious metal could outperform as interest rates stay high and growth slows?
----
-🇪🇺 EU CRYPTO REGISTER HAS BROKEN LINKS
-
-📌 An official EU crypto register has broken links and missing data nearly two years after launch.
-📊 Broken links: 10%
-#Crypto
-
-📍 Europe · 📰 Cointelegraph.com News · ✅ 3 sources
-https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post states "Broken links: 10%" but sources say "nearly 10%", which is not a direct match.
-  -> blocked by fact-check
-skip (off-topic or nothing new): 3 Supply Chain Software Stocks Investors Are Watching After Trade Route Disruptions
----
-🇮🇳 STYLAM INDUSTRIES ANNOUNCES 5-FOR-1 STOCK SPLIT
-
-📌 Each share of Stylam Industries will split into five smaller shares.
-📊 Price: ₹3,225.70
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/market/stock-market-news/stock-split-sunil-singhanias-abakkus-portfolio-stock-to-split-into-5-shares-up-40-in-1-yr-check-record-date-ratio-11798291556714.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about the 5-for-1 split, share conversion, and ₹3,225.70 price are directly confirmed by the Mint source.
-  Groq GPT-OSS 20B: FAIL - The post incorrectly names the company as Stylam Industries, while the source refers to Abakkus, and it claims two sources but only provides one.
-  -> blocked by fact-check
-skip (off-topic or nothing new): A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money
----
-🇪🇬 DAMASCUS GATEWAY PROJECT LAUNCHED
-
-📌 Egypt, Qatar, and Turkey are teaming up for a big new project.
-📊 Project cost: $26 billion
-💡 Large construction projects can create many new jobs.
-#Egypt
-
-📍 Egypt · 📰 Arabian Business · ✅ 3 sources
-https://news.google.com/rss/articles/CBMitgFBVV95cUxNcDc5RmNRbWdLWm1xaWlhbzhhRDl0d2M2eThScFRwanl3Q3RDa21FQ0xYaTVwUFZRNGVURkl6akpLVEJkN0hrc3hHNjZTc2xOd0hqdTA5SXNyTi1jYlhDZm00X0hSNTVlbFJmempFdXFlTkxwdzFlZ0dCTmR2cm9zdFNJa1ZrSVIzZ1BjaTdaMVZXblVvQnE4NWY4UEU0Sm9jM2hCZlI4WHNHT25wY3UyVTExNXVtdw?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The location tag 📍 Egypt does not match the source, which reports a Damascus (Syria) project
-  -> blocked by fact-check
-skip (off-topic or nothing new): ‘Every interest-rate decision is live’: Macklem on monetary policy in a volatile world
-skip (off-topic or nothing new): Will the Stock Market Crash Under President Donald Trump in 2027? History Weighs In With an Unpleasant Answer.
-skip (off-topic or nothing new): Iraq's Kataib Hezbollah warns residents near US embassy to move away
-done: 1 post(s) this run
-=== run 2026-12-26T12:55:34Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-78/171 sources returned news, 606 recent items
-139 new trusted stories, posting up to 1 this run
----
-🇷🇺 RUSSIANS EXPECT FASTER INFLATION IN 2027
-
-📌 Most Russians expect prices to rise faster in 2027 as central bank considers rate hikes.
-💡 Faster inflation usually makes everyday goods more expensive.
-#Inflation
-
-📍 Russia · 📰 Money.ca · ✅ 2 sources
-https://news.google.com/rss/articles/CBMifEFVX3lxTE1wa2tidlQxWE5QZS1rXy1qeVhhV2JycTBQZUFpa1R5SHEzVUJWQjhvSXhZNHVWc1YwYkZfenlhVkx6d1RtY2xGLUxQcmVhT1dacjl6cjJXNm5ib2ZBVXItUm1NdjhFYVVENnR6cTc3UkFrc19DMG93RkFDSUw?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post lists Money.ca (a Canadian source) as a source for a claim about Russian expectations, which does not match the place (Russia) and is not supported by that source
-  -> blocked by fact-check
----
-🇺🇸 GOLD AND SILVER PRICES FALL OVER THE WEEK
-
-📌 Gold and silver prices dropped this week on fears of US interest rate hikes.
-💡 Higher interest rates can reduce demand for precious metals.
-#Gold
-
-📍 US · 📰 www.thehawk.in · ✅ 2 sources
-https://news.google.com/rss/articles/CBMivAFBVV95cUxNRzJxRU54TlVjcjhZNTRtczZDa1FnMXkybTlKV2tvd0lZWUh1R2UwelVnR3J2T1Z0TW9jVzBnZGhKNFQxNjFNclpuSktuTjBpYm9iSTFrSlo4ZHc1eDJ3dGdET2NEZWlZVU5HdUFXcS1OV0dpZjNNMUl4YldtUjFZRnQtNVJyVTkwZUd3Mzd6UlBrazY5UjRzTVVOUXAzeDR3ZkNNa1JzR0ZSYVFWcWExZFVyVy1VMGhyZ3RQQg?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about price drops and rate‑hike fears are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source.
-  Groq Qwen: PASS - All factual claims regarding the drop in gold and silver prices due to Fed rate hike fears are supported by the sources, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-b7b71b5f78b9
-done: 1 post(s) this run
-=== run 2026-12-26T11:41:08Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-73/171 sources returned news, 651 recent items
-133 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-26T09:41:43Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
