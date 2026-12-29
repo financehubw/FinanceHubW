@@ -1,3 +1,74 @@
+=== run 2026-12-29T03:17:33Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 3
+--- special
+🌅 Good morning! Here's what moved overnight
+
+1️⃣ 🇮🇳 GOLD HITS RS 1.25 LAKH PER 10G
+2️⃣ 🇺🇸 U.S. TRADE DEFICIT HITS RECORD
+
+Verified finance news, explained simply. Follow @FinanceHubW
+published to: website, Instagram Story
+86/171 sources returned news, 828 recent items
+186 new trusted stories, posting up to 2 this run
+---
+🌐 US DOLLAR HOLDS NEAR 21-MONTH HIGH ON CONFLICT FEARS
+
+📌 The US dollar stayed near a 21-month high as global conflicts raised safe-haven demand.
+📊 Yen: ~162.58 per dollar
+
+📍 Global · 📰 Economic Times · ✅ 2 sources
+https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safe-haven-demand-yen-lingers/articleshow/137125621.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All market facts (21‑month high, conflict‑driven safe‑haven demand, yen at ~162.58) are directly confirmed by the Economic Times article.
+  Groq GPT-OSS 20B: FAIL - The claim that there are 2 sources is unsupported by the provided source list.
+  -> blocked by fact-check
+---
+🌐 GOLD RISES AS TRADERS AWAIT FED MEETING MINUTES
+
+📌 Spot gold climbed to $3,601.08 an ounce as markets look for US rate clues.
+📊 Spot gold: $3,601.08/oz
+💡 Higher interest rates often weigh on demand for gold.
+#Gold
+
+📍 Global · 📰 Mint · ✅ 3 sources
+https://www.livemint.com/market/gold-inches-higher-as-investors-await-fed-minutes-for-rate-clues-11798504488032.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the Mint article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the gold price ($3,601.08), the context (awaiting Fed minutes), and the general economic principle are directly supported by the sources, and the metadata matches.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-7d444de772d3
+skip (off-topic or nothing new): Stock Market Outlook 2027: Earnings, oil prices and FPI flows to drive next leg of rally, says expert
+---
+🌐 OIL PRICES RISE ON SHIPPING ATTACKS
+
+📌 Attacks on ships in the Strait of Hormuz raised fears of oil supply shortages.
+📊 Brent: $90.56
+💡 Higher oil prices usually make fuel and everyday goods costlier.
+
+📍 Global · 📰 Economic Times · ✅ 6 sources
+https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms
+  written by Gemini
+  Groq GPT-OSS: FAIL - The location tag 📍 Global does not match the source (Economic Times, an Indian publication).
+  -> blocked by fact-check
+---
+🇮🇳 GOLD PRICES RELEASED ACROSS CITIES
+
+📌 Daily gold and silver prices for 24K, 22K and 18K are published across major Indian cities.
+#Gold
+
+📍 India · 📰 NDTV Profit · ✅ 6 sources
+https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbDlxVGFLT0N5ME1ISDNEVXIzWmFSUkVtcjRpVkE3N3o0S2dteHJWVUN1RDhMd2dQTGgzc1gyTDUzUUJrdE53X2wzTDZRejhsVnV5SnU4cGdfdVd6R2JTSzhLcGpQRWlLZldzT1JRbWRrS3ZFMGhXdDdmY3pOMWNydGlYTHkxZmxVQmh0aVBaZlZxdUpaV1dfMjB2dEpYeXh0SXFxSzUybVNVQkd2c0N3QWE5UTBfd0p4Wm5OSTIzTEdPc24tNE5pOUpsTjk2OEk1VzBXTm5Pd3gtbnNKbFdUTldSM3kxQml6ZDdmbF96bHJUNVBpOG5kTHJJLUZrd9IBhgJBVV95cUxORWRSdjVoOEVPRzNUdXZaYU1OeWw1UkJ3OS1KTWp6YXRjdzJ3c0kyYVdvcTBheEMxRm1VNTd3N1hmUi1LTnpDenNzc0c3OTVsc3pVTmtlalljRHQxUmVHTDZfZk84MXd4ZmRubUtyQ1hRcjZTV2t1MUpLdXRDcVB5Ni03bVBMWkJDNll6X2JzMENZQ1A4bi15RFBjVm5LNTZtR0JXUXlGdk5LNkY4T1JZdk1GVGZDaU4xT1JGLW45SGFsYld1aUJqSHc3T2NqQUtPRWNJdm9zRGRVeVVtQ2NGMUlDVTRYbFRtWGh2amh4RlFteFVZUWpfRzJKMEdFb0RCbVpDcHZR?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about daily gold and silver rates for 24K, 22K, 18K across Indian cities are directly supported by the NDTV Profit and Moneycontrol sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the listed sources.
+  Groq Qwen: PASS - All factual claims regarding the publication of daily gold and silver prices for 24K, 22K, and 18K across major Indian cities are directly supported by the provided NDTV Profit and Moneycontrol source
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-0b17a55a62c5
+done: 3 post(s) this run
 === run 2026-12-29T01:48:36Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1427,74 +1498,3 @@ held post expired: d3385d4a09
 daily cap: 12, room left in the last 24h: 3
 72/171 sources returned news, 506 recent items
 123 new trusted stories, posting up to 2 this run
----
-🇯🇵 JAPAN APPROVES RECORD DEFENSE BUDGET
-
-📌 Japan approved a record defense budget to boost drones and stealth strike capabilities.
-#Japan
-
-📍 Japan · 📰 www.dukagjini.com · ✅ 3 sources
-https://news.google.com/rss/articles/CBMikAFBVV95cUxOVzA1ZVlGOFNMQUU5TVZkRzNuV0dIOW81dlBLMmJkeTl6SGVZSzlrTHYzQWVhYVVsUFAwalpxUEtDSjV6RElOVTZmb21hV3puYU42UF9jOERacHctRXhDY2NpckNZSkZZdXpMZUlybENZWDBqcWYzVEVWNlVmcEdOeEh1U1ZRV0ZoQjBHTHl0dWk?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims (record defense budget, focus on drones and stealth strike, location Japan) are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the listed sources.
-  Groq Qwen: PASS - The post's claims about Japan approving a record defense budget to boost drones and stealth strike capabilities are directly supported by the provided sources, and the location and source name match.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-1d2ee8bf88c9
----
-🌐 WALL STREET SEES GOLD REBOUNDING TO $5,000 BY 2027
-
-📌 Analysts expect gold to rebound 20% in 2027, with targets reaching $5,000.
-📊 Median 2027 forecast: ~$4,500/oz
-
-📍 Global · 📰 Mint · ✅ 4 sources
-https://www.livemint.com/market/commodities/gold-outlook-2027-wall-street-sees-20-rebound-why-goldman-sachs-ubs-bofa-expect-prices-to-hit-5000-11798254824669.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All numerical forecasts, percentages, median estimate, and source attribution are directly supported by the Livemint article.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited source.
-  Groq Qwen: PASS - All factual claims regarding the 20% rebound, $5,000 targets, and $4,500 median forecast are directly supported by the source title and snippet, and the location/source attribution matches.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-01d6b24d7b3f
-done: 2 post(s) this run
-=== run 2026-12-26T02:46:09Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-26T02:36:31Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-67/171 sources returned news, 464 recent items
-115 new trusted stories, posting up to 1 this run
----
-🇮🇳 GOLD AND SILVER PRICES TODAY
-
-📌 Gold stands at 1,27,260 rupees per 10 grams and silver at 165 rupees per gram in Pune.
-📊 24K Gold: ₹1,27,260 / 10g
-📊 Silver: ₹165 / gram
-#Gold
-
-📍 India · 📰 Pune City Live · ✅ 3 sources
-https://news.google.com/rss/articles/CBMigAFBVV95cUxPTGZBUzV4SVUzNl9sdGNSQmdiS3hRVUlQS3d5bFRwcGhvb19FTWluU1NaWklXMUxIZUpXQmkyaTNsbnFzNl9nbUtpUFNHNER1cTNpdjhCQkZYUG4zUmRuS3FTU3dSTlNDT3ByM0t4WjJueW92Q1I5VDNRYUVzbUxfUw?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims "✅ 3 sources" but the listed sources total five, making the source count inaccurate.
-  -> blocked by fact-check
-skip (off-topic or nothing new): What price will Bitcoin hit on December 25?
----
-🇲🇽 MEXICAN PESO TRADES AT 19.85 PER DOLLAR
-
-📌 The Mexican peso traded at 19.85 against the US dollar on Christmas Day.
-📊 USD/MXN: 19.85
-#Peso
-
-📍 Mexico · 📰 Peradaban.id · ✅ 3 sources
-https://news.google.com/rss/articles/CBMic0FVX3lxTE1LUWIwVERMMjJ4azB4ODUyTGVRYWt2UTJLZnZaakJhSUt2V0RqYzZuNldieDc2NDZYVUJ3QlJYNTRDOGcwWGE0aGM0OGV2WDd3R3lBOUY1N3J5d1JqNUhqeVVsS3N1Z3lEYzd5blhSSjhYNWM?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All numeric, date, location, and source claims are directly supported by the listed articles.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the listed sources.
-  Groq Qwen: PASS - The post's claim that the Mexican peso traded at 19.85 per dollar on Christmas Day is directly supported by the sources, which report the rate as 19.85 or 19.8510, and the location and source attribut
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-ca9cb5334942
