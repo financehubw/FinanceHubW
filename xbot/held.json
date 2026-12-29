@@ -1,16 +1,5 @@
 [
  {
-  "id": "940d947dfa",
-  "text": "🇺🇸 STRATEGY PAUSES BITCOIN BUYING\n\n📌 Strategy stopped buying Bitcoin for the first time in eight weeks and bought back stock.\n📊 $BTC: 855,000 held\n📊 $243M: stock bought back\n#Crypto\n\n📍 US · 📰 CryptoSlate · ✅ 2 sources\nhttps://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/",
-  "why": [
-   "crypto: BITCOIN",
-   "single stock: $BTC"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-28T20:26:20Z",
-  "approved": false
- },
- {
   "id": "991bd7e0bb",
   "text": "🌐 GOLD PASSES $3,600\n\n📌 Gold prices crossed $3,600 as the US dollar weakened.\n📊 Gold: $3,600\n💡 A weaker dollar often makes gold more expensive for buyers.\n#Gold\n\n📍 Global · 📰 www.tmgm.com · ✅ 2 sources\nhttps://news.google.com/rss/articles/CBMi0wFBVV95cUxPOWNfYVdqZHhFM0xuR0RMWWxxOG1Vam1QaTl5NlRsbVhudGpRNVhlc1BKY21iaDlwLTdmNmxDaFdSQXl1VFVlVVJ3aUZSQ015bDZuTFVuak1XYmdueHdTUU1mbWZGVXJNM3M4VzZobl9reVlwNUxxZURxSTZTYTgyUzhfWGNzRXZSYnlyNVlYMzNkcUhLY0dPVTBaUlNjaGxOMWFHZjVCeHg3NVkzajdrRUlsVjhKYUJSNFBlbWxxUjRwblpIM1JLUDhrYmFzODBSb0x3?oc=5",
   "why": [
@@ -61,6 +50,16 @@
   ],
   "quote_tweet_id": null,
   "held_at": "2026-12-29T13:59:22Z",
+  "approved": false
+ },
+ {
+  "id": "4287add54d",
+  "text": "🇺🇸 GOOGLE SAYS ATTACKER STOLE GEMINI AI CODE\n\n📌 A hacker used worker credentials to steal code from two Gemini AI models.\n#Google\n\n📍 US · 📰 Moneycontrol.com · ✅ 5 sources\nhttps://news.google.com/rss/articles/CBMi-AFBVV95cUxPM1lidWxxcXFlTzJZcjVqR1NVZkdrQXhyUlk1dWhrT1N3elB4SDBhbWtfdFptTnBheXNYaWVlNHVuNHpGd2t3dWtUNk9HVWl0Wl9TLWozaHB2UXhOb1dVWTJ1VUIyTHlWYnNVNkdHbFZmMXhPWkNuNUZkQnBJUXhqZFNpY1JsemxSMUxnclB1RTBWLWJXc0ZyTS1WaG9odkhBQ1B0S05EOVQ3RVliR3RtRXJYbTFXUTJQYWJ6ek5lRVM3bFFQTEJ2NG5Ma2NwcTBaLXFyY0pDSmo0ZXQ5UHlpSmU3cnJjVFk5eVBIb25RdmVMdU11QXpHMdIB_gFBVV95cUxPZ1JpT0wxWU5zaHB1S1BKOWxpLTZ4S3UydXU0bWVzdHVNMFR0ajJORlBJaVNCWjRyV1N2NVdWWDZqaFZ2WnpTd1hTbjFOaE92WkluSXMtYW5VbkppMUVaTVZNTWxSLWZYRThxeXNBTDZaZlJZM3pEZkZhTUtjSC11Sy0xUU1sd1FNYjExVl9hRTZ6SDV5RFpEeFczVHVoOG1jdDVxVjBqQUE0VjVFREVIUGktaDA2bVYwNFFjSEl0aWUydEtyc3hGUGdIN1ZCRVZhdk5JYU5xV2JtS0k2a0o2bWxVOXNiZUJISzZOVFFJR1pkZXdHZ2FVRkxxdkxidw?oc=5",
+  "why": [
+   "fact-check only just passed (2 checkers)"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2026-12-29T20:59:25Z",
   "approved": false
  }
 ]

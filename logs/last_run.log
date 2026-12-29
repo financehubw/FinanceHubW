@@ -1,3 +1,57 @@
+=== run 2026-12-29T21:01:16Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 940d947dfa
+daily cap: 12, room left in the last 24h: 1
+86/171 sources returned news, 742 recent items
+148 new trusted stories, posting up to 1 this run
+---
+🇺🇸 GOOGLE SAYS ATTACKER STOLE GEMINI AI CODE
+
+📌 A hacker used worker credentials to steal code from two Gemini AI models.
+#Google
+
+📍 US · 📰 Moneycontrol.com · ✅ 5 sources
+https://news.google.com/rss/articles/CBMi-AFBVV95cUxPM1lidWxxcXFlTzJZcjVqR1NVZkdrQXhyUlk1dWhrT1N3elB4SDBhbWtfdFptTnBheXNYaWVlNHVuNHpGd2t3dWtUNk9HVWl0Wl9TLWozaHB2UXhOb1dVWTJ1VUIyTHlWYnNVNkdHbFZmMXhPWkNuNUZkQnBJUXhqZFNpY1JsemxSMUxnclB1RTBWLWJXc0ZyTS1WaG9odkhBQ1B0S05EOVQ3RVliR3RtRXJYbTFXUTJQYWJ6ek5lRVM3bFFQTEJ2NG5Ma2NwcTBaLXFyY0pDSmo0ZXQ5UHlpSmU3cnJjVFk5eVBIb25RdmVMdU11QXpHMdIB_gFBVV95cUxPZ1JpT0wxWU5zaHB1S1BKOWxpLTZ4S3UydXU0bWVzdHVNMFR0ajJORlBJaVNCWjRyV1N2NVdWWDZqaFZ2WnpTd1hTbjFOaE92WkluSXMtYW5VbkppMUVaTVZNTWxSLWZYRThxeXNBTDZaZlJZM3pEZkZhTUtjSC11Sy0xUU1sd1FNYjExVl9hRTZ6SDV5RFpEeFczVHVoOG1jdDVxVjBqQUE0VjVFREVIUGktaDA2bVYwNFFjSEl0aWUydEtyc3hGUGdIN1ZCRVZhdk5JYU5xV2JtS0k2a0o2bWxVOXNiZUJISzZOVFFJR1pkZXdHZ2FVRkxxdkxidw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly backed by the cited Moneycontrol.com and other listed sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
+  Groq Qwen: PASS - All factual claims regarding the attacker using worker credentials to steal code from two Gemini AI models are directly supported by the sources, and the location and source attribution are correct.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇮🇳 INDIA PARLIAMENT PANEL URGES REVIEW OF 30% CRYPTO TAX
+
+📌 A parliamentary panel asked officials to review India's 30% tax and 1% TDS on crypto.
+📊 Crypto tax: 30%
+
+📍 India · 📰 Bitcoin Magazine · ✅ 2 sources
+https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about the panel's request to review the 30% tax and 1% TDS are directly supported by the cited Bitcoin Magazine source.
+  Groq GPT-OSS 20B: FAIL - The claim that there are exactly two sources is not supported by the listed references.
+  -> blocked by fact-check
+---
+🇺🇸 US DOLLAR HITS 22-MONTH HIGH
+
+📌 The US dollar rose to its highest level in 22 months.
+📊 USD: 22-month high
+💡 A stronger dollar usually makes imported goods cheaper for US buyers.
+#Dollar
+
+📍 US · 📰 Mint · ✅ 5 sources
+https://www.livemint.com/market/dollar-reaches-22-month-high-as-fed-minutes-loom-11798572737309.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (22‑month high, stronger dollar effect) are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources and the explanation is a general, widely accepted fact.
+  Groq Qwen: PASS - All factual claims regarding the 22-month high, the entity (US Dollar), and the source attribution are directly supported by the provided sources, and the general explanation is accurate.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-bae7adc173ae
+done: 1 post(s) this run
 === run 2026-12-29T18:58:19Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1444,57 +1498,3 @@ skip (off-topic or nothing new): Tax reforms gather pace; investors look to Budg
 https://news.google.com/rss/articles/CBMiWkFVX3lxTE11RlZaeXhzYjB3dTAyRUU3RmJkSmVYLUQ3WkZlYnhkb0lPa2s0S2FvT3loeEFKeU00QXVFdUpWeG1Sck95V2t6WXBZY1p6UmVxLW54cUpXN3Ewdw?oc=5
   written by Gemini
   Groq GPT-OSS: PASS - All factual statements (5,951 BTC swap, Ether stake, global scope) are directly supported by the cited sources
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the tokenpost.com source.
-  Groq Qwen: PASS - The post accurately reflects the source details regarding the 5,951 BTC swap and staking, and the location/source attribution matches the provided data.
-  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
-skip (off-topic or nothing new): 10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch | List
-skip (off-topic or nothing new): India's oil and gas sector: 2027 outlook - from crisis management to strategic resilience
----
-🇺🇸 COINBASE HIT BY HACK
-
-📌 Hackers stole $86 million in crypto from Coinbase on Christmas Day.
-📊 $86 million in crypto withdrawals
-#Crypto
-
-📍 US · 📰 Economic Times · ✅ 2 sources
-https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeHF2UVVSQjd4M3BQWHJ5TklFcGdlVEdUaWVsWm1RdGJhazlVaXdJTGI4cTRYTkp4dU1XZGZrUWlrLS0xN2R0aDNVYUoyZWNIbFNNbXhMT3NFd2ZoQlA0ZUZ4cjNOVWVsYUNpUlVkblNwTEVKOEZOOE5kM2t4emN3ZEFVMk9yTlhfNk43SFNKdjBYcC1ndmRhQ2dCckxNUEo3RVpCU25qTkNOTmUzNjV6cVZTMC1LTlJXNDNrM1lnbTBkVU9vR05BUnJpc1FVbERXckpzb0Vzb0dESWswNnlPOGdWdVQ3eXB5QnpGWWxqNDkxZ0Js0gH6AUFVX3lxTFBZLUY0UjJGUG1SZVpZRVdGSFdfbXJJV1BmbXh4OUw0YkZneVBVSXR3NU94RjNfUGV0azhWYm1xWEJLTUpEWS1PVGZubEVZb0pKY3FHVUtNdUdieW1FS0IyMlpPdWtNcDFpTkJIZkg2Wk5vbjRiYzlTWVlKdUVGR3NwZk5CWjBQTXBieW5ma2JocG5sbzBnSTlfdDBDLU9fdHQtU0MzXzVWMk9ENzVHQkdYTmZQMDVJSWtYMmxmLWtOODQzWVpVTkl4b05pZXd1cGFkeXd5bUZaT01qUG9ZWVRpMkxnTzNKV3ljUjEzQm84SWJhLVY1a2tGelE?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about the $86 million Christmas Day hack on Coinbase are directly supported by the Economic Times source.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: FAIL - The source states that blockchain trackers flagged 'more than $86 million' in withdrawals, whereas the post claims exactly '$86 million' were stolen, which is an unsupported exaggeration/inaccuracy.
-  -> blocked by fact-check
-skip (off-topic or nothing new): China's lookalike cars are forcing Western automakers into a fight on two fronts
-done: 0 post(s) this run
-=== run 2026-12-27T05:36:20Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
---- poll
-🗳️ SUNDAY POLL
-
-Which will matter most for markets this week?
-
-Vote below 👇
-68/171 sources returned news, 471 recent items
-114 new trusted stories, posting up to 2 this run
----
-🌐 BITCOIN HOLDS NEAR $49,000
-
-📌 Bitcoin stayed close to $49,000 amid worries about interest rates and cash flow.
-📊 $BTC: $49,000
-#Crypto
-
-📍 Global · 📰 All News · ✅ 4 sources
-https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179
-  written by Gemini
-  Groq GPT-OSS: FAIL - The source mentions liquidity concerns, not cash flow, so the claim about cash flow is unsupported
-  -> blocked by fact-check
-skip (off-topic or nothing new): Gold rate in Bengaluru today, 27 December: Check 24K, 22K and 18K prices per 10 grams, plus weekly trend for gold buyers
-skip (off-topic or nothing new): BOK to weigh inflation, growth, stability in 2027 rate decisions
----
-🇮🇳 7 LARGE-CAP STOCKS SURGE UP TO 286%
-
-📌 Seven big company stocks doubled or more in one year despite a weak market.
-📊 Sensex: -3.0%
-📊 Nifty: -3.0%
