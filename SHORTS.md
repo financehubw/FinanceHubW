@@ -1,10 +1,10 @@
 # Shorts catalog
 
-Every Short FinanceHubW has published, newest first: 195 so far, 87,984 YouTube views in total.
+Every Short FinanceHubW has published, newest first: 195 so far, 87,985 YouTube views in total.
 Views and watch-through (the average share of the Short that people watch) come from the YouTube Data and Analytics
 APIs and refresh daily. Each video file is kept in the [`shorts` release](../../releases/tag/shorts).
 
-_Updated 29 Dec 2026, 13:44 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
+_Updated 29 Dec 2026, 14:57 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
 
 | Cover | Short | Posted | Views | Watched | Links |
 |---|---|---|--:|--:|---|
@@ -115,7 +115,7 @@ _Updated 29 Dec 2026, 13:44 UTC by [`social/archive_shorts.py`](social/archive_s
 | <a href="https://youtube.com/shorts/gGEIA_b5DOE"><img src="site/media/shorts/thumbs/clip_reagan_1985_tax_2.jpg" height="112" alt=""></a> | **President Reagan, 1985: Why are tax system free rides ending?**<br><sub>Real footage · Money History, in Real Footage</sub> | 19 Nov | 1,759 | 77% | [YouTube](https://youtube.com/shorts/gGEIA_b5DOE) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_reagan_1985_tax_2.mp4) |
 | <a href="https://youtube.com/shorts/9ue5L-phIW4"><img src="site/media/shorts/thumbs/news_20261118.jpg" height="112" alt=""></a> | **UK inflation rises to 3.6% (today's money news)**<br><sub>Money news · Today's Money News</sub> | 18 Nov | 16 | 35% | [YouTube](https://youtube.com/shorts/9ue5L-phIW4) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/news_20261118.mp4) |
 | <a href="https://youtube.com/shorts/C8Zm-LiVFoI"><img src="site/media/shorts/thumbs/coffee_million.jpg" height="112" alt=""></a> | **Your coffee could cost you nearly $1 million**<br><sub>Money lesson · Money Basics</sub> | 18 Nov | 4 | 0% | [YouTube](https://youtube.com/shorts/C8Zm-LiVFoI) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/coffee_million.mp4) |
-| <a href="https://youtube.com/shorts/mLr_yZMhawU"><img src="site/media/shorts/thumbs/clip_reagan_1985_tax_1.jpg" height="112" alt=""></a> | **President Reagan, 1985: Did tax rate cuts trigger the economic expansion?**<br><sub>Real footage · Money History, in Real Footage</sub> | 18 Nov | 1,073 | 80% | [YouTube](https://youtube.com/shorts/mLr_yZMhawU) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_reagan_1985_tax_1.mp4) |
+| <a href="https://youtube.com/shorts/mLr_yZMhawU"><img src="site/media/shorts/thumbs/clip_reagan_1985_tax_1.jpg" height="112" alt=""></a> | **President Reagan, 1985: Did tax rate cuts trigger the economic expansion?**<br><sub>Real footage · Money History, in Real Footage</sub> | 18 Nov | 1,074 | 80% | [YouTube](https://youtube.com/shorts/mLr_yZMhawU) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_reagan_1985_tax_1.mp4) |
 | <a href="https://youtube.com/shorts/dhdTk5uzAQc"><img src="site/media/shorts/thumbs/race_chips_2016.jpg" height="112" alt=""></a> | **$1,000 in each since 2016: who wins?**<br><sub>Data race · Head to Head</sub> | 18 Nov | 13 | 191% | [YouTube](https://youtube.com/shorts/dhdTk5uzAQc) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/race_chips_2016.mp4) |
 | <a href="https://youtube.com/shorts/mGqqtqysuDc"><img src="site/media/shorts/thumbs/clip_fomc_20240918_2.jpg" height="112" alt=""></a> | **Powell, Sep 2024: Is a half-point cut the new normal?**<br><sub>Real footage · Fed Watch</sub> | 18 Nov | 1,003 | 59% | [YouTube](https://youtube.com/shorts/mGqqtqysuDc) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_fomc_20240918_2.mp4) |
 | <a href="https://youtube.com/shorts/umrF7U8jrfQ"><img src="site/media/shorts/thumbs/news_20261117.jpg" height="112" alt=""></a> | **Fed official says rate hikes likely needed (today's money news)**<br><sub>Money news · Today's Money News</sub> | 17 Nov | 11 | 88% | [YouTube](https://youtube.com/shorts/umrF7U8jrfQ) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/news_20261117.mp4) |
