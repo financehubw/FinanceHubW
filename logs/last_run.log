@@ -1,3 +1,106 @@
+=== run 2026-12-29T14:02:06Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+99/171 sources returned news, 1087 recent items
+250 new trusted stories, posting up to 2 this run
+---
+🇺🇸 US FUTURES SIGNAL WEAK WALL STREET OPEN
+
+📌 Dow, S&P 500, and Nasdaq futures point to a weak open on Dec 29.
+💡 Lower futures usually point to a lower stock market open.
+#WallStreet
+
+📍 US · 📰 Upstox · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiiwJBVV95cUxPWjZKUmxMcVBvZUE2Q1FZUUI2Z2Q3NWxXN2VTSFYxcG1NSU9FMm9CczNqbTdqYXZBYjgwSUROdllITXFuZ1cwSHM1b1c2MXdOanBITGNfT05jV2NQVlRjQjJqUkNnSjVNMXlrTXVlT1gzaDhqMVNWcWllM3pDQXRSYUpkX1NjXzc2NGdrWTV2NkxCVGQwcTRvdmwtRGptQk5ZVnFKUTJscDhNTzVpM3VMc0J2WTBxTXlYTUhHVUlRZnFCdXgxT3FBUjIzVGZ1NGRGN19QQ0tXWHBpc2phYnZqbktZeVJOUVhOTHdMa09PdFg5QURhdW9RajJWa0R3S3VlR25LVmpITmg4c2M?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about futures, indices, date, and source are directly supported by the Upstox article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Upstox source and the general statement about futures is a widely accepted market principle.
+  Groq Qwen: PASS - All factual claims regarding the futures, date, and market sentiment are directly supported by the provided sources, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-1026e58537d1
+---
+🇮🇳 SENSEX FALLS 337 POINTS AS OIL PRICES RISE
+
+📌 India's Sensex stock index fell 337 points as crude oil prices rose.
+📊 Sensex: -337 points
+
+📍 India · 📰 Kotak Neo · ✅ 5 sources
+https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN19ibU9pSld1RmNtOVVKMTNJZDUtMXBTUWpBOGx5VExIRWktNWEwWklnTE1tY1hWYlF6eXV4NmROY1lHSTRHdWFLRm9nMG93TkswWjdvZ2cwUmU4dW8yVmkzWDYtVVlNSzNERUl3TkpnamJqaEV1ZDRrek15cTJIYmpjVVBrcmtfMHQtMXN0SG11aGhPdVEwVUNYWUllOWRmVC1OcVRGRERFa0pwcENaSUJBR2dPMlVWNEJYTElQeFhoVTd5VnBZYV9wOHpGT2tHR1FuWDN2czFJWEVUbHhSVmxWS0NrZw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims (Sensex down 337 points, oil prices rising, India location, source attribution) are directly supported by the listed articles.
+  Groq GPT-OSS 20B: FAIL - The post claims there are 5 sources, but only three unique sources are listed.
+  -> blocked by fact-check
+---
+🇮🇳 INDIA NOT READY FOR FULL CRYPTO RULES, PANEL SAYS
+
+📌 An Indian panel says the country is not ready for full crypto laws.
+#Crypto
+
+📍 India · 📰 Economic Times · ✅ 5 sources
+https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTzRUM2o3SjRSU2tzMUdTbG9fZHVxSC1qamdEZlZCOVd1cEhXY3ZLNEdXOGNSNTBKMkFnbzFKeGR5dnVTWllTUDA1WER2N0kwMXhqQXhjWG0yWlNVaUxzMkI0UWU0WlMwenJMazBZaHFVY2hYU0tPVTVqTkhDSnlCVjZOTG5Dd1N2WjU5d3BXVkdKazBkMmI2R2RseThab2JwTmZ5ZEVZel9kLU83eERRWUg5c2JXNElLOHNCT3lld3lLTVRKMlFBb2IxcWVBaVJjc3FWc3FpZ3dEUmY4M3JSenBUWl8zd9IB6wFBVV95cUxNdmppMERLWTU0U1A4NHFKREFERlV2a1J1c3pYOFVkOWNvNndMbTlxdVhwZzkwMnRpX0N3R1ZfSDNNYmFqc2duUWNEQVN0akloa3BOV1FRQkp2QXZyMlV5ZXE3QUFtOEFsTnV2elhKUDczaDhXUXR3ZnhPcDBwbGNOaWd5WGJuLU1EQXBMX3RSNmdLeGtXSlJ0b3lONjBReXF3ZE1vZ3VOYmlwcmVjNDFla0RDR3VBOU1iMHlFMjgxdGZNNzdVbms5dWdTaWZvVjVjd3ZzR2xUcS1SWWxuRnRUWXBCbVQ3U01NcEZJ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (panel's statement that India is not ready for comprehensive crypto regulation) are directly supported by the Economic Times source.
+  Groq GPT-OSS 20B: FAIL - Number of sources claim does not match the listed sources.
+  -> blocked by fact-check
+---
+🇺🇸 S&P 500 FUTURES SLIP AS US 10-YEAR YIELD HITS 5.10%
+
+📌 S&P 500 futures fell 0.14% to 7,469 as the US 10-year bond yield reached 5.10%.
+📊 S&P 500 Futures: 7,469 (-0.14%)
+
+📍 US · 📰 BBN Times · ✅ 2 sources
+https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa3lodHVZUDdpSEFEQ2x5ek9SOXNIZDhINHlYOVhpOEVqMVFGcTZJSzlWWDJwU0pnV3pERVlwY0hnYUhYaHRoRmVlcUFwYlg2QlNtbldrWEQwZzFfOXRSb2xyT2ttdmZMTVJrTndJbDdLZVZNNWpRcWpVQ1JXbm9WOWMyWEdTYk5WV1ZRRU5wa1Q0NU9ET1Y2bmwyWHRjYmo1ZXhxcmFvRFlIU2ZlRmhuYm11R0RCUGRzQ0xlekNRTHFGVE5iQk50RkM4WFVudFZfSHpsQXFvWERzQQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (0.14% drop to 7,469 and 5.10% yield) are directly supported by the BBN Times source.
+  Groq GPT-OSS 20B: FAIL - The claim that there are 2 sources is unsupported by the listed sources.
+  -> blocked by fact-check
+---
+🌐 BITCOIN AI SECURITY CLAIMS REMAIN UNVERIFIED
+
+📌 Researchers cannot confirm reports of new AI security risks to Bitcoin.
+#Bitcoin
+
+📍 Global · 📰 CryptoSlate · ✅ 2 sources
+https://cryptoslate.com/bitcoins-latest-ai-security-fears-rest-on-findings-independent-researchers-cannot-verify/
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims are directly supported by the CryptoSlate and Cryptonews.net articles.
+  Groq GPT-OSS 20B: FAIL - The post claims two sources but only cites one (CryptoSlate); the second source is not referenced.
+  -> blocked by fact-check
+---
+🌏 KAZAKHSTAN ADDS MINED BITCOIN TO NATIONAL RESERVE
+
+📌 Kazakhstan has started adding locally mined $BTC to its national reserve.
+#Crypto
+
+📍 Asia · 📰 CoinDesk · ✅ 3 sources
+https://news.google.com/rss/articles/CBMitAFBVV95cUxOQmRqU08zckhzTDVqQnp0WWRYbUJ5RkpPZFh4VnNUOXIwRnBwZlBjdXkzUHNfLTQzLVJCbkhiTTNfOGVzS3ZYT19XSjVQSjBCUlU0M2NNQ2JLQVdDbzFfRlBJOS1seDkxYXhkQUc5THR5bzNFT1hwQlJwc0pQYVVmVkJ2SVdEdWQ5d1ZsaU5zc1N6OWxqV1pGWlJCQ2N5ME1pOTNXWmd4S2txVklvbU5XOGhEbXE?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding Kazakhstan adding locally mined Bitcoin to its national reserve are directly supported by the provided sources, and the location and source attribution are correct.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC; fact-check only just passed (2 checkers)
+---
+🇺🇸 STOCK FUTURES POINT LOWER
+
+📌 Stock market futures (contracts to buy later) dropped as a short holiday week began.
+💡 Market drops can lower the value of retirement accounts and pensions.
+#Markets
+
+📍 US · 📰 Traverse City Record-Eagle · ✅ 6 sources
+https://news.google.com/rss/articles/CBMiiwJBVV95cUxNUTBkclRYVXJtaFVHUWw1MHdNVmhUQWpPWV9CQ2xJRjFFRE1keGZBak5FWVNPSFFXV1M3XzE4RlVnZG1ReEhPTUl4SFAyaXluUUdFVERET0RUY1N6R2VabHZRV3ZLdnpoWGE4S2lEaHU4ZVVuWl9fMENQRWItTHRwSXphZGxLRjAtcV92amMxMERRWkh2cFgxanhaSXpCT2J5bnhacFNnc2JjSnk0Rkdzd2d6alBCTFpWRTduZnRYM1pEb2ZFak9oYkc1SVoya0l1YUdLcTlZdlg1UDMyV0dNMGlhbTNtVHU5TFB5QjZUekxGZjhmRGUyUFNlTVNmd3J4YmRpSEd5dERDZ0k?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited sources
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source.
+  Groq Qwen: PASS - All factual claims regarding the direction of stock futures and the holiday-shortened week are directly supported by the provided sources, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-6258fa9ac567
+done: 2 post(s) this run
 === run 2026-12-29T13:07:14Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1395,106 +1498,3 @@ daily cap reached, nothing to do this run
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 2f15ce9d42
-held post expired: ae369badca
-daily cap: 12, room left in the last 24h: 4
-71/171 sources returned news, 530 recent items
-135 new trusted stories, posting up to 2 this run
----
-🌐 XRP AND SOLANA ETFS ATTRACT $1.22 BILLION IN 2026
-
-📌 XRP and Solana ETFs (crypto funds) pulled in $1.22 billion in 2026.
-📊 $XRP & $SOL ETF Inflows: $1.22 billion
-
-📍 Global · 📰 Coinpaper · ✅ 3 sources
-https://news.google.com/rss/articles/CBMikgFBVV95cUxPMlJfay1IVVItSFg2N0I0OVZ4S2J5SS1vTTBWc1JxX1otajh4a3pOdlRacWZJSkp3NEZtLUF1QldMQ1pETnpmeVBjeFRVUTA2MWQ5VmhnUFlJTkZZbFBla2lGMEJWUnozODMxWjIzdmZ4YTZzQjdGT0NmZWc3aFdldWJFWlBmS1loZjVkMUREOGR1QQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about $1.22 billion inflows for XRP and Solana ETFs in 2026 are directly supported by the cited sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - The post accurately reflects the source headlines and figures regarding the $1.22 billion inflow for XRP and Solana ETFs in 2026.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: crypto: XRP; single stock: $XRP; fact-check only just passed (2 checkers)
----
-🇺🇸 WALL STREET TARGETS 24% S&P 500 GAIN BY 2027
-
-📌 Wall Street banks forecast the S&P 500 index could rise 24% by 2027.
-📊 S&P 500 target: +24% by 2027
-
-📍 US · 📰 All News · ✅ 4 sources
-https://www.investing.com/news/economy-news/is-wall-street-too-bullish-for-2027-5104157
-  written by Gemini
-  Groq GPT-OSS: FAIL - The source cites only Truist's 24% S&P 500 target, not a forecast from multiple Wall Street banks.
-  -> blocked by fact-check
-skip (off-topic or nothing new): US Market Outlook: Set for a Santa Claus rally
-skip (off-topic or nothing new): Gold Rate Today in Goa and Mumbai: Gold Is Not the Only Wor…
----
-🌐 CRYPTO BUYBACK TOKENS FELL IN 2026
-
-📌 Ten crypto buyback programs spent $1.17 billion in 2026, but six of their tokens dropped in value.
-📊 Hyperliquid: $643M
-📊 Pump.fun: $296M
-#Crypto
-
-📍 Global · 📰 CryptoSlate · ✅ 2 sources
-https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/
-  written by Gemini
-  Groq GPT-OSS: PASS - All numerical and factual statements are directly supported by the CryptoSlate source
-  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
-  Groq Qwen: PASS - All factual claims regarding the total spend, specific token amounts, number of declining tokens, and source attribution are directly supported by the provided sources.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: crypto: CRYPTO; fact-check only just passed (2 checkers)
-skip (off-topic or nothing new): BB cuts policy rate to spur lending, but will businesses borrow?
-skip (off-topic or nothing new): Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight
----
-🇮🇳 INDIA FOREX RESERVES FALL
-
-📌 India's total money reserves dropped by $1.17 billion down to $700.87 billion.
-📊 Reserves: $700.87B
-📊 Gold drop: $2.1B
-#RBI
-
-📍 India · 📰 Mint
-https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All figures and source attribution are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All numerical and factual statements are directly supported by the Mint source.
-  Groq Qwen: PASS - All factual claims regarding the reserve drop amount, total reserves, and gold decline are directly supported by the source text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-5b0087edbe09
----
-🇮🇳 LENDERS ASK RBI FOR 2-YEAR GOLD LOAN EXTENSION
-
-📌 Banks asked the RBI for a 2-year extension on gold loans as falling prices trigger margin calls (demands for extra money).
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/money/extra-time-to-repay-gold-loans-lenders-approach-rbi-for-2-year-extension-as-falling-prices-trigger-margin-calls-11798297007484.html
-  written by Gemini
-  Groq GPT-OSS: FAIL - The source mentions lenders approaching RBI, not specifically banks, so the claim that banks asked RBI is unsupported
-  -> blocked by fact-check
-skip (off-topic or nothing new): Gold Price May Rebound in 2027, Say Goldman Sachs, BoFA, UBS, and Deutsche Bank
-skip (off-topic or nothing new): Firms clearing CME Bitcoin futures must fund weekend trades by New Year’s Eve
-skip (off-topic or nothing new): Brazil Delays Its New Tax on Distilled Spirits Until March 1, 2027
-done: 1 post(s) this run
-=== run 2026-12-26T14:54:46Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: d48f936e42
-daily cap: 12, room left in the last 24h: 3
---- special
-⏱️ 60-second market recaps, every day.
-
-Watch FinanceHubW Shorts on YouTube 👇
-https://www.youtube.com/@FinanceHubW
-published to: website, Instagram Story
-71/171 sources returned news, 542 recent items
-142 new trusted stories, posting up to 2 this run
----
-🌐 BITCOIN ETFS STOP WEEKLY OUTFLOWS
-
-📌 Bitcoin funds added money on Thursday, led by BlackRock and Fidelity.
-📊 $IBIT
