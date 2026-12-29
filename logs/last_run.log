@@ -1,3 +1,9 @@
+=== run 2026-12-29T23:29:15Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-29T22:52:35Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://news.google.com/rss/articles/CBMiigJBVV95cUxNc0cyUERJdXhRakhaT2FLbWN0T0d
 https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRWhFYk1qTXp5TE5hV3NvX3RFUi1KNTA3dHJyMzhfdjBvdEZYX3FBSmlHcHBjaXFsNkJ6eEttamtkTnozelVPaTFXS2owNHh6RVZJM21mM3R4aGgzcG03N2dyNUFBbFgyOUYzd2ExYUpNcEZRUlFqWVdodlR1QXFFenlPd21OazZKN1E5Q1VzSEJZalJaSU1yTHdSQVI4dVF6SlVBaW5iVktaNUlhYktCUGVrQnhBdzYzZ3VTWTRWVEg0ZE1OUEpvX0t5cXRyaTg4OVhGZk9OV0NSdFXSAdsBQVVfeXFMUEVoRWJNak16eUxOYVdzb190RVItSjUwN3RycjM4X3Ywb3RGWF9xQUppR3BwY2lxbDZCenhLbWprZE56M3pVT2kxV0tqMDR4ekVWSTNtZjN0eGhoM3BtNzdncjVBQWxYMjlGM3dhMWFKTXBGUVJRallXaHZUdUFxRXp5T3dtTms2SjdROUNVc0hCWWpSWklNckx3UkFSOHVRekpVQWluYlZLWjVJYWJLQlBla0J4QXc2M2d1U1k0VlRINGRNTlBKb19LeXF0cmk4ODlYRmZPTldDUnRV?oc=5
   written by Gemini
   Groq GPT-OSS: PASS - All claims about AI‑used attacks on over 50 Chinese payment firms and millions stolen are directly supported by the cited sources.
-  Groq GPT-OSS 20B: FAIL - The post claims 5 sources but lists 6, and states hackers stole millions, while the Moneycontrol article only reports one firm losing millions, not a total theft.
-  -> blocked by fact-check
-skip (off-topic or nothing new): Oil prices, foreign investors' trading activity may drive markets this week
-skip (off-topic or nothing new): Gold may rebound 40% to $5,000 in 2027 after sharp correction in 2026, say experts
-skip (off-topic or nothing new): Sensex, Nifty enter final trading week of 2026 after sharp losses: 7 key triggers to watch
-skip (off-topic or nothing new): Tax reforms gather pace; investors look to Budget 2027 for LTCG, STT relief
