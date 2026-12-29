@@ -1,10 +1,10 @@
 # Shorts catalog
 
-Every Short FinanceHubW has published, newest first: 194 so far, 86,991 YouTube views in total.
+Every Short FinanceHubW has published, newest first: 194 so far, 86,993 YouTube views in total.
 Views and watch-through (the average share of the Short that people watch) come from the YouTube Data and Analytics
 APIs and refresh daily. Each video file is kept in the [`shorts` release](../../releases/tag/shorts).
 
-_Updated 29 Dec 2026, 01:49 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
+_Updated 29 Dec 2026, 05:01 UTC by [`social/archive_shorts.py`](social/archive_shorts.py)._
 
 | Cover | Short | Posted | Views | Watched | Links |
 |---|---|---|--:|--:|---|
@@ -147,7 +147,7 @@ _Updated 29 Dec 2026, 01:49 UTC by [`social/archive_shorts.py`](social/archive_s
 | <a href="https://youtube.com/shorts/9PSLhMSJLdU"><img src="site/media/shorts/thumbs/compound_2_rule72.jpg" height="112" alt=""></a> | **The rule of 72: how fast your money doubles · Compound Interest #2**<br><sub>Money lesson · Compound Interest, Explained</sub> | 11 Nov | 32 | 18% | [YouTube](https://youtube.com/shorts/9PSLhMSJLdU) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/compound_2_rule72.mp4) |
 | <a href="https://youtube.com/shorts/qra-B1eMmi4"><img src="site/media/shorts/thumbs/clip_paint47.jpg" height="112" alt=""></a> | **Prices in 1947: a gallon of paint cost $2.98**<br><sub>Real footage · Money History, in Real Footage</sub> | 10 Nov | 332 | 68% | [YouTube](https://youtube.com/shorts/qra-B1eMmi4) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_paint47.mp4) |
 | <a href="https://youtube.com/shorts/_0reUDS6vM4"><img src="site/media/shorts/thumbs/lehman_collapse.jpg" height="112" alt=""></a> | **A 158-year-old bank collapsed in one weekend · Money Stories #10**<br><sub>Money story · Money Stories</sub> | 10 Nov | 33 | 15% | [YouTube](https://youtube.com/shorts/_0reUDS6vM4) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/lehman_collapse.mp4) |
-| <a href="https://youtube.com/shorts/U-9joXvQYkc"><img src="site/media/shorts/thumbs/clip_jfk62_taxcut.jpg" height="112" alt=""></a> | **JFK explains his tax cut plan (1962 footage)**<br><sub>Real footage · Money History, in Real Footage</sub> | 10 Nov | 1,104 | 81% | [YouTube](https://youtube.com/shorts/U-9joXvQYkc) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_jfk62_taxcut.mp4) |
+| <a href="https://youtube.com/shorts/U-9joXvQYkc"><img src="site/media/shorts/thumbs/clip_jfk62_taxcut.jpg" height="112" alt=""></a> | **JFK explains his tax cut plan (1962 footage)**<br><sub>Real footage · Money History, in Real Footage</sub> | 10 Nov | 1,106 | 81% | [YouTube](https://youtube.com/shorts/U-9joXvQYkc) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_jfk62_taxcut.mp4) |
 | <a href="https://youtube.com/shorts/EkbQ6tmeDFo"><img src="site/media/shorts/thumbs/blow_10k_year.jpg" height="112" alt=""></a> | **How much a day blows $10,000 a year?**<br><sub>Money lesson · Money Basics</sub> | 10 Nov | 65 | 47% | [YouTube](https://youtube.com/shorts/EkbQ6tmeDFo) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/blow_10k_year.mp4) |
 | <a href="https://youtube.com/shorts/El_OfTHnQyU"><img src="site/media/shorts/thumbs/clip_reagan81_inflation.jpg" height="112" alt=""></a> | **Reagan explains inflation in 14 seconds (1981)**<br><sub>Real footage · Money History, in Real Footage</sub> | 10 Nov | 1,137 | 87% | [YouTube](https://youtube.com/shorts/El_OfTHnQyU) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/clip_reagan81_inflation.mp4) |
 | <a href="https://youtube.com/shorts/HjPrsUlRweA"><img src="site/media/shorts/thumbs/loop_50_30_20.jpg" height="112" alt=""></a> | **The 50/30/20 rule in 10 seconds**<br><sub>10-second loop · Money Basics</sub> | 9 Nov | 85 | 101% | [YouTube](https://youtube.com/shorts/HjPrsUlRweA) · [Video](https://github.com/financehubw/FinanceHubW/releases/download/shorts/loop_50_30_20.mp4) |
