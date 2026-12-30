@@ -1,3 +1,60 @@
+=== run 2026-12-30T22:11:19Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 4287add54d
+daily cap: 12, room left in the last 24h: 1
+84/171 sources returned news, 697 recent items
+re-check of earlier post: 3 fail / 0 pass
+151 new trusted stories, posting up to 1 this run
+---
+🇺🇸 U.S. STOCKS FALL FOR THIRD DAY
+
+📌 New York stocks drop as the Fed hints at more rate hikes to slow inflation.
+📊 Nasdaq: -0.83%
+💡 Higher rates usually make loans costlier
+#Fed
+
+📍 US · 📰 Investment Executive · ✅ 5 sources
+https://news.google.com/rss/articles/CBMikwFBVV95cUxQcWE4TDRvQWJFcmxXZjgwS18ybklJenA0WEJ3eW4zTnBhUzl1eV9PY0RlWEpPWlVtV1pUQ2E4MktIWFRTelIyM3B6OWZzaGlnc1Nnc2pETEpyaF92VHdxMk1uWXVaMW8wLWZGaWVHN2RUX0NqWllJdU1PWnIyazJiS0ZkZy1aTnZjOHpCbDJJbHhhRzQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited Investment Executive article and related sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: FAIL - The source states the Fed minutes confirm a 2027 rate-hike path, whereas the post claims the Fed hints at 'more rate hikes' (implying immediate or near-term action) to slow inflation, which is a misre
+  -> blocked by fact-check
+---
+🇺🇸 FED SIGNALS MORE RATE HIKES
+
+📌 US stocks dropped as the central bank hinted at higher interest rates in 2027.
+📊 Dow Jones: Down
+📊 S&P 500: Down
+💡 Higher rates usually make loans costlier.
+#Fed
+
+📍 US · 📰 Beinsure · ✅ 2 sources
+https://news.google.com/rss/articles/CBMinwFBVV95cUxNU0hfcXpmYkt4TjNBTXNycFlMQjJZamJ5bHFydWpvOW9MMHUzTlp0Yk4wdGtCNHFyQTFCZlhWUWItQ29XeTFUNW9DSy1oSUxRYlNUb09VdGVxb1h5Y1FTRzJkc0ZJV1JxcGhYVXVaem0tLWx1ZnBJWkJQeDBNNXRoTmN0QjRkY2FRMjlRa0pLRloyWTVmLTZjbmpGdnRiNlE?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly confirmed by the Beinsure article.
+  Groq GPT-OSS 20B: FAIL - Number of sources claim unsupported
+  -> blocked by fact-check
+skip (off-topic or nothing new): Silver Rate Today in Siddipet 31st December, 2026 : 1 KG, Todays Silver Price in Siddipet
+skip (off-topic or nothing new): Bank OZK Announces Fourth Quarter and Full Year 2026 Earnings Release and Conference Call Dates
+---
+🇺🇸 FED OFFICIALS EXPECT MORE RATE HIKES
+
+📌 Almost all US central bank officials say more interest rate hikes are likely.
+💡 Higher rates usually make loans costlier.
+#Fed
+
+📍 US · 📰 Nacionale · ✅ 3 sources
+https://news.google.com/rss/articles/CBMiswFBVV95cUxQNE5JQnhuV3U3Mmc1RXNlWVQtYjBIUDBZYVBhWXpYbTM0TmVDbTJOUkNpN083UjVXcVh2UFhJenBLMWoweDh0ZEdINDRMalIzd0NFYlIyRXNPTjRNR1dWVlVtZ19wZUl2Yk0wZlhFYjIyNWtBMUxLR2tmd29kdTZ4Z19vZXd4b0o5c0NqZzdESnRrTGYyUFVCY0lmS25oVm1qNy1TcUhqUk44Rm1BTW9KdzJNYw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly backed by the cited sources and the general explanation is correct.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the listed sources.
+  Groq Qwen: PASS - The post accurately reflects the source headlines stating that almost all Fed officials expect more rate hikes, and the general explanation regarding loan costs is correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-dbb28b920b05
+done: 1 post(s) this run
 === run 2026-12-30T20:05:26Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1441,60 +1498,3 @@ https://www.euronews.com/2026/12/28/trump-calls-federal-reserve-the-biggest-enem
   Groq Qwen: PASS - All factual claims regarding Trump's statement about the Fed and his demand for rate cuts are directly supported by the sources, and the metadata matches.
 published to: website, Instagram Story
   -> posted https://x.com/FinanceHubW/status/web-a1abcacab8b0
----
-🇮🇳 INDIA GDP GROWTH SEEN AT 7.5% IN FY27
-
-📌 A survey forecasts India's economic growth at 7.5% for FY27.
-📊 India GDP growth: 7.5%
-💡 Faster growth usually leads to more jobs and business activity.
-#India
-
-📍 India · 📰 Economic Times · ✅ 6 sources
-https://economictimes.indiatimes.com/news/economy/finance/indias-fy27-gdp-growth-seen-at-75-inflation-at-53-ficci-survey/articleshow/137105324.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about 7.5% FY27 growth are directly supported by the cited Economic Times survey.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Economic Times article and the general statement is widely accepted.
-  Groq Qwen: PASS - All factual claims regarding the 7.5% GDP growth forecast for FY27, the source (FICCI survey reported by Economic Times), and the location are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-efcd4fd45581
-done: 2 post(s) this run
-=== run 2026-12-28T08:18:11Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 3
-87/171 sources returned news, 948 recent items
-re-check of earlier post: 1 fail / 3 pass
-211 new trusted stories, posting up to 1 this run
-skip (off-topic or nothing new): Trump says US launched strike against Cuba
----
-🇮🇳 GOLD AND SILVER PRICES FALL IN INDIA
-
-📌 MCX gold fell 1% to ₹1.24 lakh per 10g, and silver dropped 1.3% to ₹1.48 lakh/kg.
-📊 MCX Gold: ₹1.24 lakh/10g (-1%)
-
-📍 India · 📰 Mint · ✅ 7 sources
-https://www.livemint.com/market/commodities/mcx-gold-rate-today-falls-1-to-rs-1-24-lakh-10-grams-silver-price-at-rs-1-48-lakh-kg-check-support-resistance-levels-11798430169358.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All numerical and factual claims are directly supported by the Mint source.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the Mint source.
-  Groq Qwen: PASS - All factual claims regarding price movements, specific values, and source attribution are directly supported by the provided Mint source.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-0ed5250ee1a5
-done: 1 post(s) this run
-=== run 2026-12-28T07:17:05Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 8b8a4a26ad
-held post expired: f6b8e2f723
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-28T06:10:48Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-28T04:20:16Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
