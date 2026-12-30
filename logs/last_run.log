@@ -1,3 +1,64 @@
+=== run 2026-12-30T03:34:24Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 3
+--- special
+☕ Before markets open: today's 3 big stories
+
+1️⃣ 🇺🇸 US DOLLAR HITS 22-MONTH HIGH
+2️⃣ 🇬🇧 FOOD AND ENERGY INFLATION SEEN SURGING
+
+Confirmed by multiple sources, explained for everyone. @FinanceHubW
+published to: website, Instagram Story
+93/171 sources returned news, 845 recent items
+re-check of earlier post: 3 fail / 1 pass
+213 new trusted stories, posting up to 2 this run
+skip (off-topic or nothing new): Dollar perched near 22-month high ahead of Fed minutes
+---
+🇭🇰 CHINESE CHIP FIRMS SURGE IN HONG KONG DEBUTS
+
+📌 Two Chinese chip companies jumped on their first day of trading in Hong Kong, raising HK$973 million.
+📊 Total raised: HK$973M
+#IPO
+
+📍 Hong Kong · 📰 Business · ✅ 7 sources
+https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar
+  written by Gemini
+  Groq GPT-OSS: FAIL - The source only confirms CVA raised HK$450 million; it does not provide the combined HK$973 million total for both firms.
+  -> blocked by fact-check
+---
+🌏 ASIAN STOCKS MIXED AHEAD OF FED MINUTES
+
+📌 Asian shares traded mixed as investors awaited the US central bank meeting notes.
+💡 Central bank updates often shift market mood worldwide.
+#Stocks
+
+📍 Asia · 📰 marketscreener.com · ✅ 6 sources
+https://news.google.com/rss/articles/CBMiugFBVV95cUxOemFiSHNjUXBLcWJ5QlFDVjhUcExSVGZvbXhFUnJKUDlLQ2EwbU00NW52VTR1Yi04a3B4dGl2QmdQVmdHeUhJTVBaMnQ2RHBuMGFsdUp1YjJHVV9VU0tIT1ZRbHpDYmZONWdrTTBpSzlEMUgwekFfbG9Wc3RrTmJyWEpsLU9QMmNxTDJadE1zUFQtSE9vNWxXUjhncVdiRjFZa0JpRExmZGZ3T01BazZQajdBTnY4eC1aa3c?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly backed by the listed sources
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding mixed Asian stocks and the anticipation of Fed minutes are directly supported by the provided sources, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-09cc650237a7
+---
+🌐 GOLD PRICES HOLD STEADY
+
+📌 Gold prices stayed flat in Asia while traders wait for US central bank meeting notes.
+📊 Gold: Down 17% this year
+💡 Higher rates usually make gold less attractive.
+#Gold
+
+📍 Global · 📰 Economic Times · ✅ 2 sources
+https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-await-fed-minutes-for-rate-clues/articleshow/137155802.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the Economic Times article.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited source.
+  Groq Qwen: PASS - All factual claims regarding gold prices, the 17% decline, the reason for the wait (Fed minutes), and the general economic context are directly supported by the sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-0c600d0bd8fe
+done: 3 post(s) this run
 === run 2026-12-30T02:57:14Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1437,64 +1498,3 @@ https://news.google.com/rss/articles/CBMif0FVX3lxTFBLbHdmamp1NHBqVFdGbEhxd2h0WUt
 
 📌 Gold exchange-traded funds (funds tracking gold prices) drew a record Rs 58,476 crore.
 📊 Gold ETFs: Rs 58,476 crore
-#Gold
-
-📍 India · 📰 NDTV Profit
-https://news.google.com/rss/articles/CBMizAFBVV95cUxQN1EwT3JuMlNobFhLYVBtdktYcXltN3Fma2syMHd3UE43Sk9BUGdTaHRrUUZBNnpuQ2RpRHBodXB5ZFd1aUk1M3o5RGlMaHJ1ajA4N0JUNVBndzVEVWFPc0tPdmwxYW5CYzc4RlU2REhUS1hSN3BoUVdGNlAxXzdvbnZzTXNtV0ZIU1FyYWI2Z0w2WGt0X0lPQnYyUVE3UnFlOEhBT0FCUnROUk9uR2tKc2czaDJXV2Y4alJsVlQ2UE5ncll0UlJPNlZYZTPSAdQBQVVfeXFMTXQ1Y2IxQkd6MFU4emJrQzM5TUNmTkxFYlhXNWRBTzJDS19TU0VNOEZQSDlra3A2c1l5WUVMWWxka2l0bnhVVUlWdk9NSWlac1o3Y0dpa3NtWXh0eTdnMkVrdDctZDRaTllQd1pWV0R5UXBvelZla1pabGZlTzBTUzlQMWk3aWZMZGZiQzZmb2FxWkZiMG5CQmFyNUdha0Y0cUlpOFZFVG9MdnNJdGkxRU1fc2tjWlk1Q2RuZXdaTUV6TGhyT1VKYVZldklvc2ZTRURmWnA?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims (record Rs 58,476 crore inflow into gold ETFs) are directly supported by the NDTV Profit source.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the NDTV Profit source.
-  Groq Qwen: PASS - The factual claims regarding the record inflow of Rs 58,476 crore into Gold ETFs in India are directly supported by the source title, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-472bc3eb0737
-skip (off-topic or nothing new): Nifty's January curse: Anand James on why bulls should be cautious and 2 stocks to bet on
----
-🇵🇰 PETROL HITS RS458 IN PAKISTAN
-
-📌 Oil shock pushes petrol to Rs458 and diesel to Rs520 per litre.
-📊 Petrol: Rs458/litre
-💡 Higher fuel costs usually raise prices of everyday goods.
-#Pakistan
-
-📍 Pakistan · 📰 samaa tv · ✅ 2 sources
-https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGdabF9NN1RELXlwdmxUZXBmZkVVUVd5dUE5UE1OTGJPbWVFbG1fdXp6dmxLVlJCX3FEVTVSQlFObmpKY1Fsb2dYMUJYa18xZnRHWG9DcWs5UjlEUXBqOUthOHNoRWVTVlpzS0ZVd1NST3NGWTY0dlhrb2J5dWpwVkZKbVJVdkFJckNtaVdtc3gwazNNRy11dDBxa0U1ekhsWGVWbUtR?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All numbers, locations, and source attributions are directly supported by the cited articles.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding petrol and diesel prices, the location, and the sources are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-594b7cd6e575
-done: 3 post(s) this run
-=== run 2026-12-27T06:28:23Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 63b8c75d31
-daily cap: 12, room left in the last 24h: 3
-77/171 sources returned news, 544 recent items
-116 new trusted stories, posting up to 3 this run
----
-🌐 BITTENSOR TOKEN RISES AFTER SUPPLY CUTS AND MUSK AI POST
-
-📌 Crypto token $TAO rose after its supply was cut and Elon Musk mentioned AI.
-💡 Cutting supply can make a digital token more scarce and valuable.
-#Crypto
-
-📍 Global · 📰 Yahoo Finance
-https://news.google.com/rss/articles/CBMinwFBVV95cUxQTmlyZ0U4clpCNTVEcjhNTVpyeHE3QWVXR3dpRlBQMlA0bGJoQTFUWEtIeUhYU2ZUTWR3NWRJTExDNzhxQlhvcmZSZnNzbHhGRmx6U0J2Ykl4dmZmSU1uN3U5eExqaVJlSks0ZWJqNXdWVjE5V3k4YUFoTjdiSDI4MDdBODhsR1pnRGFBUDg4bVhVSW1lTnZvVHNKb0JOeTg?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the Yahoo Finance article.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the Yahoo Finance article.
-  Groq Qwen: PASS - The post accurately reflects the source headline regarding the TAO token's rise due to supply cuts and Elon Musk's AI mention, with the location and source correctly identified.
-  -> HOLD by risk gate: crypto: TOKEN; single stock: $TAO
----
-🇮🇳 INDIAN INDUSTRY ASKS FOR FASTER TAX REFUNDS IN BUDGET
-
-📌 Industry group CII asked the government for simpler tax rules and faster refunds.
-
-📍 India · 📰 Economic Times · ✅ 3 sources
-https://news.google.com/rss/articles/CBMiigJBVV95cUxNc0cyUERJdXhRakhaT2FLbWN0T0dqU3M2VXhHd0VDR1JaOTUxakMxYzlSNVk1UVpwcGZzRFVySS04RThQSEhMXzBranREM21TcDFsTU84S2gwdmhvaUUyM3gtMzFqbk5HZmQ4TERzN05HSzBVN2dGOTVPNzhWR1hCUjRvdzJiQjNFUWhTSFRVS2pxNHlGaXlYY3RmR2NTNjRlLTBuUXNaa3NUX3N5RnlxMzhtd045dGVVRWduQXVNZG9XMVFHM29HTkNDZW1BcXliV2FjU1IxanI5OFUtZEpLamVJaDZLcWVwbzlWQVdSTEtqWXFsRVdqVVp0TFZJWkFNOXNBQ0pwWUxQd9IBjwJBVV95cUxOWEFqeTJrbEFRVXpVNnNtVWdiaDNxcFFrMTB0cG5aR0M1ZzZxaWpBNWRweGpudVE0dmd3Q1c1WG02dXAwczFkbU9iRjBkVG1sNlZXZ183RDVSOFZQVGVWWkg2UFA2cTNpX1R4Nl9lUHloSl8zN2E0M3hBU0JQTnE3Z2NJUy1KVHZKX2pkNDZGTmNjLU9CaWFEVHM5V2hNMk1lbW5NTndmQkhRTlllbW50ckI4bnJ2SUhpdkxpN2J2a1pRS2lGYkRKUDFVRGRhVEkyTkJHd0xiOUstQmY3MFhUdkFpWnNQbWV5aEJKUGdHUnQyT1IwOHppUTRBaWU5SGZhX1dVcFZYazFFaFd0M1lJ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements about CII seeking simpler tax rules and faster refunds are confirmed by the three cited sources
