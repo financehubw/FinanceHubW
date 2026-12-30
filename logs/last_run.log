@@ -1,3 +1,86 @@
+=== run 2026-12-30T16:15:06Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+95/171 sources returned news, 998 recent items
+235 new trusted stories, posting up to 2 this run
+---
+🇺🇸 US STOCKS RISE ON AI REBOUND
+
+📌 The S&P 500 and Nasdaq opened higher as AI stocks recovered.
+📊 S&P 500: Up
+📊 Nasdaq: Up
+💡 Lower stock values can reduce retirement and investment savings.
+#Stocks
+
+📍 US · 📰 Economic Times · ✅ 27 sources
+https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-alphabet-google-gemini-ai-broadcom-amd-intel-nvidia-meta-apple-semiconductor-stocks-chip-stocks-treasury-yield-fed-meeting-minutes-interest-rates-fed-rate-hike-us-stock-market-today-wall-street-futures-santa-claus-rally-us-cuba-tensions-30th-december-2026/liveblog/137172246.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All stock movement claims are confirmed by the cited sources and the general explanation is accurate
+  Groq GPT-OSS 20B: FAIL - The claim of 27 sources is not supported by the provided list.
+  -> blocked by fact-check
+skip (off-topic or nothing new): Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom
+---
+🇪🇺 EURO FALLS AGAINST US DOLLAR
+
+📌 The euro drops in value as traders expect higher US interest rates than in Europe.
+💡 Higher interest rates usually make a currency stronger.
+#Forex
+
+📍 Europe · 📰 FXStreet · ✅ 3 sources
+https://news.google.com/rss/articles/CBMitAFBVV95cUxPOGlrNXgtemZCZkk2bGRuTExUU2lHUUliaUFRVURoRU9QaEZmODc5cXdmWWRJd1kyU0VJN0Q4djFSOG9pZjBqa0s0UGJnY0lnZ3g3RkJ3c2c5NVV5UV81ZHl0djBBZ3hWQkJLMDRsbWNRSlFrS3U0QnhCVG1fbWEzVDYtSzlOdjktcHhzVkQ5WjBnNndhNXR6cllfSzNwUnMybGpkakNqZHNzdlRLLUM2WV9rZDk?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about euro falling, trader expectations, and the general interest‑rate effect are directly supported by the FXStreet sources
+  Groq GPT-OSS 20B: FAIL - The post claims there are 3 sources, but the source list contains 6 entries, so the number of sources is unsupported.
+  -> blocked by fact-check
+---
+🇺🇸 GOLD HITS ONE-MONTH LOW
+
+📌 Gold prices dropped to a one-month low due to a strong US dollar.
+💡 A stronger dollar often makes dollar-priced gold costlier for other countries.
+#Gold
+
+📍 US · 📰 Business Upturn · ✅ 3 sources
+https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOF9tQ3JhSU9LcG1sZVJKYUFWNWVER1ktX2Q1enM4S3pqbjFWaTRVR2NvV21ab3V2R0pYS0dfZmhtSm1aWEpoTFBZY3JRTDNsNWtsSkRJQWczY2FxTHFSd25aQjdQRUhFeHl5c2tOUlpaTkZiSnZxdlZZaHFSQjdmUzUwS1I2YnEta1JrU1hjSzA0X1dyNU5aTHNKdmVIbF8zZWtMTkIxeDBFRDg1d2RhZzNVbDBOMks1Mk1iaF9pMF9TSGlEalhQRWpUdk9IR0JKNFE?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims three sources support the gold claim, but only two of the listed sources are about gold; the third is unrelated.
+  -> blocked by fact-check
+---
+🇺🇸 OIL PRICES FALL 2% TO 3%
+
+📌 Crude oil prices dropped after US crude inventories (stored oil supplies) unexpectedly grew.
+📊 Oil: -2% to -3%
+💡 Lower oil prices usually make fuel and energy costs cheaper.
+#Oil
+
+📍 US · 📰 Share Talk · ✅ 4 sources
+https://news.google.com/rss/articles/CBMitwFBVV95cUxQMXhpdmF2WTNnbW1WVDFpT0ViekRuTVhUTmVBQkFHU0lQeVRXUnBCNEVCQkdYYkUtbnh5VXFwZ2xkRzg1eUlzRXduZl81b1RrZ0tTRzdvZDQ0ME01bExiRDFwd3AtdUdFcnRtQVJLWUNtZFVGeUdqaWtQYnAtZ1I4WUk4OGY4RGh3NmFZUFVzUXZka25KaXBWbkx4MGR6dC1scEt0RDlJbnJSb29nYjdpSDVSZGlzWUU?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about the price drop, inventory increase, and general effect are directly supported by the cited sources
+  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
+  Groq Qwen: PASS - All factual claims regarding the 2-3% drop in oil prices due to unexpected US inventory growth are supported by the sources, and the location and source attribution are correct.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: PASS - All factual claims, percentages, and sources are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-266912f517db
+skip (off-topic or nothing new): US Stock markets holiday 31st Dec 2026: Are Nasdaq, S&amp;P 500 and Dow Jones open or closed on New Year's Eve?
+---
+🇺🇸 US TREASURY YIELDS RISE
+
+📌 Bond returns (yields) went up as traders waited for official Fed notes.
+💡 Higher yields can push borrowing costs up.
+#Fed
+
+📍 US · 📰 International: Top News And Analysis · ✅ 4 sources
+https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about yields rising, trader waiting for Fed minutes, location, source count, and general explanation are supported by the listed sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the rise in US Treasury yields and the anticipation of Fed minutes are directly supported by the provided sources, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-f92bd31b7fe2
+done: 2 post(s) this run
 === run 2026-12-30T14:31:59Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1415,86 +1498,3 @@ models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, Open
 daily cap: 12, room left in the last 24h: 2
 75/171 sources returned news, 518 recent items
 110 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-27T22:09:08Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-62/171 sources returned news, 475 recent items
-101 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-27T19:33:44Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: acd4fa6e95
-held post expired: d5eb05a33c
-daily cap: 12, room left in the last 24h: 3
-76/171 sources returned news, 515 recent items
-138 new trusted stories, posting up to 1 this run
-skip (off-topic or nothing new): The Economic Times Briefing: Business News, Personal Finance, Financial News, India Stock Market Investing, Economy News, SENSEX, NIFTY, NSE, BSE Live, IPO News
----
-🌐 BITCOIN ETFS REBOUND
-
-📌 Bitcoin exchange-traded funds (funds tracking asset prices) gained 282 million dollars.
-📊 $BTC ETF: +$282M
-💡 Inflows show changing interest in crypto assets.
-#Crypto
-
-📍 Global · 📰 The Block
-https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about $282 M inflow into Bitcoin ETFs are directly supported by the cited Block article.
-  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
-  Groq Qwen: PASS - The post accurately reflects the $282 million inflow for Bitcoin ETFs reported by The Block, and the general explanation in the 💡 line is factually correct without making specific predictions.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC; fact-check only just passed (2 checkers)
-skip (off-topic or nothing new): Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday
----
-🇮🇷 IRAN WORKERS FACE RUNAWAY INFLATION
-
-📌 Salaries grow in the new wartime budget, but fail to keep up with surging prices.
-💡 High inflation (rapidly rising prices) reduces the real value of earnings.
-#Inflation
-
-📍 Iran · 📰 Al Jazeera · ✅ 2 sources
-https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the Al Jazeera article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Al Jazeera article and the explanation is a generally accepted fact.
-  Groq Qwen: PASS - All factual claims regarding the wartime budget, salary increases, and inflation are directly supported by the provided Al Jazeera sources, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-203fbacdd0e3
-done: 1 post(s) this run
-=== run 2026-12-27T17:07:29Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 337b27b6ce
-daily cap: 12, room left in the last 24h: 3
-60/171 sources returned news, 430 recent items
-135 new trusted stories, posting up to 2 this run
----
-🌐 GOLD FALLS 16% AND SILVER DROPS 41% IN 2026
-
-📌 Metal prices fell in 2026, with gold dropping 16% and silver falling 41%.
-📊 Gold: -16%
-💡 Lower metal prices can make buying gold and silver cheaper for buyers.
-#Gold
-
-📍 Global · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/money/personal-finance/gold-falls-16-silver-drops-41-in-2026-what-drove-the-sharp-correction-in-metal-prices-and-what-investors-should-know-11798390084235.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All percentages, year, and context are directly confirmed by the Livemint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source.
-  Groq Qwen: PASS - All factual claims regarding the percentage drops in gold and silver in 2026 are directly supported by the source title and summary, and the source attribution matches.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-08a0302791a0
-skip (off-topic or nothing new): U.S. Stock Market: S&P 500, Nasdaq, Dow Jones set to be driven by key factors on last Monday of 2026, chec
----
