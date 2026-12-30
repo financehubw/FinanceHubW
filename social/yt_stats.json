@@ -5,38 +5,9 @@
   "hiddenSubscriberCount": false,
   "videoCount": "206"
  },
- "analytics": "ok",
- "traffic_sources": {
-  "SHORTS": 82413,
-  "YT_SEARCH": 2568,
-  "YT_OTHER_PAGE": 1604,
-  "YT_CHANNEL": 293,
-  "SUBSCRIBER": 40,
-  "EXT_URL": 36,
-  "HASHTAGS": 8,
-  "NO_LINK_OTHER": 7,
-  "SOUND_PAGE": 4,
-  "RELATED_VIDEO": 3,
-  "NOTIFICATION": 3,
-  "PLAYLIST": 2
- },
- "countries": {
-  "US": 63823,
-  "CA": 3655,
-  "GB": 2527,
-  "AU": 1316,
-  "DE": 963,
-  "IN": 908,
-  "NL": 438,
-  "IE": 356,
-  "SE": 157,
-  "ZA": 111,
-  "BE": 96,
-  "FR": 93,
-  "PH": 72,
-  "CH": 56,
-  "PL": 55
- },
+ "analytics": "{\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"errors\": [\n      {\n        \"message\": \"Internal error encountered.\",\n        \"domain\": \"global\",\n        \"reason\": \"backendError\"\n      }\n    ],\n    \"status\": \"INTERNAL\"\n  }\n}\n",
+ "traffic_sources": {},
+ "countries": {},
  "videos": [
   {
    "id": "yNfP99LSP4E",
@@ -46,11 +17,7 @@
    "duration": "PT21S",
    "views": 475,
    "likes": 4,
-   "comments": 0,
-   "avg_view_pct": 52.3,
-   "avg_view_sec": 10,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 0
   },
   {
    "id": "rQPTKTejUpM",
@@ -60,11 +27,7 @@
    "duration": "PT16S",
    "views": 102,
    "likes": 1,
-   "comments": 0,
-   "avg_view_pct": 64.3,
-   "avg_view_sec": 10,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 0
   },
   {
    "id": "757-gKWyCDQ",
@@ -74,11 +37,7 @@
    "duration": "PT18S",
    "views": 78,
    "likes": 0,
-   "comments": 0,
-   "avg_view_pct": 67.1,
-   "avg_view_sec": 12,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 0
   },
   {
    "id": "rs7xO5MRc3U",
@@ -88,11 +47,7 @@
    "duration": "PT23S",
    "views": 22,
    "likes": 0,
-   "comments": 0,
-   "avg_view_pct": 61.4,
-   "avg_view_sec": 14,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 0
   },
   {
    "id": "kWeIUBxcdy4",
@@ -102,11 +57,7 @@
    "duration": "PT16S",
    "views": 2,
    "likes": 0,
-   "comments": 0,
-   "avg_view_pct": 94.8,
-   "avg_view_sec": 15,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 0
   },
   {
    "id": "em5KMILUGl0",
@@ -116,11 +67,7 @@
    "duration": "PT24S",
    "views": 271,
    "likes": 5,
-   "comments": 0,
-   "avg_view_pct": 68.2,
-   "avg_view_sec": 16,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 0
   },
   {
    "id": "0fvp4V_448w",
@@ -130,11 +77,7 @@
    "duration": "PT25S",
    "views": 33,
    "likes": 0,
-   "comments": 0,
-   "avg_view_pct": 33.8,
-   "avg_view_sec": 8,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 0
   },
   {
    "id": "kOdjU6X2fjw",
@@ -144,11 +87,7 @@
    "duration": "PT20S",
    "views": 1,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 0,
-   "avg_view_sec": 0,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "Zes-1A7ubsw",
@@ -158,11 +97,7 @@
    "duration": "PT31S",
    "views": 1040,
    "likes": 5,
-   "comments": 3,
-   "avg_view_pct": 75.7,
-   "avg_view_sec": 23,
-   "subs_gained": 1,
-   "shares": 1
+   "comments": 3
   },
   {
    "id": "2oHoMvAixbE",
@@ -172,11 +107,7 @@
    "duration": "PT18S",
    "views": 26,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 71.2,
-   "avg_view_sec": 12,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "sh0-7SWR2bc",
@@ -186,11 +117,7 @@
    "duration": "PT19S",
    "views": 2,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 16.3,
-   "avg_view_sec": 3,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "umkVPMMBWHk",
@@ -200,11 +127,7 @@
    "duration": "PT20S",
    "views": 264,
    "likes": 2,
-   "comments": 1,
-   "avg_view_pct": 78.0,
-   "avg_view_sec": 15,
-   "subs_gained": 1,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "0mWiSY_ziw8",
@@ -214,11 +137,7 @@
    "duration": "PT17S",
    "views": 25,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 40.5,
-   "avg_view_sec": 6,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "Es8bf9MbWKs",
@@ -228,11 +147,7 @@
    "duration": "PT18S",
    "views": 37,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 101.0,
-   "avg_view_sec": 18,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "zdkxDvl4iFo",
@@ -242,11 +157,7 @@
    "duration": "PT19S",
    "views": 47,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 63.3,
-   "avg_view_sec": 12,
-   "subs_gained": 0,
-   "shares": 1
+   "comments": 1
   },
   {
    "id": "T-slk2ixlrI",
@@ -256,11 +167,7 @@
    "duration": "PT15S",
    "views": 14,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 32.5,
-   "avg_view_sec": 4,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "foeMNx2xc10",
@@ -270,11 +177,7 @@
    "duration": "PT17S",
    "views": 28,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 100.0,
-   "avg_view_sec": 16,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "2oHmnrWN3H4",
@@ -284,11 +187,7 @@
    "duration": "PT21S",
    "views": 19,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 40.4,
-   "avg_view_sec": 8,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "ILroImlP6go",
@@ -298,11 +197,7 @@
    "duration": "PT14S",
    "views": 19,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 120.5,
-   "avg_view_sec": 16,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "dFxZ2gKHrn0",
@@ -312,11 +207,7 @@
    "duration": "PT16S",
    "views": 13,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 101.8,
-   "avg_view_sec": 16,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "-qTry0G9T1Y",
@@ -326,11 +217,7 @@
    "duration": "PT14S",
    "views": 235,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 65.2,
-   "avg_view_sec": 9,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "4qhcdQ8mtr8",
@@ -340,11 +227,7 @@
    "duration": "PT16S",
    "views": 95,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 71.8,
-   "avg_view_sec": 11,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "fiddrA5mOqM",
@@ -354,11 +237,7 @@
    "duration": "PT26S",
    "views": 81,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 54.4,
-   "avg_view_sec": 14,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "R0WZMF3ZNr4",
@@ -368,11 +247,7 @@
    "duration": "PT26S",
    "views": 133,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 91.1,
-   "avg_view_sec": 23,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "aQ6DUSIjmxU",
@@ -382,11 +257,7 @@
    "duration": "PT32S",
    "views": 46,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 47.3,
-   "avg_view_sec": 15,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "vxDzuaNJulo",
@@ -396,11 +267,7 @@
    "duration": "PT17S",
    "views": 32,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 53.1,
-   "avg_view_sec": 9,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "4szkjKSn-jA",
@@ -410,11 +277,7 @@
    "duration": "PT31S",
    "views": 67,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 55.5,
-   "avg_view_sec": 17,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "oBo8QbBT8Tw",
@@ -424,11 +287,7 @@
    "duration": "PT36S",
    "views": 35,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 48.6,
-   "avg_view_sec": 17,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "bd5aJuyjo8Y",
@@ -438,11 +297,7 @@
    "duration": "PT26S",
    "views": 195,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 76.8,
-   "avg_view_sec": 19,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "B4YeM3XlOwk",
@@ -452,11 +307,7 @@
    "duration": "PT24S",
    "views": 92,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 70.8,
-   "avg_view_sec": 17,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "wQ6Ed_6ahj8",
@@ -466,11 +317,7 @@
    "duration": "PT29S",
    "views": 4298,
    "likes": 61,
-   "comments": 2,
-   "avg_view_pct": 100.7,
-   "avg_view_sec": 29,
-   "subs_gained": 2,
-   "shares": 7
+   "comments": 2
   },
   {
    "id": "6i3033fF3B4",
@@ -480,11 +327,7 @@
    "duration": "PT17S",
    "views": 97,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 59.2,
-   "avg_view_sec": 10,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "QTETFzWwr1c",
@@ -494,11 +337,7 @@
    "duration": "PT10S",
    "views": 5,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 87.6,
-   "avg_view_sec": 8,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "kGavwRgGC1E",
@@ -508,11 +347,7 @@
    "duration": "PT24S",
    "views": 70,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 62.8,
-   "avg_view_sec": 15,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "KuVzYKh8lJQ",
@@ -522,11 +357,7 @@
    "duration": "PT18S",
    "views": 88,
    "likes": 2,
-   "comments": 1,
-   "avg_view_pct": 85.2,
-   "avg_view_sec": 15,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "SIoj4UTQfH4",
@@ -536,11 +367,7 @@
    "duration": "PT24S",
    "views": 1250,
    "likes": 5,
-   "comments": 1,
-   "avg_view_pct": 49.4,
-   "avg_view_sec": 11,
-   "subs_gained": 0,
-   "shares": 1
+   "comments": 1
   },
   {
    "id": "-C8VeufkIY4",
@@ -550,11 +377,7 @@
    "duration": "PT26S",
    "views": 52,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 79.3,
-   "avg_view_sec": 20,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "cNuvUk5yHjI",
@@ -564,11 +387,7 @@
    "duration": "PT19S",
    "views": 2083,
    "likes": 15,
-   "comments": 3,
-   "avg_view_pct": 92,
-   "avg_view_sec": 17,
-   "subs_gained": 0,
-   "shares": 1
+   "comments": 3
   },
   {
    "id": "2c487mK0xTw",
@@ -578,11 +397,7 @@
    "duration": "PT28S",
    "views": 245,
    "likes": 4,
-   "comments": 1,
-   "avg_view_pct": 48.4,
-   "avg_view_sec": 13,
-   "subs_gained": 1,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "q6F3GK0qS4A",
@@ -592,11 +407,7 @@
    "duration": "PT10S",
    "views": 210,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 100.5,
-   "avg_view_sec": 10,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "plzfW_L_v3I",
@@ -606,11 +417,7 @@
    "duration": "PT15S",
    "views": 2310,
    "likes": 27,
-   "comments": 3,
-   "avg_view_pct": 81.9,
-   "avg_view_sec": 12,
-   "subs_gained": 1,
-   "shares": 0
+   "comments": 3
   },
   {
    "id": "jTcVc7oNh3w",
@@ -620,11 +427,7 @@
    "duration": "PT27S",
    "views": 159,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 45.1,
-   "avg_view_sec": 12,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "Ly0PaMVa7_M",
@@ -634,11 +437,7 @@
    "duration": "PT19S",
    "views": 1880,
    "likes": 9,
-   "comments": 1,
-   "avg_view_pct": 89.0,
-   "avg_view_sec": 16,
-   "subs_gained": 1,
-   "shares": 1
+   "comments": 1
   },
   {
    "id": "QMC1VKVXkn0",
@@ -648,11 +447,7 @@
    "duration": "PT12S",
    "views": 128,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 109.9,
-   "avg_view_sec": 13,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "niYcJfFmCiI",
@@ -662,11 +457,7 @@
    "duration": "PT17S",
    "views": 9759,
    "likes": 63,
-   "comments": 20,
-   "avg_view_pct": 110.5,
-   "avg_view_sec": 18,
-   "subs_gained": 3,
-   "shares": 20
+   "comments": 20
   },
   {
    "id": "lFeNNxqha8A",
@@ -676,11 +467,7 @@
    "duration": "PT33S",
    "views": 149,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 63.9,
-   "avg_view_sec": 21,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "g7yZiMNcFhI",
@@ -690,11 +477,7 @@
    "duration": "PT21S",
    "views": 640,
    "likes": 3,
-   "comments": 4,
-   "avg_view_pct": 65.6,
-   "avg_view_sec": 13,
-   "subs_gained": 1,
-   "shares": 0
+   "comments": 4
   },
   {
    "id": "vxpIpg17p5s",
@@ -704,11 +487,7 @@
    "duration": "PT11S",
    "views": 149,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 64.7,
-   "avg_view_sec": 7,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "Z3e6KDOoK08",
@@ -718,11 +497,7 @@
    "duration": "PT20S",
    "views": 1253,
    "likes": 17,
-   "comments": 1,
-   "avg_view_pct": 88.1,
-   "avg_view_sec": 17,
-   "subs_gained": 1,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "ffrZdrw-rf0",
@@ -732,11 +507,7 @@
    "duration": "PT27S",
    "views": 54,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 54.5,
-   "avg_view_sec": 14,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "aJQ1JZGvrNU",
@@ -746,11 +517,7 @@
    "duration": "PT29S",
    "views": 1405,
    "likes": 22,
-   "comments": 1,
-   "avg_view_pct": 54.6,
-   "avg_view_sec": 15,
-   "subs_gained": 2,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "HjPrsUlRweA",
@@ -760,11 +527,7 @@
    "duration": "PT12S",
    "views": 85,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 100.6,
-   "avg_view_sec": 12,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "El_OfTHnQyU",
@@ -774,11 +537,7 @@
    "duration": "PT15S",
    "views": 1138,
    "likes": 9,
-   "comments": 2,
-   "avg_view_pct": 87.2,
-   "avg_view_sec": 13,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 2
   },
   {
    "id": "EkbQ6tmeDFo",
@@ -788,11 +547,7 @@
    "duration": "PT22S",
    "views": 65,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 47.0,
-   "avg_view_sec": 10,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "U-9joXvQYkc",
@@ -802,11 +557,7 @@
    "duration": "PT28S",
    "views": 1107,
    "likes": 14,
-   "comments": 2,
-   "avg_view_pct": 81.2,
-   "avg_view_sec": 22,
-   "subs_gained": 1,
-   "shares": 3
+   "comments": 2
   },
   {
    "id": "_0reUDS6vM4",
@@ -816,11 +567,7 @@
    "duration": "PT30S",
    "views": 33,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 15.0,
-   "avg_view_sec": 4,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "qra-B1eMmi4",
@@ -830,11 +577,7 @@
    "duration": "PT17S",
    "views": 332,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 68.2,
-   "avg_view_sec": 11,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "9PSLhMSJLdU",
@@ -844,11 +587,7 @@
    "duration": "PT27S",
    "views": 32,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 17.5,
-   "avg_view_sec": 4,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "nnY5A1giww8",
@@ -858,11 +597,7 @@
    "duration": "PT14S",
    "views": 32,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 51.3,
-   "avg_view_sec": 7,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "pjeQE5bODvo",
@@ -872,11 +607,7 @@
    "duration": "PT11S",
    "views": 557,
    "likes": 3,
-   "comments": 1,
-   "avg_view_pct": 97.5,
-   "avg_view_sec": 10,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "XBmTRh1J0zU",
@@ -886,11 +617,7 @@
    "duration": "PT27S",
    "views": 27,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 38.2,
-   "avg_view_sec": 10,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "mxM_MXFUDFI",
@@ -900,11 +627,7 @@
    "duration": "PT19S",
    "views": 1374,
    "likes": 17,
-   "comments": 2,
-   "avg_view_pct": 84.9,
-   "avg_view_sec": 16,
-   "subs_gained": 0,
-   "shares": 3
+   "comments": 2
   },
   {
    "id": "xwAo9DVueJw",
@@ -914,11 +637,7 @@
    "duration": "PT31S",
    "views": 92,
    "likes": 2,
-   "comments": 1,
-   "avg_view_pct": 59.2,
-   "avg_view_sec": 18,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "h06trBkfycA",
@@ -928,11 +647,7 @@
    "duration": "PT21S",
    "views": 51,
    "likes": 2,
-   "comments": 1,
-   "avg_view_pct": 50.7,
-   "avg_view_sec": 10,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "-dB0U05_Nm0",
@@ -942,11 +657,7 @@
    "duration": "PT27S",
    "views": 1408,
    "likes": 13,
-   "comments": 1,
-   "avg_view_pct": 86.6,
-   "avg_view_sec": 23,
-   "subs_gained": 1,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "fI2aN7uRhfg",
@@ -956,11 +667,7 @@
    "duration": "PT24S",
    "views": 48,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 63.3,
-   "avg_view_sec": 15,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "T47fznQt5Io",
@@ -970,11 +677,7 @@
    "duration": "PT11S",
    "views": 347,
    "likes": 5,
-   "comments": 1,
-   "avg_view_pct": 90,
-   "avg_view_sec": 9,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "t49Uwn-ldvI",
@@ -984,11 +687,7 @@
    "duration": "PT25S",
    "views": 66,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 50.2,
-   "avg_view_sec": 12,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "CFSjBDy_91w",
@@ -998,11 +697,7 @@
    "duration": "PT13S",
    "views": 390,
    "likes": 4,
-   "comments": 1,
-   "avg_view_pct": 78.8,
-   "avg_view_sec": 10,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "2LJp3UL9wKQ",
@@ -1012,11 +707,7 @@
    "duration": "PT19S",
    "views": 101,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 48.5,
-   "avg_view_sec": 9,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "w6VlTSNxGpI",
@@ -1026,11 +717,7 @@
    "duration": "PT34S",
    "views": 255,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 30,
-   "avg_view_sec": 10,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "nlyrpYNHYWM",
@@ -1040,11 +727,7 @@
    "duration": "PT31S",
    "views": 88,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 83.3,
-   "avg_view_sec": 25,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "0jwpQesVFlA",
@@ -1054,11 +737,7 @@
    "duration": "PT41S",
    "views": 107,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 25.4,
-   "avg_view_sec": 10,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "tcO1pHYsX9U",
@@ -1068,11 +747,7 @@
    "duration": "PT22S",
    "views": 31,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 27.3,
-   "avg_view_sec": 6,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "riuZMPaOess",
@@ -1082,11 +757,7 @@
    "duration": "PT30S",
    "views": 1088,
    "likes": 6,
-   "comments": 1,
-   "avg_view_pct": 43.9,
-   "avg_view_sec": 13,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "HRij5YllozU",
@@ -1096,11 +767,7 @@
    "duration": "PT19S",
    "views": 87,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 56.1,
-   "avg_view_sec": 10,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "Kgn4jKFFiCA",
@@ -1110,11 +777,7 @@
    "duration": "PT35S",
    "views": 992,
    "likes": 6,
-   "comments": 1,
-   "avg_view_pct": 38.4,
-   "avg_view_sec": 13,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "bUaPEjNSdqk",
@@ -1124,11 +787,7 @@
    "duration": "PT21S",
    "views": 82,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 65.8,
-   "avg_view_sec": 13,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "Q93s3qrgHD0",
@@ -1138,11 +797,7 @@
    "duration": "PT20S",
    "views": 11,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 47.8,
-   "avg_view_sec": 9,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "J4HFcIi0B2c",
@@ -1152,11 +807,7 @@
    "duration": "PT20S",
    "views": 1,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 0,
-   "avg_view_sec": 0,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "HJ7CkcjRDpI",
@@ -1166,11 +817,7 @@
    "duration": "PT21S",
    "views": 3,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 102.1,
-   "avg_view_sec": 21,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "mRH1tk5s11s",
@@ -1180,11 +827,7 @@
    "duration": "PT23S",
    "views": 4,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 108.4,
-   "avg_view_sec": 24,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "fJgniGe5Tus",
@@ -1194,11 +837,7 @@
    "duration": "PT21S",
    "views": 370,
    "likes": 2,
-   "comments": 1,
-   "avg_view_pct": 60.0,
-   "avg_view_sec": 12,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "LKqWxZIVv3A",
@@ -1208,11 +847,7 @@
    "duration": "PT17S",
    "views": 95,
    "likes": 1,
-   "comments": 3,
-   "avg_view_pct": 71.4,
-   "avg_view_sec": 12,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 3
   },
   {
    "id": "umrF7U8jrfQ",
@@ -1222,11 +857,7 @@
    "duration": "PT14S",
    "views": 11,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 87.7,
-   "avg_view_sec": 12,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "mGqqtqysuDc",
@@ -1236,11 +867,7 @@
    "duration": "PT20S",
    "views": 1003,
    "likes": 3,
-   "comments": 1,
-   "avg_view_pct": 58.7,
-   "avg_view_sec": 11,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "dhdTk5uzAQc",
@@ -1250,11 +877,7 @@
    "duration": "PT21S",
    "views": 13,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 191.2,
-   "avg_view_sec": 40,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "mLr_yZMhawU",
@@ -1264,11 +887,7 @@
    "duration": "PT24S",
    "views": 1074,
    "likes": 12,
-   "comments": 2,
-   "avg_view_pct": 79.7,
-   "avg_view_sec": 19,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 2
   },
   {
    "id": "C8Zm-LiVFoI",
@@ -1278,11 +897,7 @@
    "duration": "PT23S",
    "views": 4,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 0,
-   "avg_view_sec": 0,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "9ue5L-phIW4",
@@ -1292,11 +907,7 @@
    "duration": "PT20S",
    "views": 16,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 34.8,
-   "avg_view_sec": 6,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "gGEIA_b5DOE",
@@ -1306,11 +917,7 @@
    "duration": "PT20S",
    "views": 1759,
    "likes": 27,
-   "comments": 3,
-   "avg_view_pct": 77.2,
-   "avg_view_sec": 15,
-   "subs_gained": 0,
-   "shares": 4
+   "comments": 3
   },
   {
    "id": "7hVcj52Y9nw",
@@ -1320,11 +927,7 @@
    "duration": "PT21S",
    "views": 352,
    "likes": 4,
-   "comments": 5,
-   "avg_view_pct": 81.4,
-   "avg_view_sec": 17,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 5
   },
   {
    "id": "almkdxfCoZE",
@@ -1334,11 +937,7 @@
    "duration": "PT21S",
    "views": 78,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 63.0,
-   "avg_view_sec": 13,
-   "subs_gained": 1,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "f3qAnUogcyY",
@@ -1348,11 +947,7 @@
    "duration": "PT19S",
    "views": 770,
    "likes": 12,
-   "comments": 6,
-   "avg_view_pct": 100.0,
-   "avg_view_sec": 19,
-   "subs_gained": 1,
-   "shares": 0
+   "comments": 6
   },
   {
    "id": "OFZ9UPC9SPQ",
@@ -1362,11 +957,7 @@
    "duration": "PT23S",
    "views": 1398,
    "likes": 17,
-   "comments": 5,
-   "avg_view_pct": 76.5,
-   "avg_view_sec": 17,
-   "subs_gained": 1,
-   "shares": 1
+   "comments": 5
   },
   {
    "id": "CLdAktRxrO0",
@@ -1376,11 +967,7 @@
    "duration": "PT21S",
    "views": 71,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 56.0,
-   "avg_view_sec": 11,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "OIc5UhQByCc",
@@ -1390,11 +977,7 @@
    "duration": "PT19S",
    "views": 975,
    "likes": 12,
-   "comments": 3,
-   "avg_view_pct": 75.0,
-   "avg_view_sec": 14,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 3
   },
   {
    "id": "1FilavureBU",
@@ -1404,11 +987,7 @@
    "duration": "PT20S",
    "views": 112,
    "likes": 1,
-   "comments": 2,
-   "avg_view_pct": 63.3,
-   "avg_view_sec": 12,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 2
   },
   {
    "id": "emtp1zxd_g0",
@@ -1418,11 +997,7 @@
    "duration": "PT18S",
    "views": 45,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 77.0,
-   "avg_view_sec": 13,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "fNDw-hwVp5g",
@@ -1432,11 +1007,7 @@
    "duration": "PT17S",
    "views": 29,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 68.5,
-   "avg_view_sec": 11,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "tm7mLLhkFLQ",
@@ -1446,11 +1017,7 @@
    "duration": "PT23S",
    "views": 183,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 53.8,
-   "avg_view_sec": 12,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "iU-6Jcs0sWw",
@@ -1460,11 +1027,7 @@
    "duration": "PT22S",
    "views": 143,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 92.0,
-   "avg_view_sec": 20,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "mCngp94mPmk",
@@ -1474,11 +1037,7 @@
    "duration": "PT13S",
    "views": 32,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 48.6,
-   "avg_view_sec": 6,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "w0aZ7Sz8NKQ",
@@ -1488,11 +1047,7 @@
    "duration": "PT26S",
    "views": 1010,
    "likes": 6,
-   "comments": 6,
-   "avg_view_pct": 54.6,
-   "avg_view_sec": 14,
-   "subs_gained": 2,
-   "shares": 1
+   "comments": 6
   },
   {
    "id": "O4OsaIPp9y0",
@@ -1502,11 +1057,7 @@
    "duration": "PT43S",
    "views": 131,
    "likes": 3,
-   "comments": 1,
-   "avg_view_pct": 33.1,
-   "avg_view_sec": 14,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "2u61RdbD4Pc",
@@ -1516,11 +1067,7 @@
    "duration": "PT16S",
    "views": 50,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 93.3,
-   "avg_view_sec": 14,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "nBIa8CNB1CY",
@@ -1530,11 +1077,7 @@
    "duration": "PT39S",
    "views": 333,
    "likes": 1,
-   "comments": 2,
-   "avg_view_pct": 49.3,
-   "avg_view_sec": 19,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 2
   },
   {
    "id": "2VYVt0ZGEWw",
@@ -1544,11 +1087,7 @@
    "duration": "PT20S",
    "views": 947,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 61.3,
-   "avg_view_sec": 12,
-   "subs_gained": 1,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "SyuZFnOULCI",
@@ -1558,11 +1097,7 @@
    "duration": "PT19S",
    "views": 20,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 90.4,
-   "avg_view_sec": 17,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "xjAsxHAnUwo",
@@ -1572,11 +1107,7 @@
    "duration": "PT36S",
    "views": 206,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 39.9,
-   "avg_view_sec": 14,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "lAc8CEqwnCM",
@@ -1586,11 +1117,7 @@
    "duration": "PT30S",
    "views": 382,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 36.6,
-   "avg_view_sec": 10,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "7m1AzPnHXp0",
@@ -1600,11 +1127,7 @@
    "duration": "PT13S",
    "views": 60,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 81.1,
-   "avg_view_sec": 10,
-   "subs_gained": 1,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "vPhWDpvTxL0",
@@ -1614,11 +1137,7 @@
    "duration": "PT37S",
    "views": 232,
    "likes": 1,
-   "comments": 3,
-   "avg_view_pct": 57.2,
-   "avg_view_sec": 21,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 3
   },
   {
    "id": "zWy-H1HD014",
@@ -1628,11 +1147,7 @@
    "duration": "PT31S",
    "views": 210,
    "likes": 5,
-   "comments": 1,
-   "avg_view_pct": 44.4,
-   "avg_view_sec": 13,
-   "subs_gained": 1,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "FgcjOYFwxkc",
@@ -1642,11 +1157,7 @@
    "duration": "PT19S",
    "views": 66,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 44.8,
-   "avg_view_sec": 8,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "QCojAkrl1Ts",
@@ -1656,11 +1167,7 @@
    "duration": "PT36S",
    "views": 420,
    "likes": 5,
-   "comments": 5,
-   "avg_view_pct": 56.9,
-   "avg_view_sec": 20,
-   "subs_gained": 1,
-   "shares": 0
+   "comments": 5
   },
   {
    "id": "mU5XkhPRfI0",
@@ -1670,11 +1177,7 @@
    "duration": "PT20S",
    "views": 86,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 100.8,
-   "avg_view_sec": 20,
-   "subs_gained": 0,
-   "shares": 1
+   "comments": 1
   },
   {
    "id": "9aFY0PgS-bM",
@@ -1684,11 +1187,7 @@
    "duration": "PT35S",
    "views": 229,
    "likes": 2,
-   "comments": 4,
-   "avg_view_pct": 82,
-   "avg_view_sec": 28,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 4
   },
   {
    "id": "udwAgdB3IQA",
@@ -1698,11 +1197,7 @@
    "duration": "PT34S",
    "views": 170,
    "likes": 6,
-   "comments": 2,
-   "avg_view_pct": 49.2,
-   "avg_view_sec": 16,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 2
   },
   {
    "id": "GatCN64Vh9I",
@@ -1712,11 +1207,7 @@
    "duration": "PT19S",
    "views": 64,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 60.8,
-   "avg_view_sec": 11,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "4tlKMaoB95U",
@@ -1726,11 +1217,7 @@
    "duration": "PT16S",
    "views": 17,
    "likes": 2,
-   "comments": 1,
-   "avg_view_pct": 48.5,
-   "avg_view_sec": 7,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "CLNGqxcjc0o",
@@ -1740,11 +1227,7 @@
    "duration": "PT16S",
    "views": 45,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 69.9,
-   "avg_view_sec": 11,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "3rRPnsNKDAw",
@@ -1754,11 +1237,7 @@
    "duration": "PT22S",
    "views": 1260,
    "likes": 16,
-   "comments": 4,
-   "avg_view_pct": 63.1,
-   "avg_view_sec": 13,
-   "subs_gained": 0,
-   "shares": 1
+   "comments": 4
   },
   {
    "id": "dp3GZxNrj8o",
@@ -1768,11 +1247,7 @@
    "duration": "PT12S",
    "views": 30,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 52.4,
-   "avg_view_sec": 6,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "zT3ibTk71uI",
@@ -1782,11 +1257,7 @@
    "duration": "PT13S",
    "views": 26,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 68.8,
-   "avg_view_sec": 8,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "T1i9TLYtcfw",
@@ -1796,11 +1267,7 @@
    "duration": "PT23S",
    "views": 39,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 62.2,
-   "avg_view_sec": 14,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "wbI_ul__OF4",
@@ -1810,11 +1277,7 @@
    "duration": "PT22S",
    "views": 295,
    "likes": 5,
-   "comments": 3,
-   "avg_view_pct": 67.1,
-   "avg_view_sec": 14,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 3
   },
   {
    "id": "5XhtQtBiHw0",
@@ -1824,11 +1287,7 @@
    "duration": "PT16S",
    "views": 30,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 66.3,
-   "avg_view_sec": 10,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "Dru4ZPvXqXQ",
@@ -1838,11 +1297,7 @@
    "duration": "PT14S",
    "views": 18,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 36.4,
-   "avg_view_sec": 5,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "yrQcBF6gjIM",
@@ -1852,11 +1307,7 @@
    "duration": "PT20S",
    "views": 131,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 47.2,
-   "avg_view_sec": 9,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "jmKRAvBt5KU",
@@ -1866,11 +1317,7 @@
    "duration": "PT20S",
    "views": 156,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 56.7,
-   "avg_view_sec": 11,
-   "subs_gained": 1,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "nh1o9Emc-sE",
@@ -1880,11 +1327,7 @@
    "duration": "PT19S",
    "views": 43,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 45.3,
-   "avg_view_sec": 8,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "Ow0ICXsmf5M",
@@ -1894,11 +1337,7 @@
    "duration": "PT9S",
    "views": 510,
    "likes": 3,
-   "comments": 1,
-   "avg_view_pct": 121.6,
-   "avg_view_sec": 10,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "37gBCiCLY2o",
@@ -1908,11 +1347,7 @@
    "duration": "PT27S",
    "views": 206,
    "likes": 4,
-   "comments": 2,
-   "avg_view_pct": 77.9,
-   "avg_view_sec": 21,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 2
   },
   {
    "id": "IxB41HOymNg",
@@ -1922,11 +1357,7 @@
    "duration": "PT11S",
    "views": 78,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 102.0,
-   "avg_view_sec": 11,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "BiA4Woeckh4",
@@ -1936,11 +1367,7 @@
    "duration": "PT21S",
    "views": 402,
    "likes": 3,
-   "comments": 1,
-   "avg_view_pct": 66.5,
-   "avg_view_sec": 13,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "vi1cbUuuUPA",
@@ -1950,11 +1377,7 @@
    "duration": "PT34S",
    "views": 128,
    "likes": 3,
-   "comments": 1,
-   "avg_view_pct": 99.3,
-   "avg_view_sec": 33,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "SFPE-_LT7b0",
@@ -1964,11 +1387,7 @@
    "duration": "PT17S",
    "views": 22,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 17.4,
-   "avg_view_sec": 2,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "N8M_BxK3kWo",
@@ -1978,11 +1397,7 @@
    "duration": "PT29S",
    "views": 10,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 0,
-   "avg_view_sec": 0,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "UnTZdY4d42o",
@@ -1992,11 +1407,7 @@
    "duration": "PT17S",
    "views": 27,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 68.5,
-   "avg_view_sec": 11,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "42_r3Qf6y9U",
@@ -2006,11 +1417,7 @@
    "duration": "PT27S",
    "views": 50,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 32.5,
-   "avg_view_sec": 8,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "rLjA-oOoCPg",
@@ -2020,11 +1427,7 @@
    "duration": "PT35S",
    "views": 391,
    "likes": 5,
-   "comments": 1,
-   "avg_view_pct": 48.4,
-   "avg_view_sec": 16,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "M09ssD5HO0I",
@@ -2034,11 +1437,7 @@
    "duration": "PT21S",
    "views": 13,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 52.1,
-   "avg_view_sec": 10,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "Xztfrqv_7PU",
@@ -2048,11 +1447,7 @@
    "duration": "PT30S",
    "views": 477,
    "likes": 10,
-   "comments": 1,
-   "avg_view_pct": 75.7,
-   "avg_view_sec": 22,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "-AG8MKFQBQI",
@@ -2062,11 +1457,7 @@
    "duration": "PT21S",
    "views": 85,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 73.5,
-   "avg_view_sec": 15,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "_DXGRf7_2K0",
@@ -2076,11 +1467,7 @@
    "duration": "PT11S",
    "views": 25,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 99.1,
-   "avg_view_sec": 10,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "mxU3RNNFyEo",
@@ -2090,11 +1477,7 @@
    "duration": "PT23S",
    "views": 721,
    "likes": 7,
-   "comments": 1,
-   "avg_view_pct": 66.0,
-   "avg_view_sec": 15,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "eCRWwOJ5ay8",
@@ -2104,11 +1487,7 @@
    "duration": "PT27S",
    "views": 590,
    "likes": 6,
-   "comments": 1,
-   "avg_view_pct": 57.5,
-   "avg_view_sec": 15,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "4_yNIN3skSk",
@@ -2118,11 +1497,7 @@
    "duration": "PT16S",
    "views": 20,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 71.3,
-   "avg_view_sec": 11,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "UIYOkRSNRkg",
@@ -2132,11 +1507,7 @@
    "duration": "PT29S",
    "views": 169,
    "likes": 5,
-   "comments": 1,
-   "avg_view_pct": 46.7,
-   "avg_view_sec": 13,
-   "subs_gained": 1,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "z8QILxx17S0",
@@ -2146,11 +1517,7 @@
    "duration": "PT38S",
    "views": 125,
    "likes": 3,
-   "comments": 1,
-   "avg_view_pct": 52.8,
-   "avg_view_sec": 20,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "J1yOYOOllko",
@@ -2160,11 +1527,7 @@
    "duration": "PT20S",
    "views": 76,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 43.9,
-   "avg_view_sec": 8,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "n8odbMFlmUk",
@@ -2174,11 +1537,7 @@
    "duration": "PT31S",
    "views": 1009,
    "likes": 10,
-   "comments": 2,
-   "avg_view_pct": 35.2,
-   "avg_view_sec": 10,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 2
   },
   {
    "id": "WJn3NzGVCj0",
@@ -2188,11 +1547,7 @@
    "duration": "PT23S",
    "views": 71,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 68.2,
-   "avg_view_sec": 15,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "P3opjQfBBmQ",
@@ -2202,11 +1557,7 @@
    "duration": "PT16S",
    "views": 19,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 27.2,
-   "avg_view_sec": 4,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "rkb61y-ObuU",
@@ -2216,11 +1567,7 @@
    "duration": "PT37S",
    "views": 79,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 21.3,
-   "avg_view_sec": 7,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "JXjP26PPYzw",
@@ -2230,11 +1577,7 @@
    "duration": "PT23S",
    "views": 786,
    "likes": 22,
-   "comments": 3,
-   "avg_view_pct": 79.7,
-   "avg_view_sec": 18,
-   "subs_gained": 1,
-   "shares": 5
+   "comments": 3
   },
   {
    "id": "3ZDy3hWCnEU",
@@ -2244,11 +1587,7 @@
    "duration": "PT12S",
    "views": 78,
    "likes": 2,
-   "comments": 1,
-   "avg_view_pct": 99.0,
-   "avg_view_sec": 11,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "cacPRW8Ume8",
@@ -2258,11 +1597,7 @@
    "duration": "PT23S",
    "views": 3226,
    "likes": 68,
-   "comments": 4,
-   "avg_view_pct": 75.6,
-   "avg_view_sec": 17,
-   "subs_gained": 5,
-   "shares": 19
+   "comments": 4
   },
   {
    "id": "g6Ktj44YCKs",
@@ -2272,11 +1607,7 @@
    "duration": "PT43S",
    "views": 1054,
    "likes": 11,
-   "comments": 9,
-   "avg_view_pct": 59.4,
-   "avg_view_sec": 25,
-   "subs_gained": 0,
-   "shares": 1
+   "comments": 9
   },
   {
    "id": "jqct6C6yfWY",
@@ -2286,11 +1617,7 @@
    "duration": "PT28S",
    "views": 20,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 80.8,
-   "avg_view_sec": 22,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "gHukrmdPyi8",
@@ -2300,11 +1627,7 @@
    "duration": "PT34S",
    "views": 924,
    "likes": 17,
-   "comments": 4,
-   "avg_view_pct": 51.0,
-   "avg_view_sec": 17,
-   "subs_gained": 1,
-   "shares": 0
+   "comments": 4
   },
   {
    "id": "c_okPkPN7Nk",
@@ -2314,11 +1637,7 @@
    "duration": "PT30S",
    "views": 1060,
    "likes": 20,
-   "comments": 3,
-   "avg_view_pct": 95.1,
-   "avg_view_sec": 28,
-   "subs_gained": 1,
-   "shares": 0
+   "comments": 3
   },
   {
    "id": "nu9jtnA5ZMg",
@@ -2328,11 +1647,7 @@
    "duration": "PT16S",
    "views": 25,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 65.8,
-   "avg_view_sec": 10,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "lQTE6l_UtfU",
@@ -2342,11 +1657,7 @@
    "duration": "PT41S",
    "views": 2223,
    "likes": 32,
-   "comments": 1,
-   "avg_view_pct": 74.0,
-   "avg_view_sec": 30,
-   "subs_gained": 1,
-   "shares": 1
+   "comments": 1
   },
   {
    "id": "dKd7VbH-wqU",
@@ -2356,11 +1667,7 @@
    "duration": "PT32S",
    "views": 17,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 380.4,
-   "avg_view_sec": 121,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "IH2UqAejxW4",
@@ -2370,11 +1677,7 @@
    "duration": "PT20S",
    "views": 119,
    "likes": 3,
-   "comments": 1,
-   "avg_view_pct": 70.7,
-   "avg_view_sec": 14,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "5IZRThZdKA4",
@@ -2384,11 +1687,7 @@
    "duration": "PT17S",
    "views": 29,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 42.2,
-   "avg_view_sec": 7,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "GW62hZs24Tc",
@@ -2398,11 +1697,7 @@
    "duration": "PT27S",
    "views": 31,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 55.0,
-   "avg_view_sec": 14,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "G28VL2hmelg",
@@ -2412,11 +1707,7 @@
    "duration": "PT31S",
    "views": 138,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 42.3,
-   "avg_view_sec": 13,
-   "subs_gained": 1,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "ow2O0Fq7MXw",
@@ -2426,11 +1717,7 @@
    "duration": "PT16S",
    "views": 408,
    "likes": 3,
-   "comments": 1,
-   "avg_view_pct": 151.1,
-   "avg_view_sec": 24,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "R7AUQ5mwMxE",
@@ -2440,11 +1727,7 @@
    "duration": "PT19S",
    "views": 52,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 51.6,
-   "avg_view_sec": 9,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "RshfJjctArA",
@@ -2454,11 +1737,7 @@
    "duration": "PT33S",
    "views": 41,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 64.5,
-   "avg_view_sec": 21,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "H72PFJb0E88",
@@ -2468,11 +1747,7 @@
    "duration": "PT22S",
    "views": 26,
    "likes": 0,
-   "comments": 0,
-   "avg_view_pct": 43.4,
-   "avg_view_sec": 9,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 0
   },
   {
    "id": "fCcPkpvw-8U",
@@ -2482,11 +1757,7 @@
    "duration": "PT19S",
    "views": 38,
    "likes": 0,
-   "comments": 0,
-   "avg_view_pct": 36.3,
-   "avg_view_sec": 6,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 0
   },
   {
    "id": "TqN1hisol2M",
@@ -2496,11 +1767,7 @@
    "duration": "PT21S",
    "views": 27,
    "likes": 0,
-   "comments": 0,
-   "avg_view_pct": 47.3,
-   "avg_view_sec": 9,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 0
   },
   {
    "id": "b55VdgdGl_o",
@@ -2510,11 +1777,7 @@
    "duration": "PT23S",
    "views": 54,
    "likes": 0,
-   "comments": 0,
-   "avg_view_pct": 50.5,
-   "avg_view_sec": 11,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 0
   },
   {
    "id": "gnFW9YhqWso",
@@ -2524,11 +1787,7 @@
    "duration": "PT29S",
    "views": 59,
    "likes": 0,
-   "comments": 0,
-   "avg_view_pct": 48.2,
-   "avg_view_sec": 13,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 0
   },
   {
    "id": "uXxxVx4iegM",
@@ -2538,11 +1797,7 @@
    "duration": "PT34S",
    "views": 1049,
    "likes": 11,
-   "comments": 1,
-   "avg_view_pct": 55.5,
-   "avg_view_sec": 18,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "m-AXReaCrVs",
@@ -2552,11 +1807,7 @@
    "duration": "PT27S",
    "views": 1001,
    "likes": 2,
-   "comments": 1,
-   "avg_view_pct": 47.9,
-   "avg_view_sec": 12,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "D978fsfVrns",
@@ -2566,11 +1817,7 @@
    "duration": "PT32S",
    "views": 1083,
    "likes": 5,
-   "comments": 1,
-   "avg_view_pct": 46.6,
-   "avg_view_sec": 14,
-   "subs_gained": 2,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "KU-L7iUBbbk",
@@ -2580,11 +1827,7 @@
    "duration": "PT35S",
    "views": 1144,
    "likes": 11,
-   "comments": 9,
-   "avg_view_pct": 63.1,
-   "avg_view_sec": 22,
-   "subs_gained": 0,
-   "shares": 3
+   "comments": 9
   },
   {
    "id": "5lL-sPBOF9M",
@@ -2594,11 +1837,7 @@
    "duration": "PT37S",
    "views": 243,
    "likes": 1,
-   "comments": 2,
-   "avg_view_pct": 46.1,
-   "avg_view_sec": 17,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 2
   },
   {
    "id": "884gV_L0uiI",
@@ -2608,11 +1847,7 @@
    "duration": "PT21S",
    "views": 1110,
    "likes": 9,
-   "comments": 1,
-   "avg_view_pct": 61.4,
-   "avg_view_sec": 12,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "YD_sxAzjj9U",
@@ -2622,11 +1857,7 @@
    "duration": "PT24S",
    "views": 1049,
    "likes": 3,
-   "comments": 1,
-   "avg_view_pct": 52.6,
-   "avg_view_sec": 12,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "pxQgMrUvylg",
@@ -2636,11 +1867,7 @@
    "duration": "PT24S",
    "views": 1018,
    "likes": 2,
-   "comments": 1,
-   "avg_view_pct": 60.1,
-   "avg_view_sec": 14,
-   "subs_gained": 1,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "d7jtxGY9rmM",
@@ -2650,11 +1877,7 @@
    "duration": "PT17S",
    "views": 1008,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 79.6,
-   "avg_view_sec": 13,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "07RSM6GPjB0",
@@ -2664,11 +1887,7 @@
    "duration": "PT26S",
    "views": 1109,
    "likes": 6,
-   "comments": 1,
-   "avg_view_pct": 70.8,
-   "avg_view_sec": 18,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "h5tpkIQjH-8",
@@ -2678,11 +1897,7 @@
    "duration": "PT30S",
    "views": 1140,
    "likes": 10,
-   "comments": 2,
-   "avg_view_pct": 71.2,
-   "avg_view_sec": 21,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 2
   },
   {
    "id": "Q1ebB2hVJbY",
@@ -2692,11 +1907,7 @@
    "duration": "PT35S",
    "views": 1008,
    "likes": 1,
-   "comments": 1,
-   "avg_view_pct": 53.5,
-   "avg_view_sec": 18,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "PTAzRi6QPaU",
@@ -2706,11 +1917,7 @@
    "duration": "PT22S",
    "views": 1013,
    "likes": 10,
-   "comments": 1,
-   "avg_view_pct": 73.6,
-   "avg_view_sec": 16,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "cNc603bP_y8",
@@ -2720,11 +1927,7 @@
    "duration": "PT39S",
    "views": 1106,
    "likes": 9,
-   "comments": 2,
-   "avg_view_pct": 53.6,
-   "avg_view_sec": 20,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 2
   },
   {
    "id": "ef3Wo4RY4rQ",
@@ -2734,11 +1937,7 @@
    "duration": "PT40S",
    "views": 1078,
    "likes": 10,
-   "comments": 2,
-   "avg_view_pct": 54.1,
-   "avg_view_sec": 21,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 2
   },
   {
    "id": "TFeroGv-WTw",
@@ -2748,11 +1947,7 @@
    "duration": "PT28S",
    "views": 1050,
    "likes": 9,
-   "comments": 4,
-   "avg_view_pct": 84.4,
-   "avg_view_sec": 23,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 4
   },
   {
    "id": "IcwktsVoiy0",
@@ -2770,7 +1965,7 @@
    "posted": "2026-12-29T16:17:33Z",
    "title": "Fed Chair Powell: Interest rates are likely to peak higher #Shorts",
    "duration": "PT27S",
-   "views": 915,
+   "views": 918,
    "likes": 7,
    "comments": 1
   }
