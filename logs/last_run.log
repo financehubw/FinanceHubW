@@ -1,3 +1,9 @@
+=== run 2026-12-30T12:11:34Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-30T12:03:32Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://www.livemint.com/market/stock-market-news/fpis-turn-cautious-after-recor
 https://news.google.com/rss/articles/CBMi0wJBVV95cUxNWjFPR1dfQTEtME1VLVIxdHBwQVdWZVUzWmlJc1IzMm1ZNTVZNEhRNkZFNFo3aUZxZjJxWDhJWjdGU19kWHFZUElqcFgzWlF5RDF2cTRHeS00emdCTXRhVVdid2hWaVhpNHhlTGR0NFRvSjZ6cHJLYjF1bmRrdlNtU3dVNmdleW15bndVVW4xVEMxTGNGR3hMMDVFMUFqWDA1dzEwQXJGYUFNRXNmZjZURXNhNURBVEdUazRhRmo2MXpLTDM3UFJONWZ3UTVXLWRDRkd3M0RUUEF4MHBPeU14RFNlWUI1RU5oV2hDRE02clRDT1dSQkF0cy1HbGNxMm1WbDAybS1PaTdMSmt0RzF5TzFCWTJoT0hfanZIMzE3bjhZcVl0Qkc4TFRBNVZXZTY1NzZnWkFYQWlIZ3hsMVN3ZGJXTEd1a0pnd3E4c1lCNzV3b2vSAdMCQVVfeXFMTVoxT0dXX0ExLTBNVS1SMXRwcEFXVmVVM1ppSXNSMzJtWTU1WTRIUTZGRTRaN2lGcWYycVg4SVo3RlNfZFhxWVBJanBYM1pReUQxdnE0R3ktNHpnQk10YVVXYndoVmlYaTR4ZUxkdDRUb0o2enByS2IxdW5ka3ZTbVN3VTZnZXlteW53VVVuMVRDMUxjRkd4TDA1RTFBalgwNXcxMEFyRmFBTUVzZmY2VEVzYTVEQVRHVGs0YUZqNjF6S0wzN1BSTjVmd1E1Vy1kQ0ZHdzNEVFBBeDBwT3lNeERTZVlCNUVOaFdoQ0RNNnJUQ09XUkJBdHMtR2xjcTJtVmwwMm0tT2k3TEprdEcxeU8xQlkyaE9IX2p2SDMxN244WXFZdEJHOExUQTVWV2U2NTc2Z1pBWEFpSGd4bDFTd2RiV0xHdWtKZ3dxOHNZQjc1d29r?oc=5
   written by Gemini
   Groq GPT-OSS: PASS - All mentioned factors (crude oil, bond yields, rupee, foreign fund flows) are explicitly cited in the listed sources.
-  Groq GPT-OSS 20B: FAIL - The post incorrectly states it has 4 sources, while the listed sources amount to only 3 unique ones.
-  -> blocked by fact-check
----
-🇮🇳 GOLD PRICES REMAIN STEADY ACROSS INDIA
-
-📌 Gold prices stayed flat across major cities in India on December 27.
