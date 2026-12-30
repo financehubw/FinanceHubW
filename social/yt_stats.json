@@ -7,11 +7,11 @@
  },
  "analytics": "ok",
  "traffic_sources": {
-  "SHORTS": 82413,
-  "YT_SEARCH": 2568,
-  "YT_OTHER_PAGE": 1604,
+  "SHORTS": 83366,
+  "YT_SEARCH": 2601,
+  "YT_OTHER_PAGE": 1625,
   "YT_CHANNEL": 293,
-  "SUBSCRIBER": 40,
+  "SUBSCRIBER": 53,
   "EXT_URL": 36,
   "HASHTAGS": 8,
   "NO_LINK_OTHER": 7,
@@ -21,7 +21,7 @@
   "PLAYLIST": 2
  },
  "countries": {
-  "US": 63823,
+  "US": 64777,
   "CA": 3655,
   "GB": 2527,
   "AU": 1316,
@@ -660,7 +660,7 @@
    "posted": "2026-11-08T14:03:04Z",
    "title": "Reagan warned about a $1 trillion US debt in 1982 #Shorts",
    "duration": "PT17S",
-   "views": 9759,
+   "views": 9760,
    "likes": 63,
    "comments": 20,
    "avg_view_pct": 110.5,
@@ -1052,7 +1052,7 @@
    "posted": "2026-11-14T22:33:20Z",
    "title": "Powell, Mar 2020: Conduct monetary policy independently #Shorts",
    "duration": "PT41S",
-   "views": 107,
+   "views": 108,
    "likes": 0,
    "comments": 1,
    "avg_view_pct": 25.4,
@@ -2410,7 +2410,7 @@
    "posted": "2026-12-08T20:11:27Z",
    "title": "The oil shortage that put half a million out of work (1975 film) #Shorts",
    "duration": "PT31S",
-   "views": 138,
+   "views": 140,
    "likes": 1,
    "comments": 1,
    "avg_view_pct": 42.3,
@@ -2564,7 +2564,7 @@
    "posted": "2026-12-17T16:17:49Z",
    "title": "Fed Vice Chair Barr: SVB was a textbook case of mismanagement #Shorts",
    "duration": "PT32S",
-   "views": 1083,
+   "views": 1084,
    "likes": 5,
    "comments": 1,
    "avg_view_pct": 46.6,
@@ -2676,7 +2676,7 @@
    "posted": "2026-12-25T15:02:51Z",
    "title": "FDIC Chair Gruenberg: FDIC offers to engage further with Senate staff #Shorts",
    "duration": "PT30S",
-   "views": 1142,
+   "views": 1143,
    "likes": 10,
    "comments": 2,
    "avg_view_pct": 71.2,
@@ -2693,7 +2693,7 @@
    "views": 1008,
    "likes": 1,
    "comments": 1,
-   "avg_view_pct": 53.5,
+   "avg_view_pct": 53.4,
    "avg_view_sec": 18,
    "subs_gained": 0,
    "shares": 0
@@ -2721,7 +2721,7 @@
    "views": 1106,
    "likes": 9,
    "comments": 2,
-   "avg_view_pct": 53.6,
+   "avg_view_pct": 53.4,
    "avg_view_sec": 20,
    "subs_gained": 0,
    "shares": 0
@@ -2735,7 +2735,7 @@
    "views": 1078,
    "likes": 10,
    "comments": 2,
-   "avg_view_pct": 54.1,
+   "avg_view_pct": 54.4,
    "avg_view_sec": 21,
    "subs_gained": 0,
    "shares": 0
@@ -2749,7 +2749,7 @@
    "views": 1050,
    "likes": 9,
    "comments": 4,
-   "avg_view_pct": 84.4,
+   "avg_view_pct": 84.7,
    "avg_view_sec": 23,
    "subs_gained": 0,
    "shares": 0
@@ -2760,9 +2760,13 @@
    "posted": "2026-12-29T05:32:00Z",
    "title": "Rep. Hensarling: Borrowers used their homes as ATMs to speculate #Shorts",
    "duration": "PT27S",
-   "views": 1039,
+   "views": 1043,
    "likes": 3,
-   "comments": 3
+   "comments": 3,
+   "avg_view_pct": 59.9,
+   "avg_view_sec": 16,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "WRGgB4edFtY",
@@ -2770,7 +2774,7 @@
    "posted": "2026-12-29T16:17:33Z",
    "title": "Fed Chair Powell: Interest rates are likely to peak higher #Shorts",
    "duration": "PT27S",
-   "views": 917,
+   "views": 919,
    "likes": 7,
    "comments": 1
   },
@@ -2780,9 +2784,9 @@
    "posted": "2026-12-30T16:17:36Z",
    "title": "Fed Chair Powell: Congress really needs to raise the debt ceiling #Shorts",
    "duration": "PT38S",
-   "views": 281,
-   "likes": 1,
-   "comments": 1
+   "views": 879,
+   "likes": 3,
+   "comments": 3
   }
  ]
 }
