@@ -1,3 +1,27 @@
+=== run 2026-12-30T10:04:11Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 991bd7e0bb
+daily cap: 12, room left in the last 24h: 1
+95/171 sources returned news, 1172 recent items
+283 new trusted stories, posting up to 1 this run
+---
+🇮🇳 SEBI MANDATES RISK WARNINGS FOR ONLINE BOND ADS
+
+📌 SEBI made risk warnings compulsory in online bond ads starting April 8, 2027.
+💡 Clear warnings help people see potential risks before investing.
+#SEBI
+
+📍 India · 📰 SEBI · 🏛️ Official
+https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (SEBI, mandatory risk warnings, online bond ads, effective date April 8 2027) are directly supported by the cited SEBI circular and related articles.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited SEBI circular and related articles.
+  Groq Qwen: PASS - All factual claims regarding the mandate, effective date (April 8, 2027), and entity (SEBI) are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-f8556f4460de
+done: 1 post(s) this run
 === run 2026-12-30T08:04:37Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1474,27 +1498,3 @@ done: 1 post(s) this run
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 3
---- special
-📚 FINANCE WORD OF THE DAY
-
-🔤 Dividend
-💬 A share of profits a company pays to its shareholders.
-🧠 A ₹5 dividend pays you ₹5 for every share you own.
-
-#LearnFinance #FinanceHubW
-published to: website, Instagram Story
-82/171 sources returned news, 588 recent items
-121 new trusted stories, posting up to 2 this run
-skip (off-topic or nothing new): Gold rate today (December 27, 2026): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJA, Malabar
----
-🇧🇩 GOLD PRICES FALL IN BANGLADESH
-
-📌 Gold prices dropped by Tk 1,575 per bhori at the end of the year.
-📊 Gold: -Tk 1,575 per bhori
-#Gold
-
-📍 Bangladesh · 📰 Laodong.vn · ✅ 4 sources
-https://news.google.com/rss/articles/CBMiswFBVV95cUxORnBaRzI1cTZieG5HaVlpMEFiNy03Ynl1TFZRNUJZS2lxMDhINy1NQjhESERmeDBRN2VoWjFnMEN0YmF4QXlmd3U5UU9ZUnhLTEdteklfRVVVOUJnREd2S09kcUFmSnU1QUQ4WkhEYmVFc21zbFlYdEYwSW1ySWxweEpacHY1SUhQbmVrWTZPYS11OUhlb1RqZm5aTlVMMmFhMXo3SkJCQlliUnNXb0czOEFxSQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All numeric and contextual claims are directly confirmed by the listed sources.
