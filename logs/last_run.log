@@ -1,3 +1,9 @@
+=== run 2026-12-30T02:57:14Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-30T01:28:28Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://news.google.com/rss/articles/CBMinwFBVV95cUxQTmlyZ0U4clpCNTVEcjhNTVpyeHE
 https://news.google.com/rss/articles/CBMiigJBVV95cUxNc0cyUERJdXhRakhaT2FLbWN0T0dqU3M2VXhHd0VDR1JaOTUxakMxYzlSNVk1UVpwcGZzRFVySS04RThQSEhMXzBranREM21TcDFsTU84S2gwdmhvaUUyM3gtMzFqbk5HZmQ4TERzN05HSzBVN2dGOTVPNzhWR1hCUjRvdzJiQjNFUWhTSFRVS2pxNHlGaXlYY3RmR2NTNjRlLTBuUXNaa3NUX3N5RnlxMzhtd045dGVVRWduQXVNZG9XMVFHM29HTkNDZW1BcXliV2FjU1IxanI5OFUtZEpLamVJaDZLcWVwbzlWQVdSTEtqWXFsRVdqVVp0TFZJWkFNOXNBQ0pwWUxQd9IBjwJBVV95cUxOWEFqeTJrbEFRVXpVNnNtVWdiaDNxcFFrMTB0cG5aR0M1ZzZxaWpBNWRweGpudVE0dmd3Q1c1WG02dXAwczFkbU9iRjBkVG1sNlZXZ183RDVSOFZQVGVWWkg2UFA2cTNpX1R4Nl9lUHloSl8zN2E0M3hBU0JQTnE3Z2NJUy1KVHZKX2pkNDZGTmNjLU9CaWFEVHM5V2hNMk1lbW5NTndmQkhRTlllbW50ckI4bnJ2SUhpdkxpN2J2a1pRS2lGYkRKUDFVRGRhVEkyTkJHd0xiOUstQmY3MFhUdkFpWnNQbWV5aEJKUGdHUnQyT1IwOHppUTRBaWU5SGZhX1dVcFZYazFFaFd0M1lJ?oc=5
   written by Gemini
   Groq GPT-OSS: PASS - All statements about CII seeking simpler tax rules and faster refunds are confirmed by the three cited sources
-  Groq GPT-OSS 20B: FAIL - Claim about simpler tax rules is not supported by the cited sources.
-  -> blocked by fact-check
----
-🇨🇳 AI HACKERS HIT CHINESE PAYMENT FIRMS
-
-📌 Hackers used AI to target over 50 payment firms in China and stole millions.
