@@ -1,3 +1,9 @@
+=== run 2026-12-30T01:28:28Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2026-12-29T23:29:15Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://news.google.com/rss/articles/CBMiigJBVV95cUxNc0cyUERJdXhRakhaT2FLbWN0T0d
 🇨🇳 AI HACKERS HIT CHINESE PAYMENT FIRMS
 
 📌 Hackers used AI to target over 50 payment firms in China and stole millions.
-#CyberSecurity
-
-📍 China · 📰 Moneycontrol.com · ✅ 5 sources
-https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRWhFYk1qTXp5TE5hV3NvX3RFUi1KNTA3dHJyMzhfdjBvdEZYX3FBSmlHcHBjaXFsNkJ6eEttamtkTnozelVPaTFXS2owNHh6RVZJM21mM3R4aGgzcG03N2dyNUFBbFgyOUYzd2ExYUpNcEZRUlFqWVdodlR1QXFFenlPd21OazZKN1E5Q1VzSEJZalJaSU1yTHdSQVI4dVF6SlVBaW5iVktaNUlhYktCUGVrQnhBdzYzZ3VTWTRWVEg0ZE1OUEpvX0t5cXRyaTg4OVhGZk9OV0NSdFXSAdsBQVVfeXFMUEVoRWJNak16eUxOYVdzb190RVItSjUwN3RycjM4X3Ywb3RGWF9xQUppR3BwY2lxbDZCenhLbWprZE56M3pVT2kxV0tqMDR4ekVWSTNtZjN0eGhoM3BtNzdncjVBQWxYMjlGM3dhMWFKTXBGUVJRallXaHZUdUFxRXp5T3dtTms2SjdROUNVc0hCWWpSWklNckx3UkFSOHVRekpVQWluYlZLWjVJYWJLQlBla0J4QXc2M2d1U1k0VlRINGRNTlBKb19LeXF0cmk4ODlYRmZPTldDUnRV?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about AI‑used attacks on over 50 Chinese payment firms and millions stolen are directly supported by the cited sources.
