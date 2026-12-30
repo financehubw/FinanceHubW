@@ -1,3 +1,30 @@
+=== run 2026-12-30T12:03:32Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 483fca8dda
+held post expired: 1678e79188
+held post expired: bdc3fdb46d
+daily cap: 12, room left in the last 24h: 1
+92/171 sources returned news, 1085 recent items
+251 new trusted stories, posting up to 1 this run
+---
+🇺🇸 MARKETS MIXED AHEAD OF FED MEETING MINUTES
+
+📌 US stock futures are mixed, with Nasdaq up 0.33% before Fed meeting notes.
+📊 Nasdaq futures: +0.33%
+💡 Fed meeting minutes show how officials view interest rates.
+#Fed
+
+📍 US · 📰 Reuters · ✅ 6 sources
+https://news.google.com/rss/articles/CBMilAFBVV95cUxPODdrcEZzZ01VV3FEV0pMZkswbFRHeXNMc25TWU1meW9xZ0dXZmVhWTk3VGpqZGRuTHU0M1FGczZFa2RXdnNCZVB6OE1SdW53MS13UnBLeTlsSU16ZHlJcS1SQTd3S1V4MXJYX3VqckM4NTI4Z3d1b012WWlOSGtBR2NBMGpiWk9jRTNwVFNEcUFxbjJm?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are backed by the cited Reuters and other listed sources
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the listed Reuters source and other cited articles.
+  Groq Qwen: PASS - All factual claims regarding Nasdaq futures (+0.33%), market sentiment (mixed/steady), and the context (Fed minutes) are directly supported by the provided sources, and the location and source attribu
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-9d6496fe5ac9
+done: 1 post(s) this run
 === run 2026-12-30T10:04:11Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1471,30 +1498,3 @@ https://news.google.com/rss/articles/CBMi0wJBVV95cUxNWjFPR1dfQTEtME1VLVIxdHBwQVd
 🇮🇳 GOLD PRICES REMAIN STEADY ACROSS INDIA
 
 📌 Gold prices stayed flat across major cities in India on December 27.
-💡 Steady prices mean buying gold costs about the same as yesterday.
-
-📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 4 sources
-https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-27-2026/article71861541.ece
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about steady gold prices on Dec 27 in Indian cities are directly supported by the cited sources.
-  Groq GPT-OSS 20B: FAIL - The source name listed (Latest Share Market News, Sensex, Nifty) does not match the actual source (BusinessLine) cited in the link.
-  -> blocked by fact-check
----
-🇮🇳 KEY MARKET TRIGGERS TO WATCH THIS WEEK
-
-📌 Triggers include $NIFTY50 expiry, auto sales, US Fed minutes, and foreign fund trades.
-#Nifty
-
-📍 India · 📰 Upstox · ✅ 2 sources
-https://news.google.com/rss/articles/CBMihAJBVV95cUxNQXhCSThEM1VYRUpVNTBHQkh6YmpYRU1XMUg3Rzd2TG5FRkNKeU9BR0V1VG9ucWlLVXZZdUhPTmk2Zkh5M3VMaTVFbG9remJSdzF6RTBNZEZJcU5qRDFSWE10Sm9aZWJjY1N3dUstQ3k2aVRmNU5MSlFlelZmNkd5TlhQZlhJVUpHVTBNXy13S0xiVVNVX3FpclVZN0xQU0VUSzdJdzl3SXhJMVVvM2FUNkY2RDQ1N2lFQkxlYl83dU1ZZTUyQUZEcGZpZVY0SkhfMUxYOV84Mnh4RWl2c05JeFNhbkl2WGVHQURmTkVlUzFVWFUyM191aTZBYTJ2SHpFWll0eQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All listed triggers are directly mentioned in the Upstox and Dailyhunt articles and no unsupported claims are made.
-  Groq GPT-OSS 20B: PASS - All listed triggers are directly mentioned in the Upstox source.
-  Groq Qwen: PASS - All factual claims regarding the market triggers (NIFTY50 expiry, auto sales, US Fed minutes, FIIs activity) and the source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-515b034d8ec4
-done: 1 post(s) this run
-=== run 2026-12-27T07:35:59Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
