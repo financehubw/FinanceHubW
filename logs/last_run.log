@@ -1,3 +1,46 @@
+=== run 2026-12-30T19:55:22Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+82/171 sources returned news, 839 recent items
+181 new trusted stories, posting up to 1 this run
+---
+🇺🇸 FED OFFICIALS SEE MORE US RATE HIKES AHEAD
+
+📌 Almost all Fed officials see more interest rate hikes as appropriate to fight inflation.
+
+📍 US · 📰 Forbes Middle East · ✅ 11 sources
+https://news.google.com/rss/articles/CBMiugFBVV95cUxNX1YyOUpXMGVpeFY4MUMxMmdPMHZYa1lzUXI5UmlDM3ZMWEpaZU5HY2FkOUZYckY5cThIRlhicUQ4bGE5ZlhoaElCVFhLRGJJdmVPcS12VWNSUjZYR2M3dG1MVmV2UnN4d0hFQ0l5Z0d5QU9vVi1LNnVjSHIzc3pQb0EtZVpQU1FrdGwzRmJNYVM4ZkFMaktwOGlfYkR4TkZqcExUcUxqYlQwWHFxTVU2N1R3aDR6cFIzRnc?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The claim of "✅ 11 sources" is not supported by the listed sources.
+  -> blocked by fact-check
+---
+🇺🇸 🔄 UPDATE: FED MINUTES SIGNAL MORE RATE HIKES AHEAD
+
+📌 Fed minutes show officials see more rate hikes ahead, with some open to bigger moves.
+
+📍 US · 📰 Economic Times · ✅ 9 sources
+https://news.google.com/rss/articles/CBMitwJBVV95cUxOLTNRTWl5dTM0aGU4TmRwNVdXeGZ1MmRWMVdEbHFPNHE1NzQ0NnFXb01DSXEtdVF4NnhHTHkzOFAteFlmTFJuaXFYankwSnFnM1J2NGNYcEZhN3RKMmo3Z21oUnhheHJZcmNabzBTYkhzbHlpMnRVLWlKTU1uTlVGQjA1RnpIamtrWFVOOTJSOUhZMkFINDlVWkI3VHpmUWNEZjhfWklpUDdRZUtHMzNVbGExNnh1NVdsdU9MTmkzS2lvWVlTR0o5TkR2eTFCTmtvRmh3M2dPdG5WN3A2VHgtSXJVQ0ZHeDhOWk50aFVKNDhkb3VHcmVBUlRLSVRMNlJaZlBnRE9aNXJRSUdwZ0N5UUhxUlJ6c19aSXZ6TEJQUnJPRmJoTk9TM1RmVC00TVNHOGgzQ3p0VdIBvAJBVV95cUxNUmREbGZwY2RaaDc2VzE4LWFYYV9VWHZWb190TTY3MDdhS0l6LWZEM2pSQkhnX2lSazR4eTcxZnowd0EtZ01qXzJEcmNhWEp5TDhrNXFtYUV5b09xcGdJd0o3UmEtUEZJMmRBRTJNOUloRWR1aTJsYUFDNEdQckl2aUpJNkNpdzZib184Q3lzMHcyM3JROUNvM3B3S2VjZkNuMkpTYnl0MFZ0UXNRX0pFNGo1N1RLYjUtVGdHTkFQLVgxdkZ0eE5ocmxvVXd5czduM21zWjczcG1HQkNQang0WXBXRjhvTXQ0SFhzajQzTnNlSnBMc20tWVVOeUhtSTBoLVZab0pGM3dLdzNENjVQdnIxNFdGUS1YU0dKbm9WQm5CRTNRcHFOUmREVXBQUTcyU2ZMbFVnd3gyZzht?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about Fed minutes indicating more hikes and openness to larger moves are directly supported by the cited Economic Times article and other sources.
+  Groq GPT-OSS 20B: FAIL - The post attributes the claim to the Economic Times, but the claim is sourced from other outlets; the source attribution is incorrect.
+  -> blocked by fact-check
+---
+🇺🇸 FED MINUTES SHOW ALL OFFICIALS BACKED DECEMBER RATE HIKE
+
+📌 All Fed officials backed a 0.25% interest rate hike in December.
+📊 Rate hike: 0.25%
+
+📍 US · 📰 MarketWatch.com · ✅ 5 sources
+https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (unanimous 0.25% hike, US location, MarketWatch source) are confirmed by the cited articles.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Fed minutes and MarketWatch article.
+  Groq Qwen: PASS - All factual claims regarding the unanimous support for the 0.25% rate hike in December are directly supported by the provided sources, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-4e5aa7c57132
+done: 1 post(s) this run
 === run 2026-12-30T18:21:30Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1455,46 +1498,3 @@ daily cap reached, nothing to do this run
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
 daily cap: 12, room left in the last 24h: 1
 91/171 sources returned news, 826 recent items
-re-check of earlier post: 5 fail / 0 pass
-191 new trusted stories, posting up to 1 this run
----
-🇪🇺 EURO HEADS FOR WORST YEAR AGAINST DOLLAR SINCE 2015
-
-📌 The euro is set for its biggest yearly drop against the dollar since 2015.
-📊 Dollar index: 106.13
-
-📍 Europe · 📰 Economic Times · ✅ 6 sources
-https://economictimes.indiatimes.com/markets/forex/euro-set-for-worst-year-since-2015-yen-on-intervention-watch/articleshow/137094842.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the Economic Times article.
-  Groq GPT-OSS 20B: FAIL - Contains a prediction about the euro’s future performance
-  -> blocked by fact-check
----
-🇯🇵 YEN HITS 5-MONTH LOW
-
-📌 Japan's currency drops to a 5-month low after the central bank notes inflation risks.
-💡 Weaker currency can make imported goods and energy costlier for citizens.
-#Forex
-
-📍 Japan · 📰 Investing.com · ✅ 6 sources
-https://news.google.com/rss/articles/CBMipAFBVV95cUxPM2UtRkMzcVRjRlppUEl2ZjdxbkstcVJ5X2tYNmUwU1haWUZsVUpOOTQ0SjNjWWNYX2lialp3VTJfQndGZGRWMi0tUnRGMEhEamQteWFxN1hpVlRERWYtRWVoVW5INmtpSzcyVXFqVWJvNDdSRVpRMEhmZHNpTVFfMDVoUXZ2Q29kblJ5ZnNnY0pYY0p3b2w4R0tnRGJpeDFWcnN1Mw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about the yen's 5‑month low and BOJ inflation risk notes are supported, and the general impact explanation is accurate.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the yen hitting a 5-month low, the BOJ's inflation risk signals, and the source attribution are directly supported by the provided sources.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🇮🇳 GOLD AND SILVER PRICES FALL
-
-📌 Gold and silver prices dropped across India due to global market trends.
-💡 Lower metal prices can reduce costs for jewelry buyers.
-#Gold
-
-📍 India · 📰 Mint · ✅ 3 sources
-https://www.livemint.com/money/personal-finance/gold-silver-prices-today-28-december-monday-check-24k-22k-gold-rates-999-silver-in-delhi-mumbai-chennai-11798430063537.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about price declines and their global cause are directly supported by the Mint article.
-  Groq GPT-OSS 20B: FAIL - The claim that the post is supported by exactly 3 sources is incorrect; the listed sources exceed that number.
-  -> blocked by fact-check
