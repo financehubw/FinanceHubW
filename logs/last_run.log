@@ -1,3 +1,37 @@
+=== run 2026-12-30T14:04:13Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: a5986043a7
+daily cap: 12, room left in the last 24h: 1
+76/171 sources returned news, 767 recent items
+194 new trusted stories, posting up to 1 this run
+---
+🇮🇳 INDIA'S TOP MONEY TRIGGERS TO WATCH IN 2027
+
+📌 India faces major events in 2027 including the Budget, tax laws, and pay updates.
+
+📍 India · 📰 The Financial Express · ✅ 2 sources
+https://news.google.com/rss/articles/CBMixAFBVV95cUxPVzJDWWhYd2xWc0FDMC1uYXVsTThFUWpBbWtHTDlpVnRwbV9oVHQzLVBrNndSOGJGTG5aNUFsYi1sQUdncjhKVmh0MkpRcUtsOXNsTjlzSzZnX0FuWWZTYkVYMmdDVnk3T1RRdkNTcC1oN2wwRE1DRFlwM3hCLUxfMm51RTFVczBlZlZqN0NZMjc3STdUWFBaRC1GYkNKWnAzNldQOG1pd2JPQ1dBcExhVDFTMGZvWVFmR0ZCdFloXzUwcjk20gHLAUFVX3lxTE1GSVBFcWZuMDhXU0p4cmVDankwRHZEcFFDUkZNZUdNTVc1a3ZqdXJ1dnFXOUZhUXhmNUpDRm10SDVqc2VPbVNMODU2YXc4WXFZdW1yR0ZmdkRNUVpRaExqMEhUdHM0N2wwdTBxTjNiWG1pSXZzbGxHRDRBSWV4aEdjVEFKQXpuQllPdUFSQmZscTU3Z1J6XzVSYWRqVlZldFFEX1hJREdFRlprRTFxMHJaUnFNU1p2dlpydm1pTFUxT1YwSlBzWmVXUkdZ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about 2027 events (Budget, tax law changes, pay commission) are directly supported by the cited Financial Express article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Financial Express article.
+  Groq Qwen: FAIL - The post claims '2 sources' but lists four source entries (two distinct outlets, The Financial Express and Upstox, each duplicated), and the title 'Top Money Triggers' is not explicitly supported by t
+  -> blocked by fact-check
+---
+🌐 GOLD FALLS TO ONE-MONTH LOW AS DOLLAR STRENGTHENS
+
+📌 Gold prices dropped to a one-month low as the US dollar grew stronger.
+
+📍 Global · 📰 Rediff MoneyWiz · ✅ 3 sources
+https://news.google.com/rss/articles/CBMisgFBVV95cUxOTzQ4cmFGRXZIMVAzMFJfT2JWZ3NCOVRNaEZnSWUwak9pbHl4T05NWnpNdDdLTGdfUDVKcGRyeThQZFhndVFvNXIwMWwwdXVrVGNhRzdDUnhXX0xrMGZVQTVxLVFpbFEyeDFldkZzTFJQVmk3MXBUSlpjNy1ZRFBZYVA0ZUMtWlhIMVVSY21iNXAteW5RTm4zU3BUYnp3eUhyYkRCd2J5R0VsSk5YLUpXcVln0gG3AUFVX3lxTE5tMmF5MlJKMkJyUXNLcHNIbjFoWkMxU3poaElZbWh4eGdScmVoTHVyR0RXV0JiOHJna0d6ZG9WcWx4XzNhR2JlOHRfWlhxZjdiZEtNbnhSdWJyZFRYZGdFNFZGZ1ctZTZsaEU5Zi1wSlc0VnV5Y1UyVnJCVlc3LWFsWlZHVGNsZVhxajZ3MEFZSzIzWU0xbktOcDR5ckZUYmVPQk9HNFJUc0RPOXpqd0ZZakJxVVFmZw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about gold hitting a one‑month low and a stronger dollar are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the gold price drop to a one-month low, the strengthening US dollar, and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-c3774c195010
+done: 1 post(s) this run
 === run 2026-12-30T12:11:34Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1464,37 +1498,3 @@ models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, Open
 daily cap: 12, room left in the last 24h: 0
 daily cap reached, nothing to do this run
 === run 2026-12-27T09:43:12Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-76/171 sources returned news, 577 recent items
-re-check of earlier post: 5 fail / 0 pass
-136 new trusted stories, posting up to 1 this run
----
-🇮🇳 FOREIGN INVESTORS TURN CAUTIOUS IN DECEMBER
-
-📌 Foreign investors grew cautious in Dec as Nifty fell 3.2% in 2026.
-📊 $NIFTY: -3.2% in 2026
-💡 Foreign investments often influence local stock markets.
-#Nifty
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/market/stock-market-news/fpis-turn-cautious-after-record-november-buying-what-will-drive-2027-flows-as-nifty-falls-3-2-in-2026-11798352460156.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (cautious FPIs in December, Nifty down 3.2% in 2026, source and location) are directly confirmed by the Mint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint article.
-  Groq Qwen: PASS - All factual claims regarding the Nifty's 3.2% fall in 2026, the cautious stance of foreign investors in December, and the source attribution are directly supported by the provided text.
-  -> HOLD by risk gate: single stock: $NIFTY
----
-🇮🇳 INDIAN STOCKS FOCUS ON OIL, RUPEE AND BOND YIELDS
-
-📌 Traders are watching crude oil, bond yields, rupee values, and foreign fund flows.
-#Nifty
-
-📍 India · 📰 Social News XYZ · ✅ 4 sources
-https://news.google.com/rss/articles/CBMi0wJBVV95cUxNWjFPR1dfQTEtME1VLVIxdHBwQVdWZVUzWmlJc1IzMm1ZNTVZNEhRNkZFNFo3aUZxZjJxWDhJWjdGU19kWHFZUElqcFgzWlF5RDF2cTRHeS00emdCTXRhVVdid2hWaVhpNHhlTGR0NFRvSjZ6cHJLYjF1bmRrdlNtU3dVNmdleW15bndVVW4xVEMxTGNGR3hMMDVFMUFqWDA1dzEwQXJGYUFNRXNmZjZURXNhNURBVEdUazRhRmo2MXpLTDM3UFJONWZ3UTVXLWRDRkd3M0RUUEF4MHBPeU14RFNlWUI1RU5oV2hDRE02clRDT1dSQkF0cy1HbGNxMm1WbDAybS1PaTdMSmt0RzF5TzFCWTJoT0hfanZIMzE3bjhZcVl0Qkc4TFRBNVZXZTY1NzZnWkFYQWlIZ3hsMVN3ZGJXTEd1a0pnd3E4c1lCNzV3b2vSAdMCQVVfeXFMTVoxT0dXX0ExLTBNVS1SMXRwcEFXVmVVM1ppSXNSMzJtWTU1WTRIUTZGRTRaN2lGcWYycVg4SVo3RlNfZFhxWVBJanBYM1pReUQxdnE0R3ktNHpnQk10YVVXYndoVmlYaTR4ZUxkdDRUb0o2enByS2IxdW5ka3ZTbVN3VTZnZXlteW53VVVuMVRDMUxjRkd4TDA1RTFBalgwNXcxMEFyRmFBTUVzZmY2VEVzYTVEQVRHVGs0YUZqNjF6S0wzN1BSTjVmd1E1Vy1kQ0ZHdzNEVFBBeDBwT3lNeERTZVlCNUVOaFdoQ0RNNnJUQ09XUkJBdHMtR2xjcTJtVmwwMm0tT2k3TEprdEcxeU8xQlkyaE9IX2p2SDMxN244WXFZdEJHOExUQTVWV2U2NTc2Z1pBWEFpSGd4bDFTd2RiV0xHdWtKZ3dxOHNZQjc1d29r?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All mentioned factors (crude oil, bond yields, rupee, foreign fund flows) are explicitly cited in the listed sources.
