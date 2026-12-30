@@ -1,4 +1,130 @@
-=== run 2026-12-30T14:04:13Z
+=== run 2026-12-30T14:31:59Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+98/171 sources returned news, 1069 recent items
+re-check of earlier post: 0 fail / 5 pass
+233 new trusted stories, posting up to 1 this run
+---
+🇺🇸 🔄 UPDATE: US STOCK FUTURES RISE AHEAD OF FED MINUTES
+
+📌 US stock futures rose as chip stocks recovered ahead of Fed meeting notes.
+💡 Fed meeting notes show how leaders view future interest rates.
+#Stocks
+
+📍 US · 📰 Reuters · ✅ 9 sources
+https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The source says futures were steady, not rising, contradicting the claim that they rose.
+  -> blocked by fact-check
+---
+🇺🇸 US TREASURY YIELDS RISE AHEAD OF FED MINUTES
+
+📌 US treasury yields (bond returns) rose. Markets see an 85% chance of a January rate hike.
+📊 January rate hike chance: 85%
+
+📍 US · 📰 International: Top News And Analysis · ✅ 10 sources
+https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (yields rising and 85% January hike probability) are directly confirmed by the cited sources.
+  Groq GPT-OSS 20B: FAIL - The post claims 10 sources and lists a source name that does not match the actual CNBC article, which is unsupported.
+  -> blocked by fact-check
+skip (off-topic or nothing new): Dow Jones, S&P 500, Nasdaq futures indicate positive open on Dec 30; US Fed minutes in focus
+---
+🌐 BITCOIN HEADS FOR WORST YEAR SINCE 2022
+
+📌 $BTC traded near $48,600 and is down 44.5% in 2026.
+📊 $BTC: $48,600 (-44.5% in 2026)
+💡 Sharp price drops mean crypto investors can lose money fast.
+#Crypto
+
+📍 Global · 📰 Bitcoin Magazine · ✅ 2 sources
+https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the Bitcoin Magazine source
+  Groq GPT-OSS 20B: FAIL - The post claims there are 2 sources, but only one source is provided.
+  -> blocked by fact-check
+---
+🇮🇳 INDIA 10-YEAR BOND YIELD DROPS TO 7.27%
+
+📌 India's 10-year bond yield (interest rate) fell to 7.27% as oil prices dropped.
+📊 10-Yr Yield: 7.2707%
+
+📍 India · 📰 Economic Times · ✅ 2 sources
+https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms
+  written by Gemini
+  Groq GPT-OSS: FAIL - The source cites the 2036 bond yield at 7.2707%, not the 10-year bond yield.
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN STOCKS FALL AS SENSEX DROPS 635 POINTS
+
+📌 Indian stocks fell for a second day, with the Sensex dropping 635 points.
+📊 Sensex: -635 points
+
+📍 India · 📰 Rediff.com · ✅ 2 sources
+https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeUVPZ3dORmpENXVVM3MtQmNpSUhGVTdHdlVwRFZDQTByQ2FqaEY1UWM3VVRLcWw0blh3QWZIWUFTSmM2dmJsRkJ6bGdKeE9GNUNTVVBQZXJJbjc2YTlvZW1Ra1JvcFQxQ2tWbnZMX1N2QzlCQ01HdzRIYk94S1UzUW1ESHNZbkZZSVUwcHBQYmZzZHJUdDdSdGtaT3ljYmgwc01MNWMwS3hWRzBmazBGUjVTa0F6YTRPTUxoWTdYT2tIMl9wN2hKeWQ3QW95QkVTX2VLdw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (second‑day decline and 635‑point drop) are directly supported by the cited Rediff.com and Deccan Herald articles.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the Sensex drop of 635 points, the second consecutive day of losses, and the source attribution are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇺🇸 OIL PRICES FALL OVER 1% AS US CRUDE STOCKS RISE
+
+📌 Oil prices fell over 1% after US crude stocks grew by 8.5 million barrels.
+📊 Oil prices: -1%
+
+📍 US · 📰 Hindustan Times · ✅ 5 sources
+https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTmxfRmZnTExTZWtYeW5JNUlHYUJCVTM5RkVQMDkzUlVhOFJZdXZDTTBaNk9HcUY2eUZYR1lvdzNFVUFTNUgxT3NpQlZ5Vlk4OW0zM1NGY21yalZVNW12ODdpOFh1ZExYeEdWMzRMVjh5UXRHSUVUbjFkOGdsc3JCYTZmVTk2TENfRmd2aWJuQy0ySHcyRDg0U1JuaG8wdjlLWjRVeUQwOTduTV83VWxZbWlQN1ltWUhLWklnenMtbWxFV2RPbGY5UXFUc0doczNYZVV3WWNTbW9fTGtuV01xMUNtV3luUklqNWlXeHJkSUFWRnRFZlNwT3dNbWZUUVHSAYQCQVVfeXFMTVN3aW82S3k0cXlZSGZtbFdGNnZ1bjEtN1YwdWZ1aHZTR2VHMWI2M01xQWRjcDRSamwwamNhTmZ4VWdkVFhnZDhYUXpDNjJlTVF6Z2E1MzVJS3RqTFpuVVBDWTR2RkJWamNRLWpXb0FDRVp6RkpfdTY2cDFFdDV6QnlKWm1GTDFjMkZzcHl3RW9LMHlIR3dRQmZvS0dmRWxfTk9xOEN1QmlGWmJfbWhxREdYT0Q3azRYY1NUdkJ4dWpTTFh3TTVIUjgzcnh2WVZleXNHUnozdURURVBjdndLZkM4UGlXTTVHZFd5WWVYZFRqZFRmUU5IbUJ1WWFYbkQ0Y2ZfSnY?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post states oil prices fell exactly -1%, but the source only says they fell over 1% without confirming the precise figure.
+  -> blocked by fact-check
+---
+🇺🇸 US FED DEBATED TWO OR THREE MORE RATE HIKES
+
+📌 Fed notes show officials split on doing 2 or 3 more rate hikes by next year end.
+📊 Rate hikes debated: 2 or 3
+
+📍 US · 📰 The Globe and Mail · ✅ 2 sources
+https://www.theglobeandmail.com/business/article-us-federal-reserve-minutes-december-meeting-us-inflation-outlook/
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about the Fed split on 2 or 3 more rate hikes by year‑end are directly supported by the Globe and Mail source.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: FAIL - The source states the split is on projections for the end of 'next year' (2025), but the post claims the hikes are 'by next year end' which is ambiguous and potentially contradicts the specific 2025 t
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN STOCKS DROP AS SENSEX FALLS 0.78%
+
+📌 Indian stock markets fell today, with the main Sensex index dropping 0.78%.
+📊 Sensex: -0.78%
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/market/stock-market-news/stock-market-today-sensex-falls-635-points-nifty-slips-0-78-dalal-street-stares-at-first-annual-loss-in-a-decade-11798625199955.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about the Sensex drop and location are directly supported by the Mint source
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint source.
+  Groq Qwen: FAIL - The post attributes the 0.78% drop to the Sensex, but the source states the Sensex dropped 0.78% while the Nifty slipped 0.78% (wait, source says Sensex dropped 0.78% and Nifty 0.38%? Let me re-read c
+  -> blocked by fact-check
+---
+🇮🇳 INDIA PPF RATE TRAILS BENCHMARK FORMULA
+
+📌 RBI data shows India's PPF rate is currently below its calculated target rate.
+💡 Higher interest rates usually help savers earn more money.
+#India
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/money/personal-finance/ppf-vs-nsc-vs-scss-interest-rates-in-2027-could-ppf-investors-get-higher-returns-from-january-heres-what-to-know-11798638757554.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the Mint article and the explanatory note is generally correct
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source.
+  Groq Qwen: SKIP - unavailable (HTTP 404: {"error":{"message":"The model `qwen/qwen3-32b` does not exist or you do not have access to it.","type":"invalid_request_error","code":"mode)
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)=== run 2026-12-30T14:04:13Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
@@ -1372,129 +1498,3 @@ published to: website, Instagram Story
   -> posted https://x.com/FinanceHubW/status/web-08a0302791a0
 skip (off-topic or nothing new): U.S. Stock Market: S&P 500, Nasdaq, Dow Jones set to be driven by key factors on last Monday of 2026, chec
 ---
-🌐 CRYPTO FUNDS LOSE BILLIONS
-
-📌 Bitcoin and Ethereum funds lost $9.27 billion in withdrawals.
-📊 $BTC outflows: $9.27B
-📊 $XRP inflows: $1.22B
-💡 Lower demand can push asset prices down.
-#Crypto
-
-📍 Global · 📰 Cointribune · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSE42QlRuYlBZd0JObFcxWWtIYXJOQ0VadVpuTWZaRmtTTzFQLTVPTlVycGJkaDFhZjkxdWhqYW5fVkQ5V1B6REZBeHFqNW9mb19iSTF3SFBWUk90Nlo4RkVwSlNwYldfV0RZTHNfWDBtVlhNdFUtak1xRXhOdDN2WDdYc0VKMzNxM2ZabHJxcnZIMno1ODBsNkc1a1V6bEtiQW54OUZuaW1aUQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim that XRP had $1.22 B inflows is not directly supported; sources report $1.22 B for XRP + Solana combined.
-  -> blocked by fact-check
-skip (off-topic or nothing new): Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve
-skip (off-topic or nothing new): US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect?
----
-🌐 79 PLACES AGREE TO SHARE CRYPTO TAX DATA
-
-📌 Seventy-nine places will share crypto tax data globally starting in 2027.
-📊 79 jurisdictions
-💡 Governments can track crypto profits better to collect taxes.
-
-📍 Global · 📰 Cryptonews.net · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjamVlWkltNnhybGFJR2Y4N1FlMHdHNXU3OHFrQkh6U1dBVWpzbFd6QXdDYWwzekNvaVdQTk1JMFBiTXljOTBSUUc0bW9rQ0pvTlgwODBB?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited sources
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source.
-  Groq Qwen: PASS - All factual claims regarding the number of jurisdictions (79), the start date (2027), and the nature of the agreement (sharing crypto tax data) are directly supported by the sources, and the source at
-  -> HOLD by risk gate: crypto: CRYPTO
-skip (off-topic or nothing new): Gold vs copper in 2027: How should investors navigate commodities as US interest rates threaten precious metal prices?
-skip (off-topic or nothing new): Budget Expectation 2027: CII seeks faster tax dispute resolution and simpler TDS rates
-skip (off-topic or nothing new): Tokenized gold kept trading over Christmas as the price gap between Tether and Paxos widened 61%
-skip (off-topic or nothing new): Worried About a Stock Market Crash? These 2 Dividend Kings Have Raised Their Payouts Through Every Downturn Since the 1970s.
-skip (off-topic or nothing new): Why Piper Sandler thinks a surprise housing rebound could play out in 2027
-skip (off-topic or nothing new): RBI draft rules: Should a founder's Will be subject to its approval?
-done: 1 post(s) this run
-=== run 2026-12-27T15:14:55Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 8f3a341714
-daily cap: 12, room left in the last 24h: 1
-66/171 sources returned news, 509 recent items
-140 new trusted stories, posting up to 1 this run
----
-🇮🇳 JAPAN'S SMFG PLANS TO BUY INDIA'S YES BANK
-
-📌 Japan's SMFG plans to buy a 51% stake in India's Yes Bank.
-📊 Stake planned: 51%
-💡 Foreign investment can bring new capital to a local bank.
-#YesBank
-
-📍 India · 📰 Nikkei Asia · ✅ 7 sources
-https://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank
-  written by Gemini
-  Groq GPT-OSS: PASS - All specific claims about SMFG acquiring a 51% stake in Yes Bank are supported by the cited sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the entity (SMFG), target (Yes Bank), stake (51%), and location are directly supported by the provided sources.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (ReadTimeout: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60))
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🇮🇱 ISRAEL BANK CHIEF RESIGNS
-
-📌 Central bank governor Amir Yaron is stepping down and will leave in March 2027.
-#Israel
-
-📍 Israel · 📰 The Straits Times · ✅ 7 sources
-https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ1VYOFhCcnhMUHZwUndXa244bENmeW4yMzhvRXVsRGo2dWVGUjBjRFZUZTNCVE11bnNYY3UwallLeXBvODdsX3cwY2daNWJNc3RsTWxTMHZWVDB6OE5HRWhna0J4TjB6Ym5IMVJONEF2NUZ5ZHJEV3otcGhPOEZTZUlUbndjeVhVZ0RoZ29IcE1MRlVpSTlsUEo0NmtpTWpCck1MbDlQTWtMMEk1UjNPUXREVQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about Amir Yaron's resignation and March 2027 departure are supported by the cited sources.
-  Groq GPT-OSS 20B: FAIL - The resignation date is incorrect.
-  -> blocked by fact-check
-skip (off-topic or nothing new): Research warns oil and gold industries may face crash risk
----
-🇺🇸 WALL STREET GAINS FOR SECOND WEEK
-
-📌 US stock markets finished the week higher for the second straight time.
-📊 Dow: +1.95%
-📊 S&P 500: +1.78%
-💡 Broader market growth often boosts retirement and savings accounts.
-#WallStreet
-
-📍 US · 📰 Mint
-https://www.livemint.com/market/stock-market-news/us-stock-markets-this-week-wall-street-ends-2nd-straight-week-in-green-will-santa-rally-extend-another-week-11798376249416.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All percentages, weekly gain claim, and source attribution are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source and the explanatory note is a general, widely accepted observation.
-  Groq Qwen: PASS - All factual claims regarding the market performance, specific index gains, and source attribution are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-e2960bf693bd
-done: 1 post(s) this run
-=== run 2026-12-27T13:52:00Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-27T13:03:43Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
---- special
-🧾 OUR WEEK, IN THE OPEN
-
-🔎 Stories scanned: 31,284
-✅ Confirmed by 2+ sources or official: 6,012
-🛑 Blocked by our fact-check: 104
-📢 Posted: 61
-⚠️ Corrections issued: 0
-
-We'd rather be right than first. Every correction is public.
-published to: website, Instagram Story
-72/171 sources returned news, 586 recent items
-128 new trusted stories, posting up to 0 this run
-done: 1 post(s) this run
-=== run 2026-12-27T11:31:16Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-27T09:43:12Z
