@@ -1,3 +1,27 @@
+=== run 2026-12-30T06:08:42Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+95/171 sources returned news, 963 recent items
+re-check of earlier post: 4 fail / 1 pass
+225 new trusted stories, posting up to 1 this run
+---
+🇺🇸 US STOCK FUTURES RISE AHEAD OF FED MINUTES
+
+📌 US stock futures moved up as investors wait for Federal Reserve meeting notes.
+💡 Central bank decisions often affect interest rates on loans and savings.
+#Fed
+
+📍 US · 📰 Asianet Newsable · ✅ 4 sources
+https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdEZvS3Voa2g2RFM1dDBFU0ZQR1dOblhycnJ5LTVDdkZsbmh2VFgtb2dCTEVZV3hYdnJJUEtrWnlNd0RlWTZRRldHQXdjcWJEQXg2aHpLQ3d4MmttcVc4aVBOLVFBMGN6cmxrTWJEU2ZGem55UEo2NnpPSlY2OFVpZURPeFdqbkJ4cDUyV190bnJkQkFlZkdHMzdDdlo1eW0xdnJKY1U5enlEU2tGd0J3OWE3RlFHSm5acE16MXVxZHlwOWphb0J1bWhqR1U1dFRPUmhVLWxtRnVRZWxtWDFjZkRiVnppTGVHcHAyN0txTlJNOHNXemow0gH8AUFVX3lxTFBZdHM5ZUx5MjBZM0NEMTd4WnMxT3Z0UXhiMlBnQjFBaHpDMElDeHByQVJsX0RTNFptTXU0amRQcGxJYklGY2FrXzRwX3FmUjItQ3J4bHRET0p4dnRDWFlYXzd5c3NsRXctaU9uVDZwQ09DZGd1bmg4c1M2SmFaenlVWEN3bG5pN25RMm0tV1AybkJDaWdVZ1lRLXROWW43TUU4ZmdXdWpTbkJiT3AwaDQ4eFhka09VNzhsTWttX21leEs2Tms5NnBaaGd2WmxSMlFQZ25UNmZxRnplTGF2aF9EZDA5OTRFcjVSQjk5emRFb242VjNYZUJybFNzTA?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about futures rising ahead of Fed minutes are supported by the cited sources, and the general explanation about central bank impact is correct.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the listed sources.
+  Groq Qwen: PASS - The claim that US stock futures rose ahead of Fed minutes is directly supported by multiple sources, and the general explanation regarding central bank decisions is accurate.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-d0a80e5290b4
+done: 1 post(s) this run
 === run 2026-12-30T05:27:07Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1474,27 +1498,3 @@ https://news.google.com/rss/articles/CBMiswFBVV95cUxORnBaRzI1cTZieG5HaVlpMEFiNy0
 ---
 🇮🇳 FOREIGN INVESTORS PULL OVER 1 LAKH CRORE
 
-📌 Foreign investors pulled over 1 trillion rupees out of Indian stocks in 2026.
-📊 Outflow: ₹1.06 lakh crore
-#Nifty
-
-📍 India · 📰 Business Standard · ✅ 5 sources
-https://news.google.com/rss/articles/CBMi1gFBVV95cUxONnk0Zm1MYVlwWGl6NWlSeFFVWnk1Xzh0dHNRWUhLYkdvZXNuTTFSN3lSUjI0RnkwUGJ0Vm1Wb25PeEdrcHA5T016UkxGaFZGN0laRnJSTEpYLXd0Tk1EMzNTd1E0Q0NIcGh0bmNGcGVRbmx0d2hKSktjN3VKSmRyaWtGUzlpWUw1bWlyb0MwYTlfRGlsODRESVlsQXlTZFBRMktWTUFYc3NuMWJnc2dKRDVpWkR6R0NMWEZ6RVBuQUN3MEFCMGVVWEJGT0FyQjVYSkg0XzZR0gHbAUFVX3lxTFBJWmhKQm1HM19uOFYzZTJaRDhSU0RtVmJ5WmV1SjV2V2hGOGFyNHoxZDk4TTkyYzYxMTZZeHp5NFJ5RkE1U2wzYmp1Q3dfcnIxYk9kVUhqMXduQXF2VGEwT01FVFFRV0pUQWhsVkZ6dk9RVnlJUEkyS3RmYVNhaVdWMDhqLXg4cFYwalZ0aVpuS1dvT2R2aWwzYW42c1JqUW8xa1lXSzNoeFBVekNrZUZFQXZ2YnRSVWpJdTVFX1EzR0V6b2RfQzl1eXZkcmptdlhyNzFIZ0M1MEwyTQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All numeric and factual claims about the 2026 foreign investor outflow are directly supported by the cited Business Standard and Moneycontrol sources.
-  Groq GPT-OSS 20B: FAIL - The claim that there are 5 sources is unsupported; the list actually contains 6 distinct sources.
-  -> blocked by fact-check
-skip (off-topic or nothing new): Gold Rate Today in Jind 27th December, 2026 : 22 & 24 Carat, Todays Gold Price in Jind
-skip (off-topic or nothing new): Inside the year the SEC and CFTC moved without the CLARITY Act
-skip (off-topic or nothing new): 2026's tax reset puts Budget 2027 focus on LTCG, STT relief
----
-🌐 BITCOIN MINING DIFFICULTY FALLS
-
-📌 The difficulty of mining Bitcoin fell by 5.94 percent in the second drop in a row.
-📊 $BTC difficulty: -5.94%
-
-📍 Global · 📰 NewsBTC · ✅ 2 sources
-https://news.google.com/rss/articles/CBMif0FVX3lxTFBLbHdmamp1NHBqVFdGbEhxd2h0WUtKbGdBazF1RGoteVk0RHBCczd0cS1VSWVGTDV2ZUt6Zm9LcFdPMmh3TEl5OGdFbkhRNF9JdmxqbkwxNUN1VTBOV3dCdm9aV1I5bTQtb0ltT09NdFdseV9jUWdiTWFYblhrWlHSAYQBQVVfeXFMUHFOb2NtX2ZOb25lSGxXbXctSjlXQmNseUFibmdNZXZmeWtKeWduRV9fNGE2NzNJdXUwY1QxYThVR2hidlFwNThHRlpWM0hjLWE0aWk4bzdmaUN1WGpTd2VPYmZsMy05ZU9vRDR5ZUg3Nlo1cHAwVXlITXpMZkw3WDBJdUlT?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (5.94% drop, second consecutive decline) are directly confirmed by the NewsBTC and PrimeXBT sources.
-  Groq GPT-OSS 20B: FAIL - The post cites only NewsBTC while the facts come from both NewsBTC and PrimeXBT, violating the source matching requirement.
