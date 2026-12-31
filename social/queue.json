@@ -7084,6 +7084,58 @@
    "series": "Fed Watch",
    "ig_trial": true,
    "polish": false
+  },
+  {
+   "file": "clip_auto_2013_07_20_president_obama_s_weekly_address_1.mp4",
+   "title": "Obama says 6 million Americans got $400 million in refunds (2013)",
+   "caption": "In July 2013, President Barack Obama outlined consumer protections established under financial reforms. He highlighted restitution recovered for consumers by the CFPB.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#Obama",
+    "#CFPB",
+    "#ConsumerProtection",
+    "#Finance",
+    "#Economy"
+   ],
+   "comment": "Have you ever filed a complaint with a consumer protection agency?",
+   "thumb": "*$400M* in refunds",
+   "thumb_photo": "",
+   "thumb_tag": "YOUR MONEY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-31",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true,
+   "polish": true
+  },
+  {
+   "file": "clip_auto_2013_07_20_president_obama_s_weekly_address_2.mp4",
+   "title": "Obama says US businesses created 7.2 million jobs in 40 months (2013)",
+   "caption": "President Barack Obama reviewed US economic performance during his weekly address in July 2013. He highlighted job growth figures and financial sector reforms.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#Obama",
+    "#JobsReport",
+    "#Economy",
+    "#USNews",
+    "#Finance"
+   ],
+   "comment": "Do you think post-2008 financial safeguards made the banking system safer?",
+   "thumb": "*7.2M* new jobs",
+   "thumb_photo": "",
+   "thumb_tag": "YOUR MONEY",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2026-12-31",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true,
+   "polish": true
   }
  ]
 }
