@@ -7136,6 +7136,75 @@
    "series": "Fed Watch",
    "ig_trial": true,
    "polish": true
+  },
+  {
+   "file": "whatif_bnbusd_2019.mp4",
+   "title": "$1,000 in BNB in 2019 is now worth this",
+   "caption": "In 2019, BNB was an exchange's coin.\n$1,000 in it then would be worth about $77,893 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with BNB in 2019? 👇",
+   "thumb": "$1,000 in BNB 2019 = *$77,893*",
+   "thumb_photo": "crypto exchange",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-31",
+   "sources": [
+    "BNB price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_eem_2003.mp4",
+   "title": "$1,000 in emerging markets in 2003 is now worth this",
+   "caption": "In 2003, emerging markets was one fund for fast-growing countries.\n$1,000 in it then would be worth about $5,023 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with emerging markets in 2003? 👇",
+   "thumb": "$1,000 in emerging markets 2003 = *$5,023*",
+   "thumb_photo": "world map",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-31",
+   "sources": [
+    "emerging markets price history, Yahoo Finance (split-adjusted), at render time"
+   ]
+  },
+  {
+   "file": "whatif_vti_2001.mp4",
+   "title": "$1,000 in the whole US stock market in 2001 is now worth this",
+   "caption": "In 2001, the whole US stock market was one fund for every US stock.\n$1,000 in it then would be worth about $6,459 today (price growth only, no dividends).",
+   "tags": [
+    "#investing",
+    "#stocks",
+    "#money",
+    "#whatif",
+    "#finance",
+    "#compounding"
+   ],
+   "comment": "What would you have done with the whole US stock market in 2001? 👇",
+   "thumb": "$1,000 in the whole US stock market 2001 = *$6,459*",
+   "thumb_photo": "american flag wall street",
+   "thumb_tag": "WHAT IF",
+   "ai_voice": true,
+   "voice": "elevenlabs",
+   "made": "2026-12-31",
+   "sources": [
+    "the whole US stock market price history, Yahoo Finance (split-adjusted), at render time"
+   ]
   }
  ]
 }
