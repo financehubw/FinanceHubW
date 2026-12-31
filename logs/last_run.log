@@ -1,3 +1,37 @@
+=== run 2026-12-31T14:03:33Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+67/171 sources returned news, 723 recent items
+202 new trusted stories, posting up to 1 this run
+---
+🇺🇸 TRUMP IMPOSES 15% TARIFF ON COPPER IMPORTS
+
+📌 Trump set a 15% tariff (import tax) on refined copper, driving global prices up.
+📊 NY Copper Futures: +18%
+
+📍 US · 📰 Business · ✅ 10 sources
+https://www.euronews.com/2026/12/31/copper-prices-surge-worldwide-as-trump-imposes-15-import-tariff-raising-fears-of-supply-sh
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims "✅ 10 sources" but only six distinct sources are provided
+  -> blocked by fact-check
+---
+🇺🇸 US FED POLICY WEIGHS ON GOLD PRICE OUTLOOK
+
+📌 Fed rate hike fears and a strong dollar continue to pressure gold prices.
+💡 Higher interest rates usually make non-yielding assets like gold less attractive.
+#Gold
+
+📍 US · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/market/commodities/gold-price-outlook-2027-is-a-recovery-possible-amid-hawkish-us-fed-signals-or-should-investors-brace-for-more-losses-11798719138082.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about Fed rate hike fears, strong dollar pressure, and the general effect of higher rates on gold are directly supported by the Livemint article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Livemint article.
+  Groq Qwen: PASS - The post accurately reflects the source's claims that Fed rate hike expectations and a strong dollar are pressuring gold prices, and the general explanation provided is factually correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-55f173343466
+done: 1 post(s) this run
 === run 2026-12-31T12:04:49Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1464,37 +1498,3 @@ daily cap: 12, room left in the last 24h: 1
 ---
 🇺🇸 US STOCKS FALL ON CUBA STRIKE AND CHIP CURBS
 
-📌 US stock market indexes fell, with the Dow dropping 157 points.
-📊 $DJI: -157 pts
-💡 Lower stock prices usually reduce the value of investment funds.
-#WallStreet
-
-📍 US · 📰 Coinpaper · ✅ 4 sources
-https://news.google.com/rss/articles/CBMimAFBVV95cUxPMjZ6QUcxUENSVGRpQlFiY0tHWklvU3lDQzRNakZacVhDNVFidzgzeWR2MV9wVnJGNmtnNjVjV1V3TVhpdlVPeTlycEpnLU5vSGFtNF9zc0NDWFBiNFV5cjVIWnFtQzNpc3REQ3oyc2p2c09KMUJ1bThnb1kzM3lEYWhLdHd6cldQNWwyN1oyTXVXYjAxZUZSOQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the listed sources.
-  Groq GPT-OSS 20B: FAIL - The post claims there are 4 sources, but five sources are listed.
-  -> blocked by fact-check
----
-🇺🇸 US DOLLAR INDEX RALLIES 8%
-
-📌 The US dollar gained 8% against major currencies, drawing focus to Bitcoin.
-📊 US Dollar Index: +8%
-💡 A stronger dollar often makes alternative assets like crypto less popular.
-#Crypto
-
-📍 US · 📰 Pluang · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiigFBVV95cUxOa0ctNlM4VE9TR1M5S3YtMmxJYjJkN3pBaVBoSlJyeERhZVgyejNldnU4M3N2cnpiQlV4a0k4M2kxT3JUQWJtaU5waXFFY0U1clU2WGhBLUtYMGdqNGRyX1Z1eWM5SVdCSTBhUDRxUzdBdGJNbHAyNHhxdW52SlpLQzJFckY0M1FMUlE?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post attributes the 8% DXY rally claim to Pluang, but the supporting source is Coinpaper, not Pluang.
-  -> blocked by fact-check
----
-🇺🇸 TURBULENT 2026 SEES RECORD STOCK RALLY AND AI TRADE
-
-📌 Record stock rallies, AI trading, and oil shocks marked major market shifts in 2026.
-
-📍 US · 📰 US Top News and Analysis · ✅ 2 sources
-https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the cited CNBC article.
-  Groq GPT-OSS 20B: FAIL - Source section and phrasing do not match the cited CNBC article.
