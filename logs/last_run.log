@@ -1,3 +1,25 @@
+=== run 2026-12-31T08:05:16Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+96/171 sources returned news, 1026 recent items
+211 new trusted stories, posting up to 1 this run
+---
+🇮🇳 INDIA BONDS HIT WORST YEAR IN FOUR YEARS
+
+📌 Indian bond yields (interest paid on government debt) rose 0.70% in 2026.
+📊 Benchmark Yield: 7.2964%
+
+📍 India · 📰 Economic Times · ✅ 2 sources
+https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All numerical and contextual claims are directly supported by the Economic Times article.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
+  Groq Qwen: PASS - All factual claims regarding the yield rise (70 bps/0.70%), benchmark rate (7.2964%), and context are directly supported by the source text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-d810bf642e17
+done: 1 post(s) this run
 === run 2026-12-31T06:04:52Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1476,25 +1498,3 @@ https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases
   Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
   Groq Qwen: PASS - All factual claims regarding the pause in Bitcoin purchases, the $243M buyback amount, and the 855,000 BTC holdings are directly supported by the provided sources.
   -> HOLD by risk gate: crypto: BITCOIN; single stock: $MSTR
----
-🇮🇳 FIVE FACTORS TO IMPACT HOUSEHOLD BUDGETS IN 2027
-
-📌 Oil prices, food inflation, monsoon, RBI policy and pay panel may affect 2027 expenses.
-💡 Changes in these areas usually affect daily spending and loan costs.
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/money/personal-finance/will-household-expenses-rise-in-2027-5-factors-to-watch-including-crude-oil-prices-food-inflation-and-rbi-policy-11798468722750.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about the five factors and their impact are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited Mint article.
-  Groq Qwen: PASS - All factual claims regarding the five factors, the year 2027, the country, and the source attribution are directly supported by the provided text.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-39a9677a07c4
-done: 1 post(s) this run
-=== run 2026-12-28T14:07:11Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-92/171 sources returned news, 994 recent items
-re-check of earlier post: 2 fail / 2 pass
