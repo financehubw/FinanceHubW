@@ -1,3 +1,38 @@
+=== run 2026-12-31T14:29:28Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 9ff65c5cb4
+daily cap: 12, room left in the last 24h: 1
+95/171 sources returned news, 1037 recent items
+241 new trusted stories, posting up to 1 this run
+---
+🇮🇳 INDIAN STOCK MARKETS TO OPEN ON JANUARY 1, 2027
+
+📌 Indian stock exchanges will stay open for normal trading on January 1, 2027.
+💡 Investors can buy and sell shares as normal on New Year's Day.
+#Nifty
+
+📍 India · 📰 Mint · ✅ 5 sources
+https://www.livemint.com/market/stock-market-news/stock-market-open-or-closed-tomorrow-on-1st-day-of-new-year-2027-sensex-nifty-trading-on-or-off-11798717896682.html
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims five sources support the Indian market opening, but only the Mint article does; the other listed sources are unrelated.
+  -> blocked by fact-check
+---
+🇮🇳 INDIAN STOCKS END 10-YEAR WINNING STREAK
+
+📌 Indian stock markets snapped a 10-year winning run, with the Nifty 50 falling 3.14%.
+📊 Nifty 50: -3.14%
+
+📍 India · 📰 Mint · ✅ 4 sources
+https://www.livemint.com/market/stock-market-news/indian-stock-market-ends-decade-long-winning-streak-in-2026-why-nifty-50-sensex-failed-to-extend-rally-into-11th-year-11798715731591.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (10‑year streak ending, Nifty 50 down 3.14%) are directly confirmed by the Mint article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Mint article and other sources.
+  Groq Qwen: PASS - All factual claims regarding the 10-year streak ending, the specific 3.14% drop in Nifty 50, the location, and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-0fcc63f34fbe
+done: 1 post(s) this run
 === run 2026-12-31T14:03:33Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1463,38 +1498,3 @@ https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-
   written by Gemini
   Groq GPT-OSS: PASS - All claims about Strategy pausing Bitcoin purchases, 855,000 BTC held, and $243M stock buyback are directly supported by the CryptoSlate source.
   Groq GPT-OSS 20B: PASS - All claims are directly supported by the listed sources.
-  Groq Qwen: PASS - All factual claims regarding the pause duration, BTC holdings, buyback amount, and source attribution are directly supported by the provided sources.
-  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
----
-🇺🇸 U.S. TRADE DEFICIT HITS RECORD
-
-📌 The U.S. goods trade gap reached $162.7 billion in November as imports rose.
-📊 Deficit: $162.7 billion
-💡 A wider trade deficit means a country buys more abroad than it sells.
-
-📍 US · 📰 Nikkei Asia · ✅ 4 sources
-https://asia.nikkei.com/economy/us-goods-trade-deficit-hits-record-on-ai-led-imports-surge
-  written by Gemini
-  Groq GPT-OSS: PASS - All numeric, directional, and source claims are directly supported by the cited articles.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the deficit amount, month, direction of change, and source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-817fe6052225
-done: 1 post(s) this run
-=== run 2026-12-28T19:23:08Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-28T18:31:33Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 8ac39ea78b
-daily cap: 12, room left in the last 24h: 1
-92/171 sources returned news, 833 recent items
-203 new trusted stories, posting up to 1 this run
----
-🇺🇸 US STOCKS FALL ON CUBA STRIKE AND CHIP CURBS
-
