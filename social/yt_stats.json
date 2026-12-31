@@ -1,17 +1,17 @@
 {
  "channel": {
-  "viewCount": "89005",
-  "subscriberCount": "41",
+  "viewCount": "89978",
+  "subscriberCount": "42",
   "hiddenSubscriberCount": false,
-  "videoCount": "207"
+  "videoCount": "208"
  },
  "analytics": "ok",
  "traffic_sources": {
-  "SHORTS": 83366,
+  "SHORTS": 83357,
   "YT_SEARCH": 2601,
-  "YT_OTHER_PAGE": 1625,
+  "YT_OTHER_PAGE": 1627,
   "YT_CHANNEL": 293,
-  "SUBSCRIBER": 53,
+  "SUBSCRIBER": 49,
   "EXT_URL": 36,
   "HASHTAGS": 8,
   "NO_LINK_OTHER": 7,
@@ -2774,7 +2774,7 @@
    "posted": "2026-12-29T16:17:33Z",
    "title": "Fed Chair Powell: Interest rates are likely to peak higher #Shorts",
    "duration": "PT27S",
-   "views": 926,
+   "views": 931,
    "likes": 7,
    "comments": 1
   },
@@ -2784,9 +2784,19 @@
    "posted": "2026-12-30T16:17:36Z",
    "title": "Fed Chair Powell: Congress really needs to raise the debt ceiling #Shorts",
    "duration": "PT38S",
-   "views": 999,
+   "views": 1031,
    "likes": 4,
    "comments": 3
+  },
+  {
+   "id": "PBjdOeECCfc",
+   "file": "clip_auto_state_and_federal_regulators_testify_on_bank_failures_1.mp4",
+   "posted": "2026-12-31T05:32:02Z",
+   "title": "FDIC head addresses bank uninsured deposit risks (2023) #Shorts",
+   "duration": "PT20S",
+   "views": 164,
+   "likes": 1,
+   "comments": 1
   }
  ]
 }
