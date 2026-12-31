@@ -1,3 +1,154 @@
+=== run 2026-12-31T16:42:32Z
+---
+🇺🇸 WALL STREET OPENS LOWER AMID MIDDLE EAST TENSIONS
+
+📌 US stock markets opened lower as tensions grew in the Middle East.
+💡 Conflict often makes investors nervous, leading them to sell stocks.
+#WallStreet
+
+📍 US · 📰 Upstox · ✅ 3 sources
+https://news.google.com/rss/articles/CBMikAJBVV95cUxPWUlSZVFjUVlJZlg2cEp2RVVWM2ZiM29SRzZoWTNMWVhrZ1puTkRHWTNaSnJJcGJOUXBWWHBELUE0blR0ZjVPZDFvMlRIeEMzRVBza2psZmFTeVZyZ3NzWExnWGYyYkp6cHFSOXowNnhqc2c0bGlEeU4wWGpuYkw1NE5yMmpEdjAtV3dvMDNZazVYTGtDTEFIdjNqTWU3THBOby1HQWZBeXpOVkVpdWY0U3prdlI3S25fZmFLaldXMXNRUHdUM1lEbGQ0c1gyTmVTOXpTNWZWam1nalZobXZDRlVHcDJYN0Z4dk1GMHl3ekxOX2pxQnVVZUZQajNxTTZSNzFwNG1MNmtWNzV1OFpxMg?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about US markets opening lower amid Middle East tensions are supported by the cited sources, and the general explanation is accurate.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: FAIL - The source headline explicitly states that the indices are 'head for gains in 2026', which contradicts the post's implication that the market opened lower due to tensions without acknowledging the pos
+  -> blocked by fact-check
+---
+🇮🇳 RBI FLAGS INFLATION RISKS FROM FOOD AND OIL
+
+📌 India's central bank warned that food and oil prices could keep inflation elevated.
+📊 Repo rate: up 75 basis points
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/money/personal-finance/rbi-financial-stability-report-flags-inflation-risks-will-interest-rates-rise-further-in-2027-expert-weighs-in-11798731270751.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about RBI warning on food/oil inflation and the 75‑basis‑point repo rate increase are directly supported by the Mint article.
+  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
+  Groq Qwen: PASS - All factual claims regarding the RBI's warning on food/oil inflation and the 75 basis point repo rate increase are directly supported by the source text.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇺🇸 US DOLLAR ROSE IN 2026 ON HIGHER INTEREST RATES
+
+📌 The US dollar gained in 2026 after the Fed (US central bank) raised rates twice.
+📊 Fed rate hikes: 2 in 2026
+
+📍 US · 📰 Economic Times · ✅ 5 sources
+https://economictimes.indiatimes.com/markets/us-stocks/news/dollar-may-wrong-foot-bears-again-in-2027-say-investors/articleshow/137204266.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about the 2026 dollar rise and two Fed hikes are directly supported by the Economic Times article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Economic Times article.
+  Groq Qwen: PASS - All factual claims regarding the dollar's rise, the two rate hikes in 2026, and the source attribution are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-46d50576cf9f
+---
+🇮🇳 INDIAN BONDS HAVE WORST YEAR SINCE 2022
+
+📌 Indian bonds had their worst year since 2022 as oil prices jumped 47%.
+📊 Oil prices: +47%
+💡 Higher interest rates usually make loans costlier for borrowers.
+
+📍 India · 📰 Economic Times · ✅ 2 sources
+https://economictimes.indiatimes.com/markets/bonds/indian-bonds-suffer-worst-year-since-2022-on-oil-shock-rate-hikes/articleshow/137201377.cms
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post cites two sources, but only the Economic Times article supports the bond and oil claims; the second source is unrelated.
+  -> blocked by fact-check
+---
+🇺🇸 US STOCKS FALL AS S&P 500 FACES LONGEST DROP SINCE 2011
+
+📌 Major US stock indexes fell, with the S&P 500 facing its longest monthly drop since 2011.
+
+📍 US · 📰 NDTV Profit · ✅ 4 sources
+https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMUlNRGNZUHM3bWdBZ3BYUGFIZlF1NDBEMURMYkg1N1Z3Ym9uLVVNNmVuS2FmZVR3ZnVFWGQwZkk5ZnNndEVVOVkybS1kRzZkRDRldkpVMV9uTWpSZ3dwUy1wX1VGeVV1ZUtoRkE4S2d2SEhiWkF3S1gxUzVJRjVqeGpLenpvU1A0Q0ZSaHpPUHJmY1BOQWs1Um0tYzRmcnNmMnlETXV3MU9ISE5NZnRWNlY1VWYzS19CZGpyMndUTUpOQlUtcWI4Nm9ab3I3dEhT0gHYAUFVX3lxTE0xdmRhZmoyWFlDc0k3ZEY0ZE1ZZ1hPZ0xMT2hCVVc4Z1UwUm43WG1LbHdjWWxTVTR5RURYdkxwVngtUVBaMUNFT3YtZExCN2R5LVZqU3pPaUltMlY1bGgzVXFKMEhhcW1hVnlYZG90MjduV2ZHLVlfRzFBbEFKajN3aE1wMFhHWG5CVlJpdmZHNEJzWHRzV0d1d0RnN3dkcHYtejZJZ1BXc1Z4Z2VxZm92bFotdnpYcGNvcnhmQmVVSlkzSlJGYmdfZ2cwczlmUl9IbFgxQTFhMg?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about US indexes falling and the S&P 500's longest monthly drop since 2011 are directly supported by the cited NDTV Profit article and other listed sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the US stock market decline and the S&P 500's potential longest monthly losing streak since 2011 are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇮🇳 RBI INTRODUCES NEW DIGITAL BANKING FRAUD RULES
+
+📌 India's central bank set new rules to protect people from online fraud.
+💡 Bank users get better protection and compensation against scam losses.
+#RBI
+
+📍 India · 📰 Economic Times · ✅ 3 sources
+https://news.google.com/rss/articles/CBMirAJBVV95cUxNVFpnaTJLVkdtUHB0aTcyTllRcmdXeFRKdnlTOS1nRTBWZjdldzFLZ0dFR1NBcjZULTJrTC1WNWdoMTJ2ZVNqUWhXZTAwbExpc09RU3JXc0pNRUJTZGRaUWVjbEJqbmlRU0pjUldPR2VFTnJnVmRxLVhxYnE4NEtOTkphei1BLWdHVEFzRDJ0cjFxZG5YSFl6NjVhS3VSZGQ4bWlVWkVMNnBUdW9Nd0tyQmw2LTdmOHdxNXpQaFZQZ190bW4zTFBpSTI1Mzl6Z0xEa3BPT3d5Q3Vyb21RZVFUMk9aSVFZcS1TaEowaWdrdVh4d05jVnJhNlZnb09YZy1tdnJEaU96ZlpwM00xaXdxaGMzQm9WYWtMc0tHUm50TVRLbF92el9fZEdBeTbSAbICQVVfeXFMUGJ3akhHUmFrTDNSQVUwOTFaQXZJWGltVndGMGk0MllYbUxJS3pVQ0dIcERocnVLOXRHc0VzYW1QWE95Q2U1VUxPREc0eXdjckNDbENQaUhmNEx3QVFPNTItb1A0VzdQcVdaVkJnamQ5elEzRTdJSktBZFg2Rm5oQ1UzUDY4Mk1obUduaDVTUHZHdVVsdFNwTFhMMkg5aEdvWURhMFdIT2dsOW5EUzZBRDQ5X2FERkZMTTd2Wk12Rm1qWjdXVWU0TmxmMTZtZ0lSRDNxM2RRU2JkeUk0X3NsMGlreV9MbzJJS1FfaUg0Y1FSOTJkT0tIdXJNRG9za0dvTmNrVzEwSWUwb2dhSkcyWEJYdDNGTy1QalQtMmU0Y1ZnZGZiMmFRQllqbnhFMlQyRkdn?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about RBI's new digital fraud rules, protection and compensation are directly supported by the cited Economic Times and 420.in articles.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: FAIL - The draft claims the rules are currently in effect ('Introduces', 'Set new rules'), but the sources indicate they take effect in January 2027, and one source is irrelevant (Hong Kong crypto).
+  -> blocked by fact-check
+---
+🇺🇸 US 10-YEAR TREASURY YIELD JUMPS ABOVE 5.1%
+
+📌 The US 10-year Treasury yield (loan interest benchmark) rose above 5.1%.
+📊 US 10-Yr Yield: 5.1%
+
+📍 US · 📰 International: Top News And Analysis · ✅ 2 sources
+https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about the 10‑year Treasury yield rising above 5.1% are directly supported by the cited sources.
+  Groq GPT-OSS 20B: FAIL - The post misattributes the source name and gives an exact yield figure (5.1%) that is not directly supported by the cited articles, which only state the yield rose above 5.1%.
+  -> blocked by fact-check
+---
+🇺🇸 MARKETS FALL AND OIL PRICES SOAR TO CLOSE 2026
+
+📌 Stock markets fell while oil prices rose sharply to end a turbulent 2026.
+💡 Higher oil prices usually mean higher fuel costs for consumers.
+#Markets
+
+📍 US · 📰 Idaho Press · ✅ 12 sources
+https://news.google.com/rss/articles/CBMiggJBVV95cUxPaTFoMjR6Rl80cl9LclM3NzFVdHJldjhFY2U5RXJCbkp6d0ZHV1ZkS0ZYWEdkRC1GRlZSS2pKQW5hVTNEZTVXRWkxZ2xfSUJCSFRmZ1VST1ZnU2V2MVc2b2ZVV29HQW1YQXVJSzhPSm5IQ1NyRWJzbEpUcjlza0I2eW91eGNjeWlQUndVaFNaYTRBN2E0M3J6Xzg5RktUcUpQWnZzTVJSR3UtcFJENlIydkNKUzk2RGVyRy0zcmlTdlRaMW8xdEdONGFqdm93ZVpwbDQ0eFpXdi1DOGhZRExPcHUxY2tFTndlUHg4TWtuaktUdlFaeGtTUEtmRW04UjVzcXc?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about market decline, oil price rise, and 2026 context are directly supported by the cited sources.
+  Groq GPT-OSS 20B: FAIL - The source does not state that oil prices rose sharply; it only reports that they rose.
+  -> blocked by fact-check
+---
+🌐 GOLD PRICES FALL BEFORE THE NEW YEAR
+
+📌 Gold prices continued to drop on the final day of the year.
+💡 Buying gold usually becomes cheaper when prices fall.
+#Gold
+
+📍 Global · 📰 Yahoo Finance · ✅ 4 sources
+https://news.google.com/rss/articles/CBMijgJBVV95cUxQVm00TTdvYmxLU3ZOZWtqdURUV2d4eVFMYXIwQUltS05JMkZJaXdPWldkRTF2b0VwbUZBSk5xbHhqNWNTN0NObXdIbVBEZlY2OTdJVFN2eFhya2tpWkcwdzhSaDA4SGR2TGZGLVNKWlBYQURsWjMwd1RsT2dDUFVPMk5RNzhoWExOUWF0bEE4TVNSVEtpU1NHWWE4VGlZejFya05tcW4tRHlxNi1fMzlxdUYyVzFqSEl1V1BBQ0ZvSW9NeDZ6OWhMMC01aS1VbnRBTVBqMkh2dlYyWjAtNkw5MTFNTDJXbDB6Umk0Z0E5d2NUeWJXRlBVUUdzMUNVbVE3aDVUQjVFSHJYSHhUeUE?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - The drop in gold prices on Dec 31 2026 is confirmed by the Yahoo Finance source, and the general explanation is accurate.
+  Groq GPT-OSS 20B: FAIL - The post claims there are 4 sources, but the provided list contains 6 sources.
+  -> blocked by fact-check
+---
+🇮🇳 GOLD AND SILVER PRICES UPDATED FOR DEC 31
+
+📌 New rates for gold and silver were published on December 31.
+💡 Changes in gold prices can affect the cost of buying jewellery.
+#Gold
+
+📍 India · 📰 24/7 Wall St. · ✅ 3 sources
+https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHZXY2FKb1NSc2VuekszMGtCWlJOUlVUQk0yTm5NZ0dqTWQ5WTdFYnpGcGdhb2NsUGxfSVQ2LU14a3lQcVRpWTQ5ZDhhM192Q1RVS0dJX1dlS3MtZFFLeUxFc1ktYnh1WExSNWFTaEdQT0E5SmE0SmI5X0NXckI5ODZGU19WQXFvd0g1cHl4SXR2S3RDb0FJaFktNzI5dzhJNDFGRkI2N19zMHpjOWVMZXg0SU9NV2gtUkhF?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (date, new rates, location, source) are supported and no unsupported predictions are made.
+  Groq GPT-OSS 20B: FAIL - The post cites only 24/7 Wall St as the source, but the claim about new gold and silver rates on Dec 31 is supported by APAC Media, not the listed source, and the source list is incomplete.
+  -> blocked by fact-check
+---
+🇺🇸 OIL AND COPPER PRICES RISE AS FED MAY RAISE RATES
+
+📌 Oil and copper prices rose as the US central bank considers more rate hikes.
+💡 Higher interest rates usually make loans and borrowing more expensive.
+#Fed
+
+📍 US · 📰 Yahoo Finance
+https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ1NTRXdtY051eE5oTGYxbEpLdHNwTFBQaDR5LWFxaVlYTFdhNThDbmZiQTJyUEZzb1VCOEM3Tnpqenc1ZVlnVE8tc1RNVjFGV0F1ZS0zaWd5N0ZHcHZjN3lzeXV2OFI0QjdNeHZwTE4wVm9qd1Vab3o0dWVFQkFpVVhRcUY2Y1hxTHFhOXg0ek5iSWlJYm9UQ1lwZ0FqZkdDNHdfVGdIMmFmNVNDX3NvbVQyUk9rVXlaUzhRUzZxbzhlb1JXOUs2VnVQQQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about oil and copper price rises and Fed rate considerations are supported by the Yahoo Finance source, and the general explanation about higher rates is correct.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Yahoo Finance source.
+  Groq Qwen: PASS - The post accurately reflects the source headline regarding rising oil and copper prices and the potential for further Fed rate hikes, with correct location and source attribution.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-d9f665db8aac
+done: 2 post(s) this run
 === run 2026-12-31T14:29:28Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1347,154 +1498,3 @@ published to: website, Instagram Story
   -> posted https://x.com/FinanceHubW/status/web-1ae5d0de8264
 done: 1 post(s) this run
 === run 2026-12-29T03:47:55Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-29T03:17:33Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 3
---- special
-🌅 Good morning! Here's what moved overnight
-
-1️⃣ 🇮🇳 GOLD HITS RS 1.25 LAKH PER 10G
-2️⃣ 🇺🇸 U.S. TRADE DEFICIT HITS RECORD
-
-Verified finance news, explained simply. Follow @FinanceHubW
-published to: website, Instagram Story
-86/171 sources returned news, 828 recent items
-186 new trusted stories, posting up to 2 this run
----
-🌐 US DOLLAR HOLDS NEAR 21-MONTH HIGH ON CONFLICT FEARS
-
-📌 The US dollar stayed near a 21-month high as global conflicts raised safe-haven demand.
-📊 Yen: ~162.58 per dollar
-
-📍 Global · 📰 Economic Times · ✅ 2 sources
-https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safe-haven-demand-yen-lingers/articleshow/137125621.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All market facts (21‑month high, conflict‑driven safe‑haven demand, yen at ~162.58) are directly confirmed by the Economic Times article.
-  Groq GPT-OSS 20B: FAIL - The claim that there are 2 sources is unsupported by the provided source list.
-  -> blocked by fact-check
----
-🌐 GOLD RISES AS TRADERS AWAIT FED MEETING MINUTES
-
-📌 Spot gold climbed to $3,601.08 an ounce as markets look for US rate clues.
-📊 Spot gold: $3,601.08/oz
-💡 Higher interest rates often weigh on demand for gold.
-#Gold
-
-📍 Global · 📰 Mint · ✅ 3 sources
-https://www.livemint.com/market/gold-inches-higher-as-investors-await-fed-minutes-for-rate-clues-11798504488032.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the Mint article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the gold price ($3,601.08), the context (awaiting Fed minutes), and the general economic principle are directly supported by the sources, and the metadata matches.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-7d444de772d3
-skip (off-topic or nothing new): Stock Market Outlook 2027: Earnings, oil prices and FPI flows to drive next leg of rally, says expert
----
-🌐 OIL PRICES RISE ON SHIPPING ATTACKS
-
-📌 Attacks on ships in the Strait of Hormuz raised fears of oil supply shortages.
-📊 Brent: $90.56
-💡 Higher oil prices usually make fuel and everyday goods costlier.
-
-📍 Global · 📰 Economic Times · ✅ 6 sources
-https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms
-  written by Gemini
-  Groq GPT-OSS: FAIL - The location tag 📍 Global does not match the source (Economic Times, an Indian publication).
-  -> blocked by fact-check
----
-🇮🇳 GOLD PRICES RELEASED ACROSS CITIES
-
-📌 Daily gold and silver prices for 24K, 22K and 18K are published across major Indian cities.
-#Gold
-
-📍 India · 📰 NDTV Profit · ✅ 6 sources
-https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbDlxVGFLT0N5ME1ISDNEVXIzWmFSUkVtcjRpVkE3N3o0S2dteHJWVUN1RDhMd2dQTGgzc1gyTDUzUUJrdE53X2wzTDZRejhsVnV5SnU4cGdfdVd6R2JTSzhLcGpQRWlLZldzT1JRbWRrS3ZFMGhXdDdmY3pOMWNydGlYTHkxZmxVQmh0aVBaZlZxdUpaV1dfMjB2dEpYeXh0SXFxSzUybVNVQkd2c0N3QWE5UTBfd0p4Wm5OSTIzTEdPc24tNE5pOUpsTjk2OEk1VzBXTm5Pd3gtbnNKbFdUTldSM3kxQml6ZDdmbF96bHJUNVBpOG5kTHJJLUZrd9IBhgJBVV95cUxORWRSdjVoOEVPRzNUdXZaYU1OeWw1UkJ3OS1KTWp6YXRjdzJ3c0kyYVdvcTBheEMxRm1VNTd3N1hmUi1LTnpDenNzc0c3OTVsc3pVTmtlalljRHQxUmVHTDZfZk84MXd4ZmRubUtyQ1hRcjZTV2t1MUpLdXRDcVB5Ni03bVBMWkJDNll6X2JzMENZQ1A4bi15RFBjVm5LNTZtR0JXUXlGdk5LNkY4T1JZdk1GVGZDaU4xT1JGLW45SGFsYld1aUJqSHc3T2NqQUtPRWNJdm9zRGRVeVVtQ2NGMUlDVTRYbFRtWGh2amh4RlFteFVZUWpfRzJKMEdFb0RCbVpDcHZR?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about daily gold and silver rates for 24K, 22K, 18K across Indian cities are directly supported by the NDTV Profit and Moneycontrol sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the listed sources.
-  Groq Qwen: PASS - All factual claims regarding the publication of daily gold and silver prices for 24K, 22K, and 18K across major Indian cities are directly supported by the provided NDTV Profit and Moneycontrol source
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-0b17a55a62c5
-done: 3 post(s) this run
-=== run 2026-12-29T01:48:36Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-29T00:23:00Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-28T22:23:19Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-28T20:26:23Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 799be36894
-daily cap: 12, room left in the last 24h: 1
-88/171 sources returned news, 736 recent items
-156 new trusted stories, posting up to 1 this run
----
-🇺🇸 TRUMP CALLS THE FED AMERICA'S MOST DANGEROUS ENEMY
-
-📌 Trump called the Fed (US central bank) America's top enemy, demanding lower rates.
-
-📍 US · 📰 The Globe and Mail · ✅ 6 sources
-https://news.google.com/rss/articles/CBMi2AJBVV95cUxNVlBDWm56ZmFFemNJLXhnNWxhSVZtZDFfd2J3OUtWLWg1d1VfZHVQcXBDLXZhM3dvcnJTRm1JcEVaMFZKYmRyVnR4dUhoSFg2b1JSR3g4a3hMT3IxbWJsVWc0cEllRnlHc183QzljVWRmRjBBV1NBa1h1NEJqb2FIUExLbmVQOXRaUWN6OTRVRk43YU50MWFpTDlLMDlCZDR3SGRKclNFeE1wNXpKTFJYZnprMXpzcnhHVEhoaXFWNWRkTWdjMWEtcmIxOUpVekxsQ292V2lQQWN6cW1qZTl2cS02dWFQLVVXRHBlTU5JLU1IWEktVFdZUXVLLXpfVXdVYmEyQ1RERl9GS0ZsQUxZSFB0eVhfRnJmc3BKQjd5NEVHVlRqWEpDbHozVFRxc1NfUjJHZzBpQWZxTy01MmdBaHo5Y2JfUlI0X084MU1PTGlhNG92M25CTQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements (Trump calling the Fed America's most dangerous enemy and demanding lower rates) are directly confirmed by the listed sources.
-  Groq GPT-OSS 20B: FAIL - Location does not match source
-  -> blocked by fact-check
----
-🌐 GOLD HEADS FOR ITS WORST YEAR SINCE 2013
-
-📌 Gold and Bitcoin are both heading toward annual losses after tough market trading.
-📊 $BTC
-#Crypto
-
-📍 Global · 📰 Cointelegraph.com News · ✅ 4 sources
-https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim of "✅ 4 sources" is not supported by the listed sources, which show more than four entries
-  -> blocked by fact-check
----
-🌐 HPP TO SHUT DOWN MAINNET IN FEB 2027
-
-📌 Crypto project HPP will close its network and move to Base in February 2027.
-#Crypto
-
-📍 Global · 📰 Cointelegraph.com News · ✅ 5 sources
-https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
-  written by Gemini
-  Groq GPT-OSS: FAIL - The source mentions shutdown in February but does not specify the year 2027
-  -> blocked by fact-check
----
-🇺🇸 STRATEGY PAUSES BITCOIN BUYING
-
-📌 Strategy stopped buying Bitcoin for the first time in eight weeks and bought back stock.
-📊 $BTC: 855,000 held
-📊 $243M: stock bought back
-#Crypto
-
-📍 US · 📰 CryptoSlate · ✅ 2 sources
-https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about Strategy pausing Bitcoin purchases, 855,000 BTC held, and $243M stock buyback are directly supported by the CryptoSlate source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the listed sources.
