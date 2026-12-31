@@ -1,3 +1,40 @@
+=== run 2026-12-31T12:04:49Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+96/171 sources returned news, 986 recent items
+248 new trusted stories, posting up to 1 this run
+---
+🇺🇸 GOLD HEADS FOR WORST YEAR SINCE 2013
+
+📌 Spot gold dropped nearly 18% since January due to US rate hikes and a stronger dollar.
+📊 Spot gold: -18%
+#Gold
+
+📍 US · 📰 Moneyweb · ✅ 4 sources
+https://www.moneyweb.co.za/news/markets/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite/
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about gold's ~18% drop, worst year since 2013, and US rate hikes are directly supported by the Moneyweb source.
+  Groq GPT-OSS 20B: FAIL - The post claims there are 4 sources, but the list contains 6.
+  -> blocked by fact-check
+---
+🇮🇳 SENSEX AND NIFTY JUMP
+
+📌 Indian stock indexes gained nearly 1% on the final trading day of 2026.
+📊 Sensex: +702 pts
+💡 Stock market gains can increase the value of retirement savings and mutual funds.
+#Nifty
+
+📍 India · 📰 NDTV Profit · ✅ 7 sources
+https://news.google.com/rss/articles/CBMijgJBVV95cUxNTEh1dkNVdkZpMU9ONEhQN3ZVNnhJV3pPM2dDUmNKSjlnbUhOalNCa0lYNXF5TFBFSzNLYzVld1hGZXJXb2N2eHNIMFNBaXRuUWxIcVkybU0tN05LbFVTMzZyZC10WTM5OWFid3pZVWtYblBkdHU5UmNRWmVGUGZ1S0czX2hjQlVZbk1JQlFRbXpab280cDlTNXpVTVg0Ui1FZXhUZFRqM3RNSDVZZ25HNXR0azdDWlRKNy1DaUZkY2ZHZzhMdkM5bUtSTkdHZ2RPNHdvVTdqTU9FaHl1TDB6TGp3RGQzcTRJaGk5UElOaklUWmpUOFp5R0lsMTFvbkpqRno0OFBkNGFQMmNIT1HSAZYCQVVfeXFMT1VVckd1TGI3OG8zcThMMjRrclVkZUdHSmRPc041cGhFZ3NJeTR4ZlY1NDQyeW1IQWQwTjhsRFpvc1YwM0pNa2JPelVLeE5vVzQzdFUwS0tyUWZxeVdBTmc1cXAwNlBjMTRhTkZNdk5qSmZtVl9USjJfclBTcV9qOF9uQmFvVDA5bWU5aDUzYWRvV0lwbUE2LW5HSENIeFJqalMwM0h1UHBwZjlBZzBoVUlMRGE0S0xwZEpkYnZ3VXFVYXFIRzU0dDlYeG1hN1MxZl9BbGFMMHNjX1VZVzdMN01UVkNtenE1TTJiV0RoXzBkdktMRi01WXJVV0dmNkduMWI4SVh2bV9mYWxvRlpvTEFycGxWbmc?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited NDTV Profit sources.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
+  Groq Qwen: PASS - All factual claims regarding the Sensex gain of 702 points, the ~1% rise, the date (final trading day of 2026), and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-d4dd0e816b97
+done: 1 post(s) this run
 === run 2026-12-31T10:03:12Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1461,40 +1498,3 @@ https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and
   written by Gemini
   Groq GPT-OSS: PASS - All factual claims are directly supported by the cited CNBC article.
   Groq GPT-OSS 20B: FAIL - Source section and phrasing do not match the cited CNBC article.
-  -> blocked by fact-check
----
-🇮🇳 GOLD HITS RS 1.25 LAKH PER 10G
-
-📌 Gold price reached Rs 1.25 Lakh for every 10 grams.
-📊 Gold: Rs 1.25 Lakh/10g
-💡 Higher metal prices increase the cost of jewelry.
-#Gold
-
-📍 India · 📰 APAC Media · ✅ 3 sources
-https://news.google.com/rss/articles/CBMipAFBVV95cUxNSEpKVGlvdC1TZ1Vka0d0dkwzMkVuMVM0UmJDdHg1dm1DdTRrb0pWaHNtd1BQdEpmNWxyUlNTNjhCemVJd09UWnNtNHdMbUtocXQzTHRPRGdKY20weldNdTZ0Y1NsbktfSkF4Qm9JaUk5em5qc2RrMnVmNy00SFdXMGxNVllqTEU1NDFfbkM1bW9RdVJTeGR2WVpyQ1otQXY2c0lGWA?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about the gold price and location are directly supported by the cited APAC Media source
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited APAC Media source and the explanation is a correct general statement.
-  Groq Qwen: PASS - The post's claim that gold hit Rs 1.25 Lakh per 10g is directly supported by the APAC Media sources, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-cc5ab0e26daf
-done: 1 post(s) this run
-=== run 2026-12-28T16:25:40Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-28T16:07:44Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 071ece22f8
-daily cap: 12, room left in the last 24h: 1
-100/171 sources returned news, 960 recent items
-212 new trusted stories, posting up to 1 this run
----
-🇺🇸 STRATEGY PAUSES BITCOIN PURCHASES
-
