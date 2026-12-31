@@ -1,3 +1,11 @@
+=== run 2026-12-31T23:51:53Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 3
+73/171 sources returned news, 697 recent items
+138 new trusted stories, posting up to 0 this run
+done: 0 post(s) this run
 === run 2026-12-31T23:29:29Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1490,11 +1498,3 @@ https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOWNfYVdqZHhFM0xuR0RMWWxxOG1
 skip (off-topic or nothing new): US Dollar Forecast: Are the US Strikes on Cuba a Non-Event?
 skip (off-topic or nothing new): Asia’s stock markets climb, shrugging off US strikes on Cuba
 ---
-🇮🇳 NIFTY AND SENSEX EXTEND LOSSES
-
-📌 Indian stock indexes fell as late selling hit defense and bank shares.
-📊 Nifty 50: -209 points
-💡 Lower stock prices usually reduce the value of investments.
-#Nifty
-
-📍 India · 📰 Fortune India · ✅ 2 sources
