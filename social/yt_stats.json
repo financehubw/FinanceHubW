@@ -7,9 +7,9 @@
  },
  "analytics": "ok",
  "traffic_sources": {
-  "SHORTS": 83357,
-  "YT_SEARCH": 2601,
-  "YT_OTHER_PAGE": 1627,
+  "SHORTS": 84329,
+  "YT_SEARCH": 2644,
+  "YT_OTHER_PAGE": 1637,
   "YT_CHANNEL": 293,
   "SUBSCRIBER": 49,
   "EXT_URL": 36,
@@ -21,8 +21,8 @@
   "PLAYLIST": 2
  },
  "countries": {
-  "US": 64777,
-  "CA": 3655,
+  "US": 65633,
+  "CA": 3684,
   "GB": 2527,
   "AU": 1316,
   "DE": 963,
@@ -663,7 +663,7 @@
    "views": 9760,
    "likes": 63,
    "comments": 20,
-   "avg_view_pct": 110.5,
+   "avg_view_pct": 110.6,
    "avg_view_sec": 18,
    "subs_gained": 3,
    "shares": 20
@@ -803,7 +803,7 @@
    "views": 1107,
    "likes": 14,
    "comments": 2,
-   "avg_view_pct": 81.2,
+   "avg_view_pct": 81.1,
    "avg_view_sec": 22,
    "subs_gained": 1,
    "shares": 3
@@ -2049,7 +2049,7 @@
    "views": 477,
    "likes": 10,
    "comments": 1,
-   "avg_view_pct": 75.7,
+   "avg_view_pct": 76.0,
    "avg_view_sec": 22,
    "subs_gained": 0,
    "shares": 0
@@ -2676,7 +2676,7 @@
    "posted": "2026-12-25T15:02:51Z",
    "title": "FDIC Chair Gruenberg: FDIC offers to engage further with Senate staff #Shorts",
    "duration": "PT30S",
-   "views": 1144,
+   "views": 1145,
    "likes": 10,
    "comments": 2,
    "avg_view_pct": 71.2,
@@ -2735,7 +2735,7 @@
    "views": 1079,
    "likes": 10,
    "comments": 2,
-   "avg_view_pct": 54.4,
+   "avg_view_pct": 54.3,
    "avg_view_sec": 21,
    "subs_gained": 0,
    "shares": 0
@@ -2749,7 +2749,7 @@
    "views": 1050,
    "likes": 9,
    "comments": 4,
-   "avg_view_pct": 84.7,
+   "avg_view_pct": 84.8,
    "avg_view_sec": 23,
    "subs_gained": 0,
    "shares": 0
@@ -2763,7 +2763,7 @@
    "views": 1044,
    "likes": 3,
    "comments": 3,
-   "avg_view_pct": 59.9,
+   "avg_view_pct": 60.2,
    "avg_view_sec": 16,
    "subs_gained": 0,
    "shares": 0
@@ -2776,7 +2776,11 @@
    "duration": "PT27S",
    "views": 1013,
    "likes": 7,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 52.6,
+   "avg_view_sec": 14,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "52MMsmBNMdA",
@@ -2784,7 +2788,7 @@
    "posted": "2026-12-30T16:17:36Z",
    "title": "Fed Chair Powell: Congress really needs to raise the debt ceiling #Shorts",
    "duration": "PT38S",
-   "views": 1123,
+   "views": 1125,
    "likes": 4,
    "comments": 3
   },
@@ -2794,7 +2798,7 @@
    "posted": "2026-12-31T05:32:02Z",
    "title": "FDIC head addresses bank uninsured deposit risks (2023) #Shorts",
    "duration": "PT20S",
-   "views": 871,
+   "views": 877,
    "likes": 2,
    "comments": 1
   },
@@ -2804,8 +2808,8 @@
    "posted": "2026-12-31T15:49:58Z",
    "title": "First Republic Bank failure cost FDIC fund $13 billion (2023) #Shorts",
    "duration": "PT34S",
-   "views": 384,
-   "likes": 1,
+   "views": 410,
+   "likes": 2,
    "comments": 1
   }
  ]
