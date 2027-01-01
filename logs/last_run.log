@@ -1,3 +1,9 @@
+=== run 2027-01-01T07:31:11Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2027-01-01T06:50:40Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTzRUM2o3SjRSU2tzMUdTbG9fZHV
 
 📌 S&P 500 futures fell 0.14% to 7,469 as the US 10-year bond yield reached 5.10%.
 📊 S&P 500 Futures: 7,469 (-0.14%)
-
-📍 US · 📰 BBN Times · ✅ 2 sources
-https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa3lodHVZUDdpSEFEQ2x5ek9SOXNIZDhINHlYOVhpOEVqMVFGcTZJSzlWWDJwU0pnV3pERVlwY0hnYUhYaHRoRmVlcUFwYlg2QlNtbldrWEQwZzFfOXRSb2xyT2ttdmZMTVJrTndJbDdLZVZNNWpRcWpVQ1JXbm9WOWMyWEdTYk5WV1ZRRU5wa1Q0NU9ET1Y2bmwyWHRjYmo1ZXhxcmFvRFlIU2ZlRmhuYm11R0RCUGRzQ0xlekNRTHFGVE5iQk50RkM4WFVudFZfSHpsQXFvWERzQQ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims (0.14% drop to 7,469 and 5.10% yield) are directly supported by the BBN Times source.
-  Groq GPT-OSS 20B: FAIL - The claim that there are 2 sources is unsupported by the listed sources.
