@@ -1,42 +1,13 @@
 {
  "channel": {
-  "viewCount": "90965",
+  "viewCount": "91967",
   "subscriberCount": "42",
   "hiddenSubscriberCount": false,
-  "videoCount": "209"
+  "videoCount": "210"
  },
- "analytics": "ok",
- "traffic_sources": {
-  "SHORTS": 84329,
-  "YT_SEARCH": 2644,
-  "YT_OTHER_PAGE": 1637,
-  "YT_CHANNEL": 293,
-  "SUBSCRIBER": 49,
-  "EXT_URL": 36,
-  "HASHTAGS": 8,
-  "NO_LINK_OTHER": 7,
-  "SOUND_PAGE": 4,
-  "RELATED_VIDEO": 3,
-  "NOTIFICATION": 3,
-  "PLAYLIST": 2
- },
- "countries": {
-  "US": 65633,
-  "CA": 3684,
-  "GB": 2527,
-  "AU": 1316,
-  "DE": 963,
-  "IN": 908,
-  "NL": 438,
-  "IE": 356,
-  "SE": 157,
-  "ZA": 111,
-  "BE": 96,
-  "FR": 93,
-  "PH": 72,
-  "CH": 56,
-  "PL": 55
- },
+ "analytics": "{\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"errors\": [\n      {\n        \"message\": \"Internal error encountered.\",\n        \"domain\": \"global\",\n        \"reason\": \"backendError\"\n      }\n    ],\n    \"status\": \"INTERNAL\"\n  }\n}\n",
+ "traffic_sources": {},
+ "countries": {},
  "videos": [
   {
    "id": "yNfP99LSP4E",
@@ -1402,7 +1373,7 @@
    "posted": "2026-11-20T16:17:52Z",
    "title": "Chairman Bernanke: What is a central bank? #Shorts",
    "duration": "PT20S",
-   "views": 113,
+   "views": 114,
    "likes": 1,
    "comments": 2,
    "avg_view_pct": 63.3,
@@ -1584,7 +1555,7 @@
    "posted": "2026-11-23T15:03:12Z",
    "title": "Bernanke, Apr 2011: We will end $600B purchases without tapering #Shorts",
    "duration": "PT30S",
-   "views": 382,
+   "views": 383,
    "likes": 0,
    "comments": 1,
    "avg_view_pct": 36.6,
@@ -2788,8 +2759,8 @@
    "posted": "2026-12-30T16:17:36Z",
    "title": "Fed Chair Powell: Congress really needs to raise the debt ceiling #Shorts",
    "duration": "PT38S",
-   "views": 1125,
-   "likes": 4,
+   "views": 1180,
+   "likes": 5,
    "comments": 3
   },
   {
@@ -2808,9 +2779,19 @@
    "posted": "2026-12-31T15:49:58Z",
    "title": "First Republic Bank failure cost FDIC fund $13 billion (2023) #Shorts",
    "duration": "PT34S",
-   "views": 912,
+   "views": 916,
    "likes": 2,
    "comments": 1
+  },
+  {
+   "id": "qWTMv9AgGbY",
+   "file": "clip_auto_senator_vance_questions_efficacy_of_housing_first_policy_at_1.mp4",
+   "posted": "2027-01-01T05:32:30Z",
+   "title": "JD Vance on homeless spending up 200% as counts rose 20% (2023) #Shorts",
+   "duration": "PT35S",
+   "views": 516,
+   "likes": 6,
+   "comments": 3
   }
  ]
 }
