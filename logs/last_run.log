@@ -1,3 +1,61 @@
+=== run 2027-01-01T16:40:17Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: bb177c3a58
+daily cap: 12, room left in the last 24h: 1
+78/171 sources returned news, 718 recent items
+175 new trusted stories, posting up to 1 this run
+---
+🇮🇳 RBI TO ISSUE NEW COATED RS 100 NOTES
+
+📌 India's central bank will issue new Rs 100 notes with a protective coating to last longer.
+📊 Upgraded notes: Rs 10, Rs 20, Rs 100
+
+📍 India · 📰 Economic Times · ✅ 7 sources
+https://news.google.com/rss/articles/CBMiogJBVV95cUxQdWRWdDNtNXdGT2sybWlUWl9Xckd3alNiSS1tMGIzUDdCZ2dVNGlvV1R0VjlQY0JoWXlkazNmTnFId2Rvckk4blFDdnY0cm44ajk0XzFSVW5ITHRTT2trRFJoeV9QYzQxMTJpU1N5SnFhRmlUcEdIYkN2N1JScmdUd2E5TjdlNlhVVEhrdnZJZkZOMThnZUIwTERoTnNNUkFfWGFRcC1VbzJQajBxWXlmeDdrd0hRaU0wc3VZOFRpWVltcUJyYWZsUkZXR19wWDNWMldmb3VzM0hvXzRyV0xJd2RKYUxzRjNzOW84SEFKUW9NbnFCNk1XWTJlc1YwWmNJNUNYRmNVbC13WUNPSF9oS2FFeXhRS1JhaUxRWHNFbGJyd9IBpwJBVV95cUxNbVZZSkgwb3c2a0xER2lDaGx2UU14U0puOUdSR2Rxdkh5VWxmVEtOVmVlMXlpRnBMYi1XakxKY0FORUhNaDFOekF4OVVDWlY4WloyRl9SdGpXTGp0NGdYWGtWX1B6LWR1U0QzRmJ6b3NkN2Mtbks1NXFheVMyMmtqQmdWODlLa3kwN2d0dWI1aUY1MGk4eS11ZWtkV2FWSzBoeUZCQ3NXV0plS0FGT3RqR0l4N3hyc0ItLVlCdjBuQVlZOHFNTWpWN25nNmx5TFptVS1WX2Vva1JVbXM2alROU09abktNc2pBMlAxei1LcE0zY1J0UU9zVF9VTFJ5YVlMRzRmWF9fTlczWk1QR1pCRHVFelhkeEpiNGNfdk9oamZFSnJCWlhr?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post claims "✅ 7 sources" but only six sources are listed.
+  -> blocked by fact-check
+---
+🇮🇳 SEBI CLEARS ₹1,500 CRORE IPOS FOR TWO FIRMS
+
+📌 Royal Chain and Shreejikrupa Project got approval to raise ₹1,500 crore through IPOs.
+📊 Combined IPO size: ₹1,500 crore
+
+📍 India · 📰 Mint · ✅ 4 sources
+https://www.livemint.com/market/stock-market-news/upcoming-ipos-in-2027-royal-chain-shreejikrupa-project-get-sebi-nod-to-raise-rs-1-500-cr-key-details-of-both-issues-11798813955925.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about SEBI approval and combined ₹1,500 cr IPO size for Royal Chain and Shreejikrupa are directly supported by the sources.
+  Groq GPT-OSS 20B: FAIL - Number of sources claim unsupported
+  -> blocked by fact-check
+---
+🇯🇵 YEN CLOSES 2026 AT 40-YEAR-END LOW AGAINST DOLLAR
+
+📌 The Japanese yen ended 2026 at its lowest year-end level in 40 years against the dollar.
+📊 Rupee: down ~4% vs dollar in 2026
+
+📍 Japan · 📰 Nikkei Asia · ✅ 2 sources
+https://asia.nikkei.com/business/markets/currencies/yen-closes-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency
+  written by Gemini
+  Groq GPT-OSS: FAIL - The 📍 Japan tag does not match the rupee claim, which is about India per the Goa Chronicle source
+  -> blocked by fact-check
+---
+🇨🇦 TRUMP RAISES CANADIAN AUTO TARIFFS TO 35%
+
+📌 Trump raised tariffs (import taxes) on Canadian cars to 35%.
+📊 Canadian auto tariff: 35%
+💡 Tariffs usually make imported cars and auto parts more expensive.
+
+📍 Canada · 📰 Al Jazeera · ✅ 12 sources
+https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (35% tariff, Trump’s action, and general tariff effect) are directly supported by the Al Jazeera source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the 35% tariff rate, the entity (Trump/Canada), and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-a0f58a5a128a
+done: 1 post(s) this run
 === run 2027-01-01T14:41:12Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1440,61 +1498,3 @@ daily cap: 12, room left in the last 24h: 0
 daily cap reached, nothing to do this run
 === run 2026-12-29T21:01:16Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 940d947dfa
-daily cap: 12, room left in the last 24h: 1
-86/171 sources returned news, 742 recent items
-148 new trusted stories, posting up to 1 this run
----
-🇺🇸 GOOGLE SAYS ATTACKER STOLE GEMINI AI CODE
-
-📌 A hacker used worker credentials to steal code from two Gemini AI models.
-#Google
-
-📍 US · 📰 Moneycontrol.com · ✅ 5 sources
-https://news.google.com/rss/articles/CBMi-AFBVV95cUxPM1lidWxxcXFlTzJZcjVqR1NVZkdrQXhyUlk1dWhrT1N3elB4SDBhbWtfdFptTnBheXNYaWVlNHVuNHpGd2t3dWtUNk9HVWl0Wl9TLWozaHB2UXhOb1dVWTJ1VUIyTHlWYnNVNkdHbFZmMXhPWkNuNUZkQnBJUXhqZFNpY1JsemxSMUxnclB1RTBWLWJXc0ZyTS1WaG9odkhBQ1B0S05EOVQ3RVliR3RtRXJYbTFXUTJQYWJ6ek5lRVM3bFFQTEJ2NG5Ma2NwcTBaLXFyY0pDSmo0ZXQ5UHlpSmU3cnJjVFk5eVBIb25RdmVMdU11QXpHMdIB_gFBVV95cUxPZ1JpT0wxWU5zaHB1S1BKOWxpLTZ4S3UydXU0bWVzdHVNMFR0ajJORlBJaVNCWjRyV1N2NVdWWDZqaFZ2WnpTd1hTbjFOaE92WkluSXMtYW5VbkppMUVaTVZNTWxSLWZYRThxeXNBTDZaZlJZM3pEZkZhTUtjSC11Sy0xUU1sd1FNYjExVl9hRTZ6SDV5RFpEeFczVHVoOG1jdDVxVjBqQUE0VjVFREVIUGktaDA2bVYwNFFjSEl0aWUydEtyc3hGUGdIN1ZCRVZhdk5JYU5xV2JtS0k2a0o2bWxVOXNiZUJISzZOVFFJR1pkZXdHZ2FVRkxxdkxidw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly backed by the cited Moneycontrol.com and other listed sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
-  Groq Qwen: PASS - All factual claims regarding the attacker using worker credentials to steal code from two Gemini AI models are directly supported by the sources, and the location and source attribution are correct.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
----
-🇮🇳 INDIA PARLIAMENT PANEL URGES REVIEW OF 30% CRYPTO TAX
-
-📌 A parliamentary panel asked officials to review India's 30% tax and 1% TDS on crypto.
-📊 Crypto tax: 30%
-
-📍 India · 📰 Bitcoin Magazine · ✅ 2 sources
-https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about the panel's request to review the 30% tax and 1% TDS are directly supported by the cited Bitcoin Magazine source.
-  Groq GPT-OSS 20B: FAIL - The claim that there are exactly two sources is not supported by the listed references.
-  -> blocked by fact-check
----
-🇺🇸 US DOLLAR HITS 22-MONTH HIGH
-
-📌 The US dollar rose to its highest level in 22 months.
-📊 USD: 22-month high
-💡 A stronger dollar usually makes imported goods cheaper for US buyers.
-#Dollar
-
-📍 US · 📰 Mint · ✅ 5 sources
-https://www.livemint.com/market/dollar-reaches-22-month-high-as-fed-minutes-loom-11798572737309.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (22‑month high, stronger dollar effect) are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources and the explanation is a general, widely accepted fact.
-  Groq Qwen: PASS - All factual claims regarding the 22-month high, the entity (US Dollar), and the source attribution are directly supported by the provided sources, and the general explanation is accurate.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-bae7adc173ae
-done: 1 post(s) this run
-=== run 2026-12-29T18:58:19Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-96/171 sources returned news, 869 recent items
