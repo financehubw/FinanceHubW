@@ -7,9 +7,9 @@
  },
  "analytics": "ok",
  "traffic_sources": {
-  "SHORTS": 84321,
-  "YT_SEARCH": 2645,
-  "YT_OTHER_PAGE": 1634,
+  "SHORTS": 86046,
+  "YT_SEARCH": 2696,
+  "YT_OTHER_PAGE": 1663,
   "YT_CHANNEL": 293,
   "SUBSCRIBER": 48,
   "EXT_URL": 36,
@@ -21,14 +21,14 @@
   "PLAYLIST": 2
  },
  "countries": {
-  "US": 65633,
-  "CA": 3684,
-  "GB": 2527,
-  "AU": 1316,
-  "DE": 963,
+  "US": 67099,
+  "CA": 3777,
+  "GB": 2562,
+  "AU": 1339,
+  "DE": 981,
   "IN": 908,
   "NL": 438,
-  "IE": 356,
+  "IE": 371,
   "SE": 157,
   "ZA": 111,
   "BE": 96,
@@ -144,11 +144,7 @@
    "duration": "PT20S",
    "views": 1,
    "likes": 0,
-   "comments": 1,
-   "avg_view_pct": 0,
-   "avg_view_sec": 0,
-   "subs_gained": 0,
-   "shares": 0
+   "comments": 1
   },
   {
    "id": "Zes-1A7ubsw",
@@ -663,7 +659,7 @@
    "views": 9762,
    "likes": 63,
    "comments": 20,
-   "avg_view_pct": 110.6,
+   "avg_view_pct": 110.5,
    "avg_view_sec": 18,
    "subs_gained": 3,
    "shares": 20
@@ -2133,7 +2129,7 @@
    "views": 171,
    "likes": 5,
    "comments": 1,
-   "avg_view_pct": 46.7,
+   "avg_view_pct": 47.5,
    "avg_view_sec": 13,
    "subs_gained": 1,
    "shares": 0
@@ -2413,8 +2409,8 @@
    "views": 140,
    "likes": 1,
    "comments": 1,
-   "avg_view_pct": 42.3,
-   "avg_view_sec": 13,
+   "avg_view_pct": 41.7,
+   "avg_view_sec": 12,
    "subs_gained": 1,
    "shares": 0
   },
@@ -2679,7 +2675,7 @@
    "views": 1147,
    "likes": 10,
    "comments": 2,
-   "avg_view_pct": 71.2,
+   "avg_view_pct": 71.3,
    "avg_view_sec": 21,
    "subs_gained": 0,
    "shares": 0
@@ -2746,7 +2742,7 @@
    "posted": "2026-12-28T05:32:57Z",
    "title": "Rep. Hensarling: Stimulus bill costs $14,700 per American family #Shorts",
    "duration": "PT28S",
-   "views": 1051,
+   "views": 1052,
    "likes": 9,
    "comments": 4,
    "avg_view_pct": 84.9,
@@ -2774,13 +2770,13 @@
    "posted": "2026-12-29T16:17:33Z",
    "title": "Fed Chair Powell: Interest rates are likely to peak higher #Shorts",
    "duration": "PT27S",
-   "views": 1025,
+   "views": 1024,
    "likes": 7,
    "comments": 1,
    "avg_view_pct": 52.6,
    "avg_view_sec": 14,
    "subs_gained": 0,
-   "shares": 0
+   "shares": 1
   },
   {
    "id": "52MMsmBNMdA",
@@ -2790,7 +2786,11 @@
    "duration": "PT38S",
    "views": 1202,
    "likes": 5,
-   "comments": 3
+   "comments": 3,
+   "avg_view_pct": 59.2,
+   "avg_view_sec": 22,
+   "subs_gained": 0,
+   "shares": 0
   },
   {
    "id": "PBjdOeECCfc",
@@ -2800,7 +2800,11 @@
    "duration": "PT20S",
    "views": 961,
    "likes": 3,
-   "comments": 1
+   "comments": 1,
+   "avg_view_pct": 58.0,
+   "avg_view_sec": 11,
+   "subs_gained": 1,
+   "shares": 0
   },
   {
    "id": "yFIZLiPZPGQ",
@@ -2818,7 +2822,7 @@
    "posted": "2027-01-01T05:32:30Z",
    "title": "JD Vance on homeless spending up 200% as counts rose 20% (2023) #Shorts",
    "duration": "PT35S",
-   "views": 952,
+   "views": 947,
    "likes": 5,
    "comments": 7
   },
@@ -2828,8 +2832,8 @@
    "posted": "2027-01-01T16:17:44Z",
    "title": "Diane Yentel on what causes homelessness in America (2023) #Shorts",
    "duration": "PT44S",
-   "views": 499,
-   "likes": 8,
+   "views": 945,
+   "likes": 11,
    "comments": 5
   }
  ]
