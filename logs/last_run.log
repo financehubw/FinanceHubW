@@ -1,3 +1,93 @@
+=== run 2027-01-01T08:50:14Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+80/171 sources returned news, 792 recent items
+180 new trusted stories, posting up to 1 this run
+---
+🇮🇳 GOLD PRICES VARY ACROSS MAJOR INDIAN JEWELERS
+
+📌 Tanishq 24k gold is priced at ₹12,655 per gram as retail rates vary across jewellers.
+📊 Tanishq 24K Gold: ₹12,655/g
+
+📍 India · 📰 Mint · ✅ 7 sources
+https://www.livemint.com/money/personal-finance/gold-rate-today-tanishq-vs-malabar-vs-kalyan-vs-joyalukkas-1-january-2027-check-24k-18k-gold-prices-on-new-years-day-11798779820709.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about Tanishq's 24k gold price are directly supported by the Mint article.
+  Groq GPT-OSS 20B: FAIL - The claim of 7 sources is not supported by the listed references, which amount to only six distinct sources.
+  -> blocked by fact-check
+---
+🇮🇳 NO PRESET PATH FOR INTEREST RATES SAYS RBI
+
+📌 India's central bank governor says interest rate moves have no fixed plan.
+💡 Future interest rate changes will depend on how economic conditions change.
+#RBI
+
+📍 India · 📰 Cnbc Tv18 · ✅ 2 sources
+https://news.google.com/rss/articles/CBMiygFBVV95cUxQd1B4MnROTzJta296OFF4X2VSNFVkb09yV0FpNUo1a1p1bDNua29USWFfTmRNRXdKSUNIYUNEV2xmUS1wSlZMRWd5REpGUWdJMVF5cWJhdmZxdFVmMi1QUlNZR0d4WDY1OWdLQ29kUldQWHMwWld6YnZGdDZuUXo3R0twaWJaNFdpa0dSd0hWSHNhMUd4QUU3YllKeThWM2FLNWVQV1FEVTh0WEM0UE1OVFpDQ0xSVzU0ZFJPbVZRTGs1NlU1MU5vZ1p30gHPAUFVX3lxTE93MjZ1bVJuUkwyWlkxVjRoa0Fwd2NIX2hDRVZkY20tV1FfSTliZjZkU3FCTWpFcU1zbk11TS1DZ1hpMWR4QThEY2ZyT0Y0UVBnNUppbXVRaEpkWk1BLWZuazB3VzdSRm5RVnNTQ0YtM1RhZXNEa3k0MHgyNXl6YWE1UTYtZng5YVZ0aFVqZlZ6ekpORk9UYXFWTHBBanZWMHU0SGVyYnNzVm5Uc3dLZ1R5NVVWUmlZLXpHWXhPNXVGZXBpRThDUXR2LXFKVk9jRQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about the RBI governor's statement and context are supported by the CNBC TV18 source.
+  Groq GPT-OSS 20B: FAIL - The post claims there are 2 sources, but the provided list contains three items, so the source count is unsupported.
+  -> blocked by fact-check
+---
+🇺🇸 TRUMP HIKES TARIFFS ON CANADIAN CARS TO 35%
+
+📌 Donald Trump raised tariffs (taxes on imports) on Canadian cars to 35%.
+📊 Tariff rate: 35%
+
+📍 US · 📰 arabcanadanews.ca · ✅ 8 sources
+https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWW9wNl9rMk5JMGVzY1pjdS1OYjN3M0Y0c3VVVGlIMVJXVFI5d05DUWdscjRGMHk3ZzlXVXF5ckZac3NNYXpCQjIycTVtY01EU0JzenphT2hkTWJTTTZlWXF4aDZYUjI2UmhkY0ZLcy1ueXRkUE94V0hFZTZ1NENsaVRWT1RWajVMcF9LUUJJRDk0cWJoVGFqQktJQXBBMVVtcFZLUnRULUZpTExjclhQaFZXYU9lbVozdEk4eEUwZDdadTQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - No source confirms that Donald Trump, who is not in office, raised tariffs on Canadian cars to 35%
+  -> blocked by fact-check
+---
+🇮🇳 🔄 UPDATE: INDIAN STOCKS RECOVER AS AUTO SHARES RISE
+
+📌 Sensex and Nifty erased early losses, led by a 1.07% gain in auto stocks.
+📊 Nifty Auto: +1.07%
+
+📍 India · 📰 Latest Share Market News, Sensex, Nifty, · ✅ 3 sources
+https://www.thehindubusinessline.com/markets/sensex-nifty-erase-early-losses-as-auto-stocks-gain/article71879534.ece
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements (stock recovery, 1.07% auto gain, Sensex/Nifty erasing losses) are directly confirmed by the cited article.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the market movement, specific percentage gain in auto stocks, and source attribution are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇺🇸 US STOCKS POST WEAKEST GAINS SINCE 2022
+
+📌 The Dow Jones grew by 3% in its weakest performance since 2022.
+📊 Dow Jones: +3%
+💡 Smaller gains in stock prices mean lower returns for investors.
+#USMarkets
+
+📍 US · 📰 FinanceFeeds · ✅ 2 sources
+https://news.google.com/rss/articles/CBMicEFVX3lxTE5KaU9vcngyb1NHR1ZORE9qQVFPNmNrZXVDeFVfeE5ZTTJqUmxsejMtQTF3WEJQck9YZXg0NUZpenk2MDZOYlNzb0ZvMUZOWFV4ekhmN3BvaTRCTkJvdHJhSmIycTY0SmVxU3lKeDVKQ1Q?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims are directly supported by the cited FinanceFeeds article.
+  Groq GPT-OSS 20B: FAIL - The post claims there are 2 sources, but the sources list includes three items, making that claim unsupported.
+  -> blocked by fact-check
+---
+🌐 GLOBAL MARKETS CLOSED FOR NEW YEAR
+
+📌 Stock markets around the world are closed and will reopen next week.
+💡 No buying or selling can happen until markets reopen.
+#Markets
+
+📍 Global · 📰 The Globe and Mail · ✅ 11 sources
+https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVjEzb0pNXzVNWWd3TkpjMldfeFpUemx5VjJ0X1hwcVVKWnQ3MG80aDB1RWpReEtWbG5pYlF3UmptSm1CLVlEZ05YWWF6RDR0ZURaM08wQ0l6QkMwZ19sN1k1ZVlRRjdDXzNjV1RlUTNlcGVHMTk2U0hLZ2EzNHd2bVBUaUtTNG5vbDIwWGVrOFd2Sm9jT3dlRnJ0aDRBb01vczRNcW5TRmZXSzVxOXowQU5zRnRMQnBxVGpxb19uYkdoNjJZMk1scFcwWUxqeWpqbFZoaVhwVWlZOVBGRHlZUXdUT3cxVm8?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the cited source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding market closure and reopening are directly supported by the provided sources, and the location and source attribution match.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-1307144aae5a
+done: 1 post(s) this run
 === run 2027-01-01T07:31:11Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1408,93 +1498,3 @@ daily cap: 12, room left in the last 24h: 1
 📌 Online bond ads in India must now warn that fixed returns are not guaranteed.
 📊 Effective date: April 8, 2027
 
-📍 India · 📰 Economic Times · ✅ 3 sources
-https://economictimes.indiatimes.com/markets/bonds/sebi-tightens-advertising-rules-for-online-bond-platforms-mandates-warning-that-fixed-returns-are-not-guaranteed/articleshow/137143899.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements (rule change, warning requirement, April 8 2027 effective date, India location, Economic Times source) are directly confirmed by the source.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the regulation, effective date, and source attribution are directly supported by the provided text.
-  -> BLOCK by risk gate: urgency/guarantee language: guaranteed
----
-🌐 GOLD PRICES FALL AS US DOLLAR STRENGTHENS
-
-📌 Gold dropped below $3,560 as a strong dollar and interest rate bets hurt demand.
-📊 Gold: Below $3,560
-
-📍 Global · 📰 Investing.com India · ✅ 3 sources
-https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX25PaEpjOXlEcW1QeEhZZWdJeERXdkh4S1BpWHpaaTZnVThEbzdOd0RyQ3owR2oyemgzZzlBYWgyMVhpY0hXWUU2ZFRyVHVMVEtTTUtCdEU4VFI2cTZJWVNNeU9ZUjJQeFF2YWNMUTNsWi0wcFdOVF9ScGZUOE40WHUtUXFSekhkQVA4cENxWE1oS0F6QmU3cE5LNGpuS3ZzY0hQVEE3QkFwMHdzYW9iN2Qzc3duQ2NRRU9ycGdaLUxHVU0?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about gold falling below $3,560 and being driven by a strong dollar and Fed rate‑hike expectations are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the price drop below $3,560, the strengthening dollar, and Fed rate expectations are directly supported by the provided sources, and the location and source attribution ar
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-a2d682025012
-done: 1 post(s) this run
-=== run 2026-12-29T14:59:22Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
---- special
-📊 Tweets give you the headline. YouTube gives you the why.
-
-Subscribe to FinanceHubW for daily market explainers 👇
-https://www.youtube.com/@FinanceHubW
-published to: website, Instagram Story
-98/171 sources returned news, 993 recent items
-re-check of earlier post: 5 fail / 0 pass
-242 new trusted stories, posting up to 0 this run
-done: 1 post(s) this run
-=== run 2026-12-29T14:02:06Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-99/171 sources returned news, 1087 recent items
-250 new trusted stories, posting up to 2 this run
----
-🇺🇸 US FUTURES SIGNAL WEAK WALL STREET OPEN
-
-📌 Dow, S&P 500, and Nasdaq futures point to a weak open on Dec 29.
-💡 Lower futures usually point to a lower stock market open.
-#WallStreet
-
-📍 US · 📰 Upstox · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiiwJBVV95cUxPWjZKUmxMcVBvZUE2Q1FZUUI2Z2Q3NWxXN2VTSFYxcG1NSU9FMm9CczNqbTdqYXZBYjgwSUROdllITXFuZ1cwSHM1b1c2MXdOanBITGNfT05jV2NQVlRjQjJqUkNnSjVNMXlrTXVlT1gzaDhqMVNWcWllM3pDQXRSYUpkX1NjXzc2NGdrWTV2NkxCVGQwcTRvdmwtRGptQk5ZVnFKUTJscDhNTzVpM3VMc0J2WTBxTXlYTUhHVUlRZnFCdXgxT3FBUjIzVGZ1NGRGN19QQ0tXWHBpc2phYnZqbktZeVJOUVhOTHdMa09PdFg5QURhdW9RajJWa0R3S3VlR25LVmpITmg4c2M?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about futures, indices, date, and source are directly supported by the Upstox article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Upstox source and the general statement about futures is a widely accepted market principle.
-  Groq Qwen: PASS - All factual claims regarding the futures, date, and market sentiment are directly supported by the provided sources, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-1026e58537d1
----
-🇮🇳 SENSEX FALLS 337 POINTS AS OIL PRICES RISE
-
-📌 India's Sensex stock index fell 337 points as crude oil prices rose.
-📊 Sensex: -337 points
-
-📍 India · 📰 Kotak Neo · ✅ 5 sources
-https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN19ibU9pSld1RmNtOVVKMTNJZDUtMXBTUWpBOGx5VExIRWktNWEwWklnTE1tY1hWYlF6eXV4NmROY1lHSTRHdWFLRm9nMG93TkswWjdvZ2cwUmU4dW8yVmkzWDYtVVlNSzNERUl3TkpnamJqaEV1ZDRrek15cTJIYmpjVVBrcmtfMHQtMXN0SG11aGhPdVEwVUNYWUllOWRmVC1OcVRGRERFa0pwcENaSUJBR2dPMlVWNEJYTElQeFhoVTd5VnBZYV9wOHpGT2tHR1FuWDN2czFJWEVUbHhSVmxWS0NrZw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims (Sensex down 337 points, oil prices rising, India location, source attribution) are directly supported by the listed articles.
-  Groq GPT-OSS 20B: FAIL - The post claims there are 5 sources, but only three unique sources are listed.
-  -> blocked by fact-check
----
-🇮🇳 INDIA NOT READY FOR FULL CRYPTO RULES, PANEL SAYS
-
-📌 An Indian panel says the country is not ready for full crypto laws.
-#Crypto
-
-📍 India · 📰 Economic Times · ✅ 5 sources
-https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTzRUM2o3SjRSU2tzMUdTbG9fZHVxSC1qamdEZlZCOVd1cEhXY3ZLNEdXOGNSNTBKMkFnbzFKeGR5dnVTWllTUDA1WER2N0kwMXhqQXhjWG0yWlNVaUxzMkI0UWU0WlMwenJMazBZaHFVY2hYU0tPVTVqTkhDSnlCVjZOTG5Dd1N2WjU5d3BXVkdKazBkMmI2R2RseThab2JwTmZ5ZEVZel9kLU83eERRWUg5c2JXNElLOHNCT3lld3lLTVRKMlFBb2IxcWVBaVJjc3FWc3FpZ3dEUmY4M3JSenBUWl8zd9IB6wFBVV95cUxNdmppMERLWTU0U1A4NHFKREFERlV2a1J1c3pYOFVkOWNvNndMbTlxdVhwZzkwMnRpX0N3R1ZfSDNNYmFqc2duUWNEQVN0akloa3BOV1FRQkp2QXZyMlV5ZXE3QUFtOEFsTnV2elhKUDczaDhXUXR3ZnhPcDBwbGNOaWd5WGJuLU1EQXBMX3RSNmdLeGtXSlJ0b3lONjBReXF3ZE1vZ3VOYmlwcmVjNDFla0RDR3VBOU1iMHlFMjgxdGZNNzdVbms5dWdTaWZvVjVjd3ZzR2xUcS1SWWxuRnRUWXBCbVQ3U01NcEZJ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims (panel's statement that India is not ready for comprehensive crypto regulation) are directly supported by the Economic Times source.
-  Groq GPT-OSS 20B: FAIL - Number of sources claim does not match the listed sources.
-  -> blocked by fact-check
----
-🇺🇸 S&P 500 FUTURES SLIP AS US 10-YEAR YIELD HITS 5.10%
-
-📌 S&P 500 futures fell 0.14% to 7,469 as the US 10-year bond yield reached 5.10%.
-📊 S&P 500 Futures: 7,469 (-0.14%)
