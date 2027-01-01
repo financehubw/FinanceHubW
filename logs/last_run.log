@@ -1,3 +1,58 @@
+=== run 2027-01-01T16:56:21Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: e79287a930
+daily cap: 12, room left in the last 24h: 1
+79/171 sources returned news, 733 recent items
+167 new trusted stories, posting up to 1 this run
+---
+🌐 CRYPTO 2027 RECOVERY DEPENDS ON FED AND SECURITY
+
+📌 Experts say crypto's 2027 comeback depends on US Fed policy and better security.
+💡 Central bank policies can impact digital asset markets.
+#Crypto
+
+📍 Global · 📰 PrimeXBT · ✅ 2 sources
+https://news.google.com/rss/articles/CBMipwFBVV95cUxQU3hCblhXYXNvZjFXelI4OG83aExiTEVUQmplTnJFOWNZZzZnSTZsWmU4cjFRLUw2Q1dxYy1GYUpIRGo5dDlrNWxiUXhud1owR29SUlFKVnpTQjFYZE9Nc2hjcXBXRTFaT3hzN1E5ckdEem9JVmVSRWtkbDk3ZVJXbFh6cTlnWGtEM2FMRWpXeF9sWlBsQzVJSXpjWXo0ZTRaWGlKcGhmSQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims are directly supported by the two cited sources
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - The post accurately reflects the headlines from both sources regarding the 2027 crypto recovery depending on Fed policy and security, and the general explanation in the 💡 line is factually correct.
+  -> HOLD by risk gate: crypto: CRYPTO
+---
+🌐 BITCOIN MINING DIFFICULTY SEES FIRST ANNUAL DROP
+
+📌 Bitcoin mining difficulty fell nearly 15% in its first annual drop.
+📊 $BTC mining difficulty: -15%
+
+📍 Global · 📰 Cointelegraph.com News · ✅ 3 sources
+https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about a ~15% first annual drop in Bitcoin mining difficulty are directly supported by the cited sources.
+  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
+  Groq Qwen: PASS - All factual claims regarding the 15% drop, the nature of the decline (first annual), and the source attribution are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: PASS - All factual claims, including the percentage, the nature of the drop, and the sources, are directly supported by the provided text.
+  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
+---
+🇺🇸 US IMPOSES 15% TARIFF ON COPPER IMPORTS
+
+📌 The US added a 15% tax on copper imports, driving up global prices.
+📊 US Tariff on Copper: 15%
+💡 Higher copper prices usually increase manufacturing costs for companies.
+
+📍 US · 📰 Mint · ✅ 3 sources
+https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the Mint source.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the 15% tariff, its impact on prices, and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-282c2976fc90
+done: 1 post(s) this run
 === run 2027-01-01T16:40:17Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1443,58 +1498,3 @@ https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firm
 
 📍 Asia · 📰 marketscreener.com · ✅ 6 sources
 https://news.google.com/rss/articles/CBMiugFBVV95cUxOemFiSHNjUXBLcWJ5QlFDVjhUcExSVGZvbXhFUnJKUDlLQ2EwbU00NW52VTR1Yi04a3B4dGl2QmdQVmdHeUhJTVBaMnQ2RHBuMGFsdUp1YjJHVV9VU0tIT1ZRbHpDYmZONWdrTTBpSzlEMUgwekFfbG9Wc3RrTmJyWEpsLU9QMmNxTDJadE1zUFQtSE9vNWxXUjhncVdiRjFZa0JpRExmZGZ3T01BazZQajdBTnY4eC1aa3c?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly backed by the listed sources
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding mixed Asian stocks and the anticipation of Fed minutes are directly supported by the provided sources, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-09cc650237a7
----
-🌐 GOLD PRICES HOLD STEADY
-
-📌 Gold prices stayed flat in Asia while traders wait for US central bank meeting notes.
-📊 Gold: Down 17% this year
-💡 Higher rates usually make gold less attractive.
-#Gold
-
-📍 Global · 📰 Economic Times · ✅ 2 sources
-https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-await-fed-minutes-for-rate-clues/articleshow/137155802.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the Economic Times article.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited source.
-  Groq Qwen: PASS - All factual claims regarding gold prices, the 17% decline, the reason for the wait (Fed minutes), and the general economic context are directly supported by the sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-0c600d0bd8fe
-done: 3 post(s) this run
-=== run 2026-12-30T02:57:14Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-30T01:28:28Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-29T23:29:15Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-29T22:52:35Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-29T21:28:44Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-29T21:01:16Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).

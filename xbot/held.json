@@ -1,15 +1,5 @@
 [
  {
-  "id": "e79287a930",
-  "text": "🇺🇸 US STOCKS FALL AS S&P 500 FACES LONGEST DROP SINCE 2011\n\n📌 Major US stock indexes fell, with the S&P 500 facing its longest monthly drop since 2011.\n\n📍 US · 📰 NDTV Profit · ✅ 4 sources\nhttps://news.google.com/rss/articles/CBMi0AFBVV95cUxOMUlNRGNZUHM3bWdBZ3BYUGFIZlF1NDBEMURMYkg1N1Z3Ym9uLVVNNmVuS2FmZVR3ZnVFWGQwZkk5ZnNndEVVOVkybS1kRzZkRDRldkpVMV9uTWpSZ3dwUy1wX1VGeVV1ZUtoRkE4S2d2SEhiWkF3S1gxUzVJRjVqeGpLenpvU1A0Q0ZSaHpPUHJmY1BOQWs1Um0tYzRmcnNmMnlETXV3MU9ISE5NZnRWNlY1VWYzS19CZGpyMndUTUpOQlUtcWI4Nm9ab3I3dEhT0gHYAUFVX3lxTE0xdmRhZmoyWFlDc0k3ZEY0ZE1ZZ1hPZ0xMT2hCVVc4Z1UwUm43WG1LbHdjWWxTVTR5RURYdkxwVngtUVBaMUNFT3YtZExCN2R5LVZqU3pPaUltMlY1bGgzVXFKMEhhcW1hVnlYZG90MjduV2ZHLVlfRzFBbEFKajN3aE1wMFhHWG5CVlJpdmZHNEJzWHRzV0d1d0RnN3dkcHYtejZJZ1BXc1Z4Z2VxZm92bFotdnpYcGNvcnhmQmVVSlkzSlJGYmdfZ2cwczlmUl9IbFgxQTFhMg?oc=5",
-  "why": [
-   "fact-check only just passed (2 checkers)"
-  ],
-  "quote_tweet_id": null,
-  "held_at": "2026-12-31T16:36:01Z",
-  "approved": false
- },
- {
   "id": "9cc4746bd7",
   "text": "🇮🇳 INDIAN SHARES SLIP AS CRUDE OIL TOPS $90\n\n📌 Indian shares fell as Brent crude oil climbed past $90 on Middle East tensions.\n📊 Brent crude: $90.2 a barrel (+7%)\n\n📍 India · 📰 Mint · ✅ 4 sources\nhttps://www.livemint.com/market/indian-shares-to-open-lower-as-mideast-worries-push-oil-above-90-11798771479402.html",
   "why": [
@@ -47,6 +37,27 @@
   ],
   "quote_tweet_id": "web-d4dd0e816b97",
   "held_at": "2027-01-01T08:48:22Z",
+  "approved": false
+ },
+ {
+  "id": "30ab62950c",
+  "text": "🌐 CRYPTO 2027 RECOVERY DEPENDS ON FED AND SECURITY\n\n📌 Experts say crypto's 2027 comeback depends on US Fed policy and better security.\n💡 Central bank policies can impact digital asset markets.\n#Crypto\n\n📍 Global · 📰 PrimeXBT · ✅ 2 sources\nhttps://news.google.com/rss/articles/CBMipwFBVV95cUxQU3hCblhXYXNvZjFXelI4OG83aExiTEVUQmplTnJFOWNZZzZnSTZsWmU4cjFRLUw2Q1dxYy1GYUpIRGo5dDlrNWxiUXhud1owR29SUlFKVnpTQjFYZE9Nc2hjcXBXRTFaT3hzN1E5ckdEem9JVmVSRWtkbDk3ZVJXbFh6cTlnWGtEM2FMRWpXeF9sWlBsQzVJSXpjWXo0ZTRaWGlKcGhmSQ?oc=5",
+  "why": [
+   "crypto: CRYPTO"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2027-01-01T16:55:14Z",
+  "approved": false
+ },
+ {
+  "id": "e74f7f7028",
+  "text": "🌐 BITCOIN MINING DIFFICULTY SEES FIRST ANNUAL DROP\n\n📌 Bitcoin mining difficulty fell nearly 15% in its first annual drop.\n📊 $BTC mining difficulty: -15%\n\n📍 Global · 📰 Cointelegraph.com News · ✅ 3 sources\nhttps://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "why": [
+   "crypto: BITCOIN",
+   "single stock: $BTC"
+  ],
+  "quote_tweet_id": null,
+  "held_at": "2027-01-01T16:56:03Z",
   "approved": false
  }
 ]
