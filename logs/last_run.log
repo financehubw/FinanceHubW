@@ -1,3 +1,25 @@
+=== run 2027-01-01T01:30:16Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 3
+80/171 sources returned news, 656 recent items
+139 new trusted stories, posting up to 1 this run
+---
+🌍 OIL SURGES 7% AS TRUMP WEIGHS IRAN STRIKES
+
+📌 Oil prices jumped 7% after reports that Trump is considering new strikes on Iran.
+📊 Oil: +7%
+
+📍 Middle East · 📰 The Business Times · ✅ 7 sources
+https://news.google.com/rss/articles/CBMinwFBVV95cUxNS3pqMHFtNkc2Y3VvUlFPclNRSk8yeWhnS2dkMVVnR3BzU01rOU5MN2F1WGtBM0l5eEhJVTdleXZoUi14enI0S3FCNW5MY29ZTEhEYmZ3eFQ0YVhVeW44OEhaTWpOZFAxYldKMkFzY2ZKMFduZTlOandtb1hodHE1UlpPZU0xZ2xJd2N0M0FMejIxR0U4QndFU1l0emxZODQ?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims (7% oil rise, Trump weighing Iran strikes) are directly supported by the cited source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Business Times article.
+  Groq Qwen: PASS - All factual claims regarding the 7% oil surge, Trump's consideration of Iran strikes, and the source attribution are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-227144b9663a
+done: 1 post(s) this run
 === run 2026-12-31T23:51:53Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1476,25 +1498,3 @@ https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVTQ0TjFna1NVWFZJRlZNTDRzeDF
   -> blocked by fact-check
 skip (off-topic or nothing new): Fed Rate Hike Showdown: Trump Attacks Fed, Bitcoin Awaits Jan 27
 skip (off-topic or nothing new): Treasury yields rise as investors await Fed Minutes
-skip (off-topic or nothing new): RBI's rate reversal puts borrowers under pressure, offers better returns for depositors as 2027 approaches
-skip (off-topic or nothing new): Cuba tensions, higher oil prices and Fed rate bets - what’s moving markets
----
-🌐 GOLD PASSES $3,600
-
-📌 Gold prices crossed $3,600 as the US dollar weakened.
-📊 Gold: $3,600
-💡 A weaker dollar often makes gold more expensive for buyers.
-#Gold
-
-📍 Global · 📰 www.tmgm.com · ✅ 2 sources
-https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOWNfYVdqZHhFM0xuR0RMWWxxOG1Vam1QaTl5NlRsbVhudGpRNVhlc1BKY21iaDlwLTdmNmxDaFdSQXl1VFVlVVJ3aUZSQ015bDZuTFVuak1XYmdueHdTUU1mbWZGVXJNM3M4VzZobl9reVlwNUxxZURxSTZTYTgyUzhfWGNzRXZSYnlyNVlYMzNkcUhLY0dPVTBaUlNjaGxOMWFHZjVCeHg3NVkzajdrRUlsVjhKYUJSNFBlbWxxUjRwblpIM1JLUDhrYmFzODBSb0x3?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about gold crossing $3,600 and a weaker dollar are directly supported by the cited tmgm.com articles.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding the gold price crossing $3,600 and the weakening US dollar are directly supported by the provided sources, and the source attribution matches.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: fact-check only just passed (2 checkers)
-skip (off-topic or nothing new): US Dollar Forecast: Are the US Strikes on Cuba a Non-Event?
-skip (off-topic or nothing new): Asia’s stock markets climb, shrugging off US strikes on Cuba
----
