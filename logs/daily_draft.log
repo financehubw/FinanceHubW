@@ -1,27 +1,26 @@
 /home/runner/work/FinanceHubW/FinanceHubW/magazine/daily_free.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   d = dt.datetime.utcnow().date()          # today's edition (published the same evening, Mon-Fri)
-96/171 sources returned news, 962 recent items
-  big #4 draft 1: Groq GPT-OSS: PASS - All numbers, names, and events mentioned on the slide are directly supported by the provided sources. | Groq GPT-OSS 20B: PASS - All factual claims are supported by the provided sources. | Groq Qwen: PASS - All factual claims regarding the price movements, specific dollar amounts, benchmarks, and the reported reason (Trump weighing strikes on Iran) are directly supported by the sources.
-  big: story #4 ok in 42s
-  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count); this repeats the big story (higher, oil, prices); it must be a different story
+88/171 sources returned news, 707 recent items
+  big #4 draft 1: Groq GPT-OSS: PASS - All numbers and statements are directly confirmed by the first source. | Groq GPT-OSS 20B: PASS - All numerical and factual claims match the cited source. | Groq Qwen: PASS - All factual claims in the slide are directly supported by the first source, which confirms the 43.7% drop, the $49,383 closing price on Binance, the 17.2% monthly decline, and the 60.9% distance from 
+  big: story #4 ok in 126s
   pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
   pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
-  pol: story #2 failed in 228s
-  pol #10 draft 1: Groq GPT-OSS: PASS - All numbers, dependencies, and attribution to CryptoQuant are directly supported by the cited sources | Groq GPT-OSS 20B: PASS - All numerical estimates, names, and conditions are directly supported by the cited sources. | Groq Qwen: PASS - All factual claims regarding the specific price estimates ($74,000, $84,000, $99,000), the source (CryptoQuant), the year (2027), and the influencing factors (Fed and quantum developments) are directl
-  pol: story #10 ok in 60s
-  biz: rejected: each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count); each biz_stats value must be a figure with a unit, like -13.3% or $4bn (not a bare count)
-  biz #29 draft 2: Groq GPT-OSS: FAIL - PYMNTS.com reports a record $10 billion loss in 2026, contradicting the $9.06 billion figure claimed.
-  biz #29 draft 3: Groq GPT-OSS: FAIL - The $10 billion record claim is contradicted by the Mint source, which reports a $9 billion record.
-  biz: story #29 ok in 341s
-  up: rejected: this repeats the big story (jump, prices, rose); it must be a different story
-  up #3 draft 2: Groq GPT-OSS: PASS - All claims about the 15% tariff starting 1 Jan 2027 and rising to 30% in 2028 are directly supported by the cited sources. | Groq GPT-OSS 20B: PASS - All claims are supported by the sources. | Groq Qwen: PASS - The claim that the 15% duty starting 1 January 2027 increases to 30% in 2028 is explicitly supported by the US Top News and Analysis source.
-  up: story #3 ok in 47s
-  r1 #9 draft 1: Groq GPT-OSS: FAIL - The 2042 end date is not consistently supported; other sources cite a 15‑year ban ending around 2039.
-  r1 #9 draft 2: Groq GPT-OSS: FAIL - The duration 'until at least 2042' is not consistently supported; one source says the ban is for 15 years, not until 2042.
-  r1 #9 draft 3: Groq GPT-OSS: PASS - All factual statements about Trump signing a bill banning Chinese car sales for at least 15 years to protect automakers are confirmed by the provided sources. | Groq GPT-OSS 20B: PASS - All claims are supported by the sources. | Groq Qwen: PASS - The slide's claims regarding Trump signing a bill to ban Chinese car sales for at least 15 years to protect automakers are directly supported by the provided sources.
-  r1: story #9 ok in 10s
-  r2 #20 draft 1: Groq GPT-OSS: PASS - The source article explicitly states the yen ended 2026 at a 40‑year‑end low against the dollar. | Groq GPT-OSS 20B: PASS - The slide’s claim that the yen ended 2026 at a 40‑year‑end low against the dollar is directly supported by the cited Nikkei Asia articles. | Groq Qwen: PASS - The claim that the yen ended 2026 at a 40-year-end low against the dollar is directly supported by the Nikkei Asia source.
-  r2: story #20 ok in 22s
-  r3 #15 draft 1: Groq GPT-OSS: PASS - The source explicitly states an estimate of up to £33 billion per year added to UK GDP by 2035, matching the slide claim. | Groq GPT-OSS 20B: PASS - The slide’s claim that tokenisation could add up to £33 billion a year to UK GDP by 2035 is directly supported by the FCA source. | Groq Qwen: PASS - The slide's claim that tokenisation could add up to £33 billion a year to UK GDP by 2035 is directly supported by the source text, which cites an estimate to that effect.
-  r3: story #15 ok in 24s
-Draft ready for review: magazine/daily/2026-12-31/edition.json (not published)
+  pol: rejected: pol_stat must be a meaningful figure with a unit, like $100+, 5.24%, €3bn or 1.5 million (not a year or a bare count)
+  pol: story #10 failed in 233s
+  pol #23 draft 1: Groq GPT-OSS: PASS - All factual claims about Swiggy's share drop and Zepto's fundraising are directly supported by the Mint source. | Groq GPT-OSS 20B: PASS - All numerical and factual statements are directly supported by the Mint source. | Groq Qwen: PASS - All factual claims regarding the stock movement, the specific percentage drops, the date, and the Zepto fundraising amount are directly supported by the Mint source.
+  pol: story #23 ok in 60s
+  biz: rejected: biz_stats needs exactly two figures
+  biz #24 draft 2: Groq GPT-OSS: PASS - All claims about a 17.6% weekly rise and the link to cyber disruptions/encryption warnings are supported by the cited sources. | Groq GPT-OSS 20B: PASS - All numerical and contextual claims are directly supported by the cited sources. | Groq Qwen: PASS - The slide's claims regarding the 17.6% weekly surge and the context of cyber disruptions are directly supported by the provided source headlines.
+  biz: story #24 ok in 229s
+  up #21 draft 1: Groq GPT-OSS: PASS - Sources confirm that Manufacturing PMI and Fed’s Barr are listed as economic events due on Monday. | Groq GPT-OSS 20B: PASS - All claims are supported by the sources. | Groq Qwen: PASS - The slide accurately reflects the headline and content of the provided sources regarding the economic events due on Monday.
+  up: story #21 ok in 122s
+  r1 #20 draft 1: Groq GPT-OSS: PASS - The source explicitly states the yen closed at a 40‑year‑end low against the dollar. | Groq GPT-OSS 20B: PASS - The slide’s claim that the yen closed at a 40‑year‑end low against the dollar is directly supported by the Nikkei Asia source. | Groq Qwen: PASS - The slide's claim that the yen closed at a 40-year-end low against the dollar is directly supported by the source headline.
+  r1: story #20 ok in 64s
+  r2 #6 draft 1: Groq GPT-OSS: PASS - The slide's claim about £33 billion per year added to UK GDP by 2035 is directly supported by the FCA/Bank of England source. | Groq GPT-OSS 20B: PASS - The slide’s claim that tokenisation could add up to £33 billion a year to UK GDP by 2035 is directly supported by the FCA source. | Groq Qwen: PASS - The slide's claim that tokenisation could add up to £33 billion a year to UK GDP by 2035 is directly supported by the source text.
+  r2: story #6 ok in 2s
+  r3: rejected: region text must be 1-100 characters
+  r3 #36 draft 2: Groq GPT-OSS: PASS - The source confirms that the three European supervisory authorities designated 19 ICT service providers as critical for financial entities. | Groq GPT-OSS 20B: PASS - The slide’s claim that 19 tech service providers were designated as critical for financial entities is directly supported by the source, which states 19 ICT third‑party providers were identified as cr | Groq Qwen: PASS - The slide accurately reflects the source's claim that European authorities (ESAs) designated 19 ICT third-party providers as critical for financial entities.
+  r3: story #36 ok in 9s
+  r3 #7 draft 1: Groq GPT-OSS: PASS - All factual claims about the 15% jump in Capstone Copper stock after a US‑announced copper tariff are confirmed by the cited sources. | Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources. | Groq Qwen: PASS - The slide accurately reflects the source headlines which state that Capstone Copper stock jumped 15% following the U.S. announcement of a 15% tariff.
+  r3: story #7 ok in 4s
+Draft ready for review: magazine/daily/2027-01-01/edition.json (not published)

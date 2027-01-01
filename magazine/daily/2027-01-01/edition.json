@@ -1,0 +1,132 @@
+{
+ "writer": "Gemini",
+ "regions": [
+  {
+   "name": "ASIA-PACIFIC",
+   "text": "The yen closed at a 40-year-end low against the dollar."
+  },
+  {
+   "name": "EUROPE",
+   "text": "Tokenisation could add up to £33 billion a year to UK GDP by 2035."
+  },
+  {
+   "name": "THE AMERICAS",
+   "text": "Capstone Copper stock jumped 15% after a tariff, a tax on imported goods, was announced by the U.S."
+  }
+ ],
+ "story_ids": [
+  4,
+  23,
+  24,
+  21,
+  20,
+  6,
+  7
+ ],
+ "review": [
+  {
+   "slot": "big",
+   "story": 4,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "pol",
+   "story": 23,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "biz",
+   "story": 24,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "up",
+   "story": 21,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r1",
+   "story": 20,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r2",
+   "story": 6,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r3",
+   "story": 36,
+   "free_checkers": "passed"
+  },
+  {
+   "slot": "r3",
+   "story": 7,
+   "free_checkers": "passed"
+  }
+ ],
+ "cover_title": "Bitcoin in 2026",
+ "cover_dek": "Bitcoin ended 2026 down 43.7%, its worst year since 2022.",
+ "big_headline": "Bitcoin closed December at $49,383 on Binance, 17.2% lower on the month.",
+ "big_body": "The digital currency ended 2026 down 43.7%. That left it 60.9% below its October 2025 record high.",
+ "big_stat": "43.7%",
+ "big_stat_l1": "Bitcoin fell by this",
+ "big_stat_l2": "percentage during 2026",
+ "pol_headline": "Swiggy shares drop",
+ "pol_body": "Swiggy shares fell nearly 8% intraday on Friday after Zepto raised ₹444.36 crore in its pre-IPO placement. Swiggy later pared losses, trading about 5% lower.",
+ "pol_stat": "8%",
+ "pol_stat_l1": "the intraday fall in",
+ "pol_stat_l2": "Swiggy shares on Friday",
+ "biz_headline": "Rubrik stock jumps in a week",
+ "biz_body": "Rubrik stock rose 17.6% in a week, as cyber disruptions and encryption warnings piled up.",
+ "biz_stats": [
+  {
+   "value": "+17.6%",
+   "name": "Rubrik stock",
+   "note": "gained in a week"
+  },
+  {
+   "value": "+17.6%",
+   "name": "Weekly surge",
+   "note": "amid disruptions"
+  }
+ ],
+ "up_headline": "Monday: Economic events due",
+ "up_body": "Manufacturing PMI and Fed’s Barr are among the economic events due Monday.",
+ "cover_photo": "bitcoin",
+ "big_photo": "dollars",
+ "pol_photo": "fed",
+ "biz_photo": "servers",
+ "up_photo": "nyse",
+ "sources_used": [
+  "24/7 Wall St.",
+  "Ad Hoc News",
+  "Admirals",
+  "All News",
+  "Crypto Briefing",
+  "FCA",
+  "Investing.com",
+  "Investing.com Canada"
+ ],
+ "market": {
+  "title": "Shares, gold, bitcoin",
+  "rows": [
+   {
+    "chg": "−0.9%",
+    "color": "#B4280E",
+    "text": "<strong>US shares</strong> (the S&amp;P 500) last closed at 7,266."
+   },
+   {
+    "chg": "+1.8%",
+    "color": "#0B6B3A",
+    "text": "<strong>Gold</strong> trades at about $3,597 an ounce."
+   },
+   {
+    "chg": "−0.9%",
+    "color": "#B4280E",
+    "text": "<strong>Bitcoin</strong> trades at about $48,867."
+   }
+  ]
+ },
+ "status": "draft"
+}
