@@ -1,3 +1,9 @@
+=== run 2027-01-01T10:38:19Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2027-01-01T08:50:14Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1492,9 +1498,3 @@ held post expired: 6adc4cb098
 daily cap: 12, room left in the last 24h: 1
 96/171 sources returned news, 949 recent items
 216 new trusted stories, posting up to 1 this run
----
-🇮🇳 INDIA TIGHTENS RULES FOR ONLINE BOND ADS
-
-📌 Online bond ads in India must now warn that fixed returns are not guaranteed.
-📊 Effective date: April 8, 2027
-
