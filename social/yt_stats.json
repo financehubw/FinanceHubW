@@ -1,9 +1,9 @@
 {
  "channel": {
-  "viewCount": "91967",
-  "subscriberCount": "42",
+  "viewCount": "93187",
+  "subscriberCount": "43",
   "hiddenSubscriberCount": false,
-  "videoCount": "210"
+  "videoCount": "211"
  },
  "analytics": "ok",
  "traffic_sources": {
@@ -660,7 +660,7 @@
    "posted": "2026-11-08T14:03:04Z",
    "title": "Reagan warned about a $1 trillion US debt in 1982 #Shorts",
    "duration": "PT17S",
-   "views": 9760,
+   "views": 9762,
    "likes": 63,
    "comments": 20,
    "avg_view_pct": 110.6,
@@ -2690,7 +2690,7 @@
    "posted": "2026-12-26T05:49:10Z",
    "title": "CFPB Director Chopra: Bank regulator inconsistency carries real costs #Shorts",
    "duration": "PT35S",
-   "views": 1009,
+   "views": 1011,
    "likes": 1,
    "comments": 1,
    "avg_view_pct": 53.4,
@@ -2818,9 +2818,19 @@
    "posted": "2027-01-01T05:32:30Z",
    "title": "JD Vance on homeless spending up 200% as counts rose 20% (2023) #Shorts",
    "duration": "PT35S",
-   "views": 951,
+   "views": 952,
    "likes": 5,
    "comments": 7
+  },
+  {
+   "id": "8gDAwPJuNJE",
+   "file": "clip_auto_senator_vance_questions_efficacy_of_housing_first_policy_at_2.mp4",
+   "posted": "2027-01-01T16:17:44Z",
+   "title": "Diane Yentel on what causes homelessness in America (2023) #Shorts",
+   "duration": "PT44S",
+   "views": 252,
+   "likes": 5,
+   "comments": 2
   }
  ]
 }
