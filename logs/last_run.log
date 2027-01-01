@@ -1,3 +1,43 @@
+=== run 2027-01-01T14:41:12Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+--- special
+⏱️ 60-second market recaps, every day.
+
+Watch FinanceHubW Shorts on YouTube 👇
+https://www.youtube.com/@FinanceHubW
+published to: website, Instagram Story
+65/171 sources returned news, 660 recent items
+171 new trusted stories, posting up to 1 this run
+---
+🇺🇸 US BITCOIN ETFS POST FIRST ANNUAL OUTFLOW OF $7.3B
+
+📌 Investors pulled $7.3 billion from US Bitcoin funds during the year.
+📊 $BTC: -43% (annual price)
+
+📍 US · 📰 Cointelegraph.com News · ✅ 4 sources
+https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post states Bitcoin fell exactly -43%, but the source says it fell "more than 43%"
+  -> blocked by fact-check
+---
+🇮🇳 SEBI REMOVES EXTRA RULES FOR FOREIGN INVESTORS
+
+📌 India's market regulator scrapped extra disclosure rules for foreign investors.
+💡 Simpler rules usually make it easier for foreign entities to invest.
+#SEBI
+
+📍 India · 📰 SEBI · 🏛️ Official
+https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements about SEBI removing extra disclosure rules for foreign investors are directly supported by the cited SEBI circular.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the SEBI circular and the explanation is a general, widely accepted effect.
+  Groq Qwen: PASS - The post accurately reflects the source headlines regarding SEBI removing additional disclosure rules for foreign investors, and the general explanation is correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-89f640d78386
+done: 2 post(s) this run
 === run 2027-01-01T12:38:49Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1458,43 +1498,3 @@ done: 1 post(s) this run
 models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
 daily cap: 12, room left in the last 24h: 1
 96/171 sources returned news, 869 recent items
-203 new trusted stories, posting up to 1 this run
----
-🇺🇸 US 10-YEAR TREASURY YIELD TOPS 5%
-
-📌 The US 10-year Treasury bond yield has moved above 5%.
-📊 10-year Treasury yield: Above 5%
-💡 Higher yields usually raise borrowing costs for mortgages and business loans.
-
-📍 US · 📰 kalkine.com · ✅ 2 sources
-https://news.google.com/rss/articles/CBMiiANBVV95cUxOYnVTblhrQ3FTem1rUE5xMjF4QkpZRC1JVl9DUWxvV3RuVjBVVVRHQ2dTN2o4anAtMHdTZ3BTSy12MVpnUVZmTFJxMlhXeGdWOXMwUnBqRUItWDRqRVBvbTNJSGFTdnlRY0JTVFBnUHNWLVZ5elBNY2lMX3NwMXNiTjNTRTN5N0NhQ0tUU2d0YWRyVzllWGU1QnBEdUNaV2I3NUZKMVdvYS11cWxsNVE4YjN5NG52UFVSVllPTi1SNmwtZVBLakFKTFFwNFdzRFFSSEtRelB2WnBXUFFPaVhJNVFEeVRDbzJNVjBPdW9KOXZKY1BuU0RGS1RKM3hCRXlsMm53aUNPNTU2dk44cndFNnNtak8yVUZXejFqU041dHM5Tld4LW90elFDdEhoWU5Xbm5uWlFYeUhJTi1ySWtIdGxlX3d0eFVBS1lpWmpkTzE2ZmFVTWt3RnVQQnpJRVN2cnhQS0pfTlI5ZFlXUW5hczZfS3BFRnd5NWZmeExNV2txSEd2dG5qRA?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim that the US 10‑year Treasury yield has moved above 5% is not explicitly confirmed in the provided kalkine.com source, which discusses sensitivity to a 5% scenario rather than stating the cur
-  -> blocked by fact-check
----
-🇺🇸 US TECH STOCKS SLIP AS S&P 500 AND NASDAQ FALL
-
-📌 The S&P 500 and Nasdaq slipped, with tech stocks staying under pressure.
-📊 $IXIC: -0.4%
-
-📍 US · 📰 TradingNEWS · ✅ 2 sources
-https://news.google.com/rss/articles/CBMivwFBVV95cUxQdklPX2trcGtDTEwxVWd0elVUSllpa2pBOVo0SzhMSGFMSlNBUUVGVmUydXdPWWI1aVFNdklZVUVFQndjVnB5R194Q3NhU1E0WmNkcDN6aWFEVTZmamt2eWttZEhCZTVlaVFoVS1Sb3NJQVZCekNlRTI1UGg2TGUteUR5aVpkeFF4cHpKTk5sZ2xDVmF6SHZFcXZ5c2VIdFREc0ZuQ3ZhUlZfUnk5WFB6akVxRlB2V2g4Tm1xODNRNA?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The claim that tech stocks stayed under pressure is not directly supported by the TradingNEWS source cited in the post.
-  -> blocked by fact-check
----
-🌐 GOLD SINKS BELOW $3,600
-
-📌 Gold prices dropped below $3,600 as the US dollar hit a high for 2026.
-📊 Gold: <$3,600
-#Gold
-
-📍 Global · 📰 Moneyweb · ✅ 4 sources
-https://www.moneyweb.co.za/news/south-africa/rand-hits-record-correlation-with-gold-prices/
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post attributes the gold‑price claim to Moneyweb, but the supporting source is FXStreet (and tmgm.com), not Moneyweb.
-  -> blocked by fact-check
-skip (off-topic or nothing new): Gold Price Forecast — XAU/USD ($3,602) $3,827 Upside Target on 25-Month China Buying and 5.1% Yield Tes
----
-🇧🇷 BRASIL BITCOIN HALTS AFTER HACK
-
