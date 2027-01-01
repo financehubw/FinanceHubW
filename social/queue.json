@@ -7205,6 +7205,58 @@
    "sources": [
     "the whole US stock market price history, Yahoo Finance (split-adjusted), at render time"
    ]
+  },
+  {
+   "file": "clip_auto_oversight_of_u_s_export_controls_united_states_senate_commit_1.mp4",
+   "title": "Lutnick says US on track for 50% of advanced chip supply (2026)",
+   "caption": "Commerce Secretary Howard Lutnick testified before the Senate Banking Committee on export controls and technology strategy. He stated that domestic manufacturing of advanced semiconductors is rising from 2% toward 50%.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#Chips",
+    "#Lutnick",
+    "#Manufacturing",
+    "#Economy",
+    "#Tech"
+   ],
+   "comment": "Can the US successfully bring advanced chip manufacturing back home?",
+   "thumb": "*50% chip* target",
+   "thumb_photo": "",
+   "thumb_tag": "IN CONGRESS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2027-01-01",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Money in Congress",
+   "ig_trial": true,
+   "polish": true
+  },
+  {
+   "file": "clip_auto_oversight_of_u_s_export_controls_united_states_senate_commit_2.mp4",
+   "title": "Lutnick says tech firms pledging $1.2T for US chip production (2026)",
+   "caption": "Commerce Secretary Howard Lutnick outlined domestic semiconductor investments pledged by major global technology manufacturers. He emphasized that these commitments total $1.2 trillion without requiring taxpayer funds.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#Semiconductors",
+    "#Lutnick",
+    "#Economy",
+    "#TechNews",
+    "#AI"
+   ],
+   "comment": "Will private semiconductor investments be enough to secure supply chains?",
+   "thumb": "*$1.2T* chip deal",
+   "thumb_photo": "",
+   "thumb_tag": "IN CONGRESS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2027-01-01",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Money in Congress",
+   "ig_trial": true,
+   "polish": true
   }
  ]
 }
