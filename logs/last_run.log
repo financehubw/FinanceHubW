@@ -1,3 +1,51 @@
+=== run 2027-01-01T03:29:20Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+76/171 sources returned news, 613 recent items
+159 new trusted stories, posting up to 2 this run
+---
+🇮🇳 INDIAN STOCKS SET FOR LOWER OPEN TODAY
+
+📌 GIFT Nifty signals a lower start for Indian benchmark indices.
+💡 A lower open means stocks start trading below their previous closing price.
+#Nifty
+
+📍 India · 📰 Mint · ✅ 3 sources
+https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-jan-1-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-cues-11798764324078.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the Mint article and the general explanation is correct
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the Mint source and the explanation is a correct general statement.
+  Groq Qwen: PASS - The claim that GIFT Nifty signals a lower open for Indian indices is directly supported by the Mint and scanx.trade sources, and the general explanation is accurate.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-4f5d85343285
+---
+🇺🇸 BREAKING: US RAISES CANADIAN AUTO TARIFFS TO 35%
+
+📌 The US raised taxes on imported Canadian cars to 35% from 25%.
+📊 US tariff on Canadian autos: 35%
+
+📍 US · 📰 BBC News · ✅ 22 sources
+https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss
+  written by Gemini
+  Groq GPT-OSS: FAIL - No credible source confirms the US raised Canadian auto tariffs to 35% from 25%.
+  -> blocked by fact-check
+---
+🇺🇸 US STOCKS FALL TO END 2026
+
+📌 The Dow Jones dropped 0.88% to 49,520.78 as US stock markets ended the year lower.
+📊 Dow Jones: 49,520.78 (-0.88%)
+
+📍 US · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/market/stock-market-news/us-markets-today-why-did-nasdaq-dow-jones-and-s-p-500-end-2026-in-red-3-key-factors-behind-wall-streets-selloff-11798771720439.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All numbers, percentages, dates, and location match the Livemint source.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the source.
+  Groq Qwen: PASS - All factual claims regarding the Dow Jones performance, specific numbers, and source attribution are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-0495ca7a3851
+done: 2 post(s) this run
 === run 2027-01-01T01:30:16Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1450,51 +1498,3 @@ https://news.google.com/rss/articles/CBMickFVX3lxTE1ZTXJRc3RCY2hZazBLS1ZOSU1KRmk
   Groq Qwen: PASS - All factual claims regarding Kazakhstan launching a mining project to add Bitcoin to its national reserves are directly supported by the provided sources, and the location and source attribution are c
   -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
 ---
-🇮🇳 RUPEE SLIDES TO 93.60 AGAINST US DOLLAR
-
-📌 The Indian rupee fell to 93.60 against the US dollar due to higher oil prices.
-📊 Brent crude: USD 90.95
-
-📍 India · 📰 Economic Times · ✅ 3 sources
-https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slides-2-paise-to-settle-at-93-60-against-us-dollar/articleshow/137137186.cms
-  written by Gemini
-  Groq GPT-OSS: PASS - All numbers, reasons, and source details are directly supported by the cited Economic Times article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Economic Times article.
-  Groq Qwen: PASS - All factual claims regarding the rupee's value (93.60), the cause (higher oil prices), and the Brent crude price (USD 90.95) are directly supported by the primary source, and the location and source n
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-1e20cb347417
-done: 1 post(s) this run
-=== run 2026-12-29T09:57:53Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-97/171 sources returned news, 1102 recent items
-re-check of earlier post: 2 fail / 2 pass
-225 new trusted stories, posting up to 1 this run
----
-🇮🇳 SENSEX FALLS 600 POINTS
-
-📌 Indian stock markets dropped today with the main index losing 600 points.
-📊 Sensex: -600 points
-
-📍 India · 📰 Economic Times · ✅ 8 sources
-https://news.google.com/rss/articles/CBMigwJBVV95cUxNMWVPeXZ4UkRLVVFMcnllU0dnMXlIUEZpRFRqTjkxY3A2UVBxNVJlYzFrNlgxQmZhMVRNaGsyQ1NvZDRRLVpWSmZmZ0xibGNlZ3A3T1BWSHZLNDkybkEybERueHhISUVqZjBDc0dLTFBiSzg3eGRod1VhUEw3Zld6VVowZGp6dl9uZ1dadll0Vk9adWVqS3lkTGpPTFR4SHlOeTVqbndfYy15TWI5dTd3SFV4X1pmTzcwR3NwSGpqZ0NlZkZBUGZxWVVKR0pfbzBmYVZBbDFFOHlyRDZEWG9wQ2M1YWJ6ZGprbjFhNjVkWEk3RzR5TkwtOXFieEJic1JHNmJN0gGIAkFVX3lxTE8yVExRaVJ0T0stMzYyTUpBcWdIRDBnbFlQbk9zdUFnT0FXV3dXVjR0UGlxYjBwbEVEZ3JuVS05bVd6dmN0TGZKR2dwNzFqRi1yMDAxQk1kYWxmRUtGcHhpeFdTSFNqaGdzOGhhQjhuTFJVSjZJODhIZDZCdVBrVlhsWWNzR1Z5cEtjUzlEN1Q2YU0wQXl5UHEwM1FsZlBMOFRjeDVwNUk3aUs5Qi1FTEJwSWwxb0dhNjB0ZjN5Y0h5TlZveWZWcWRCZTJjcHFiajYtSWN3cXE3RTdnaEVZY1ZSd0lQeWY5eGdnTnNHVDkxM25ZVHlKTTdCZGZJajJ6ME5IanhMc3hkZw?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims "✅ 8 sources" but only six source entries are provided
-  -> blocked by fact-check
----
-🇮🇳 FAREYE FILES IPO PAPERS
-
-📌 Delivery software firm FarEye backed by Microsoft filed for an initial public offering (an initial public offering [selling shares to public]).
-📊 FarEye shares: 4.81 Crore
-
-📍 India · 📰 Economic Times · ✅ 8 sources
-https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVTQ0TjFna1NVWFZJRlZNTDRzeDFqUkhhdi1qQlBsdzdraloySURidHdOS01DTW1GQ1FtVXl4WkZoUURkQ1otWThqMzE0TDBhY0ROT1hnNGhGdHlVYmhGYlRENlliZ0JnRmh2NVUyS0gybEx5OTN0NVhqc241a2ZwaUFTakVhclFrQ3hiOVhnZXo2UzRlQkxCWnBuOEVBU1Y3VXRhNms2RlNBSEdMaUc4OWtxQWhmemhPTy15aFhQYjl5czhJWk1fLUJUSHpYSFVBNzFfaVp0WmVBQTJuWFFpa2pOS3lueTdSWFFLZktRVnU0SFV60gH6AUFVX3lxTE9Dem1ySG5xenY4QU0wMi1JNE1KaUN0YlF1dHctMlA2cDRtNFJmbmRwdTJpOS1JNlhWT1gxRThhQVVBaVlSZW5yVkw4dzFTdU5UNV9PbG50dUlzWFJXcXl5UXByWUZlOFpOaWJOc2J5Rk9OZk5LT3JBYVZsaWZhc3ZkbFpfLXdBd0FwajNCcXpTQ2RJQzJleFhWczM1dHlxSW9RSzZQTy1ZaUVUY2kyZmg2LXktTEQyNGFpN1h1T2MyR2hSdEs1QjdyN2pvVENqOGZ2QUxldm5Mck14ckd2VnYtV2xDTGRoUmd5cmV1NTVqTk5haHRSTllKcnc?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post claims “✅ 8 sources” but only five distinct sources are provided
-  -> blocked by fact-check
-skip (off-topic or nothing new): Fed Rate Hike Showdown: Trump Attacks Fed, Bitcoin Awaits Jan 27
-skip (off-topic or nothing new): Treasury yields rise as investors await Fed Minutes
