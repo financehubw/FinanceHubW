@@ -1,3 +1,71 @@
+=== run 2027-01-01T06:50:40Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+84/171 sources returned news, 789 recent items
+re-check of earlier post: 0 fail / 4 pass
+186 new trusted stories, posting up to 2 this run
+---
+🇺🇸 🔄 UPDATE: US FED RATE HIKES LIKELY IN EARLY 2027
+
+📌 The US Fed may raise rates in early 2027 as rising oil prices fuel inflation.
+💡 Higher interest rates usually make loans more expensive.
+#Fed
+
+📍 US · 📰 Economic Times
+https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd2RZSDBwQVU5bUlEMU9MNG15a1FnTExTZ3M2eXNoZGxYM3hNYVRsMmtudUVXWExsMTlVVW0xMzcwRUsyM2ViWmlQR3NIYkRKajRsaWY2VTBGUlBnM3NvM1N0b2duamVDM1k2eVNwa3MtV2dndS1jeE1pM2w4NmNzS1g0Ml9nX0VMU1pxcGNaVUh4VUY3Vkt6M1Nsek51QmptRmgxaVZSd2lIR2xmWXpCRE9XdGhfcEliNkhGdkQtUmxlbzdSOUhFODdUWnZrOW5Ha2tzOU9weTlhaWpjUktkZ3U3cnrSAeoBQVVfeXFMUFpPNTdIM3U3dXZNS1ljeEJxS0I0TWVSdXZlUlZRWWsyTHJaUTQxMHU2WGFRdWpFamRjcklYNGlwYVUtRWxsX2V1RFZFY3l4OXBiVkpVZXZCeUJINV9DVUtpMF95dUdNT0VjLW1meFY4Y0FnVjRSY1pVQ2p5a2JkcnVmN0dCN0tsS2VUVFdlMl8zNmhWblpzOGlLdElzbHN2bHhrYmJlWjh1SmhYNERUaUdUODMxeVVDakR6bHdXNHF1S0RFcnVOUTZyVXFYY3N3QW9WZHhXcWNmVEtWVzRva0lFYlZqaVJCRmJ3?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the Economic Times article
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Economic Times article.
+  Groq Qwen: PASS - The post accurately reflects the source headline regarding the likelihood of Fed rate hikes in early 2027 due to oil prices, and the general explanation of interest rates is correct.
+---
+🇮🇳 INDIA BOND YIELD RISES TO 7.30% AS OIL SURGES
+
+📌 Higher oil prices pushed India's bond yield (interest on government debt) to 7.304%.
+📊 India 2036 bond yield: 7.304%
+
+📍 India · 📰 Economic Times · ✅ 2 sources
+https://economictimes.indiatimes.com/markets/bonds/oil-us-yield-surge-to-weigh-on-india-bonds-at-2027-start/articleshow/137214913.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about the 7.304% yield and oil price impact are directly supported by the Economic Times source.
+  Groq GPT-OSS 20B: SKIP - unavailable (RuntimeError: openai/gpt-oss-20b returned an empty reply)
+  Groq Qwen: PASS - All factual claims regarding the bond yield (7.304%), the driver (oil surge), the location (India), and the source (Economic Times) are directly supported by the provided sources.
+  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
+  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
+  -> HOLD by risk gate: fact-check only just passed (2 checkers)
+---
+🇺🇸 US PROFITS ROSE 34% IN 2026 BUT S&P 500 GAINED 8.4%
+
+📌 US company profits grew by 34% in 2026, while the S&P 500 stock index rose 8.4%.
+📊 2026 US profit growth: 34%
+
+📍 US · 📰 Economic Times
+https://economictimes.indiatimes.com/markets/stocks/news/2027-us-markets-outlook-10-factors-indian-investors-cannot-afford-to-ignore/articleshow/137216468.cms
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about 34% profit rise and 8.4% S&P 500 gain are directly supported by the Economic Times source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited source.
+  Groq Qwen: PASS - All factual claims regarding the 34% profit growth, 8.4% S&P 500 gain, location, and source are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-003c18987262
+---
+🇺🇸 US STOCKS END 2026 ON A WEAK NOTE
+
+📌 Wall Street ended 2026 on a weak note as rising oil prices triggered stock selling.
+💡 Rising oil prices can make fuel and transport more expensive.
+#WallStreet
+
+📍 US · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/market/stock-market-news/us-stock-market-dow-jones-sp-500-nasdaq-2027-experts-11798779466854.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the Livemint source.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint source.
+  Groq Qwen: PASS - The post accurately reflects the source's statement that Wall Street ended 2026 on a weak note due to rising crude oil prices, and the general explanation provided is correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-fc56644bbd8b
+done: 2 post(s) this run
 === run 2027-01-01T05:42:28Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1430,71 +1498,3 @@ https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa3lodHVZUDdpSEFEQ2x5ek9SOXN
   written by Gemini
   Groq GPT-OSS: PASS - All factual claims (0.14% drop to 7,469 and 5.10% yield) are directly supported by the BBN Times source.
   Groq GPT-OSS 20B: FAIL - The claim that there are 2 sources is unsupported by the listed sources.
-  -> blocked by fact-check
----
-🌐 BITCOIN AI SECURITY CLAIMS REMAIN UNVERIFIED
-
-📌 Researchers cannot confirm reports of new AI security risks to Bitcoin.
-#Bitcoin
-
-📍 Global · 📰 CryptoSlate · ✅ 2 sources
-https://cryptoslate.com/bitcoins-latest-ai-security-fears-rest-on-findings-independent-researchers-cannot-verify/
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims are directly supported by the CryptoSlate and Cryptonews.net articles.
-  Groq GPT-OSS 20B: FAIL - The post claims two sources but only cites one (CryptoSlate); the second source is not referenced.
-  -> blocked by fact-check
----
-🌏 KAZAKHSTAN ADDS MINED BITCOIN TO NATIONAL RESERVE
-
-📌 Kazakhstan has started adding locally mined $BTC to its national reserve.
-#Crypto
-
-📍 Asia · 📰 CoinDesk · ✅ 3 sources
-https://news.google.com/rss/articles/CBMitAFBVV95cUxOQmRqU08zckhzTDVqQnp0WWRYbUJ5RkpPZFh4VnNUOXIwRnBwZlBjdXkzUHNfLTQzLVJCbkhiTTNfOGVzS3ZYT19XSjVQSjBCUlU0M2NNQ2JLQVdDbzFfRlBJOS1seDkxYXhkQUc5THR5bzNFT1hwQlJwc0pQYVVmVkJ2SVdEdWQ5d1ZsaU5zc1N6OWxqV1pGWlJCQ2N5ME1pOTNXWmd4S2txVklvbU5XOGhEbXE?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited sources.
-  Groq GPT-OSS 20B: SKIP - unavailable (HTTP 400: {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generatio)
-  Groq Qwen: PASS - All factual claims regarding Kazakhstan adding locally mined Bitcoin to its national reserve are directly supported by the provided sources, and the location and source attribution are correct.
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)
-  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC; fact-check only just passed (2 checkers)
----
-🇺🇸 STOCK FUTURES POINT LOWER
-
-📌 Stock market futures (contracts to buy later) dropped as a short holiday week began.
-💡 Market drops can lower the value of retirement accounts and pensions.
-#Markets
-
-📍 US · 📰 Traverse City Record-Eagle · ✅ 6 sources
-https://news.google.com/rss/articles/CBMiiwJBVV95cUxNUTBkclRYVXJtaFVHUWw1MHdNVmhUQWpPWV9CQ2xJRjFFRE1keGZBak5FWVNPSFFXV1M3XzE4RlVnZG1ReEhPTUl4SFAyaXluUUdFVERET0RUY1N6R2VabHZRV3ZLdnpoWGE4S2lEaHU4ZVVuWl9fMENQRWItTHRwSXphZGxLRjAtcV92amMxMERRWkh2cFgxanhaSXpCT2J5bnhacFNnc2JjSnk0Rkdzd2d6alBCTFpWRTduZnRYM1pEb2ZFak9oYkc1SVoya0l1YUdLcTlZdlg1UDMyV0dNMGlhbTNtVHU5TFB5QjZUekxGZjhmRGUyUFNlTVNmd3J4YmRpSEd5dERDZ0k?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited sources
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source.
-  Groq Qwen: PASS - All factual claims regarding the direction of stock futures and the holiday-shortened week are directly supported by the provided sources, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-6258fa9ac567
-done: 2 post(s) this run
-=== run 2026-12-29T13:07:14Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-99/171 sources returned news, 1116 recent items
-re-check of earlier post: 1 fail / 2 pass
-258 new trusted stories, posting up to 0 this run
-done: 0 post(s) this run
-=== run 2026-12-29T11:57:27Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-101/171 sources returned news, 1093 recent items
-re-check of earlier post: 5 fail / 0 pass
-266 new trusted stories, posting up to 1 this run
-skip (off-topic or nothing new): Why is IonQ stock surging today? By Investing.com
----
-🇮🇳 INDIA STOCKS FALL AS OIL PRICES RISE
-
-📌 Indian stock markets dropped because oil prices rose and the local currency weakened.
