@@ -1,18 +1,18 @@
 {
  "updated": "1 Jan 2027",
- "generated": "2027-01-01T02:05+00:00",
+ "generated": "2027-01-01T18:28+00:00",
  "items": [
   {
    "symbol": "^BSESN",
    "label": "SENSEX",
-   "value": "81,546",
-   "change": "-0.77%"
+   "value": "82,229",
+   "change": "-0.02%"
   },
   {
    "symbol": "^NSEI",
    "label": "NIFTY 50",
-   "value": "25,079",
-   "change": "-0.78%"
+   "value": "25,276",
+   "change": "-0.14%"
   },
   {
    "symbol": "^GSPC",
@@ -23,14 +23,14 @@
   {
    "symbol": "GC=F",
    "label": "GOLD $/oz",
-   "value": "$3,589",
-   "change": "+1.56%"
+   "value": "$3,597",
+   "change": "+1.79%"
   },
   {
    "symbol": "BTC-USD",
    "label": "BTC",
-   "value": "$49,233",
-   "change": "-1.41%"
+   "value": "$49,050",
+   "change": "-0.55%"
   },
   {
    "symbol": "^TNX",
