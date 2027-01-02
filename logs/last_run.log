@@ -1,3 +1,28 @@
+=== run 2027-01-02T06:02:05Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+75/171 sources returned news, 618 recent items
+re-check of earlier post: 0 fail / 4 pass
+123 new trusted stories, posting up to 1 this run
+skip (off-topic or nothing new): Fundstrat’s Tom Lee Says Fed May Ease Tightening Within Six Months, Opening Rebound Window for Bitcoin
+---
+🌍 OIL PRICES RISE ON RENEWED ATTACKS ON IRAN
+
+📌 Attacks on Iran by the U.S. and Israel pushed oil prices up.
+💡 Higher oil prices usually make fuel and energy costlier.
+#Oil
+
+📍 Middle East · 📰 The Globe and Mail · ✅ 6 sources
+https://www.theglobeandmail.com/business/article-renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about U.S. and Israeli attacks causing upward pressure on oil prices are supported by the cited Globe and Mail article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the cause (U.S. and Israeli attacks) and effect (oil price rise) are directly supported by the source headlines and subheads, and the location and source attribution are c
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-728292e83028
+done: 1 post(s) this run
 === run 2027-01-02T05:42:21Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1473,28 +1498,3 @@ https://news.google.com/rss/articles/CBMixAFBVV95cUxPVzJDWWhYd2xWc0FDMC1uYXVsTTh
 📌 Gold prices dropped to a one-month low as the US dollar grew stronger.
 
 📍 Global · 📰 Rediff MoneyWiz · ✅ 3 sources
-https://news.google.com/rss/articles/CBMisgFBVV95cUxOTzQ4cmFGRXZIMVAzMFJfT2JWZ3NCOVRNaEZnSWUwak9pbHl4T05NWnpNdDdLTGdfUDVKcGRyeThQZFhndVFvNXIwMWwwdXVrVGNhRzdDUnhXX0xrMGZVQTVxLVFpbFEyeDFldkZzTFJQVmk3MXBUSlpjNy1ZRFBZYVA0ZUMtWlhIMVVSY21iNXAteW5RTm4zU3BUYnp3eUhyYkRCd2J5R0VsSk5YLUpXcVln0gG3AUFVX3lxTE5tMmF5MlJKMkJyUXNLcHNIbjFoWkMxU3poaElZbWh4eGdScmVoTHVyR0RXV0JiOHJna0d6ZG9WcWx4XzNhR2JlOHRfWlhxZjdiZEtNbnhSdWJyZFRYZGdFNFZGZ1ctZTZsaEU5Zi1wSlc0VnV5Y1UyVnJCVlc3LWFsWlZHVGNsZVhxajZ3MEFZSzIzWU0xbktOcDR5ckZUYmVPQk9HNFJUc0RPOXpqd0ZZakJxVVFmZw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about gold hitting a one‑month low and a stronger dollar are directly supported by the cited sources.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the cited sources.
-  Groq Qwen: PASS - All factual claims regarding the gold price drop to a one-month low, the strengthening US dollar, and the source attribution are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-c3774c195010
-done: 1 post(s) this run
-=== run 2026-12-30T12:11:34Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-30T12:03:32Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 483fca8dda
-held post expired: 1678e79188
-held post expired: bdc3fdb46d
-daily cap: 12, room left in the last 24h: 1
-92/171 sources returned news, 1085 recent items
-251 new trusted stories, posting up to 1 this run
----
