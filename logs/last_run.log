@@ -1,3 +1,11 @@
+=== run 2027-01-02T05:42:21Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: 9cc4746bd7
+held post expired: d7ec684430
+daily cap: 12, room left in the last 24h: 0
+daily cap reached, nothing to do this run
 === run 2027-01-02T03:47:40Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1490,11 +1498,3 @@ daily cap: 12, room left in the last 24h: 1
 92/171 sources returned news, 1085 recent items
 251 new trusted stories, posting up to 1 this run
 ---
-🇺🇸 MARKETS MIXED AHEAD OF FED MEETING MINUTES
-
-📌 US stock futures are mixed, with Nasdaq up 0.33% before Fed meeting notes.
-📊 Nasdaq futures: +0.33%
-💡 Fed meeting minutes show how officials view interest rates.
-#Fed
-
-📍 US · 📰 Reuters · ✅ 6 sources
