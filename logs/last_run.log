@@ -1,3 +1,57 @@
+=== run 2027-01-02T03:47:40Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+--- special
+📺 Markets moving fast? Get the full breakdown in minutes on our YouTube.
+
+Daily Shorts + deep dives on stocks, crypto and policy 👇
+https://www.youtube.com/@FinanceHubW
+published to: website, Instagram Story
+67/171 sources returned news, 489 recent items
+114 new trusted stories, posting up to 1 this run
+---
+🌍 BREAKING: US AND ISRAEL LAUNCH AIR STRIKES ON IRAN
+
+📌 US and Israeli strikes on Iran pushed oil prices higher and bitcoin lower.
+💡 Conflict in key oil-producing regions often leads to higher fuel costs.
+
+📍 Middle East · 📰 Moneyweb · ✅ 13 sources
+https://www.moneyweb.co.za/news/international/breaking-us-israel-launch-fresh-air-strikes-on-iran/
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited sources
+  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
+  Groq Qwen: PASS - All factual claims regarding the strikes, market reactions (oil up, bitcoin down), location, and source attribution are directly supported by the provided sources.
+  -> HOLD by risk gate: crypto: bitcoin; breaking/unconfirmed: BREAKING
+---
+🌐 BITCOIN DROPS BELOW $47,000 AFTER STRIKES ON IRAN
+
+📌 Bitcoin dropped below $47,000 after military strikes were launched against Iran.
+📊 $BTC: Below $47,000
+
+📍 Global · 📰 CoinDesk · ✅ 6 sources
+https://news.google.com/rss/articles/CBMirgFBVV95cUxNS00yZnY2d1g2WE5UTVdsTWlhV3d2R0hyTnhnS0ZIbTZGLW5TODMxa2hTX1RJZzM2V0FFZWg0T1FXQ2tkV1ExVjR5QS1CZXliUG02U1JzbERNUjNzZEQ2WmFGWnFmTlRJMUJobnU0MjZ4VDhrdXh2b1NPT29rU3gzc1ZMNmFJSmFKdERXZ2h1S0tSTVhHcE5KTmt1RTh3b2tnN1lVUDdKM3FvRDdmM2c?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - Sources say Bitcoin fell to $47,000, not below it, so the price claim is unsupported
+  -> blocked by fact-check
+---
+🇮🇳 GOLD PRICES HOVER NEAR RS 1.25 LAKH IN INDIA
+
+📌 Gold prices in India stay around Rs 1.25 lakh per 10 grams on January 2.
+📊 Gold (10g): ~₹1.25 lakh
+
+📍 India · 📰 Mint · ✅ 4 sources
+https://www.livemint.com/money/personal-finance/gold-silver-prices-today-2-january-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11798590558238.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims about the Jan 2 gold price (~₹1.25 lakh per 10 g) are directly supported by the Mint source.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited Mint source.
+  Groq Qwen: PASS - The claim that gold prices are hovering around Rs 1.25 lakh per 10 grams on January 2 is directly supported by the Mint source, and the location and source attribution are correct.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-67f0d6ef728d
+done: 2 post(s) this run
 === run 2027-01-02T01:43:58Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1444,57 +1498,3 @@ daily cap: 12, room left in the last 24h: 1
 #Fed
 
 📍 US · 📰 Reuters · ✅ 6 sources
-https://news.google.com/rss/articles/CBMilAFBVV95cUxPODdrcEZzZ01VV3FEV0pMZkswbFRHeXNMc25TWU1meW9xZ0dXZmVhWTk3VGpqZGRuTHU0M1FGczZFa2RXdnNCZVB6OE1SdW53MS13UnBLeTlsSU16ZHlJcS1SQTd3S1V4MXJYX3VqckM4NTI4Z3d1b012WWlOSGtBR2NBMGpiWk9jRTNwVFNEcUFxbjJm?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are backed by the cited Reuters and other listed sources
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the listed Reuters source and other cited articles.
-  Groq Qwen: PASS - All factual claims regarding Nasdaq futures (+0.33%), market sentiment (mixed/steady), and the context (Fed minutes) are directly supported by the provided sources, and the location and source attribu
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-9d6496fe5ac9
-done: 1 post(s) this run
-=== run 2026-12-30T10:04:11Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: 991bd7e0bb
-daily cap: 12, room left in the last 24h: 1
-95/171 sources returned news, 1172 recent items
-283 new trusted stories, posting up to 1 this run
----
-🇮🇳 SEBI MANDATES RISK WARNINGS FOR ONLINE BOND ADS
-
-📌 SEBI made risk warnings compulsory in online bond ads starting April 8, 2027.
-💡 Clear warnings help people see potential risks before investing.
-#SEBI
-
-📍 India · 📰 SEBI · 🏛️ Official
-https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims (SEBI, mandatory risk warnings, online bond ads, effective date April 8 2027) are directly supported by the cited SEBI circular and related articles.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited SEBI circular and related articles.
-  Groq Qwen: PASS - All factual claims regarding the mandate, effective date (April 8, 2027), and entity (SEBI) are directly supported by the provided sources.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-f8556f4460de
-done: 1 post(s) this run
-=== run 2026-12-30T08:04:37Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-30T06:08:42Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-95/171 sources returned news, 963 recent items
-re-check of earlier post: 4 fail / 1 pass
-225 new trusted stories, posting up to 1 this run
----
-🇺🇸 US STOCK FUTURES RISE AHEAD OF FED MINUTES
-
-📌 US stock futures moved up as investors wait for Federal Reserve meeting notes.
-💡 Central bank decisions often affect interest rates on loans and savings.
-#Fed
-
-📍 US · 📰 Asianet Newsable · ✅ 4 sources
