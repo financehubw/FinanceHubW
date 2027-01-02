@@ -1,3 +1,70 @@
+=== run 2027-01-02T07:04:03Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: be4e747adf
+daily cap: 12, room left in the last 24h: 2
+70/171 sources returned news, 653 recent items
+re-check of earlier post: 0 fail / 4 pass
+122 new trusted stories, posting up to 1 this run
+---
+🌍 BREAKING: OIL JUMPS 7 PERCENT
+
+📌 Oil prices jump up to 7 percent after the U.S. and Israel strike Iran.
+📊 $BTC: $47,000 (-5.1%)
+💡 Higher oil prices usually make fuel and energy costlier.
+#Crypto
+
+📍 Middle East · 📰 조선일보 · ✅ 4 sources
+https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYTlnaXBFOE10R2hFcnhNODh2TkNwLXltRDVJQ2cxZkwzZkJNNHFiSXZlekpHLUdHbmhhTDlhZ3FjUTR0LTVMQzFGU19wTVNPclFoQ0Zqb1poeXlublVQck42RGhkZTZLS3Z2SnA0UGlSYjRsb2pkeG0zMzhCMzhvYURJNWJ1UUJx?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The Bitcoin price and -5.1% change are not directly confirmed by the cited sources.
+  -> blocked by fact-check
+---
+🌍 IRAN BANS OIL TANKERS FROM GULF TERMINALS
+
+📌 Iran banned oil tankers from docking at Gulf and Sea of Oman terminals.
+💡 Supply shocks in oil often push up fuel and energy prices globally.
+#Oil
+
+📍 Middle East · 📰 Bloomberg.com · ✅ 7 sources
+https://news.google.com/rss/articles/CBMitAFBVV95cUxNMUxXbnE3LXB1WkRaYkRSbHZFaHA5WndaV2ItZzN5NW1TdDlVbmdoSE1FS3hqTVl6cnFtSmJrUzNjX1hNdE11Nm1vVGEwV28yQ1JhT1ZCbk82MU1Td2w4aXZFb3B5SVotcHdpdzJMTDIxVXFNTWZBeE11U2ltQVVUMWxHdU5DVGlIaW9aWTBvZS03T3ZaSzNhUDJBdTZTbC13ZUd3dkJrTzZ1Nk4xV01UeGxEamY?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims are directly supported by the cited sources.
+  Groq GPT-OSS 20B: FAIL - Claim about 'Sea of Oman' not supported by sources
+  -> blocked by fact-check
+skip (off-topic or nothing new): Iran strikes threaten higher oil prices, rupee weakness and inflation risks for India
+skip (off-topic or nothing new): Sensex Vs S&P 500, Kospi, Nikkei: How Far Could Markets Fall If The US-Iran War Escalates?
+---
+🌍 OIL SURGES AND BITCOIN TUMBLES AFTER STRIKES
+
+📌 Oil prices jumped nearly 8% and bitcoin fell over 4% after US and Israeli strikes on Iran.
+📊 Oil: +8%
+
+📍 Middle East · 📰 Business · ✅ 2 sources
+https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran
+  written by Gemini
+  Groq GPT-OSS: PASS - All numerical and factual claims are directly supported by the SCMP source.
+  Groq GPT-OSS 20B: FAIL - Source name does not match the cited South China Morning Post article.
+  -> blocked by fact-check
+skip (off-topic or nothing new): US markets: Anthropic’s 74% rally comes with 3 warning signs for OpenAI’s 2027 IPO | What investors should watch
+---
+🇮🇳 GOLD AND SILVER FUNDS TRIM LOSSES
+
+📌 Gold ETFs fell 1.51% and silver ETFs dropped 3.53% in December 2026.
+📊 Gold ETF: -1.51%
+📊 Silver ETF: -3.53%
+#Gold
+
+📍 India · 📰 Mint · ✅ 2 sources
+https://www.livemint.com/money/personal-finance/gold-silver-etfs-trimmed-losses-in-december-2026-check-scheme-returns-over-1-3-and-5-years-will-they-rally-in-2027-11798865607805.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All numerical and location claims are directly supported by the Mint article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source.
+  Groq Qwen: PASS - All factual claims regarding the percentage declines, asset classes, time period, location, and source are directly supported by the provided text.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-1f80a46a34c9
+done: 1 post(s) this run
 === run 2027-01-02T06:02:05Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1431,70 +1498,3 @@ https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeUVPZ3dORmpENXVVM3MtQmNpSUh
 https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTmxfRmZnTExTZWtYeW5JNUlHYUJCVTM5RkVQMDkzUlVhOFJZdXZDTTBaNk9HcUY2eUZYR1lvdzNFVUFTNUgxT3NpQlZ5Vlk4OW0zM1NGY21yalZVNW12ODdpOFh1ZExYeEdWMzRMVjh5UXRHSUVUbjFkOGdsc3JCYTZmVTk2TENfRmd2aWJuQy0ySHcyRDg0U1JuaG8wdjlLWjRVeUQwOTduTV83VWxZbWlQN1ltWUhLWklnenMtbWxFV2RPbGY5UXFUc0doczNYZVV3WWNTbW9fTGtuV01xMUNtV3luUklqNWlXeHJkSUFWRnRFZlNwT3dNbWZUUVHSAYQCQVVfeXFMTVN3aW82S3k0cXlZSGZtbFdGNnZ1bjEtN1YwdWZ1aHZTR2VHMWI2M01xQWRjcDRSamwwamNhTmZ4VWdkVFhnZDhYUXpDNjJlTVF6Z2E1MzVJS3RqTFpuVVBDWTR2RkJWamNRLWpXb0FDRVp6RkpfdTY2cDFFdDV6QnlKWm1GTDFjMkZzcHl3RW9LMHlIR3dRQmZvS0dmRWxfTk9xOEN1QmlGWmJfbWhxREdYT0Q3azRYY1NUdkJ4dWpTTFh3TTVIUjgzcnh2WVZleXNHUnozdURURVBjdndLZkM4UGlXTTVHZFd5WWVYZFRqZFRmUU5IbUJ1WWFYbkQ0Y2ZfSnY?oc=5
   written by Gemini
   Groq GPT-OSS: FAIL - The post states oil prices fell exactly -1%, but the source only says they fell over 1% without confirming the precise figure.
-  -> blocked by fact-check
----
-🇺🇸 US FED DEBATED TWO OR THREE MORE RATE HIKES
-
-📌 Fed notes show officials split on doing 2 or 3 more rate hikes by next year end.
-📊 Rate hikes debated: 2 or 3
-
-📍 US · 📰 The Globe and Mail · ✅ 2 sources
-https://www.theglobeandmail.com/business/article-us-federal-reserve-minutes-december-meeting-us-inflation-outlook/
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about the Fed split on 2 or 3 more rate hikes by year‑end are directly supported by the Globe and Mail source.
-  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the cited sources.
-  Groq Qwen: FAIL - The source states the split is on projections for the end of 'next year' (2025), but the post claims the hikes are 'by next year end' which is ambiguous and potentially contradicts the specific 2025 t
-  -> blocked by fact-check
----
-🇮🇳 INDIAN STOCKS DROP AS SENSEX FALLS 0.78%
-
-📌 Indian stock markets fell today, with the main Sensex index dropping 0.78%.
-📊 Sensex: -0.78%
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/market/stock-market-news/stock-market-today-sensex-falls-635-points-nifty-slips-0-78-dalal-street-stares-at-first-annual-loss-in-a-decade-11798625199955.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements about the Sensex drop and location are directly supported by the Mint source
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the Mint source.
-  Groq Qwen: FAIL - The post attributes the 0.78% drop to the Sensex, but the source states the Sensex dropped 0.78% while the Nifty slipped 0.78% (wait, source says Sensex dropped 0.78% and Nifty 0.38%? Let me re-read c
-  -> blocked by fact-check
----
-🇮🇳 INDIA PPF RATE TRAILS BENCHMARK FORMULA
-
-📌 RBI data shows India's PPF rate is currently below its calculated target rate.
-💡 Higher interest rates usually help savers earn more money.
-#India
-
-📍 India · 📰 Mint · ✅ 2 sources
-https://www.livemint.com/money/personal-finance/ppf-vs-nsc-vs-scss-interest-rates-in-2027-could-ppf-investors-get-higher-returns-from-january-heres-what-to-know-11798638757554.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All statements are directly supported by the Mint article and the explanatory note is generally correct
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source.
-  Groq Qwen: SKIP - unavailable (HTTP 404: {"error":{"message":"The model `qwen/qwen3-32b` does not exist or you do not have access to it.","type":"invalid_request_error","code":"mode)
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (RuntimeError: recursive/flint-v1.1:free returned an empty reply)=== run 2026-12-30T14:04:13Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-held post expired: a5986043a7
-daily cap: 12, room left in the last 24h: 1
-76/171 sources returned news, 767 recent items
-194 new trusted stories, posting up to 1 this run
----
-🇮🇳 INDIA'S TOP MONEY TRIGGERS TO WATCH IN 2027
-
-📌 India faces major events in 2027 including the Budget, tax laws, and pay updates.
-
-📍 India · 📰 The Financial Express · ✅ 2 sources
-https://news.google.com/rss/articles/CBMixAFBVV95cUxPVzJDWWhYd2xWc0FDMC1uYXVsTThFUWpBbWtHTDlpVnRwbV9oVHQzLVBrNndSOGJGTG5aNUFsYi1sQUdncjhKVmh0MkpRcUtsOXNsTjlzSzZnX0FuWWZTYkVYMmdDVnk3T1RRdkNTcC1oN2wwRE1DRFlwM3hCLUxfMm51RTFVczBlZlZqN0NZMjc3STdUWFBaRC1GYkNKWnAzNldQOG1pd2JPQ1dBcExhVDFTMGZvWVFmR0ZCdFloXzUwcjk20gHLAUFVX3lxTE1GSVBFcWZuMDhXU0p4cmVDankwRHZEcFFDUkZNZUdNTVc1a3ZqdXJ1dnFXOUZhUXhmNUpDRm10SDVqc2VPbVNMODU2YXc4WXFZdW1yR0ZmdkRNUVpRaExqMEhUdHM0N2wwdTBxTjNiWG1pSXZzbGxHRDRBSWV4aEdjVEFKQXpuQllPdUFSQmZscTU3Z1J6XzVSYWRqVlZldFFEX1hJREdFRlprRTFxMHJaUnFNU1p2dlpydm1pTFUxT1YwSlBzWmVXUkdZ?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about 2027 events (Budget, tax law changes, pay commission) are directly supported by the cited Financial Express article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Financial Express article.
-  Groq Qwen: FAIL - The post claims '2 sources' but lists four source entries (two distinct outlets, The Financial Express and Upstox, each duplicated), and the title 'Top Money Triggers' is not explicitly supported by t
-  -> blocked by fact-check
----
-🌐 GOLD FALLS TO ONE-MONTH LOW AS DOLLAR STRENGTHENS
-
-📌 Gold prices dropped to a one-month low as the US dollar grew stronger.
-
-📍 Global · 📰 Rediff MoneyWiz · ✅ 3 sources
