@@ -1,3 +1,107 @@
+=== run 2027-01-02T15:37:04Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 2
+81/171 sources returned news, 664 recent items
+158 new trusted stories, posting up to 2 this run
+---
+🇺🇸 BERKSHIRE BEATS S&P 500 BY BIGGEST MARGIN IN FOUR YEARS
+
+📌 Berkshire Hathaway beat the S&P 500 stock index by 9.1 percentage points in 2026.
+📊 Outperformance: +9.1 percentage points
+
+📍 US · 📰 International: Top News And Analysis · ✅ 4 sources
+https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html
+  written by Gemini
+  Groq GPT-OSS: FAIL - The 📍 location (US) does not match the source’s designation as International
+  -> blocked by fact-check
+skip (off-topic or nothing new): Gold Silver Rate Today in India vs Dubai (2 January 2027): Check 22K, 24K Prices and Difference
+---
+🇺🇸 TESLA DELIVERS RECORD 511,037 VEHICLES IN Q4
+
+📌 Tesla delivered 511,037 vehicles in Q4, beating expectations.
+📊 $TSLA Q4 deliveries: 511,037
+💡 Selling more cars usually points to strong customer demand.
+#Tesla
+
+📍 US · 📰 TradingView · ✅ 4 sources
+https://news.google.com/rss/articles/CBMixgFBVV95cUxNaEVEemJmTDZ0R1QyMXBiNmViMm50b3N2aUs4am5XLVhQbVFDckVLZjBYOEEwQ19HWTRiNE56b2hqdTNFS3FYOThZMDBqdFB1bzdONXRjbV9zVWx1Wmw4eE9pY0M1VjZMYmYxZTVZbWdXZ2pxUlhLaVc3Z3NRbl9jOFkzOWR6WUNiWXozX2h1M1BkekpDcXh6TmdhQjNCRy1jNnNBMkdma1RheWRWYmkySEZLQkRXUFZKc2Y0NDdqNW5lOTdLMkE?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited sources
+  Groq GPT-OSS 20B: FAIL - The post claims there are 4 sources, but five sources are listed, making that claim unsupported.
+  -> blocked by fact-check
+---
+🌐 OIL NEARS $100 AS IRAN WAR THREATENS INFLATION
+
+📌 Oil is close to $100 a barrel as rising Iran tensions threaten a new inflation shock.
+📊 Oil: Nearing $100
+
+📍 Global · 📰 London Business News · ✅ 2 sources
+https://news.google.com/rss/articles/CBMivgFBVV95cUxPNDJ2R1NqcVo3aEZhWVVNQ3lmNTlmTHA3dzl1TUNkc2lobnQwN011UVhqX0UyekxhcDAtczhYNzZ5WjZkNUdtdDdlMDI2R2k0VGlzTnFyR0ptMHF6SXI0bUU1Z0REc1FCVkRhMEVnMFB6ejljdTdzanJ1THJ4enFiaE5Ubm5lVEx2akZJYVhEMVRPQ1BITVhxWG5RWXlOSmZkSmY4d2EtQjZqbU1Xc0Rwd1BmSXNWdDNEMWw5QkdR?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post lists only London Business News as the source, but the cited sources also include Daily Observer, so the source name does not match the sources.
+  -> blocked by fact-check
+---
+🌐 ETHEREUM RAISES BUG BOUNTY TO $5 MILLION
+
+📌 The Ethereum Foundation offers $5 million to find flaws in its future security.
+📊 $ETH: $5,000,000
+
+📍 Global · 📰 Crypto Briefing · ✅ 4 sources
+https://news.google.com/rss/articles/CBMiekFVX3lxTE9zQlhsdWQycmZ5NG43aWE5Q25ydFppS1FPS2tzNHlrQjZRbDFEVklJSGkzU25ETXhiY2N1dUJoUjVrRzl4Vm5yU2Y1cFZwdjhUM2R6UVkxdmhfZGdDTDJQamFRZThvZ3B0SEF4OHZrUlJFNzNhS3lWdWJn?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The post includes an unsupported claim that $ETH equals $5,000,000 and cites a source that says the bounty is up to $1 million, contradicting the $5 million figure.
+  -> blocked by fact-check
+skip (off-topic or nothing new): Iran War Triggers Widespread Disruptions Across Gulf Energy Ports
+---
+🌍 OIL PRICES NEAR $100
+
+📌 Oil prices are nearing $100 after Iran banned tankers in the Gulf.
+📊 Oil: Near $100
+💡 Higher oil prices usually make fuel and transport costlier.
+#Oil
+
+📍 Middle East · 📰 Hoodline · ✅ 2 sources
+https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVc2NEZTX2JVWXQtU0dqamVScllyNEdxOXA1NkJIQms5dF9HYW55bVFPSWp2UW1MTTVlWHI4cTJGVmNycXk4MHpnTWhZNVVlNERDaGFpZU9Ed3pYMlBUcU9hUldkQS00TDYyenJpMW4waGZnQzVzMHR4UWh3ME0wU2xuc1MyZGs0U25kMjl4ZlVacWVYaW9TSVVERjZxOWJwNm9SZ0Fn?oc=5
+  written by Gemini
+  Groq GPT-OSS: FAIL - The 📍 location (Middle East) does not match the source (Hoodline), which is not a Middle East outlet
+  -> blocked by fact-check
+---
+🌐 BITCOIN FALLS BELOW $47,000
+
+📌 Bitcoin dropped under $47,000 as military strikes by the US and Israel on Iran sparked market fears.
+📊 $BTC: Below $47,000
+#Crypto
+
+📍 Global · 📰 Hindustan Times · ✅ 3 sources
+https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaVo5MGd2YUlZOW90R0w0QXFCXzk3ZGNoVjJUMnk3cmZIVEZwZzZwUS12cUgyVnVFTVRSOWYzWm5MVGRXNi1xaWZFNlJqZGFJdkE3VEoyVldkb0F2REdFQjgxTzNldGJZU2lDRUw3Z2xlZl9SMVJGdC12TjRIMXBoMVdZMlRFS1h4a3RPNl9IbDduY3VpRmtiNkdYMklIQkxjNHNkZUFXQlZBcWxwM0JpNTBxSnFfa3AtZ05HZVE3eDZZQVJWMzRjbXZoZXMyZW1Kd0NQNXBpWUlzSkVzM1h1elRMdWRfU2vSAewBQVVfeXFMTnpCa3BpZW1MNldLY2dfMjJHV1JLSHJVbkNTcURPdjJCOFdnaldVRFREZlJqOEx0OFZySXBKb1g0VG1nSHJxazhzM1hybzdtT2tKU0hyeTFCUjNNMGNWMFFNZ1pKTEFHZ0x0aVZfMU52eFUySUVkaTBnTk80WWs3YmhBLUJKa0UyQi02RjFQRmdVQ2JvZXMwVS1idW1FNDl0QzdUejVCUTlPWHFYdXVLNTJjREszQlFnWnQ4eGtyX0V2bXRQYWNlTlFWQzlpM1B4N0tRUTNDbERBTlJ3Yl9VRi1YY0l2LTl4ekJxQXA?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements about Bitcoin dropping below $47,000 and the US-Israel strikes on Iran are directly confirmed by the Hindustan Times article.
+  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
+  Groq Qwen: PASS - All factual claims regarding the price drop, the cause (US-Israel strikes on Iran), and the source attribution are directly supported by the provided sources.
+  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
+skip (off-topic or nothing new): Somalia Chairs Bank Talks as U.S. Remittance Ban Threatens Quarter of GDP
+---
+🇮🇷 OIL PRICES EXPECTED TO RISE
+
+📌 Oil prices are expected to jump when trading resumes after US and Israeli strikes on Iran.
+💡 Higher oil prices usually make fuel and everyday goods costlier
+#Oil
+
+📍 Iran · 📰 The New York Times · ✅ 4 sources
+https://news.google.com/rss/articles/CBMigAFBVV95cUxNOF9rdTF4UFBKbnR3UXZYS3ZVZWVrZDhYV3gyM21WSTU3aGNqR20zS0FtZHVUeV9nSUxVMUNyNG14TzBNdzhvaHlGdS02X3dLY2FYcmt6bHhPWGU4V0ZjS0QzQ3VwdXBBeEJmYkpoeU9iTVIwR0VVNVd6Qm9uSlNWWA?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual statements are directly supported by the cited New York Times article.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited New York Times article and the general statement about oil price effects is accurate.
+  Groq Qwen: PASS - All factual claims regarding the expected rise in oil prices following US and Israeli strikes on Iran are directly supported by the provided sources, and the location and source attribution are correc
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-d15950b515ee
+skip (off-topic or nothing new): Palantir Stock at 92 Times Forward Earnings Needs More Than the Pentagon
+skip (off-topic or nothing new): Bank of England faces biggest credibility test among G7 central banks, former officials warn
+done: 1 post(s) this run
 === run 2027-01-02T13:37:11Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1394,107 +1498,3 @@ daily cap: 12, room left in the last 24h: 1
 210 new trusted stories, posting up to 1 this run
 ---
 🇰🇷 SOUTH KOREA BLOCKS NAVER'S $11B TAKEOVER OF DUNAMU
-
-📌 South Korea blocked tech giant Naver from buying crypto firm Dunamu for $11 billion.
-📊 Deal value: $11 billion
-
-📍 South Korea · 📰 Bitcoin Magazine · ✅ 4 sources
-https://bitcoinmagazine.com/news/south-koreas-fair-commission-naver-dunamu
-  written by Gemini
-  Groq GPT-OSS: FAIL - The post states the deal value as $11 billion, but the source reports $11.4 billion
-  -> blocked by fact-check
----
-🇺🇸 US STOCKS DIP AHEAD OF FED MEETING MINUTES
-
-📌 Major US stock indexes slipped as investors waited for central bank meeting notes.
-📊 $BTC: First gain in 5 sessions
-
-📍 US · 📰 TradingView · ✅ 3 sources
-https://news.google.com/rss/articles/CBMipAJBVV95cUxNMzhzaEE4N0ZXd1U4bEdYb2ZIMVlIM3RQNTRCdktHclA2SDc4VGJHbkhqN3FBSFZqWnBlTlpqd19odXRiYm9BSmlINjYwcnBHTURRckIyX0RsYXEyVG1YTV9qMDNyVkxHVWpua29pVDFjcmZCek9TRUlwdXIwZzEtSnQ2V0YxS0hrZHVSVDdQVUVzOVIwV3A0cDBXNnZiR0lhNl9xSlE0czRJelZkQkhFem5HUDRfWVdYUG5jN2c5cXdpMFlEcS1SYkZRZ1pMYldUMWt2dlV4TjJJM3ZtOUU3YTJORkhWQmZUUXF0eGJ0S2J2aGtGMFNVdU8xa29Rb3ZCcEFhdmc2RGpVOW5LcGl2ME5DWXFOQnNsS0l6eEFQQ0VUUkJp?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about US stock dip and BTC's first gain in 5 sessions are directly supported by the TradingView sources.
-  Groq GPT-OSS 20B: FAIL - The post claims it uses 3 sources but lists five, which is unsupported.
-  -> blocked by fact-check
-skip (off-topic or nothing new): Is the 5.09% 10-Year Treasury Yield Headed for a Record-Length Run Unseen Since 1990, and Why Does It Matter for iShares 20+ Year Treasury Bond ETF (NASDAQ:TLT)?
-skip (off-topic or nothing new): Gold edges up from one-month low as traders await Fed minutes
-skip (off-topic or nothing new): New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout
----
-🇺🇸 US STOCKS FALL FOR THIRD DAY
-
-📌 US stocks dropped for the third day in a row before the release of Fed minutes.
-#Fed
-
-📍 US · 📰 Daily Democrat · ✅ 8 sources
-https://news.google.com/rss/articles/CBMie0FVX3lxTFA0RkdLc015RWdHWF9RWVZaTTYwcG04c1pKbWowZ251RVZDdjNfWnJpa2dJa1phS3dJZXp3c3pyaFlrcS1hSjdlVjRhaFRwRTVQc0xHVTg2dE5vd2xNQS0zM0p2ZTV1WjkydHBTRUhnUU9iRWMxTlg5czB1dw?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The Daily Democrat source reports stocks were mixed, not falling for a third day, contradicting the claim.
-  -> blocked by fact-check
----
-🌐 GOLD FACES 17% ANNUAL LOSS
-
-📌 Gold prices steady as people wait for Fed minutes (official notes on US interest rates).
-📊 Gold loss: 17%
-💡 Lower gold prices can make jewelry and investments cheaper.
-#Gold
-
-📍 Global · 📰 Mining.com.au · ✅ 3 sources
-https://news.google.com/rss/articles/CBMibEFVX3lxTE9tUV9DeVFoaU5wVkZyd2FZR04zMWVHdDg3eTJySm5jaWxNRVF2aExZbDFGOVdzUFUzWHp1Z000Uzk3YUtMdWZtNmRDY25WZlg4S2x1eGJPMzc3WTJFTTUyV3Ewdkw3RFVWZWUzaA?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims about a 17% annual loss and steady gold prices ahead of Fed minutes are directly supported by the cited sources.
-  Groq GPT-OSS 20B: FAIL - The location "Global" does not match the source Mining.com.au, which is an Australian publication.
-  -> blocked by fact-check
----
-🌐 MULTIPLE ETFS ANNOUNCE DISTRIBUTIONS
-
-📌 Several exchange-traded funds (investment funds traded on stock exchanges) announced payouts to investors.
-#Investing
-
-📍 Global · 📰 TradingView · ✅ 2 sources
-https://news.google.com/rss/articles/CBMi4AFBVV95cUxPblFiZ0xrRnVlQnprZmpjTUN2YU16Y2NySzlROEZQNFk1WGxZOVd3a0xQZFhjLVE1NnhXTF9HMVhVcGg2WnpIVnhTeHIyOE8tMjJvd28zMkZmZDJickR2SzhEMl9HVXJoRXc3UHZiVG1WblZCTkJsTFl3dnJSQjU0MkVGMGloZXNsRldQUktNQ2gxNTNKWm9iQm55TnR3LVExUVRQdVc2eW9QVHJZTGFkYnJZaVRSSDM5dkVOVm5nQ3JUSi1zUjcwYkEwOGxRak5ib3hNSm82U1pucC1qaEhWbA?oc=5
-  written by Gemini
-  Groq GPT-OSS: FAIL - The source name (📰 TradingView) does not match all cited sources, which also include Seeking Alpha
-  -> blocked by fact-check
----
-🌐 CRYPTO MARKET LOSES $2.5 TRILLION
-
-📌 Total crypto market value fell to $1.8 trillion, down 58% from its 2025 peak.
-📊 $BTC: Below $41K
-📊 Market Cap: $1.8T
-#Crypto
-
-📍 Global · 📰 The Block
-https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the cited The Block article.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the source.
-  Groq Qwen: SKIP - unavailable (HTTP 404: {"error":{"message":"The model `qwen/qwen3-32b` does not exist or you do not have access to it.","type":"invalid_request_error","code":"mode)
-  Gemma: SKIP - unavailable (HTTP 404: { "error": { "code": 404, "message": "models/gemma-3-12b-it is not found for API version v1beta, or is not supported for generateContent. Ca)
-  OpenRouter: SKIP - unavailable (ReadTimeout: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60))
-  -> HOLD by risk gate: crypto: CRYPTO; single stock: $BTC; fact-check only just passed (2 checkers)
-skip (off-topic or nothing new): High Court freezes assets of Hunter Jones
-skip (off-topic or nothing new): Why Coinbase may need a new clearinghouse for Bitcoin perpetuals
----
-🇮🇳 GOLD DROPS TO ONE-MONTH LOW
-
-📌 Gold prices fell by Rs 1,900 in Delhi due to a stronger dollar and US rate hike expectations.
-📊 Gold: -Rs 1,900
-📊 Silver: -Rs 3,000
-#Gold
-
-📍 India · 📰 Moneycontrol.com
-https://news.google.com/rss/articles/CBMikAJBVV95cUxOam8xMlpLd3ItbGNtRklNQUhYY084QzFUcVNWeHZ6RGlVNVc1ajhHZkJXTnBTckZjdU95dUduYW9BYkVmdHEwYmRrdWdUbGRoMFNySFJzbUZsYV9zUXdad19ZdkIzeHdJakVlYnlOTTJzUlNQcUxSUDFmX3FvdGRTQ0tDTnZBNGV6VWhETXowMEJ0UlVyWEpZeGN3aGViVkkwdDBqZFg0eGhkTlVJa2RITl9PQVhGb01xbnV6S1BqUkZJRVNsRm8tcmdUeGdYMDFmR3dOcWhpNS04V0ZDRW1NeHN5V3FGclpBUjg2aDlndzl4ZGZkcjRaYUNXeUtqZGFRM2dlSWM5bG5KZUxLTUpNMNIBlgJBVV95cUxNQWt0UHoyakdwR3AzSmg2NHR4YjdOY1pKUDhQalpFaHhlaWtjUjdIdXU3eEF3MWNkSDN5dXdoMnJmTjlOQUNTM1NwTFc4RzEzMWdaTEdwekN3MnlWMlJXM1NsY1JxM3k4dG94bC1uR0M4NEYwczJZbWUtejlaaUoyS3dWaThuRzJoZW85T2JqU09tTGtTeWM1a3VPcWNzZmFJMzV2aW1jS0tQb3ZXVWJtQzBwV0owdWFuY0NqdG1RZmtuSU82ZnRMT0xQdGwyMDlKdnRKMGpkdmRIS3JvOUVNb2JMNm1iNFdVd0c2YVk1bGhEMjhYaFVERnVDOFJiWno2RkpLazF3ektlZmNJOWYtTl9HSnJTZw?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual claims are directly supported by the Moneycontrol.com article.
-  Groq GPT-OSS 20B: PASS - All claims are supported by the source.
-  Groq Qwen: PASS - All factual claims regarding price drops, locations, and causes are directly supported by the source headline.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-a96c272a90f5
-done: 1 post(s) this run
-=== run 2026-12-30T16:15:06Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 2
-95/171 sources returned news, 998 recent items
-235 new trusted stories, posting up to 2 this run
----

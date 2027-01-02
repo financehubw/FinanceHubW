@@ -2,6 +2,15 @@
  "items": [
   {
    "type": "briefing",
+   "date": "2027-01-01",
+   "label": "Fri 1 Jan 2027",
+   "title": "Daily briefing · 8 stories",
+   "base": "media/digests/2027-01-01-daily-1798868542/",
+   "first": 0,
+   "slides": 10
+  },
+  {
+   "type": "briefing",
    "date": "2026-12-29",
    "label": "Tue 29 Dec 2026",
    "title": "Daily briefing · 9 stories",
