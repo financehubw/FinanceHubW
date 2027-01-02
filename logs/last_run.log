@@ -1,3 +1,43 @@
+=== run 2027-01-02T09:55:30Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+held post expired: d674e7721b
+daily cap: 12, room left in the last 24h: 1
+79/171 sources returned news, 655 recent items
+144 new trusted stories, posting up to 1 this run
+---
+🌐 BITCOIN DROPS BELOW $47,000 AFTER STRIKES ON IRAN
+
+📌 Bitcoin slid below $47,000 following US and Israel military strikes against Iran.
+📊 $BTC: Below $47,000
+
+📍 Global · 📰 Oilprice.com · ✅ 5 sources
+https://oilprice.com/Latest-Energy-News/World-News/US-and-Israel-Reignite-Iran-War-With-Massive-Wave-of-Strikes.html
+  written by Gemini
+  Groq GPT-OSS: PASS - All claims about Bitcoin falling below $47,000 and the link to US/Israel strikes are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All factual claims are directly supported by the listed sources.
+  Groq Qwen: PASS - All factual claims regarding the price drop, the cause (US/Israel strikes on Iran), and the source attribution are directly supported by the provided sources.
+  -> HOLD by risk gate: crypto: BITCOIN; single stock: $BTC
+skip (off-topic or nothing new): Gold rate today in Bengaluru on 2 January: Check 24K, 22K and 18K prices per 10 grams and weekly trend for gold buyers
+---
+🇰🇷 SOUTH KOREA WEIGHS GASOLINE PRICE CAP AS OIL RISES
+
+📌 South Korea may restore a fuel price cap just one day after lifting it.
+💡 Price caps limit how much drivers pay for fuel at the pump.
+#Oil
+
+📍 South Korea · 📰 조선일보 · ✅ 7 sources
+https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYjAtcnk4bkN4akRKaER1cHVkY2FGZFNqUFhCYzVpZ3BOR0hUT1RXYzBwelRMNERJaGYwTVZTMmNCa3Z3dEtIejFIaHBWYU9aUnpWdjVJSWwyYW81VmlSWFNtelRIQ3ZySXYxNmtRX3hRVmhTTTJqVzdlTTg1cmxRXzhrWmtvY1pI?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All statements are directly supported by the listed sources
+  Groq GPT-OSS 20B: PASS - All claims are supported by the sources.
+  Groq Qwen: PASS - All factual claims regarding South Korea's consideration of a gasoline price cap one day after lifting it are directly supported by the provided sources, and the location and source attribution are co
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-f28864056ca0
+done: 1 post(s) this run
 === run 2027-01-02T07:56:04Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1458,43 +1498,3 @@ https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUh
 📌 US treasury yields (bond returns) rose. Markets see an 85% chance of a January rate hike.
 📊 January rate hike chance: 85%
 
-📍 US · 📰 International: Top News And Analysis · ✅ 10 sources
-https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (yields rising and 85% January hike probability) are directly confirmed by the cited sources.
-  Groq GPT-OSS 20B: FAIL - The post claims 10 sources and lists a source name that does not match the actual CNBC article, which is unsupported.
-  -> blocked by fact-check
-skip (off-topic or nothing new): Dow Jones, S&P 500, Nasdaq futures indicate positive open on Dec 30; US Fed minutes in focus
----
-🌐 BITCOIN HEADS FOR WORST YEAR SINCE 2022
-
-📌 $BTC traded near $48,600 and is down 44.5% in 2026.
-📊 $BTC: $48,600 (-44.5% in 2026)
-💡 Sharp price drops mean crypto investors can lose money fast.
-#Crypto
-
-📍 Global · 📰 Bitcoin Magazine · ✅ 2 sources
-https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements are directly supported by the Bitcoin Magazine source
-  Groq GPT-OSS 20B: FAIL - The post claims there are 2 sources, but only one source is provided.
-  -> blocked by fact-check
----
-🇮🇳 INDIA 10-YEAR BOND YIELD DROPS TO 7.27%
-
-📌 India's 10-year bond yield (interest rate) fell to 7.27% as oil prices dropped.
-📊 10-Yr Yield: 7.2707%
-
-📍 India · 📰 Economic Times · ✅ 2 sources
-https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms
-  written by Gemini
-  Groq GPT-OSS: FAIL - The source cites the 2036 bond yield at 7.2707%, not the 10-year bond yield.
-  -> blocked by fact-check
----
-🇮🇳 INDIAN STOCKS FALL AS SENSEX DROPS 635 POINTS
-
-📌 Indian stocks fell for a second day, with the Sensex dropping 635 points.
-📊 Sensex: -635 points
-
-📍 India · 📰 Rediff.com · ✅ 2 sources
-https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeUVPZ3dORmpENXVVM3MtQmNpSUhGVTdHdlVwRFZDQTByQ2FqaEY1UWM3VVRLcWw0blh3QWZIWUFTSmM2dmJsRkJ6bGdKeE9GNUNTVVBQZXJJbjc2YTlvZW1Ra1JvcFQxQ2tWbnZMX1N2QzlCQ01HdzRIYk94S1UzUW1ESHNZbkZZSVUwcHBQYmZzZHJUdDdSdGtaT3ljYmgwc01MNWMwS3hWRzBmazBGUjVTa0F6YTRPTUxoWTdYT2tIMl9wN2hKeWQ3QW95QkVTX2VLdw?oc=5
