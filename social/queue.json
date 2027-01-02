@@ -7257,6 +7257,58 @@
    "series": "Money in Congress",
    "ig_trial": true,
    "polish": true
+  },
+  {
+   "file": "clip_auto_state_of_the_union_address_january_27_2010_barack_obama_whit_1.mp4",
+   "title": "Obama proposes $30 billion to help small businesses get credit (2010)",
+   "caption": "President Barack Obama outlined a plan to redirect Wall Street bank repayments into community lenders. The initiative aimed to increase credit access for small businesses to support job growth.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#Obama",
+    "#Finance",
+    "#Economy",
+    "#SmallBusiness",
+    "#Banking"
+   ],
+   "comment": "Should bank bailout repayments have been redirected to small businesses?",
+   "thumb": "Obama on *small business* credit",
+   "thumb_photo": "",
+   "thumb_tag": "BANKS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2027-01-02",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true,
+   "polish": true
+  },
+  {
+   "file": "clip_auto_state_of_the_union_address_january_27_2010_barack_obama_whit_2.mp4",
+   "title": "Obama details shift from $200 billion surplus to $1T deficit (2010)",
+   "caption": "In his 2010 State of the Union address, President Obama reviewed the trajectory of federal fiscal balances. He noted how a $200 billion budget surplus in 2000 turned into a $1 trillion annual deficit by 2009.\n\nFootage: Public domain, via Wikimedia Commons.",
+   "tags": [
+    "#Obama",
+    "#Economy",
+    "#NationalDebt",
+    "#USHistory",
+    "#Finance"
+   ],
+   "comment": "What played the biggest role in growing the US national deficit?",
+   "thumb": "Obama on US *budget deficit*",
+   "thumb_photo": "",
+   "thumb_tag": "BANKS",
+   "ai_voice": false,
+   "voice": "none",
+   "made": "2027-01-02",
+   "sources": [
+    "Footage: Public domain, via Wikimedia Commons."
+   ],
+   "format": "clip",
+   "series": "Fed Watch",
+   "ig_trial": true,
+   "polish": true
   }
  ]
 }
