@@ -1,3 +1,27 @@
+=== run 2027-01-02T15:49:31Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+81/171 sources returned news, 650 recent items
+139 new trusted stories, posting up to 1 this run
+skip (off-topic or nothing new): Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes
+---
+🇮🇷 IRAN BANS OIL TANKERS FROM GULF TERMINALS
+
+📌 Iran ordered oil tankers to leave its Gulf terminals within one hour.
+💡 Oil supply disruptions usually lead to higher fuel prices.
+#Oil
+
+📍 Iran · 📰 PrimeXBT · ✅ 3 sources
+https://news.google.com/rss/articles/CBMitgFBVV95cUxNUEpKMFFfRVN6WGR4LTZHbmVsVWVvVUhMM1poMlUwZmptdzhIcDBzLVhrN0JISms3WkRKVTM1SVNxTXFNSGNVX0FNVVAwRUV6SjJUZFlQTkl0VXVONnF1di1IU3BEeXcxNWRBS3UyMnozSWFmdlVmamlFbmV6N08wWUVIV0FwaDlHbEI2MUZfdkJsQldtV3FFc0xfdzJUY3k5Qkx5RGNxXzN6b1owdnlRRFNTOWpYZw?oc=5
+  written by Gemini
+  Groq GPT-OSS: PASS - All factual claims are directly supported by the cited sources.
+  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited sources.
+  Groq Qwen: PASS - All factual claims regarding the ban, the one-hour deadline, the entity involved (Revolutionary Guard), and the location are directly supported by the provided sources.
+published to: website, Instagram Story
+  -> posted https://x.com/FinanceHubW/status/web-224ee9963c30
+done: 1 post(s) this run
 === run 2027-01-02T15:37:04Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1474,27 +1498,3 @@ https://news.google.com/rss/articles/CBMitwJBVV95cUxOLTNRTWl5dTM0aGU4TmRwNVdXeGZ
   -> blocked by fact-check
 ---
 🇺🇸 FED MINUTES SHOW ALL OFFICIALS BACKED DECEMBER RATE HIKE
-
-📌 All Fed officials backed a 0.25% interest rate hike in December.
-📊 Rate hike: 0.25%
-
-📍 US · 📰 MarketWatch.com · ✅ 5 sources
-https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories
-  written by Gemini
-  Groq GPT-OSS: PASS - All factual statements (unanimous 0.25% hike, US location, MarketWatch source) are confirmed by the cited articles.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the cited Fed minutes and MarketWatch article.
-  Groq Qwen: PASS - All factual claims regarding the unanimous support for the 0.25% rate hike in December are directly supported by the provided sources, and the location and source attribution are correct.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-4e5aa7c57132
-done: 1 post(s) this run
-=== run 2026-12-30T18:21:30Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:591: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "held_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "approved": False})
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 1
-89/171 sources returned news, 897 recent items
-210 new trusted stories, posting up to 1 this run
----
-🇰🇷 SOUTH KOREA BLOCKS NAVER'S $11B TAKEOVER OF DUNAMU
