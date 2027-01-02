@@ -1,3 +1,25 @@
+=== run 2027-01-02T01:43:58Z
+/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now, keep, n = dt.datetime.utcnow(), [], 0
+$BZ=F: possibly delisted; no price data found  (period=5d)
+models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
+daily cap: 12, room left in the last 24h: 1
+--- special
+🌐 GLOBAL MARKETS OVERNIGHT
+
+🔴 S&P 500: 7,266 (-0.90%)
+🔴 Nasdaq: 24,493 (-0.96%)
+🔴 Dow: 49,521 (-0.88%)
+🟢 FTSE 100: 10,960 (+0.11%)
+🟢 Nikkei: 61,060 (+0.50%)
+🔴 Bitcoin: $47,151 (-4.40%)
+
+🟢 up · 🔴 down · vs previous close
+#Markets #StockMarket
+published to: website, Instagram Story
+70/171 sources returned news, 556 recent items
+112 new trusted stories, posting up to 0 this run
+done: 1 post(s) this run
 === run 2027-01-02T00:00:44Z
 /home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now, keep, n = dt.datetime.utcnow(), [], 0
@@ -1476,25 +1498,3 @@ re-check of earlier post: 4 fail / 1 pass
 #Fed
 
 📍 US · 📰 Asianet Newsable · ✅ 4 sources
-https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdEZvS3Voa2g2RFM1dDBFU0ZQR1dOblhycnJ5LTVDdkZsbmh2VFgtb2dCTEVZV3hYdnJJUEtrWnlNd0RlWTZRRldHQXdjcWJEQXg2aHpLQ3d4MmttcVc4aVBOLVFBMGN6cmxrTWJEU2ZGem55UEo2NnpPSlY2OFVpZURPeFdqbkJ4cDUyV190bnJkQkFlZkdHMzdDdlo1eW0xdnJKY1U5enlEU2tGd0J3OWE3RlFHSm5acE16MXVxZHlwOWphb0J1bWhqR1U1dFRPUmhVLWxtRnVRZWxtWDFjZkRiVnppTGVHcHAyN0txTlJNOHNXemow0gH8AUFVX3lxTFBZdHM5ZUx5MjBZM0NEMTd4WnMxT3Z0UXhiMlBnQjFBaHpDMElDeHByQVJsX0RTNFptTXU0amRQcGxJYklGY2FrXzRwX3FmUjItQ3J4bHRET0p4dnRDWFlYXzd5c3NsRXctaU9uVDZwQ09DZGd1bmg4c1M2SmFaenlVWEN3bG5pN25RMm0tV1AybkJDaWdVZ1lRLXROWW43TUU4ZmdXdWpTbkJiT3AwaDQ4eFhka09VNzhsTWttX21leEs2Tms5NnBaaGd2WmxSMlFQZ25UNmZxRnplTGF2aF9EZDA5OTRFcjVSQjk5emRFb242VjNYZUJybFNzTA?oc=5
-  written by Gemini
-  Groq GPT-OSS: PASS - All claims about futures rising ahead of Fed minutes are supported by the cited sources, and the general explanation about central bank impact is correct.
-  Groq GPT-OSS 20B: PASS - All claims are directly supported by the listed sources.
-  Groq Qwen: PASS - The claim that US stock futures rose ahead of Fed minutes is directly supported by multiple sources, and the general explanation regarding central bank decisions is accurate.
-published to: website, Instagram Story
-  -> posted https://x.com/FinanceHubW/status/web-d0a80e5290b4
-done: 1 post(s) this run
-=== run 2026-12-30T05:27:07Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 0
-daily cap reached, nothing to do this run
-=== run 2026-12-30T03:34:24Z
-/home/runner/work/FinanceHubW/FinanceHubW/xbot/bot.py:599: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now, keep, n = dt.datetime.utcnow(), [], 0
-models available: Gemini, Groq GPT-OSS, Groq GPT-OSS 20B, Groq Qwen, Gemma, OpenRouter
-daily cap: 12, room left in the last 24h: 3
---- special
-☕ Before markets open: today's 3 big stories
-
